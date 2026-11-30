@@ -1,0 +1,27 @@
+{
+  "ts": "2026-11-30T02:22:16.783057+00:00",
+  "source": "infra/hud/site/public/js/ouroboros-orthogonal-hud.js + gaia-systems Giza",
+  "imported": {
+    "fleet": 11,
+    "beacons": 12,
+    "heritage": [
+      "giza",
+      "olympus",
+      "sandia",
+      "ithaca",
+      "arctic",
+      "antarctic"
+    ],
+    "corridors": 10
+  },
+  "eras": [
+    "now",
+    "mi10",
+    "mi50",
+    "mi100",
+    "globe100",
+    "globe50k"
+  ],
+  "tense": "IS / WAS / NOW \u2014 Lansing\u00b7Michigan rings + globe deep time (50ka ice schematic)",
+  "note": "Far HUD sites (Dublin, Skellig, Alexandria, Tokyo\u2026) back-triangulate with Capitol/MSU to local Southgate\u00d7Samantha"
+}

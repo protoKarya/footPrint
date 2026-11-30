@@ -1,0 +1,654 @@
+{
+  "ts": "2026-11-30T08:03:54Z",
+  "source": "Gaia data/gis-footprint.json",
+  "cross_learn": "OLD gis-footprint property.house_* coords are Nominatim-drifted \u2014 DO NOT use for georef. Use gis-reality-seed colorLock + cornerBR.",
+  "deprecated_property_coords": {
+    "house_1": {
+      "name": "House 1 (Brain Side)",
+      "address": "4422 Southgate Ave, Lansing, MI 48910",
+      "lat": 42.688902,
+      "lon": -84.543016,
+      "source": "Nominatim OSM",
+      "img_pin": {
+        "x": 0.6055,
+        "y": 0.4775
+      },
+      "note": "corner roof near NW curb \u2014 Nominatim was too far north"
+    },
+    "house_2": {
+      "name": "House 2 (South Pole)",
+      "address": "641 Samantha Street, Lansing, MI 48910",
+      "lat": 42.68892,
+      "lon": -84.543309,
+      "source": "Nominatim OSM structured",
+      "img_pin": {
+        "x": 0.26,
+        "y": 0.46
+      },
+      "note": "adjacent one lot west of 4422"
+    },
+    "center": {
+      "lat": 42.688911000000004,
+      "lon": -84.5431625,
+      "name": "Adjacent lots midpoint"
+    },
+    "spine": {
+      "type": "10G fiber",
+      "cable_m": 80,
+      "crow_ft": 50,
+      "crow_m": 15.24,
+      "coil_ratio": 5.25,
+      "path": "coiled between adjacent houses near garage \u2014 NOT 80m beeline",
+      "shape": "line (coiled)",
+      "distance_model": "non-linear path length"
+    },
+    "boundary": "Adjacent lots \u2014 Southgate Ave (H1) + Samantha Street (H2)",
+    "aerial_overlay": {
+      "file": "property-aerial.png",
+      "pixels": [
+        545,
+        555
+      ],
+      "bounds_SW_NE": [
+        [
+          42.68850818,
+          -84.54393908419368
+        ],
+        [
+          42.68950530540424,
+          -84.54261051
+        ]
+      ],
+      "calibration": "BR on lot-side NW curb; scale ~68m for two adjacent lots; H2 pinned adjacent not Nominatim",
+      "default_opacity": 0.6,
+      "default_meters": {
+        "w": 69.4,
+        "h": 70.7
+      },
+      "control_point": {
+        "lat": 42.68857,
+        "lon": -84.542681,
+        "place": "NW curb lot side"
+      }
+    },
+    "garage": {
+      "lat": null,
+      "lon": null,
+      "img_pin": {
+        "x": 0.4587,
+        "y": 0.3189
+      },
+      "note": "near 80m spine \u2014 placed from BR-locked overlay"
+    },
+    "radio": {
+      "shape": "donut / annulus",
+      "distance_model": "linear crow-flies (RSSI)",
+      "rings_m": [
+        15,
+        30,
+        50
+      ]
+    },
+    "containment": {
+      "tech_inside": [
+        "4422",
+        "641"
+      ],
+      "outside_only": "ATT fiber on Cavanaugh poles (south side, E-W)"
+    },
+    "cavanaugh_att": {
+      "lat_approx": 42.68778,
+      "relative": "SOUTH of houses, far side of Cavanaugh",
+      "jolly_north_lat_approx": 42.69035,
+      "osm_note": "OSM E. Cavanaugh is north of parcel \u2014 Kevin says Cavanaugh south"
+    },
+    "utilities": {
+      "status": "stub",
+      "water": true,
+      "sewer": true,
+      "next": "pull BWL + footPrint hydrants/manholes/poles"
+    }
+  },
+  "use_instead": "public/data/reality/gis-reality-seed.json",
+  "keep_valuable": {
+    "dual_wan_mesh": {
+      "subnet": "192.168.4.0/22",
+      "inner_spine": "CRS310/CRS309 @ H1 \u2194 10G \u2194 Omada/JetStream @ H2 \u00b7 ~0.43\u20131ms",
+      "outer_att1_drip": {
+        "public": "162.226.225.148",
+        "metric": 200,
+        "status": "PASSTHROUGH_LIVE",
+        "house": 1
+      },
+      "outer_att2_river": {
+        "public": "107.192.20.103",
+        "metric": 50,
+        "status": "PRIMARY",
+        "house": 2
+      },
+      "dhcp": {
+        "lan1": "CRS310 .100-.169",
+        "lan2": "CRS309 .170-.239"
+      },
+      "mikrotik_collocated_house1": true,
+      "omada_house2_l2": true
+    },
+    "gates": {
+      "house1": [
+        "eastGate",
+        "northGate",
+        "sporeGate",
+        "ironGate",
+        "graftGate",
+        "southGate",
+        "CRS310",
+        "CRS309"
+      ],
+      "house2": [
+        "blueGate",
+        "swiftGate",
+        "frameGate",
+        "Omada",
+        "deckGate"
+      ],
+      "wan_outside": [
+        "ATT1 Southgate side",
+        "ATT2 Samantha side"
+      ]
+    },
+    "network_topology": {
+      "subnet": "192.168.4.0/22",
+      "inner_spine": "CRS310/CRS309 @ H1 \u2194 10G \u2194 Omada/JetStream @ H2 \u00b7 ~0.43\u20131ms",
+      "outer_att1_drip": {
+        "public": "162.226.225.148",
+        "metric": 200,
+        "status": "PASSTHROUGH_LIVE",
+        "house": 1
+      },
+      "outer_att2_river": {
+        "public": "107.192.20.103",
+        "metric": 50,
+        "status": "PRIMARY",
+        "house": 2
+      },
+      "dhcp": {
+        "lan1": "CRS310 .100-.169",
+        "lan2": "CRS309 .170-.239"
+      },
+      "mikrotik_collocated_house1": true,
+      "omada_house2_l2": true
+    },
+    "wifi_signal_rings": [
+      {
+        "ssid": "GAIA (2.4GHz)",
+        "bssid": "82:c9:70:cf:f6:7c",
+        "rssi": -25,
+        "freq": 2417,
+        "owner": "self",
+        "distance_m": 1.0
+      },
+      {
+        "ssid": "Aperture Science",
+        "bssid": "be:a2:c1:e8:df:01",
+        "rssi": -25,
+        "freq": 2417,
+        "owner": "self",
+        "distance_m": 1.0
+      },
+      {
+        "ssid": "GAIA (5GHz)",
+        "bssid": "ce:ef:ef:30:b5:f3",
+        "rssi": -27,
+        "freq": 5280,
+        "owner": "self",
+        "distance_m": 1.0
+      },
+      {
+        "ssid": "Black Mesa",
+        "bssid": "22:2f:9f:44:79:13",
+        "rssi": -28,
+        "freq": 5280,
+        "owner": "self",
+        "distance_m": 1.0
+      },
+      {
+        "ssid": "ATTypcbDbY (2.4)",
+        "bssid": "ec:c3:02:e1:11:84",
+        "rssi": -36,
+        "freq": 2462,
+        "owner": "neighbor_att",
+        "distance_m": 1.7
+      },
+      {
+        "ssid": "VIZIOCastAudio6068",
+        "bssid": "3a:9b:d6:1f:cf:33",
+        "rssi": -36,
+        "freq": 2462,
+        "owner": "self_iot",
+        "distance_m": 1.7
+      },
+      {
+        "ssid": "ATTypcbDbY (5b)",
+        "bssid": "ec:c3:02:e1:11:8c",
+        "rssi": -59,
+        "freq": 5765,
+        "owner": "neighbor_att",
+        "distance_m": 14.5
+      },
+      {
+        "ssid": "ATTypcbDbY (5a)",
+        "bssid": "ec:c3:02:e1:11:88",
+        "rssi": -63,
+        "freq": 5180,
+        "owner": "neighbor_att",
+        "distance_m": 20.9
+      },
+      {
+        "ssid": "CC_A21C_3c7b",
+        "bssid": "7c:a7:b0:ef:3c:7b",
+        "rssi": -81,
+        "freq": 2422,
+        "owner": "neighbor",
+        "distance_m": 109.6
+      },
+      {
+        "ssid": "NerdyDreamer",
+        "bssid": "72:13:01:cb:24:b9",
+        "rssi": -83,
+        "freq": 2437,
+        "owner": "neighbor",
+        "distance_m": 131.8
+      },
+      {
+        "ssid": "MojoDojoCasaHouse",
+        "bssid": "90:d0:92:6a:a9:f4",
+        "rssi": -87,
+        "freq": 2457,
+        "owner": "neighbor",
+        "distance_m": 190.5
+      },
+      {
+        "ssid": "KinderLab",
+        "bssid": "62:3c:cb:25:38:41",
+        "rssi": -88,
+        "freq": 2427,
+        "owner": "neighbor",
+        "distance_m": 208.9
+      },
+      {
+        "ssid": "ApertureScience(!)",
+        "bssid": "ae:44:09:b0:32:69",
+        "rssi": -88,
+        "freq": 2427,
+        "owner": "unknown_clone",
+        "distance_m": 208.9
+      },
+      {
+        "ssid": "ADC-V724X",
+        "bssid": "b8:3a:9d:65:41:e6",
+        "rssi": -89,
+        "freq": 2412,
+        "owner": "neighbor_alarm",
+        "distance_m": 229.1
+      },
+      {
+        "ssid": "MGonzalez",
+        "bssid": "4a:22:54:26:9f:06",
+        "rssi": -90,
+        "freq": 2457,
+        "owner": "neighbor",
+        "distance_m": 251.2
+      }
+    ],
+    "signal_layers": {
+      "layer_1_self": {
+        "range": "0-5m",
+        "signals": [
+          {
+            "ssid": "GAIA (2.4GHz)",
+            "bssid": "82:c9:70:cf:f6:7c",
+            "rssi": -25,
+            "freq": 2417,
+            "owner": "self",
+            "distance_m": 1.0
+          },
+          {
+            "ssid": "Aperture Science",
+            "bssid": "be:a2:c1:e8:df:01",
+            "rssi": -25,
+            "freq": 2417,
+            "owner": "self",
+            "distance_m": 1.0
+          },
+          {
+            "ssid": "GAIA (5GHz)",
+            "bssid": "ce:ef:ef:30:b5:f3",
+            "rssi": -27,
+            "freq": 5280,
+            "owner": "self",
+            "distance_m": 1.0
+          },
+          {
+            "ssid": "Black Mesa",
+            "bssid": "22:2f:9f:44:79:13",
+            "rssi": -28,
+            "freq": 5280,
+            "owner": "self",
+            "distance_m": 1.0
+          }
+        ]
+      },
+      "layer_2_iot": {
+        "range": "2-8m",
+        "signals": [
+          {
+            "ssid": "VIZIOCastAudio6068",
+            "bssid": "3a:9b:d6:1f:cf:33",
+            "rssi": -36,
+            "freq": 2462,
+            "owner": "self_iot",
+            "distance_m": 1.7
+          }
+        ]
+      },
+      "layer_3_near": {
+        "range": "5-20m",
+        "signals": [
+          {
+            "ssid": "ATTypcbDbY (2.4)",
+            "bssid": "ec:c3:02:e1:11:84",
+            "rssi": -36,
+            "freq": 2462,
+            "owner": "neighbor_att",
+            "distance_m": 1.7
+          },
+          {
+            "ssid": "ATTypcbDbY (5b)",
+            "bssid": "ec:c3:02:e1:11:8c",
+            "rssi": -59,
+            "freq": 5765,
+            "owner": "neighbor_att",
+            "distance_m": 14.5
+          },
+          {
+            "ssid": "ATTypcbDbY (5a)",
+            "bssid": "ec:c3:02:e1:11:88",
+            "rssi": -63,
+            "freq": 5180,
+            "owner": "neighbor_att",
+            "distance_m": 20.9
+          }
+        ]
+      },
+      "layer_4_far": {
+        "range": "20-100m",
+        "signals": [
+          {
+            "ssid": "CC_A21C_3c7b",
+            "bssid": "7c:a7:b0:ef:3c:7b",
+            "rssi": -81,
+            "freq": 2422,
+            "owner": "neighbor",
+            "distance_m": 109.6
+          },
+          {
+            "ssid": "NerdyDreamer",
+            "bssid": "72:13:01:cb:24:b9",
+            "rssi": -83,
+            "freq": 2437,
+            "owner": "neighbor",
+            "distance_m": 131.8
+          },
+          {
+            "ssid": "MojoDojoCasaHouse",
+            "bssid": "90:d0:92:6a:a9:f4",
+            "rssi": -87,
+            "freq": 2457,
+            "owner": "neighbor",
+            "distance_m": 190.5
+          },
+          {
+            "ssid": "KinderLab",
+            "bssid": "62:3c:cb:25:38:41",
+            "rssi": -88,
+            "freq": 2427,
+            "owner": "neighbor",
+            "distance_m": 208.9
+          },
+          {
+            "ssid": "ApertureScience(!)",
+            "bssid": "ae:44:09:b0:32:69",
+            "rssi": -88,
+            "freq": 2427,
+            "owner": "unknown_clone",
+            "distance_m": 208.9
+          },
+          {
+            "ssid": "ADC-V724X",
+            "bssid": "b8:3a:9d:65:41:e6",
+            "rssi": -89,
+            "freq": 2412,
+            "owner": "neighbor_alarm",
+            "distance_m": 229.1
+          },
+          {
+            "ssid": "MGonzalez",
+            "bssid": "4a:22:54:26:9f:06",
+            "rssi": -90,
+            "freq": 2457,
+            "owner": "neighbor",
+            "distance_m": 251.2
+          }
+        ]
+      }
+    },
+    "iot_devices": [
+      {
+        "name": "Epson ET-2400",
+        "ip": ".200",
+        "type": "printer",
+        "protocols": [
+          "IPP",
+          "HTTP",
+          "HTTPS",
+          "RAW9100"
+        ],
+        "mdns": true
+      },
+      {
+        "name": "Nest Thermostat",
+        "ip": ".239",
+        "type": "thermostat",
+        "protocols": [
+          "mDNS"
+        ],
+        "mdns": true
+      },
+      {
+        "name": "Chromecast",
+        "ip": ".169",
+        "type": "cast",
+        "protocols": [
+          "mDNS",
+          "DIAL"
+        ],
+        "mdns": true
+      },
+      {
+        "name": "Chromecast2",
+        "ip": ".152",
+        "type": "cast",
+        "protocols": [
+          "mDNS"
+        ],
+        "mdns": true
+      },
+      {
+        "name": "Alexa",
+        "ip": ".197",
+        "type": "voice_assistant",
+        "protocols": [
+          "mDNS",
+          "HTTP"
+        ],
+        "mdns": true
+      },
+      {
+        "name": "VIZIO Soundbar",
+        "ip": "WiFi-direct",
+        "type": "audio",
+        "protocols": [
+          "WiFi-Direct",
+          "AirPlay"
+        ],
+        "mdns": true,
+        "note": "VIZIOCastAudio6068 at -36dBm"
+      },
+      {
+        "name": "Xbox",
+        "ip": ".114",
+        "type": "gaming",
+        "protocols": [
+          "HTTP"
+        ],
+        "mdns": false
+      },
+      {
+        "name": "Steam Deck (deckGate)",
+        "ip": ".161",
+        "type": "display",
+        "protocols": [
+          "SSH?"
+        ],
+        "mdns": false
+      },
+      {
+        "name": "unknown .210",
+        "ip": ".210",
+        "type": "unknown",
+        "mac": "c8:7f:54:5a:59:10"
+      },
+      {
+        "name": "unknown .212",
+        "ip": ".212",
+        "type": "unknown",
+        "mac": "10:c7:53:73:51:12"
+      },
+      {
+        "name": "unknown .156",
+        "ip": ".156",
+        "type": "unknown",
+        "mac": "ac:80:0a:85:c6:e1"
+      }
+    ],
+    "mdns_services": [
+      {
+        "service": "SFTP",
+        "host": "graftGate Mac Mini",
+        "ip": ".107"
+      },
+      {
+        "service": "SSH",
+        "host": "graftGate Mac Mini",
+        "ip": ".107"
+      },
+      {
+        "service": "AirPlay Remote Video",
+        "host": "Basement",
+        "ip": "unknown"
+      },
+      {
+        "service": "Internet Printer (IPP)",
+        "host": "EPSON ET-2400",
+        "ip": ".200"
+      },
+      {
+        "service": "Secure Internet Printer",
+        "host": "EPSON ET-2400",
+        "ip": ".200"
+      },
+      {
+        "service": "ADB TLS Connect",
+        "host": "Pixel 8a",
+        "ip": ".166"
+      },
+      {
+        "service": "ADB TCP",
+        "host": "Pixel 8a",
+        "ip": ".166"
+      },
+      {
+        "service": "HTTP",
+        "host": "eastGate membrane",
+        "ip": ".244"
+      },
+      {
+        "service": "HTTP",
+        "host": "EPSON ET-2400",
+        "ip": ".200"
+      }
+    ],
+    "physical_sensors": {
+      "accelerometer": {
+        "chip": "LSM6DSV",
+        "rate_hz": 480,
+        "state": "available"
+      },
+      "gyroscope": {
+        "chip": "LSM6DSV",
+        "rate_hz": 480,
+        "state": "available"
+      },
+      "magnetometer": {
+        "chip": "MMC56X3X",
+        "state": "available",
+        "use": "compass heading"
+      },
+      "barometer": {
+        "chip": "ICP20100",
+        "state": "available",
+        "use": "altitude/floor detection"
+      },
+      "light": {
+        "chip": "TMD3719",
+        "state": "active",
+        "use": "ambient light + proximity"
+      },
+      "proximity": {
+        "chip": "TMD3719",
+        "state": "active",
+        "use": "face detection"
+      },
+      "device_orientation": {
+        "state": "active",
+        "rate_ms": 67
+      }
+    },
+    "overlay_endpoints": {
+      "footprint": "http://192.168.4.244:8080/data/gis-footprint.json",
+      "shadow": "http://192.168.4.244:8080/data/shadow-cast.json",
+      "pulse": "http://192.168.4.244:8080/data/unified-pulse.json",
+      "eye": "http://192.168.4.244:8080/data/gaia-eye.jpg",
+      "blink": "http://192.168.4.244:8080/data/blink-pulse.json",
+      "web_gis": "http://127.0.0.1:8080/data/gis-layer.html",
+      "web_gis_eco": "http://hud.primals.eco/data/gis-layer.html",
+      "spatial": "http://127.0.0.1:8080/data/spatial-gis.json",
+      "digest": "http://127.0.0.1:8080/data/gut/lan-wan-gis-digest.json"
+    },
+    "web_gis": {
+      "local": "http://127.0.0.1:8080/data/gis-layer.html",
+      "hud_eco": "http://hud.primals.eco/data/gis-layer.html",
+      "shortcut": "http://127.0.0.1:8080/gis.html",
+      "pattern": "window.GAIA_GIS \u2014 reusable mesh/HUD footprint object"
+    },
+    "basemap_kit": [
+      "Esri World Imagery",
+      "Esri Clarity",
+      "OpenStreetMap",
+      "OSM HOT",
+      "Carto Dark",
+      "OpenTopoMap",
+      "USGS National Map Imagery"
+    ]
+  }
+}

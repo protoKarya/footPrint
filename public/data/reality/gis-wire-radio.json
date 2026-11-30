@@ -1,0 +1,43 @@
+{
+  "ts": "2026-11-30T02:02:16.048053+00:00",
+  "axiom": {
+    "wire": "LINE in shape, NON-LINEAR in distance (path length \u2260 crow-flies; coil stores length in short span)",
+    "radio": "DONUT / sphere in shape, LINEAR in range (RSSI falls with crow-flies distance)",
+    "triangulation": "INNER = coiled wire RTT + crow GIS. OUTER = WAN via Cavanaugh poles then public path."
+  },
+  "spine": {
+    "cable_m": 80,
+    "crow_ft": 50,
+    "crow_m": 15.24,
+    "coil_ratio": 5.25,
+    "path": "in+out both houses near garage \u2014 adjacent lots 4422\u2194641",
+    "medium": "10G fiber / ethernet intestine"
+  },
+  "containment": {
+    "inside_two_houses": "all gates, primals, mesh, spine coil, NICs",
+    "outside_only": "ATT fiber WAN on telephone poles \u2014 south side of Cavanaugh, runs E-W; drops into each NID"
+  },
+  "cavanaugh": {
+    "role": "ATT plant corridor",
+    "lat_approx": 42.69055,
+    "pole_side": "south",
+    "direction": "east-west"
+  },
+  "utilities_next": {
+    "water": "stub on gis-layer + footPrint osm-hydrants",
+    "sewer": "stub on gis-layer + footPrint osm-manholes",
+    "poles": "footPrint osm-poles already registered",
+    "footPrint_repo": "protists/footPrint \u2014 GIS home planner with infrastructure sources"
+  },
+  "gis": {
+    "live": "/data/gis-layer.html",
+    "footprint": "/data/gis-footprint.json"
+  },
+  "streets_kevin": {
+    "jolly": "NORTH of houses",
+    "cavanaugh": "SOUTH of houses",
+    "att_poles": "SOUTH of houses, OTHER/FAR side of Cavanaugh",
+    "note": "OSM Nominatim puts East Cavanaugh ~100m N of H1 \u2014 Kevin lived map overrides for ATT plant"
+  },
+  "basemap": "CoMaps/OSM streets default (imagery optional for co-align)"
+}

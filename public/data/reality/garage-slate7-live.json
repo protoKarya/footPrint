@@ -1,0 +1,15 @@
+{
+  "ts": "2026-11-30T03:00:43-0500",
+  "hostname": "flint7",
+  "model": "GL-BE3600",
+  "role": "Gaia radio rebuild \u00b7 interim voice",
+  "admin_ip": "192.168.8.1",
+  "mode": "repeater",
+  "broadcast": {
+    "GAIA": "exoticpanda714",
+    "Black Mesa": "exoticpanda714"
+  },
+  "uplink": "ATTypcbDbY \u2192 192.168.1.207",
+  "pixel": "GAIA @ 192.168.8.146",
+  "mesh_plan": "gut/garage-radio-bridge-plan.json"
+}

@@ -1,0 +1,25 @@
+{
+  "ts": "2026-11-30T02:18:48.949304+00:00",
+  "corner": "Southgate \u00d7 Samantha \u2014 NW curb = pink BR (SE of roofs)",
+  "you_are_on": "that corner (not north Emily/Cavanaugh intersections)",
+  "ladder_N_to_S": [
+    "E. Cavanaugh",
+    "Emily",
+    "Samantha (you)",
+    "Julia"
+  ],
+  "kendon_park": "EAST",
+  "note": "Cavanaugh and Samantha are parallel E-W \u2014 they do not intersect. Corner is Southgate\u00d7Samantha.",
+  "h1": {
+    "lat": 42.68866,
+    "lon": -84.5431
+  },
+  "h2": {
+    "lat": 42.68864,
+    "lon": -84.54335
+  },
+  "BR": {
+    "lat": 42.688377,
+    "lon": -84.542815
+  }
+}

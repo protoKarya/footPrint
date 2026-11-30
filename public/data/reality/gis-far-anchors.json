@@ -1,0 +1,36 @@
+{
+  "ts": "2026-11-30T02:20:16.563926+00:00",
+  "purpose": "Back-triangulate local Southgate\u00d7Samantha corner from surveyed far landmarks",
+  "local": {
+    "name": "4422 corner",
+    "lat": 42.68866,
+    "lon": -84.5431
+  },
+  "anchors": {
+    "capitol": {
+      "lat": 42.733606,
+      "lon": -84.555458,
+      "km": 5.1,
+      "bearing_deg": 348.6
+    },
+    "msu": {
+      "lat": 42.702379,
+      "lon": -84.480387,
+      "km": 5.35,
+      "bearing_deg": 73.4
+    },
+    "spartan_stadium": {
+      "lat": 42.728165,
+      "lon": -84.485762,
+      "km": 6.42,
+      "bearing_deg": 46.8
+    },
+    "kendon_park": {
+      "lat": 42.68853,
+      "lon": -84.54037,
+      "role": "near-field east"
+    }
+  },
+  "method": "crow-flies bearings (radio-linear) from dense OSM building footprints at Capitol/MSU \u2192 intersect at local",
+  "wire_note": "far legs are radio/GIS linear; local spine remains 80m coiled non-linear"
+}

@@ -26,3 +26,7 @@ Far knowns (MSU, Capitol, parks, Skellig, Giza, Sumer) back-check from that lock
 - Do not open a second footPrint under ecoPrimals and develop there
 - Do not Nominatim-drift the house coords (Emily was wrong; Southgate×Samantha is truth)
 - Do not push GIS reality plates only to Gaia without syncing this repo
+
+## Cross-learn (2026-11-30 night)
+
+See [CROSS_LEARN_UNIFY.md](./CROSS_LEARN_UNIFY.md) — old pins mined, Gaia gut absorbed into `public/data/reality/`, Nominatim `gis-footprint` body kept / house coords rejected.

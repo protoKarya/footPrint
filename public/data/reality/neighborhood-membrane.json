@@ -1,0 +1,285 @@
+{
+  "ts": "2026-11-06T00:21:20Z",
+  "type": "neighborhood_membrane_scan",
+  "wave": 222,
+  "biology": "The cell membrane: self/non-self boundary. LAN = cytoplasm. WiFi = membrane surface. WAN = extracellular fluid.",
+  "all_devices": {
+    "_comment": "EVERY device that has spoken on the LAN. 25 total.",
+    "SELF": {
+      ".244": {
+        "mac": "1C:86:0B:37:63:19",
+        "name": "eastGate ethernet",
+        "vendor": "Supermicro",
+        "role": "brain+gut",
+        "medium": "copper 10G"
+      },
+      ".103": {
+        "mac": "C8:5E:A9:C9:6F:80",
+        "name": "eastGate WiFi",
+        "vendor": "Intel",
+        "role": "WiFi arm",
+        "medium": "WiFi 5GHz"
+      }
+    },
+    "GATES": {
+      ".3": {
+        "mac": "84:47:09:38:97:55",
+        "name": "sporeGate",
+        "vendor": "Lenovo",
+        "role": "THE FORGE",
+        "medium": "copper 2.5G",
+        "hw": "Ryzen 5 6600H, 27GB, 929GB NVMe"
+      },
+      ".100": {
+        "mac": "68:54:5A:D0:69:A2",
+        "name": "blueGate",
+        "vendor": "Intel",
+        "role": "Luna, gaia-ide :3141",
+        "medium": "copper 1G",
+        "hw": "Windows"
+      },
+      ".107": {
+        "mac": "1C:F6:4C:5A:5D:ED",
+        "name": "graftGate",
+        "vendor": "Apple",
+        "role": "OPEN \u2014 Mac Mini M2",
+        "medium": "copper 1G",
+        "hw": "Apple Silicon"
+      },
+      ".147": {
+        "mac": "BC:FC:E7:EA:D9:34",
+        "name": "northGate",
+        "vendor": "ASRock",
+        "role": "Polaris \u2014 THE HEART",
+        "medium": "copper 1G",
+        "hw": "9950X3D, RTX 5090, 96GB"
+      },
+      ".148": {
+        "mac": "1C:86:0B:37:65:1E",
+        "name": "southGate",
+        "vendor": "Supermicro",
+        "role": "5800X3D tower",
+        "medium": "copper 10G",
+        "hw": "5800X3D, RTX 4060, 125GB, SoloKey"
+      },
+      ".170": {
+        "mac": "12:AA:D0:8D:68:CB",
+        "name": "grapheneGate",
+        "vendor": "Google Pixel 8a (randomized)",
+        "role": "right eye, 37 sensors",
+        "medium": "WiFi + USB ADB"
+      },
+      ".198": {
+        "mac": "B4:2E:99:A7:91:A5",
+        "name": "biomeGate",
+        "vendor": "ASRock",
+        "role": "Threadripper \u2014 drivers busted",
+        "medium": "copper",
+        "hw": "Threadripper, GPU"
+      },
+      ".210": {
+        "mac": "C8:7F:54:5A:59:10",
+        "name": "swiftGate",
+        "vendor": "MSI",
+        "role": "tamison gaming rig",
+        "medium": "copper",
+        "hw": "RTX 3070, Windows, Steam"
+      },
+      ".237": {
+        "mac": "1C:86:0B:37:63:70",
+        "name": "ironGate",
+        "vendor": "Supermicro",
+        "role": "i9-14900K tower",
+        "medium": "copper 10G",
+        "hw": "i9-14900K, RTX 5070, 94GB, SoloKey"
+      }
+    },
+    "INFRA": {
+      ".1": {
+        "mac": "94:83:C4:E0:63:5A",
+        "name": "GL-MT6000 Router",
+        "role": "gateway + NTP + WiFi AP",
+        "ssids": [
+          "Aperture Science 2.4",
+          "Black Mesa 5",
+          "Gaia (OPEN)"
+        ]
+      },
+      ".2": {
+        "mac": "04:F4:1C:E6:7C:E8",
+        "name": "MikroTik",
+        "role": "L2 bridge, House 1 backbone"
+      },
+      ".111": {
+        "mac": "EC:75:0C:4C:98:08",
+        "name": "TP-Link JetStream",
+        "role": "House 2 managed switch"
+      },
+      ".250": {
+        "mac": "94:83:C4:E0:62:B0",
+        "name": "GL-MT6000 secondary NIC",
+        "role": "router internal"
+      }
+    },
+    "PHONES": {
+      ".149": {
+        "mac": "7A:A4:65:32:1F:71",
+        "name": "Phone (randomized)",
+        "signal_dBm": -14,
+        "note": "VERY close to router \u2014 touching it. Whose?"
+      },
+      ".160": {
+        "mac": "48:35:2B:69:8D:D0",
+        "name": "DiagnosssiPhone",
+        "vendor": "Apple",
+        "owner": "Kevin (tamison)",
+        "note": "Kevin's iPhone"
+      },
+      ".238": {
+        "mac": "64:16:66:A4:82:0A",
+        "name": "Samsung Galaxy",
+        "vendor": "Samsung",
+        "signal_dBm": -29,
+        "note": "Phone/tablet. Kevin's? Dasean's?"
+      }
+    },
+    "IOT": {
+      ".110/.200": {
+        "mac": "D4:80:8B:1B:9F:01",
+        "name": "EPSON printer",
+        "vendor": "Epson",
+        "mdns": "EPSON1B9F01.local",
+        "signal_dBm": -21
+      },
+      ".152": {
+        "mac": "AC:41:6A:5C:B4:CF",
+        "name": "VIZIO Smart TV (Basement)",
+        "vendor": "Vizio",
+        "mdns": "Basement",
+        "services": [
+          "_airplay._tcp",
+          "_viziocast._tcp",
+          "AirPlay Remote Video"
+        ]
+      },
+      ".156": {
+        "mac": "AC:80:0A:85:C6:E1",
+        "name": "Amazon Echo/Alexa",
+        "vendor": "Amazon",
+        "status": "sleeping/offline"
+      },
+      ".169": {
+        "mac": "E8:38:A0:53:EA:D8",
+        "name": "Google Nest",
+        "vendor": "Nest Labs",
+        "note": "Thermostat or camera. 1ms = very close."
+      },
+      ".212": {
+        "mac": "10:C7:53:73:51:12",
+        "name": "Amazon Fire TV",
+        "vendor": "Amazon",
+        "mdns": [
+          "amzn.dmgr:36565C4DB1AC5C05...",
+          "amzn.dmgr:2A6C74A009..."
+        ],
+        "note": "2 Fire TV devices discovered via mDNS"
+      }
+    },
+    "UNKNOWN": {
+      ".197": {
+        "mac": "A0:D0:DC:EE:EE:39",
+        "name": "Intel WiFi device",
+        "vendor": "Intel",
+        "note": "Laptop/desktop with Intel WiFi adapter. Alive, 1.5ms. Who?"
+      }
+    }
+  },
+  "rf_environment": {
+    "our_networks": [
+      {
+        "ssid": "Aperture Science",
+        "freq": "2.4GHz",
+        "signal": 67,
+        "encryption": "WPA2",
+        "purpose": "IoT band"
+      },
+      {
+        "ssid": "Black Mesa",
+        "freq": "5GHz",
+        "signal": 80,
+        "encryption": "WPA2",
+        "purpose": "streaming/compute"
+      },
+      {
+        "ssid": "Gaia",
+        "freq": "2.4+5GHz",
+        "signal": "65/82",
+        "encryption": "NONE (OPEN!)",
+        "purpose": "membrane pore \u2014 visitor access"
+      },
+      {
+        "ssid": "ATTypcbDbY",
+        "freq": "2.4+5.2+5.5GHz",
+        "signal": "29-32",
+        "encryption": "WPA2",
+        "purpose": "ISP modem WiFi (should disable)"
+      }
+    ],
+    "neighbor_networks": [],
+    "rf_isolation": "COMPLETE \u2014 no external neighbor WiFi detected. Geographic isolation or building shielding.",
+    "biology": "The organism's RF membrane has NO foreign antigens. The neighborhood is electromagnetically clean."
+  },
+  "membrane_layers": {
+    "bone": {
+      "medium": "copper/fiber",
+      "devices": 16,
+      "boundary": "physical plug = absolute",
+      "penetrable": false
+    },
+    "skin": {
+      "medium": "WiFi WPA2",
+      "devices": 9,
+      "boundary": "encryption + proximity",
+      "penetrable": "with password"
+    },
+    "pore": {
+      "medium": "WiFi OPEN (Gaia)",
+      "devices": "any in range",
+      "boundary": "RF range only",
+      "penetrable": true
+    },
+    "blood": {
+      "medium": "WAN (NAT)",
+      "boundary": "router NAT + port forwards",
+      "penetrable": "specific channels only"
+    },
+    "hidden": {
+      "medium": "Tor .onion",
+      "boundary": "onion routing",
+      "penetrable": "anonymous bidirectional"
+    }
+  },
+  "wan_face": {
+    "public_ip": "[home IP]",
+    "dns": "primals.eco \u2192 [home IP]",
+    "mail": "mail.primals.eco",
+    "isp": "AT&T Fiber",
+    "isp_modem": {
+      "ip": "192.168.1.254",
+      "mac": "EC:C3:02:E1:11:81",
+      "vendor": "Arris/CommScope"
+    },
+    "wan_gateway": "[ISP gateway]",
+    "port_forwards": {
+      "80": "HTTP",
+      "443": "HTTPS",
+      "25": "SMTP",
+      "53": "DNS"
+    },
+    "tor_onion": "iqwvbmlgvoiilj2hr43anj2keseao2lptquad36je5p5p2etw5e3riid.onion",
+    "sporeGate_backup_wan": {
+      "ip": "192.168.1.68",
+      "note": "sporeGate dual-homed: LAN(.3) + ISP modem WiFi (backup WAN with public IPv6)"
+    }
+  }
+}

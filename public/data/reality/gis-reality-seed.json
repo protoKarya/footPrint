@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-30T02:45:00Z",
+  "ts": "2026-11-30T08:03:54Z",
   "principle": "MY POINT = REALITY. Local 3pt paint lock is the control. All far knowns (MSU, Capitol, parks, Skellig, Giza, Sumer) back-check FROM this seed \u2014 never the other way around.",
   "colorLock": {
     "red": {
@@ -107,5 +107,10 @@
       "lon": -109.3497
     }
   ],
-  "garage_plan": "gut/garage-satellite-plan.json"
+  "garage_plan": "gut/garage-satellite-plan.json",
+  "unified_from": {
+    "gaia_gut": true,
+    "kept_garage_plan": true,
+    "note": "coords from paint lock \u2014 NOT Nominatim gis-footprint.json"
+  }
 }
