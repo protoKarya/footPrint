@@ -28,7 +28,7 @@ This document maps each footPrint visual capability to its petalTongue equivalen
 | Satellite + Street base layers | Same (ESRI World Imagery, OSM tiles) |
 | Road label overlay | Same |
 | Layer control (Leaflet.control.layers) | Same |
-| Default center: 42.7085, -84.5537 (Lansing) | Configurable per-gate via manifest |
+| Default center: 42.68856, -84.54335 (Southgate×Samantha reality seed) | Configurable per-gate via manifest |
 
 ### VT-2: Drawing Tools
 

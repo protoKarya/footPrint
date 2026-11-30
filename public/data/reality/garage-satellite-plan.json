@@ -1,0 +1,77 @@
+{
+  "ts": "2026-11-30T07:10:00Z",
+  "status": "PLANNED · Kevin wiring in the day",
+  "site": {
+    "place": "garage · GREEN footprint",
+    "lat": 42.6886522,
+    "lon": -84.5433364,
+    "osm_way": 737634272,
+    "role_now": "spine wire coil chamber between 4422 (red) and 641 (blue)",
+    "role_next": "edge pod · forge + RISC-V + WiFi/LTE beacon",
+    "role_eventually": "satellite / GPS sense relay + geo-orbit telescope eye"
+  },
+  "moves": [
+    {
+      "node": "sporeGate",
+      "ip": "192.168.4.3",
+      "hw": "Ryzen 5 6600H · plasmidBin forge · DNS + heart-pull",
+      "from": "House 1 rack / current",
+      "to": "garage",
+      "why": "forge lives in the coil chamber · closer to spine plant"
+    },
+    {
+      "node": "milkGate",
+      "ip": "192.168.4.160",
+      "hw": "Milk-V Jupiter 2 RISC-V · SpacemiT K3 · 60 TOPS · 10GbE SFP+",
+      "from": "current",
+      "to": "garage",
+      "why": "universal transponder at the edge · AI sense near sky/antenna"
+    }
+  ],
+  "copper_plant": {
+    "run": "garage ↔ MikroTik cloud router via RJ45 copper",
+    "adapter": "RJ45 → SFP+ on MikroTik (Kevin has connector)",
+    "note": "copper into SFP+ cage · keep run short / quality Cat6+ · watch 10G vs 1G negotiation on adapter",
+    "garage_switch": {
+      "type": "unmanaged RJ45 switch",
+      "brand_note": "mokelink (unmanaged) — dumb L2 fanout in garage",
+      "ports_feed": ["sporeGate", "milkGate", "Slate 7 LAN/WAN", "future GPS/NMEA / telescope PC", "uplink to MikroTik copper"]
+    }
+  },
+  "slate7_beacon": {
+    "model": "GL.iNet Slate 7 (GL-BE3600)",
+    "wiring": "RJ45 into Gaia / garage switch — Kevin working this now",
+    "can": {
+      "wifi": "YES · dual-band Wi-Fi 7 (2.4 + 5) · repeater / travel AP / WAN failover",
+      "ethernet": "YES · dual 2.5GbE WAN+LAN",
+      "lte_5g": "YES via USB — phone tether OR USB cellular modem (NO built-in SIM)",
+      "bluetooth": "NO — Slate 7 has no BT radio"
+    },
+    "relay_recipe": {
+      "wifi_in": "Repeater mode → absorb Aperture Science / Black Mesa → rebroadcast garage cell",
+      "lte_in": "USB modem or phone tether → WAN · failover if copper/WiFi dies",
+      "signal_out": "Wi-Fi 7 AP + 2.5G LAN into unmanaged switch → spore/milk/MikroTik path",
+      "bt": "needs separate BLE dongle on sporeGate/milkGate or a Pi/ESP beacon — not Slate 7"
+    }
+  },
+  "eventually": {
+    "gps_satellite_relay": {
+      "idea": "garage roof / clear-sky GNSS antenna → NMEA or PPS into milkGate/sporeGate → LAN time + position sense for Gaia",
+      "why_garage": "away from house RF clutter · better sky view · sits on GREEN spine node",
+      "outputs": ["position fix for triangulation", "PPS / chrony stratum for organism clock", "sky weather / occlusion sense"]
+    },
+    "telescope_geo_orbit": {
+      "idea": "small telescope / optical tube on garage → track LEO/GEO / ISS / bright sats · plates into gut/then-now sky lane",
+      "pair_with": "GPS timing + milkGate AI for plate-solve / orbit ID",
+      "note": "geo-orbit optical is doable with amateur gear + clear southern/eastern sky; garage roof mount later"
+    }
+  },
+  "day_checklist": [
+    "Run Cat6(+?) garage → MikroTik · RJ45-to-SFP+ seated",
+    "Power unmanaged switch in garage",
+    "Park sporeGate + milkGate · DHCP or static .3 / .160 still on br-lan",
+    "Slate 7 RJ45 → switch · set repeater and/or USB modem failover",
+    "Ping eastGate ↔ spore ↔ milk through copper path",
+    "Update lan-mycelium-map when live"
+  ]
+}

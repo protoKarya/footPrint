@@ -1,0 +1,28 @@
+# footPrint — Canonical Home
+
+**Canonical repo:** [protoKarya/footPrint](https://github.com/protoKarya/footPrint)  
+**Live:** https://footprint.primals.eco  
+**License:** AGPL-3.0-or-later
+
+## Dedup / Redox (2026-11-30)
+
+| Copy | Status |
+|------|--------|
+| **protoKarya/footPrint** | **SHARED · CANONICAL** — amalgamate here |
+| ecoPrimals/footPrint (Forgejo) | **REDUNDANT** — mirror/stub only; do not diverge |
+| ecoPrimals/footPrint (GitHub) | **GONE / 404** — do not recreate |
+| Gaia `data/gis-layer.html` | **Sense organ** on eastGate — feeds reality seed *into* this repo |
+
+ecoPrimals is the organism. footPrint is a **shared protist** owned by the protoKarya org so every gate (northGate HUD, eastGate GIS, ironGate, sporeGate) pulls one map — not a nested duplicate inside ecoPrimals source.
+
+## Reality seed
+
+`projects/southgate-samantha.json` + `public/data/reality/`  
+Principle: **MY POINT = REALITY** (4422 RED · 641 BLUE · garage GREEN).  
+Far knowns (MSU, Capitol, parks, Skellig, Giza, Sumer) back-check from that lock.
+
+## Do not
+
+- Do not open a second footPrint under ecoPrimals and develop there
+- Do not Nominatim-drift the house coords (Emily was wrong; Southgate×Samantha is truth)
+- Do not push GIS reality plates only to Gaia without syncing this repo

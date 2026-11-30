@@ -1,0 +1,38 @@
+{
+  "ts": "2026-11-30T07:13:53Z",
+  "method": "user re-anchor (sc116 ns-18 ew22) baked \u2192 crop margins",
+  "overlayPx": {
+    "w": 518,
+    "h": 500
+  },
+  "cornerBR": {
+    "lat": 42.6880695,
+    "lon": -84.5425689,
+    "place": "NW curb Southgate\u00d7Samantha \u00b7 YOUR re-anchor"
+  },
+  "meters": {
+    "w": 83.72,
+    "h": 71.78
+  },
+  "img": {
+    "house1": {
+      "x": 0.583,
+      "y": 0.42
+    },
+    "house2": {
+      "x": 0.2214,
+      "y": 0.4006
+    },
+    "garage": {
+      "x": 0.4305,
+      "y": 0.244
+    }
+  },
+  "defaultOpacity": 72,
+  "sliders_reset": {
+    "sc": 100,
+    "ns": 0,
+    "ew": 0,
+    "op": 72
+  }
+}

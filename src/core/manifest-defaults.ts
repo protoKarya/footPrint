@@ -65,9 +65,9 @@ export function registerDefaultManifests(): void {
     'https://tiles.arcgis.com/tiles/KzeiCaQsMoeCfoCq/arcgis/rest/services/Regrid_Nationwide_Parcel_Boundaries_v1/MapServer/tile/{z}/{y}/{x}',
   );
 
-  // ── Map defaults (East Lansing — overridable at runtime) ──
+  // ── Map defaults — Southgate×Samantha reality seed (overridable at runtime) ──
   applyMapViewDefaultsIfUnset({
-    center: [42.7085, -84.5537],
+    center: [42.68856, -84.54335],
     zoom: 18,
   });
 
@@ -212,24 +212,35 @@ export function registerDefaultManifests(): void {
   });
 
   // ── Gaia Basecamps — Two Houses, One Organism ──
+  // REALITY SEED (2026-11-30): OSM ways + Kevin 3pt paint lock — NOT Nominatim Emily drift
   registerKnownLocation({
     id: 'polaris-basecamp',
     name: 'Polaris Basecamp — House 1 (Brain Side)',
-    center: [42.7085, -84.5537],
+    center: [42.6885563, -84.5432080],
     zoom: 19,
     description:
-      '4422 Southgate Ave — eastGate brain, northGate heart, Flint 1 left ear. ' +
-      'CNS: 3 gates, 10G fiber spine origin, dromedary serves 3 domains.',
+      '4422 Southgate Ave (RED) — ~1920s corner · OSM 737634273 · eastGate brain. ' +
+      'BR lock Southgate×Samantha · reality seed for all far GIS knowns.',
     expectedSources: ['osm-buildings', 'parcels', 'osm-power'],
   });
   registerKnownLocation({
     id: 'south-pole',
     name: 'South Pole — House 2 (Extension Side)',
-    center: [42.7081, -84.5528],
+    center: [42.6885621, -84.5435265],
     zoom: 19,
     description:
-      '641 Samantha Ave — frameGate face, swiftGate night shift, Flint 2 right ear. ' +
-      'PNS: 10G fiber spine terminus, ~80m from House 1.',
+      '641 Samantha Ave (BLUE) — ~1920s · OSM 737634274 · one lot west of 4422. ' +
+      'Garage (GREEN) between · spine coil · soon sporeGate+milkGate+Slate7.',
+    expectedSources: ['osm-buildings', 'parcels', 'osm-power'],
+  });
+  registerKnownLocation({
+    id: 'southgate-samantha',
+    name: 'Southgate × Samantha — Reality Seed Corner',
+    center: [42.68807, -84.54257],
+    zoom: 18,
+    description:
+      'NW curb Southgate×Samantha · IMAGE BR LOCK · cropped aerial georef. ' +
+      'Project: projects/southgate-samantha.json · canonical protoKarya/footPrint.',
     expectedSources: ['osm-buildings', 'parcels', 'osm-power'],
   });
 }

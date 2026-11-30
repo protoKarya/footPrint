@@ -4,6 +4,8 @@ coverage/
 src/rustscript/dist/
 projects/*.json
 !projects/lansing-scuffle.json
+!projects/watering-hole.json
+!projects/southgate-samantha.json
 cache/*.json
 .env
 .env.*

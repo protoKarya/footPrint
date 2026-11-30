@@ -2,9 +2,13 @@
 
 GIS home improvement planner — satellite map overlays, CAD-like drawing tools, and parametric constraint solving for property planning.
 
-**Maturity:** `research-ready` — Last measured: 2026-08-05
+**Canonical:** [protoKarya/footPrint](https://github.com/protoKarya/footPrint) · **Live:** https://footprint.primals.eco  
+See [CANONICAL.md](./CANONICAL.md) — ecoPrimals copies are **redundant**; amalgamate here.
 
-**footPrint is a [protist](../../infra/wateringHole/handoffs/FRAGO_PROTISTS_CATEGORY_136b.md)** — a browser-based product served BY ecoPrimals primals, not a primal itself. The Express backend disappears into a primal composition.
+**Maturity:** `research-ready` — Last measured: 2026-08-05  
+**Reality seed:** `projects/southgate-samantha.json` (4422 RED · 641 BLUE · garage GREEN · Southgate×Samantha)
+
+**footPrint is a protist** — a browser-based product served BY ecoPrimals primals, not a primal itself. The Express backend disappears into a primal composition.
 
 ## Stack
 

@@ -1,0 +1,111 @@
+{
+  "ts": "2026-11-30T02:45:00Z",
+  "principle": "MY POINT = REALITY. Local 3pt paint lock is the control. All far knowns (MSU, Capitol, parks, Skellig, Giza, Sumer) back-check FROM this seed \u2014 never the other way around.",
+  "colorLock": {
+    "red": {
+      "place": "4422 Southgate",
+      "role": "east corner ~1920s roof",
+      "lat": 42.6885563,
+      "lon": -84.543208,
+      "osm_way": 737634273
+    },
+    "blue": {
+      "place": "641 Samantha",
+      "role": "west ~1920s roof",
+      "lat": 42.6885621,
+      "lon": -84.5435265,
+      "osm_way": 737634274
+    },
+    "green": {
+      "place": "garage",
+      "role": "garage \u00b7 spine coil \u00b7 SOON: spore+milk+Slate7 beacon \u00b7 LATER: GPS/sat + telescope",
+      "lat": 42.6886522,
+      "lon": -84.5433364,
+      "osm_way": 737634272
+    }
+  },
+  "cornerBR": {
+    "lat": 42.6882312,
+    "lon": -84.5428378,
+    "place": "NW curb Southgate \u00d7 Samantha"
+  },
+  "meters": {
+    "w": 75.97,
+    "h": 68.76
+  },
+  "aerial": "property-aerial.png",
+  "method": "3-point paint lock residuals <0.5m \u2192 seed for Google Earth / Esri / OSM back-check + then/now generation",
+  "backcheck_targets": [
+    {
+      "id": "msu-now",
+      "era": "2026",
+      "kind": "now",
+      "lat": 42.7018,
+      "lon": -84.4822
+    },
+    {
+      "id": "msu-then",
+      "era": "~1925 / founding era campus",
+      "kind": "then",
+      "lat": 42.7314,
+      "lon": -84.4797
+    },
+    {
+      "id": "capitol-now",
+      "era": "2026",
+      "kind": "now",
+      "lat": 42.7336,
+      "lon": -84.5555
+    },
+    {
+      "id": "giza-now",
+      "era": "2026 ruins",
+      "kind": "now",
+      "lat": 29.9792,
+      "lon": 31.1342
+    },
+    {
+      "id": "giza-then",
+      "era": "~2560 BCE complete",
+      "kind": "then",
+      "lat": 29.9792,
+      "lon": 31.1342
+    },
+    {
+      "id": "uruk-now",
+      "era": "2026 archaeological mound",
+      "kind": "now",
+      "lat": 31.3222,
+      "lon": 45.6361
+    },
+    {
+      "id": "uruk-then",
+      "era": "~3000 BCE Gilgamesh city",
+      "kind": "then",
+      "lat": 31.3222,
+      "lon": 45.6361
+    },
+    {
+      "id": "houses-then",
+      "era": "~1926 new builds",
+      "kind": "then",
+      "lat": 42.68856,
+      "lon": -84.54335
+    },
+    {
+      "id": "skellig-now",
+      "era": "2026 UNESCO rock",
+      "kind": "now",
+      "lat": 51.7707,
+      "lon": -10.5405
+    },
+    {
+      "id": "rapa-nui-now",
+      "era": "2026 moai",
+      "kind": "now",
+      "lat": -27.1127,
+      "lon": -109.3497
+    }
+  ],
+  "garage_plan": "gut/garage-satellite-plan.json"
+}

@@ -1,0 +1,2639 @@
+{
+  "name": "Southgate \u00d7 Samantha \u2014 Gaia Reality Seed",
+  "savedAt": "2026-11-30T07:26:21Z",
+  "canonical": "https://github.com/protoKarya/footPrint",
+  "center": [
+    42.68856,
+    -84.54335
+  ],
+  "zoom": 19,
+  "notes": "MY POINT = REALITY. 3pt paint lock red=4422 Southgate, blue=641 Samantha, green=garage spine. User re-anchor baked. Neighbors + street corners amalgamated from Gaia GIS. Canonical home: protoKarya/footPrint (NOT ecoPrimals duplicate).",
+  "realitySeed": {
+    "cornerBR": {
+      "lat": 42.6880695,
+      "lon": -84.5425689,
+      "place": "NW curb Southgate\u00d7Samantha \u00b7 YOUR re-anchor"
+    },
+    "meters": {
+      "w": 83.72,
+      "h": 71.78
+    },
+    "colorLock": {
+      "red": {
+        "place": "4422 Southgate",
+        "role": "east corner ~1920s roof",
+        "lat": 42.6885563,
+        "lon": -84.543208,
+        "osm_way": 737634273
+      },
+      "blue": {
+        "place": "641 Samantha",
+        "role": "west ~1920s roof",
+        "lat": 42.6885621,
+        "lon": -84.5435265,
+        "osm_way": 737634274
+      },
+      "green": {
+        "place": "garage",
+        "role": "garage \u00b7 spine coil \u00b7 SOON: spore+milk+Slate7 beacon \u00b7 LATER: GPS/sat + telescope",
+        "lat": 42.6886522,
+        "lon": -84.5433364,
+        "osm_way": 737634272
+      }
+    },
+    "garagePlan": {
+      "place": "garage \u00b7 GREEN footprint",
+      "lat": 42.6886522,
+      "lon": -84.5433364,
+      "osm_way": 737634272,
+      "role_now": "spine wire coil chamber between 4422 (red) and 641 (blue)",
+      "role_next": "edge pod \u00b7 forge + RISC-V + WiFi/LTE beacon",
+      "role_eventually": "satellite / GPS sense relay + geo-orbit telescope eye"
+    },
+    "gaiaData": "/data/gis-layer.html on eastGate :8080"
+  },
+  "layers": {
+    "gaia-houses": {
+      "name": "Gaia Houses \u00b7 Reality Seed (RED/BLUE/GREEN)",
+      "color": "#f85149",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "4422 Southgate \u00b7 House 1 \u00b7 RED",
+            "address": "4422 Southgate",
+            "osm_way": 737634273,
+            "era": "~1920s",
+            "colorLock": "house1",
+            "role": "east corner ~1920s roof"
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5432931,
+                  42.6885985
+                ],
+                [
+                  -84.5431754,
+                  42.6885995
+                ],
+                [
+                  -84.543175,
+                  42.6885743
+                ],
+                [
+                  -84.5431471,
+                  42.6885746
+                ],
+                [
+                  -84.5431464,
+                  42.6885278
+                ],
+                [
+                  -84.5431752,
+                  42.6885276
+                ],
+                [
+                  -84.5431749,
+                  42.6885032
+                ],
+                [
+                  -84.5432916,
+                  42.6885023
+                ],
+                [
+                  -84.5432931,
+                  42.6885985
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "641 Samantha \u00b7 House 2 \u00b7 BLUE",
+            "address": "641 Samantha",
+            "osm_way": 737634274,
+            "era": "~1920s",
+            "colorLock": "house2",
+            "role": "west ~1920s roof"
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5435659,
+                  42.6885994
+                ],
+                [
+                  -84.5434664,
+                  42.6885989
+                ],
+                [
+                  -84.5434674,
+                  42.6885062
+                ],
+                [
+                  -84.5435669,
+                  42.6885068
+                ],
+                [
+                  -84.5435659,
+                  42.6885994
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "Garage \u00b7 GREEN \u00b7 spine coil / soon sat eye",
+            "address": null,
+            "osm_way": 737634272,
+            "era": "~1920s",
+            "colorLock": "garage",
+            "role": "garage \u00b7 spine coil \u00b7 SOON: spore+milk+Slate7 beacon \u00b7 LATER: GPS/sat + telescope"
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5433719,
+                  42.688676
+                ],
+                [
+                  -84.5432816,
+                  42.6886748
+                ],
+                [
+                  -84.5432831,
+                  42.6886166
+                ],
+                [
+                  -84.5433733,
+                  42.6886178
+                ],
+                [
+                  -84.5433719,
+                  42.688676
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "neighbors": {
+      "name": "Neighbor houses \u00b7 same block",
+      "color": "#8b949e",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737634271,
+            "m_from_garage": 14.5
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5434093,
+                  42.6888005
+                ],
+                [
+                  -84.5432642,
+                  42.6887982
+                ],
+                [
+                  -84.5432655,
+                  42.6887553
+                ],
+                [
+                  -84.5434106,
+                  42.6887576
+                ],
+                [
+                  -84.5434093,
+                  42.6888005
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737634277,
+            "m_from_garage": 22.1
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.543548,
+                  42.6888022
+                ],
+                [
+                  -84.5435003,
+                  42.6888022
+                ],
+                [
+                  -84.5435003,
+                  42.6887756
+                ],
+                [
+                  -84.543548,
+                  42.6887756
+                ],
+                [
+                  -84.543548,
+                  42.6888022
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737633811,
+            "m_from_garage": 22.4
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.543406,
+                  42.6888643
+                ],
+                [
+                  -84.5433663,
+                  42.6888625
+                ],
+                [
+                  -84.5433692,
+                  42.6888282
+                ],
+                [
+                  -84.5434089,
+                  42.68883
+                ],
+                [
+                  -84.543406,
+                  42.6888643
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737634275,
+            "m_from_garage": 26.3
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5437004,
+                  42.6886031
+                ],
+                [
+                  -84.5436366,
+                  42.6886026
+                ],
+                [
+                  -84.5436361,
+                  42.6886304
+                ],
+                [
+                  -84.5435867,
+                  42.68863
+                ],
+                [
+                  -84.5435877,
+                  42.6885673
+                ],
+                [
+                  -84.5436199,
+                  42.6885676
+                ],
+                [
+                  -84.5436207,
+                  42.6885109
+                ],
+                [
+                  -84.5437018,
+                  42.6885116
+                ],
+                [
+                  -84.5437004,
+                  42.6886031
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737633809,
+            "m_from_garage": 26.9
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5435754,
+                  42.6888485
+                ],
+                [
+                  -84.5435176,
+                  42.6888486
+                ],
+                [
+                  -84.5435174,
+                  42.688813
+                ],
+                [
+                  -84.5435752,
+                  42.6888128
+                ],
+                [
+                  -84.5435754,
+                  42.6888485
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737634276,
+            "m_from_garage": 28.9
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5436567,
+                  42.6887963
+                ],
+                [
+                  -84.5436183,
+                  42.6887943
+                ],
+                [
+                  -84.5436217,
+                  42.6887594
+                ],
+                [
+                  -84.5436601,
+                  42.6887614
+                ],
+                [
+                  -84.5436567,
+                  42.6887963
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "garage",
+            "building": "garage",
+            "osm_way": 737633806,
+            "m_from_garage": 35.0
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5436831,
+                  42.6889028
+                ],
+                [
+                  -84.5435862,
+                  42.6889016
+                ],
+                [
+                  -84.5435881,
+                  42.6888206
+                ],
+                [
+                  -84.543685,
+                  42.6888218
+                ],
+                [
+                  -84.5436831,
+                  42.6889028
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737633807,
+            "m_from_garage": 37.0
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5437211,
+                  42.6888514
+                ],
+                [
+                  -84.5436967,
+                  42.6888516
+                ],
+                [
+                  -84.5436962,
+                  42.6888214
+                ],
+                [
+                  -84.5437205,
+                  42.6888211
+                ],
+                [
+                  -84.5437211,
+                  42.6888514
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737634278,
+            "m_from_garage": 40.1
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5438572,
+                  42.6886275
+                ],
+                [
+                  -84.543759,
+                  42.6886277
+                ],
+                [
+                  -84.5437587,
+                  42.6885103
+                ],
+                [
+                  -84.5438569,
+                  42.6885102
+                ],
+                [
+                  -84.5438572,
+                  42.6886275
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 724835675,
+            "m_from_garage": 43.4
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5428512,
+                  42.6885956
+                ],
+                [
+                  -84.5427826,
+                  42.688596
+                ],
+                [
+                  -84.5427813,
+                  42.6884869
+                ],
+                [
+                  -84.5428498,
+                  42.6884864
+                ],
+                [
+                  -84.5428512,
+                  42.6885956
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737634280,
+            "m_from_garage": 45.5
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5438781,
+                  42.6888046
+                ],
+                [
+                  -84.5438317,
+                  42.6888024
+                ],
+                [
+                  -84.5438345,
+                  42.68877
+                ],
+                [
+                  -84.5438809,
+                  42.6887722
+                ],
+                [
+                  -84.5438781,
+                  42.6888046
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737633812,
+            "m_from_garage": 45.7
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5432336,
+                  42.6891162
+                ],
+                [
+                  -84.5431395,
+                  42.6891162
+                ],
+                [
+                  -84.5431395,
+                  42.6890171
+                ],
+                [
+                  -84.5431598,
+                  42.6890171
+                ],
+                [
+                  -84.5431598,
+                  42.6890066
+                ],
+                [
+                  -84.5432072,
+                  42.6890066
+                ],
+                [
+                  -84.5432072,
+                  42.6890222
+                ],
+                [
+                  -84.5432337,
+                  42.6890222
+                ],
+                [
+                  -84.5432336,
+                  42.6891162
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 724835673,
+            "m_from_garage": 47.0
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5428374,
+                  42.6888587
+                ],
+                [
+                  -84.5428055,
+                  42.688859
+                ],
+                [
+                  -84.5428049,
+                  42.688822
+                ],
+                [
+                  -84.5428367,
+                  42.6888217
+                ],
+                [
+                  -84.5428374,
+                  42.6888587
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737633808,
+            "m_from_garage": 47.5
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5435445,
+                  42.6891157
+                ],
+                [
+                  -84.5434613,
+                  42.689117
+                ],
+                [
+                  -84.5434587,
+                  42.689037
+                ],
+                [
+                  -84.5435162,
+                  42.6890351
+                ],
+                [
+                  -84.5435162,
+                  42.688996
+                ],
+                [
+                  -84.5435719,
+                  42.6889967
+                ],
+                [
+                  -84.543571,
+                  42.6890468
+                ],
+                [
+                  -84.5435412,
+                  42.6890475
+                ],
+                [
+                  -84.5435445,
+                  42.6891157
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737633810,
+            "m_from_garage": 47.7
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5433816,
+                  42.6891185
+                ],
+                [
+                  -84.5432975,
+                  42.689117
+                ],
+                [
+                  -84.5433004,
+                  42.6890261
+                ],
+                [
+                  -84.5433845,
+                  42.6890275
+                ],
+                [
+                  -84.5433816,
+                  42.6891185
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737634281,
+            "m_from_garage": 50.4
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5439338,
+                  42.6888049
+                ],
+                [
+                  -84.5439056,
+                  42.6888041
+                ],
+                [
+                  -84.5439075,
+                  42.6887694
+                ],
+                [
+                  -84.5439357,
+                  42.6887703
+                ],
+                [
+                  -84.5439338,
+                  42.6888049
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 724835672,
+            "m_from_garage": 51.2
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5427753,
+                  42.6888348
+                ],
+                [
+                  -84.5427274,
+                  42.6888367
+                ],
+                [
+                  -84.5427253,
+                  42.6888078
+                ],
+                [
+                  -84.5427732,
+                  42.6888059
+                ],
+                [
+                  -84.5427753,
+                  42.6888348
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737634279,
+            "m_from_garage": 51.8
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5439721,
+                  42.6887302
+                ],
+                [
+                  -84.543903,
+                  42.6887292
+                ],
+                [
+                  -84.5439075,
+                  42.6885639
+                ],
+                [
+                  -84.5439777,
+                  42.6885649
+                ],
+                [
+                  -84.5439768,
+                  42.6885962
+                ],
+                [
+                  -84.5440226,
+                  42.6885969
+                ],
+                [
+                  -84.5440214,
+                  42.6886418
+                ],
+                [
+                  -84.5439745,
+                  42.6886411
+                ],
+                [
+                  -84.5439721,
+                  42.6887302
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "garage",
+            "building": "garage",
+            "osm_way": 737633171,
+            "m_from_garage": 52.6
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5438808,
+                  42.6889623
+                ],
+                [
+                  -84.5438068,
+                  42.6889607
+                ],
+                [
+                  -84.5438094,
+                  42.6888951
+                ],
+                [
+                  -84.5438834,
+                  42.6888967
+                ],
+                [
+                  -84.5438808,
+                  42.6889623
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "yes",
+            "building": "yes",
+            "osm_way": 724835674,
+            "m_from_garage": 52.9
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.542733,
+                  42.6887781
+                ],
+                [
+                  -84.5426536,
+                  42.6887765
+                ],
+                [
+                  -84.5426562,
+                  42.6887039
+                ],
+                [
+                  -84.5427356,
+                  42.6887054
+                ],
+                [
+                  -84.542733,
+                  42.6887781
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737655189,
+            "m_from_garage": 53.0
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5433343,
+                  42.6882205
+                ],
+                [
+                  -84.5432427,
+                  42.6882205
+                ],
+                [
+                  -84.5432428,
+                  42.6881107
+                ],
+                [
+                  -84.5433342,
+                  42.6881107
+                ],
+                [
+                  -84.5433343,
+                  42.6882205
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 724835573,
+            "m_from_garage": 53.3
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5428387,
+                  42.6889548
+                ],
+                [
+                  -84.542749,
+                  42.6889542
+                ],
+                [
+                  -84.5427499,
+                  42.6888881
+                ],
+                [
+                  -84.5428396,
+                  42.6888887
+                ],
+                [
+                  -84.5428387,
+                  42.6889548
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737633805,
+            "m_from_garage": 54.1
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5437004,
+                  42.6891107
+                ],
+                [
+                  -84.5436115,
+                  42.6891107
+                ],
+                [
+                  -84.5436115,
+                  42.6890199
+                ],
+                [
+                  -84.5437004,
+                  42.6890199
+                ],
+                [
+                  -84.5437004,
+                  42.6891107
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 724835676,
+            "m_from_garage": 55.2
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5426975,
+                  42.6886007
+                ],
+                [
+                  -84.5426032,
+                  42.6885987
+                ],
+                [
+                  -84.5426079,
+                  42.6884816
+                ],
+                [
+                  -84.5427151,
+                  42.688484
+                ],
+                [
+                  -84.542713,
+                  42.6885362
+                ],
+                [
+                  -84.5427,
+                  42.6885359
+                ],
+                [
+                  -84.5426975,
+                  42.6886007
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737655186,
+            "m_from_garage": 56.7
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5435121,
+                  42.6882107
+                ],
+                [
+                  -84.5434554,
+                  42.6882107
+                ],
+                [
+                  -84.5434554,
+                  42.6881763
+                ],
+                [
+                  -84.5434108,
+                  42.6881763
+                ],
+                [
+                  -84.5434108,
+                  42.6880712
+                ],
+                [
+                  -84.5434805,
+                  42.6880712
+                ],
+                [
+                  -84.5434805,
+                  42.688121
+                ],
+                [
+                  -84.5435121,
+                  42.688121
+                ],
+                [
+                  -84.5435121,
+                  42.6882107
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737633172,
+            "m_from_garage": 59.6
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5440349,
+                  42.688861
+                ],
+                [
+                  -84.5439882,
+                  42.6888598
+                ],
+                [
+                  -84.54399,
+                  42.6888222
+                ],
+                [
+                  -84.5440368,
+                  42.6888234
+                ],
+                [
+                  -84.5440349,
+                  42.688861
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737633170,
+            "m_from_garage": 61.5
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5438576,
+                  42.6891144
+                ],
+                [
+                  -84.5437519,
+                  42.6891154
+                ],
+                [
+                  -84.5437503,
+                  42.6890276
+                ],
+                [
+                  -84.543856,
+                  42.6890265
+                ],
+                [
+                  -84.5438576,
+                  42.6891144
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 724835564,
+            "m_from_garage": 65.3
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.54284,
+                  42.6891383
+                ],
+                [
+                  -84.5427491,
+                  42.6891399
+                ],
+                [
+                  -84.5427451,
+                  42.689014
+                ],
+                [
+                  -84.5428361,
+                  42.6890125
+                ],
+                [
+                  -84.54284,
+                  42.6891383
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737655188,
+            "m_from_garage": 65.6
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5433255,
+                  42.6880725
+                ],
+                [
+                  -84.5432901,
+                  42.6880731
+                ],
+                [
+                  -84.5432893,
+                  42.6880482
+                ],
+                [
+                  -84.5433247,
+                  42.6880476
+                ],
+                [
+                  -84.5433255,
+                  42.6880725
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737655187,
+            "m_from_garage": 66.8
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5434131,
+                  42.6880633
+                ],
+                [
+                  -84.5433611,
+                  42.6880638
+                ],
+                [
+                  -84.5433607,
+                  42.6880383
+                ],
+                [
+                  -84.5434126,
+                  42.6880378
+                ],
+                [
+                  -84.5434131,
+                  42.6880633
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737633169,
+            "m_from_garage": 70.3
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5440103,
+                  42.6891173
+                ],
+                [
+                  -84.5439272,
+                  42.6891173
+                ],
+                [
+                  -84.5439272,
+                  42.68901
+                ],
+                [
+                  -84.5440103,
+                  42.68901
+                ],
+                [
+                  -84.5440103,
+                  42.6891173
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737633173,
+            "m_from_garage": 70.7
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5441827,
+                  42.6888435
+                ],
+                [
+                  -84.5441357,
+                  42.688844
+                ],
+                [
+                  -84.5441354,
+                  42.6888256
+                ],
+                [
+                  -84.5441823,
+                  42.6888251
+                ],
+                [
+                  -84.5441827,
+                  42.6888435
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 729707522,
+            "m_from_garage": 71.5
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5428132,
+                  42.6881908
+                ],
+                [
+                  -84.5426883,
+                  42.6881918
+                ],
+                [
+                  -84.5426873,
+                  42.6881318
+                ],
+                [
+                  -84.5428123,
+                  42.6881307
+                ],
+                [
+                  -84.5428132,
+                  42.6881908
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 724835677,
+            "m_from_garage": 74.2
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5424864,
+                  42.6885713
+                ],
+                [
+                  -84.5424882,
+                  42.6885035
+                ],
+                [
+                  -84.5423709,
+                  42.6885018
+                ],
+                [
+                  -84.5423691,
+                  42.6885696
+                ],
+                [
+                  -84.5424864,
+                  42.6885713
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "garage",
+            "building": "garage",
+            "osm_way": 724835565,
+            "m_from_garage": 75.1
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5425849,
+                  42.6890348
+                ],
+                [
+                  -84.5425117,
+                  42.6890354
+                ],
+                [
+                  -84.5425106,
+                  42.6889684
+                ],
+                [
+                  -84.5425838,
+                  42.6889678
+                ],
+                [
+                  -84.5425849,
+                  42.6890348
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737634491,
+            "m_from_garage": 75.7
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5443179,
+                  42.6885766
+                ],
+                [
+                  -84.5441499,
+                  42.6885758
+                ],
+                [
+                  -84.5441505,
+                  42.6884997
+                ],
+                [
+                  -84.5443186,
+                  42.6885005
+                ],
+                [
+                  -84.5443179,
+                  42.6885766
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737633168,
+            "m_from_garage": 81.0
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5441843,
+                  42.6891143
+                ],
+                [
+                  -84.5441036,
+                  42.6891158
+                ],
+                [
+                  -84.5440995,
+                  42.688998
+                ],
+                [
+                  -84.5441802,
+                  42.6889964
+                ],
+                [
+                  -84.5441843,
+                  42.6891143
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737655129,
+            "m_from_garage": 81.7
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.543898,
+                  42.6881172
+                ],
+                [
+                  -84.5438128,
+                  42.6881182
+                ],
+                [
+                  -84.5438115,
+                  42.6880585
+                ],
+                [
+                  -84.5438398,
+                  42.6880582
+                ],
+                [
+                  -84.5438387,
+                  42.6880073
+                ],
+                [
+                  -84.5439322,
+                  42.6880062
+                ],
+                [
+                  -84.5439316,
+                  42.6879762
+                ],
+                [
+                  -84.5439867,
+                  42.6879756
+                ],
+                [
+                  -84.5439878,
+                  42.6880313
+                ],
+                [
+                  -84.5440071,
+                  42.6880311
+                ],
+                [
+                  -84.5440083,
+                  42.6880874
+                ],
+                [
+                  -84.5438974,
+                  42.6880887
+                ],
+                [
+                  -84.543898,
+                  42.6881172
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737655128,
+            "m_from_garage": 85.4
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5441821,
+                  42.688215
+                ],
+                [
+                  -84.5440523,
+                  42.6882138
+                ],
+                [
+                  -84.5440536,
+                  42.6881368
+                ],
+                [
+                  -84.5441181,
+                  42.6881373
+                ],
+                [
+                  -84.5441182,
+                  42.6881314
+                ],
+                [
+                  -84.5442452,
+                  42.6881325
+                ],
+                [
+                  -84.5442443,
+                  42.6881887
+                ],
+                [
+                  -84.5441826,
+                  42.6881882
+                ],
+                [
+                  -84.5441821,
+                  42.688215
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 729707523,
+            "m_from_garage": 86.5
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5428303,
+                  42.6880154
+                ],
+                [
+                  -84.542725,
+                  42.688017
+                ],
+                [
+                  -84.5427231,
+                  42.6879459
+                ],
+                [
+                  -84.5428284,
+                  42.6879443
+                ],
+                [
+                  -84.5428303,
+                  42.6880154
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 724835566,
+            "m_from_garage": 88.7
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.542432,
+                  42.6891297
+                ],
+                [
+                  -84.5423331,
+                  42.6891299
+                ],
+                [
+                  -84.5423324,
+                  42.6889608
+                ],
+                [
+                  -84.5424233,
+                  42.6889606
+                ],
+                [
+                  -84.5424235,
+                  42.6890158
+                ],
+                [
+                  -84.5423706,
+                  42.6890159
+                ],
+                [
+                  -84.5423707,
+                  42.6890457
+                ],
+                [
+                  -84.5424316,
+                  42.6890456
+                ],
+                [
+                  -84.542432,
+                  42.6891297
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 729708109,
+            "m_from_garage": 90.9
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5425176,
+                  42.6882056
+                ],
+                [
+                  -84.5423256,
+                  42.6882036
+                ],
+                [
+                  -84.5423271,
+                  42.6881318
+                ],
+                [
+                  -84.5424671,
+                  42.6881333
+                ],
+                [
+                  -84.5424674,
+                  42.6881199
+                ],
+                [
+                  -84.5425193,
+                  42.6881204
+                ],
+                [
+                  -84.5425176,
+                  42.6882056
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737633167,
+            "m_from_garage": 91.2
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5443142,
+                  42.6891182
+                ],
+                [
+                  -84.5442231,
+                  42.6891177
+                ],
+                [
+                  -84.5442237,
+                  42.6890543
+                ],
+                [
+                  -84.5443148,
+                  42.6890548
+                ],
+                [
+                  -84.5443142,
+                  42.6891182
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737634492,
+            "m_from_garage": 92.3
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5444902,
+                  42.6885836
+                ],
+                [
+                  -84.5444589,
+                  42.6885828
+                ],
+                [
+                  -84.5444581,
+                  42.6886017
+                ],
+                [
+                  -84.5444108,
+                  42.6886005
+                ],
+                [
+                  -84.544415,
+                  42.6885084
+                ],
+                [
+                  -84.544446,
+                  42.6885091
+                ],
+                [
+                  -84.5444469,
+                  42.6884884
+                ],
+                [
+                  -84.5444946,
+                  42.6884896
+                ],
+                [
+                  -84.5444902,
+                  42.6885836
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 724835678,
+            "m_from_garage": 94.2
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5422742,
+                  42.6886089
+                ],
+                [
+                  -84.5421012,
+                  42.6886066
+                ],
+                [
+                  -84.542103,
+                  42.6885328
+                ],
+                [
+                  -84.542157,
+                  42.6885335
+                ],
+                [
+                  -84.5421578,
+                  42.6884972
+                ],
+                [
+                  -84.5422768,
+                  42.6884988
+                ],
+                [
+                  -84.5422742,
+                  42.6886089
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "garage",
+            "building": "garage",
+            "osm_way": 729707524,
+            "m_from_garage": 95.0
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5426983,
+                  42.6879757
+                ],
+                [
+                  -84.5426217,
+                  42.6879772
+                ],
+                [
+                  -84.5426198,
+                  42.6879219
+                ],
+                [
+                  -84.5426963,
+                  42.6879205
+                ],
+                [
+                  -84.5426983,
+                  42.6879757
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "shed",
+            "building": "shed",
+            "osm_way": 737655130,
+            "m_from_garage": 98.9
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5440679,
+                  42.6879468
+                ],
+                [
+                  -84.5440384,
+                  42.6879469
+                ],
+                [
+                  -84.5440382,
+                  42.687924
+                ],
+                [
+                  -84.5440677,
+                  42.6879239
+                ],
+                [
+                  -84.5440679,
+                  42.6879468
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737633166,
+            "m_from_garage": 101.6
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.544501,
+                  42.6890994
+                ],
+                [
+                  -84.5444987,
+                  42.688987
+                ],
+                [
+                  -84.5443849,
+                  42.6889883
+                ],
+                [
+                  -84.5443863,
+                  42.6890614
+                ],
+                [
+                  -84.5443723,
+                  42.6890615
+                ],
+                [
+                  -84.5443738,
+                  42.6891388
+                ],
+                [
+                  -84.544463,
+                  42.6891379
+                ],
+                [
+                  -84.5444623,
+                  42.6890998
+                ],
+                [
+                  -84.544501,
+                  42.6890994
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 737655126,
+            "m_from_garage": 102.1
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5444535,
+                  42.6882119
+                ],
+                [
+                  -84.5443259,
+                  42.6882108
+                ],
+                [
+                  -84.5443272,
+                  42.6881328
+                ],
+                [
+                  -84.5443885,
+                  42.6881333
+                ],
+                [
+                  -84.5443884,
+                  42.6881418
+                ],
+                [
+                  -84.5444546,
+                  42.6881423
+                ],
+                [
+                  -84.5444535,
+                  42.6882119
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "garage",
+            "building": "garage",
+            "osm_way": 737655127,
+            "m_from_garage": 102.4
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5443327,
+                  42.6881127
+                ],
+                [
+                  -84.5442667,
+                  42.6881125
+                ],
+                [
+                  -84.5442673,
+                  42.688005
+                ],
+                [
+                  -84.5443334,
+                  42.6880053
+                ],
+                [
+                  -84.5443327,
+                  42.6881127
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 729708107,
+            "m_from_garage": 107.9
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5422467,
+                  42.6882028
+                ],
+                [
+                  -84.5421131,
+                  42.6882044
+                ],
+                [
+                  -84.5421112,
+                  42.6881156
+                ],
+                [
+                  -84.5422448,
+                  42.6881141
+                ],
+                [
+                  -84.5422467,
+                  42.6882028
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "garage",
+            "building": "garage",
+            "osm_way": 724835568,
+            "m_from_garage": 111.0
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5420548,
+                  42.6889697
+                ],
+                [
+                  -84.5420066,
+                  42.6889685
+                ],
+                [
+                  -84.5420096,
+                  42.6889037
+                ],
+                [
+                  -84.5420578,
+                  42.6889049
+                ],
+                [
+                  -84.5420548,
+                  42.6889697
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 724835679,
+            "m_from_garage": 111.7
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5420317,
+                  42.6885941
+                ],
+                [
+                  -84.5420329,
+                  42.6884978
+                ],
+                [
+                  -84.5418912,
+                  42.6884968
+                ],
+                [
+                  -84.54189,
+                  42.688584
+                ],
+                [
+                  -84.5419756,
+                  42.6885846
+                ],
+                [
+                  -84.5419755,
+                  42.6885937
+                ],
+                [
+                  -84.5420317,
+                  42.6885941
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "garage",
+            "building": "garage",
+            "osm_way": 729708108,
+            "m_from_garage": 111.8
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5422977,
+                  42.6880731
+                ],
+                [
+                  -84.5422043,
+                  42.688073
+                ],
+                [
+                  -84.5422046,
+                  42.6879703
+                ],
+                [
+                  -84.5422979,
+                  42.6879704
+                ],
+                [
+                  -84.5422977,
+                  42.6880731
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 724835567,
+            "m_from_garage": 112.0
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5421363,
+                  42.6891286
+                ],
+                [
+                  -84.5420412,
+                  42.6891276
+                ],
+                [
+                  -84.5420433,
+                  42.6890201
+                ],
+                [
+                  -84.5421385,
+                  42.6890211
+                ],
+                [
+                  -84.5421363,
+                  42.6891286
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "garage",
+            "building": "garage",
+            "osm_way": 737655125,
+            "m_from_garage": 115.4
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5445442,
+                  42.6881114
+                ],
+                [
+                  -84.5444862,
+                  42.6881103
+                ],
+                [
+                  -84.5444881,
+                  42.6880549
+                ],
+                [
+                  -84.5445461,
+                  42.6880559
+                ],
+                [
+                  -84.5445442,
+                  42.6881114
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "garage",
+            "building": "garage",
+            "osm_way": 737656018,
+            "m_from_garage": 117.0
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5443463,
+                  42.6879105
+                ],
+                [
+                  -84.5442823,
+                  42.6879111
+                ],
+                [
+                  -84.5442812,
+                  42.6878529
+                ],
+                [
+                  -84.5443452,
+                  42.6878522
+                ],
+                [
+                  -84.5443463,
+                  42.6879105
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "detached",
+            "building": "detached",
+            "osm_way": 729708106,
+            "m_from_garage": 120.9
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.5420802,
+                  42.6882021
+                ],
+                [
+                  -84.5419073,
+                  42.6882003
+                ],
+                [
+                  -84.5419089,
+                  42.6881164
+                ],
+                [
+                  -84.5420818,
+                  42.6881182
+                ],
+                [
+                  -84.5420802,
+                  42.6882021
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "street-corners": {
+      "name": "Street corners \u00b7 Southgate ladder",
+      "color": "#ffa198",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "Southgate \u00d7 Samantha",
+            "role": "OUR corner \u00b7 BR lock",
+            "id": "southgate-samantha"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -84.54257,
+              42.68807
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "Southgate \u00d7 Emily",
+            "role": "N one block",
+            "id": "southgate-emily"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -84.5428,
+              42.68925
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "Southgate \u00d7 Julia",
+            "role": "S one block \u00b7 ATT poles",
+            "id": "southgate-julia"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -84.5428,
+              42.68755
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "Southgate / Cavanaugh area",
+            "role": "further N",
+            "id": "southgate-cavanaugh"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -84.5428,
+              42.69015
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "Livernois \u00d7 Samantha",
+            "role": "E toward Kendon Park",
+            "id": "livernois-samantha"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -84.54145,
+              42.6885
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "Livernois \u00d7 Emily",
+            "role": "NE",
+            "id": "livernois-emily"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -84.54145,
+              42.68925
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "Livernois \u00d7 Julia",
+            "role": "SE",
+            "id": "livernois-julia"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -84.54145,
+              42.68755
+            ]
+          }
+        }
+      ]
+    },
+    "br-lock": {
+      "name": "BR lock \u00b7 Southgate \u00d7 Samantha",
+      "color": "#ff4fd8",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "name": "IMAGE BR LOCK",
+            "place": "NW curb Southgate\u00d7Samantha \u00b7 YOUR re-anchor",
+            "meters": {
+              "w": 83.72,
+              "h": 71.78
+            },
+            "method": "user re-anchor (sc116 ns-18 ew22) baked \u2192 crop margins"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -84.5425689,
+              42.6880695
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

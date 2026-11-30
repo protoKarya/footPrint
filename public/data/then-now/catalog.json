@@ -1,0 +1,106 @@
+{
+  "ts": "2026-11-30T02:50:00Z",
+  "principle": "Reality seed = locked aerial at Southgate\u00d7Samantha. All then/now plates radiate FROM that point.",
+  "seed": {
+    "id": "00-reality-seed-houses-now",
+    "file": "00-reality-seed-houses-now.png",
+    "title": "YOUR LOT \u00b7 NOW (reality seed)",
+    "era": "2026",
+    "kind": "now",
+    "lat": 42.68856,
+    "lon": -84.54335,
+    "note": "3pt paint lock \u00b7 red=4422 Southgate \u00b7 blue=641 Samantha \u00b7 green=garage spine \u00b7 residuals <0.5m"
+  },
+  "plates": [
+    {
+      "id": "00-reality-seed-houses-now",
+      "file": "00-reality-seed-houses-now.png",
+      "title": "Houses \u00b7 NOW",
+      "era": "2026",
+      "kind": "now",
+      "place": "4422\u00d7641 Lansing",
+      "lat": 42.68856,
+      "lon": -84.54335,
+      "source": "property-aerial.png \u00b7 YOUR reality"
+    },
+    {
+      "id": "01-houses-then-1926",
+      "file": "01-houses-then-1926.jpg",
+      "title": "Houses \u00b7 THEN (~1926)",
+      "era": "~1926",
+      "kind": "then",
+      "place": "4422\u00d7641 Lansing",
+      "lat": 42.68856,
+      "lon": -84.54335,
+      "source": "generated from reality seed \u00b7 young builds / thin trees"
+    },
+    {
+      "id": "02-msu-then-1925",
+      "file": "02-msu-then-1925.jpg",
+      "title": "MSU / MAC \u00b7 THEN (~1925)",
+      "era": "~1925",
+      "kind": "then",
+      "place": "Michigan Agricultural College",
+      "lat": 42.7314,
+      "lon": -84.4797,
+      "source": "generated \u00b7 Beaumont era / Sacred Circle \u00b7 back-checked from your lot",
+      "ref": "https://onthebanks.lib.msu.edu/"
+    },
+    {
+      "id": "03-msu-now",
+      "file": "03-msu-now.jpg",
+      "title": "MSU \u00b7 NOW",
+      "era": "2026",
+      "kind": "now",
+      "place": "Michigan State University",
+      "lat": 42.7018,
+      "lon": -84.4822,
+      "source": "generated contemporary aerial \u00b7 Beaumont + Sacred Space"
+    },
+    {
+      "id": "04-uruk-then-gilgamesh",
+      "file": "04-uruk-then-gilgamesh.jpg",
+      "title": "Uruk \u00b7 THEN (Gilgamesh city)",
+      "era": "~3000 BCE",
+      "kind": "then",
+      "place": "Uruk / Eanna",
+      "lat": 31.3222,
+      "lon": 45.6361,
+      "source": "generated reconstruction \u00b7 walls + ziggurat \u00b7 Epic of Gilgamesh",
+      "ref": "DAI / artefacts-berlin Uruk Visualisation Project"
+    },
+    {
+      "id": "05-uruk-now-warka",
+      "file": "05-uruk-now-warka.jpg",
+      "title": "Uruk \u00b7 NOW (Warka ruins)",
+      "era": "2026",
+      "kind": "now",
+      "place": "Warka, Iraq",
+      "lat": 31.3222,
+      "lon": 45.6361,
+      "source": "generated satellite-style archaeology mound"
+    },
+    {
+      "id": "06-giza-then-2560bce",
+      "file": "06-giza-then-2560bce.jpg",
+      "title": "Giza \u00b7 THEN (~2560 BCE)",
+      "era": "~2560 BCE",
+      "kind": "then",
+      "place": "Giza plateau",
+      "lat": 29.9792,
+      "lon": 31.1342,
+      "source": "generated \u00b7 casing stones complete \u00b7 Khufu/Khafre/Menkaure + Sphinx"
+    },
+    {
+      "id": "07-giza-now",
+      "file": "07-giza-now.jpg",
+      "title": "Giza \u00b7 NOW",
+      "era": "2026",
+      "kind": "now",
+      "place": "Giza plateau",
+      "lat": 29.9792,
+      "lon": 31.1342,
+      "source": "generated contemporary aerial \u00b7 weathered casing / Cairo edge"
+    }
+  ]
+}
