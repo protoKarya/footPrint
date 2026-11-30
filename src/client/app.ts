@@ -13,7 +13,8 @@ import { initLayers, addCustomLayer } from './layers.js';
 import { initDrawing, setActiveLayerEntity } from './drawing.js';
 import { initProperties, showShapeProperties } from './properties.js';
 import { initMeasurement } from './measurement.js';
-import { initStorage, autoLoadDefaultProject } from './storage.js';
+import { initStorage, autoLoadDefaultProject, setOnProjectLoaded } from './storage.js';
+import { applyRealityOverlays, clearRealityOverlays } from './reality-overlays.js';
 import { escHtml } from './html.js';
 import { initDataSources, getAllSources, toggleSource } from './datasources.js';
 import { registerAllSources } from './source-registry.js';
@@ -168,7 +169,13 @@ initAgentBridge(onAgentMessage, setAgentConnectionStatus);
 initPetalTongue(onPetalTongueNotification, onPetalTongueStatusChange);
 
 void casHealthCheck().then(updateCasStatus);
-void autoLoadDefaultProject();
+
+setOnProjectLoaded((project, fileName) => {
+  void applyRealityOverlays(map, project, fileName);
+});
+void autoLoadDefaultProject().catch(() => {
+  clearRealityOverlays();
+});
 
 // First-run welcome
 initWelcome();

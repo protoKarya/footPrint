@@ -24,7 +24,21 @@ import {
   loadProjectFromServer,
   listMergedProjects,
   deleteStoredProject,
+  pickDefaultProjectName,
+  autoLoadDefaultProject,
 } from './storage.js';
+
+// layers/drawing/history touch the DOM/store — stub for auto-load tests
+vi.mock('./layers.js', () => ({
+  serializeLayers: vi.fn(() => ({})),
+  deserializeLayers: vi.fn(),
+}));
+vi.mock('./drawing.js', () => ({
+  deselectShape: vi.fn(),
+}));
+vi.mock('../core/history.js', () => ({
+  clearHistory: vi.fn(),
+}));
 
 const sampleProject: ProjectFile = {
   name: 'garden',
@@ -40,6 +54,36 @@ beforeEach(() => {
   vi.mocked(cas.casStoreProject).mockReset();
   vi.mocked(cas.casListProjects).mockReset();
   vi.mocked(cas.casFetchProject).mockReset();
+});
+
+describe('pickDefaultProjectName', () => {
+  it('prefers southgate-samantha over alphabetical first', () => {
+    expect(pickDefaultProjectName(['lansing-scuffle', 'southgate-samantha', 'watering-hole'])).toBe(
+      'southgate-samantha',
+    );
+  });
+
+  it('returns null for empty list', () => {
+    expect(pickDefaultProjectName([])).toBeNull();
+  });
+
+  it('falls back to first project when Southgate missing', () => {
+    expect(pickDefaultProjectName(['lansing-scuffle', 'watering-hole'])).toBe('lansing-scuffle');
+  });
+});
+
+describe('autoLoadDefaultProject', () => {
+  it('loads southgate-samantha when listed', async () => {
+    vi.mocked(api.listProjects).mockResolvedValueOnce(['lansing-scuffle', 'southgate-samantha']);
+    vi.mocked(api.loadProject).mockResolvedValueOnce({
+      ...sampleProject,
+      name: 'Southgate × Samantha — Gaia Reality Seed',
+    });
+
+    await autoLoadDefaultProject();
+
+    expect(api.loadProject).toHaveBeenCalledWith('southgate-samantha');
+  });
 });
 
 describe('mergeProjectEntries', () => {

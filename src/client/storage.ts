@@ -16,15 +16,35 @@ import { modalPrompt, modalAlert, modalConfirm } from './modal.js';
 
 let currentProject: string | null = null;
 
+/** Preferred default — Gaia reality seed (API returns names without .json). */
+export const DEFAULT_PROJECT_ID = 'southgate-samantha' as const;
+
 /**
- * Auto-load the first available project if the canvas is empty.
+ * Prefer Southgate reality seed when present; otherwise first available name.
+ */
+export function pickDefaultProjectName(projects: readonly string[]): string | null {
+  if (projects.length === 0) return null;
+  const hit = projects.find((p) => p.replace(/\.json$/, '') === DEFAULT_PROJECT_ID);
+  if (hit) return hit.replace(/\.json$/, '');
+  return projects[0] ?? null;
+}
+
+type ProjectLoadedHook = (project: ProjectFile, fileName: string) => void;
+let onProjectLoaded: ProjectLoadedHook | null = null;
+
+/** Register a hook fired after any successful project load (auto or modal). */
+export function setOnProjectLoaded(hook: ProjectLoadedHook | null): void {
+  onProjectLoaded = hook;
+}
+
+/**
+ * Auto-load Southgate (or first available) if the canvas is empty.
  * Called once after all init completes — fails silently.
  */
 export async function autoLoadDefaultProject(): Promise<void> {
   try {
     const projects = await apiListProjects();
-    if (projects.length === 0) return;
-    const name = projects[0];
+    const name = pickDefaultProjectName(projects);
     if (!name) return;
     const data = await apiLoadProject(name);
     deselectShape();
@@ -32,6 +52,7 @@ export async function autoLoadDefaultProject(): Promise<void> {
     deserializeLayers(data.layers);
     currentProject = data.name || name;
     document.title = `FootPrint \u2014 ${currentProject}`;
+    onProjectLoaded?.(data, name);
   } catch {
     // No project available or server unreachable — silent
   }
@@ -207,6 +228,7 @@ async function loadProject(name: string, hash?: string): Promise<void> {
     currentProject = data.name || name;
     document.title = `FootPrint \u2014 ${currentProject}`;
     showToast(`Loaded: ${currentProject}`);
+    onProjectLoaded?.(data, name);
   } catch {
     void modalAlert('Error', 'Failed to load project.');
   }

@@ -5,8 +5,9 @@ GIS home improvement planner — satellite map overlays, CAD-like drawing tools,
 **Canonical:** [protoKarya/footPrint](https://github.com/protoKarya/footPrint) · **Live:** https://footprint.primals.eco  
 See [CANONICAL.md](./CANONICAL.md) — ecoPrimals copies are **redundant**; amalgamate here.
 
-**Maturity:** `research-ready` — Last measured: 2026-08-05  
-**Reality seed:** `projects/southgate-samantha.json` (4422 RED · 641 BLUE · garage GREEN · Southgate×Samantha)
+**Maturity:** `reality-seeded` — Southgate paint-lock locked 2026-11-30 (product still research for Express→primal absorption)  
+**Reality seed:** `projects/southgate-samantha.json` + `public/data/reality/` (4422 RED · 641 BLUE · garage GREEN · BR re-anchor Southgate×Samantha)  
+**Default load:** `southgate-samantha` (not alphabetical first)
 
 **footPrint is a protist** — a browser-based product served BY ecoPrimals primals, not a primal itself. The Express backend disappears into a primal composition.
 

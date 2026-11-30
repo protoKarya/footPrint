@@ -107,6 +107,27 @@ describe('sample projects', () => {
       }
     });
   });
+
+  describe('southgate-samantha.json', () => {
+    const project = loadProject('southgate-samantha.json');
+
+    it('has required ProjectFile fields and realitySeed', () => {
+      expect(project.name).toMatch(/Southgate/);
+      expect(project.savedAt).toBeTruthy();
+      expect(project.layers).toBeTruthy();
+      expect(project.realitySeed?.cornerBR?.lat).toBeCloseTo(42.6880695, 6);
+      expect(project.realitySeed?.cornerBR?.lon).toBeCloseTo(-84.5425689, 6);
+      expect(project.realitySeed?.meters?.w).toBeCloseTo(83.72, 1);
+      expect(project.realitySeed?.meters?.h).toBeCloseTo(71.78, 1);
+    });
+
+    it('has gaia house / neighbor / BR layers', () => {
+      const layerIds = Object.keys(project.layers);
+      expect(layerIds).toContain('gaia-houses');
+      expect(layerIds).toContain('neighbors');
+      expect(layerIds).toContain('br-lock');
+    });
+  });
 });
 
 function flattenCoords(coords: unknown): [number, number][] {

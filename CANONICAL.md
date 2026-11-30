@@ -30,3 +30,10 @@ Far knowns (MSU, Capitol, parks, Skellig, Giza, Sumer) back-check from that lock
 ## Cross-learn (2026-11-30 night)
 
 See [CROSS_LEARN_UNIFY.md](./CROSS_LEARN_UNIFY.md) — old pins mined, Gaia gut absorbed into `public/data/reality/`, Nominatim `gis-footprint` body kept / house coords rejected.
+
+## Re-evolve (same night)
+
+- Default project load: **southgate-samantha**
+- Single BR truth: `42.6880695, -84.5425689` + meters `83.72×71.78` (Kevin re-anchor)
+- Reality overlays in-app when Southgate opens
+- Gaia `gis-layer.html` + gut consume the same seed; pins carry `REDUNDANT.md` only
