@@ -1,0 +1,25 @@
+{
+  "ts": "2026-11-30T19:50:21Z",
+  "flint2": {
+    "mode": "ap",
+    "ip": "192.168.4.131",
+    "mac_sticker": "94:83:C4:E0:63:58",
+    "mac_lan": "94:83:C4:E0:63:5A",
+    "admin": "http://192.168.4.131",
+    "wan": "none \u2014 ATT remains organism WAN",
+    "backhaul": "LAN3 \u2192 MikroTik RJ45",
+    "wifi": [
+      {
+        "band": "2G",
+        "ssid": "Aperture Science",
+        "enabled": true
+      },
+      {
+        "band": "5G",
+        "ssid": "Black Mesa",
+        "enabled": true
+      }
+    ],
+    "pass": "same as admin (stored ~/.config/gaia/router.pass)"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "name": "mesh-ears-wire-radio",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54311,
+          42.68854
+        ]
+      },
+      "properties": {
+        "id": "flint2-ear-now",
+        "name": "Flint2 on MikroTik (factory)",
+        "kind": "mesh-ear",
+        "mac": "94:83:c4:e0:63:5a",
+        "ip": "192.168.8.1",
+        "ssid": [
+          "GL-MT6000-358",
+          "GL-MT6000-358-5G"
+        ],
+        "backhaul": "rj45-mikrotik",
+        "rtt_ms": 0.5279,
+        "ts": "2026-11-30T18:54:16Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54306,
+          42.688590000000005
+        ]
+      },
+      "properties": {
+        "id": "mikrotik-spine",
+        "name": "MikroTik L2 backbone",
+        "kind": "wire-spine",
+        "ip": "192.168.4.2",
+        "mac": "04:f4:1c:e6:7c:e8",
+        "ts": "2026-11-30T18:54:16Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54311,
+            42.68854
+          ],
+          [
+            -84.54305,
+            42.6884
+          ],
+          [
+            -84.543,
+            42.6883
+          ]
+        ]
+      },
+      "properties": {
+        "id": "radio-bridge-axis",
+        "name": "radio bridge House1\u2192garage\u2192House2",
+        "kind": "radio-bridge-schematic",
+        "alongside": "10G wire spine",
+        "ts": "2026-11-30T18:54:16Z"
+      }
+    }
+  ]
+}

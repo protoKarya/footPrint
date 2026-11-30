@@ -21,6 +21,8 @@ vi.mock('./sources/website-atlas.js', () => ({ registerWebsiteAtlasSource: vi.fn
 vi.mock('./sources/pfas.js', () => ({ registerPfasSource: vi.fn() }));
 vi.mock('./sources/cata.js', () => ({ registerCataSource: vi.fn() }));
 vi.mock('./sources/gates.js', () => ({ registerGateBodySource: vi.fn() }));
+vi.mock('./sources/mesh-ears.js', () => ({ registerMeshEarsSource: vi.fn() }));
+vi.mock('./sources/cosmos-tri.js', () => ({ registerCosmosTriSource: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -30,6 +32,8 @@ import { registerWebsiteAtlasSource } from './sources/website-atlas.js';
 import { registerPfasSource } from './sources/pfas.js';
 import { registerCataSource } from './sources/cata.js';
 import { registerGateBodySource } from './sources/gates.js';
+import { registerMeshEarsSource } from './sources/mesh-ears.js';
+import { registerCosmosTriSource } from './sources/cosmos-tri.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -43,6 +47,8 @@ beforeEach(() => {
   vi.mocked(registerPfasSource).mockClear();
   vi.mocked(registerCataSource).mockClear();
   vi.mocked(registerGateBodySource).mockClear();
+  vi.mocked(registerMeshEarsSource).mockClear();
+  vi.mocked(registerCosmosTriSource).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -57,6 +63,8 @@ describe('registerAllSources', () => {
     expect(registerPfasSource).toHaveBeenCalledTimes(1);
     expect(registerCataSource).toHaveBeenCalledTimes(1);
     expect(registerGateBodySource).toHaveBeenCalledTimes(1);
+    expect(registerMeshEarsSource).toHaveBeenCalledTimes(1);
+    expect(registerCosmosTriSource).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

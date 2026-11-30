@@ -1,0 +1,78 @@
+{
+  "type": "FeatureCollection",
+  "name": "walkabout-courthouse-2026-11-30",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5565599,
+          42.7295065
+        ]
+      },
+      "properties": {
+        "id": "veteran-memorial-courthouse",
+        "name": "Veteran's Memorial Courthouse",
+        "layer": "civic",
+        "kind": "walkabout-landmark",
+        "site": "lansing-downtown",
+        "lat": 42.7295065,
+        "lon": -84.5565599,
+        "source": "osm+kevin-witness-2026-11-30",
+        "note": "Kevin dual-phone walkabout near Capitol; GNSS lived in Organic Maps (5230 fixes) but CAD trail gap",
+        "fix_ts": "2026-11-30T18:22:52Z",
+        "accuracy_m": null,
+        "provenance": "osm+witness"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.555328,
+          42.733635
+        ]
+      },
+      "properties": {
+        "id": "mi-state-capitol",
+        "name": "Michigan State Capitol",
+        "layer": "civic",
+        "kind": "walkabout-landmark",
+        "site": "lansing-downtown",
+        "lat": 42.733635,
+        "lon": -84.555328,
+        "source": "osm-adjacent",
+        "note": "Near destination of same walkabout",
+        "fix_ts": "2026-11-30T18:22:52Z",
+        "accuracy_m": null,
+        "provenance": "osm-adjacent"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54311436451253,
+            42.688541730769835
+          ],
+          [
+            -84.5565599,
+            42.7295065
+          ]
+        ]
+      },
+      "properties": {
+        "id": "walkabout-home-to-courthouse",
+        "name": "House1 \u2192 Veteran's Memorial Courthouse (schematic)",
+        "kind": "walkabout-schematic",
+        "note": "NOT GNSS polyline \u2014 Organic Maps held real trail; this is witness+OSM axis until GPX lands",
+        "distance_km_approx": 4.686,
+        "fix_ts": "2026-11-30T18:22:52Z"
+      }
+    }
+  ]
+}

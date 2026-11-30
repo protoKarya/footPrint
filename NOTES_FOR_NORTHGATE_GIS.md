@@ -24,6 +24,8 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `mi-pfas` | EGLE/MPART PUBLIC FeatureServer | live + vendored metro |
 | `cata-stops` | CATA/OSM bus (GTFS official needs key later) | Overpass + vendored |
 | `gate-body` | house / gate / GNSS survey pins | `/data/reality/gate-body.geojson` |
+| `mesh-ears` | Flint2/7 + LAN wire RTT + radio BSSID tri | `/data/reality/lan-wire-radio-tri.geojson` |
+| `cosmos-tri` | 4422/641 ears · BR rays to MSU/Rapa Nui · sun/moon | `/data/reality/local-cosmos-tri.geojson` |
 
 ### Reality seed pack (`public/data/reality/`)
 

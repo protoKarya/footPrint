@@ -18,6 +18,8 @@ import { registerWebsiteAtlasSource } from './sources/website-atlas.js';
 import { registerPfasSource } from './sources/pfas.js';
 import { registerCataSource } from './sources/cata.js';
 import { registerGateBodySource } from './sources/gates.js';
+import { registerMeshEarsSource } from './sources/mesh-ears.js';
+import { registerCosmosTriSource } from './sources/cosmos-tri.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -40,6 +42,8 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerPfasSource, endpointKeys: [], always: true },
   { register: registerCataSource, endpointKeys: [endpointKey('overpass')], always: true },
   { register: registerGateBodySource, endpointKeys: [], always: true },
+  { register: registerMeshEarsSource, endpointKeys: [], always: true },
+  { register: registerCosmosTriSource, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;

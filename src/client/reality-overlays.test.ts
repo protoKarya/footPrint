@@ -21,6 +21,10 @@ vi.mock('leaflet', () => {
       bindPopup: vi.fn().mockReturnThis(),
       addTo: vi.fn().mockReturnThis(),
     })),
+    polyline: vi.fn(() => ({
+      bindPopup: vi.fn().mockReturnThis(),
+      addTo: vi.fn().mockReturnThis(),
+    })),
     latLngBounds: vi.fn(() => ({})),
   };
 });

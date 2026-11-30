@@ -1,0 +1,227 @@
+{
+  "ts": "2026-11-30T18:54:16Z",
+  "wave": "flint2-mikrotik-rj45-mesh-ears",
+  "status": "WIRED_VISIBLE \u00b7 FACTORY_SSID \u00b7 NOT_YET_APERTURE",
+  "discovery": {
+    "flint2": {
+      "model": "GL-MT6000 (Flint 2)",
+      "mac": "94:83:c4:e0:63:5a",
+      "admin": "https://192.168.8.1/",
+      "lan_ip": "192.168.8.1",
+      "ssh": "refused (factory / dropbear off)",
+      "https": 200,
+      "ssid_factory": [
+        "GL-MT6000-358",
+        "GL-MT6000-358-5G"
+      ],
+      "backhaul": "RJ45 \u2192 MikroTik (.2) L2 \u2014 eastGate reaches Flint via temporary 192.168.8.248/24 on enp3s0",
+      "wire_rtt_ms_avg": 0.5279
+    },
+    "mikrotik": {
+      "ip": "192.168.4.2",
+      "mac": "04:f4:1c:e6:7c:e8",
+      "role": "L2 backbone / House1 switch \u2014 now hosts Flint2 RJ45",
+      "wire_rtt_ms_avg": 0.22679999999999997,
+      "ssh": "open (auth needed)",
+      "winbox": 8291
+    },
+    "router_gl_mt6000_brlan": {
+      "ip": "192.168.4.1",
+      "state": "UNREACHABLE from eastGate during this wiring",
+      "note": "Aperture Science / Black Mesa / GAIA voice currently dark on scan \u2014 Flint factory SSIDs dominate"
+    },
+    "lan4_hosts_up": [
+      "192.168.4.2 mikrotik",
+      "192.168.4.3 sporeGate",
+      "192.168.4.248 eastGate",
+      "192.168.4.147 northGate"
+    ]
+  },
+  "mesh_ears": {
+    "law": "WIRE = non-linear path length (coil). RADIO = crow-flies RSSI donut. Together = body triangulation.",
+    "left_ear_plan": "Flint / AP House1 \u2014 Aperture Science (+ Black Mesa voice on main)",
+    "right_ear_plan": "Flint radio bridge toward garage + House2 alongside 10G spine",
+    "now": "Flint2 on MikroTik RJ45 \u2014 wire path LIVE; radio still factory GL-MT6000-358 until SSIDs restored"
+  },
+  "wire": {
+    "mikrotik": {
+      "host": "192.168.4.2",
+      "n": 20,
+      "loss_pct": 0,
+      "rtt_ms": {
+        "min": 0.2,
+        "avg": 0.22679999999999997,
+        "max": 0.263,
+        "samples": [
+          0.249,
+          0.212,
+          0.246,
+          0.241,
+          0.232,
+          0.226,
+          0.248,
+          0.2,
+          0.263,
+          0.2,
+          0.216,
+          0.217,
+          0.206,
+          0.231,
+          0.246,
+          0.205,
+          0.239,
+          0.232,
+          0.227,
+          0.2
+        ]
+      }
+    },
+    "flint2_gl_lan": {
+      "host": "192.168.8.1",
+      "n": 20,
+      "loss_pct": 0,
+      "rtt_ms": {
+        "min": 0.478,
+        "avg": 0.5279,
+        "max": 0.571,
+        "samples": [
+          0.565,
+          0.549,
+          0.548,
+          0.478,
+          0.489,
+          0.557,
+          0.561,
+          0.489,
+          0.481,
+          0.507,
+          0.565,
+          0.498,
+          0.561,
+          0.488,
+          0.571,
+          0.513,
+          0.553,
+          0.547,
+          0.544,
+          0.494
+        ]
+      }
+    },
+    "sporegate": {
+      "host": "192.168.4.3",
+      "n": 10,
+      "loss_pct": 0,
+      "rtt_ms": {
+        "min": 0.168,
+        "avg": 0.1861,
+        "max": 0.209,
+        "samples": [
+          0.209,
+          0.176,
+          0.17,
+          0.204,
+          0.188,
+          0.2,
+          0.175,
+          0.168,
+          0.174,
+          0.197
+        ]
+      }
+    },
+    "northgate": {
+      "host": "192.168.4.147",
+      "n": 10,
+      "loss_pct": 0,
+      "rtt_ms": {
+        "min": 0.186,
+        "avg": 1.3558,
+        "max": 9.3,
+        "samples": [
+          0.855,
+          1.13,
+          0.284,
+          9.3,
+          0.186,
+          0.274,
+          0.231,
+          0.249,
+          0.219,
+          0.83
+        ]
+      }
+    }
+  },
+  "radio": {
+    "eastGate_wifi": [
+      {
+        "ssid": "GL-MT6000-358",
+        "bssid": "AA:D6:5C:83:C0:1E",
+        "signal_pct": 100,
+        "chan": 9,
+        "freq_mhz": 2452
+      },
+      {
+        "ssid": "GL-MT6000-358-5G",
+        "bssid": "5A:06:49:9F:7F:09",
+        "signal_pct": 84,
+        "chan": 36,
+        "freq_mhz": 5180
+      }
+    ],
+    "pixel_wifi": [
+      {
+        "bssid": "aa:d6:5c:83:c0:1e",
+        "freq_mhz": 2452,
+        "rssi_dbm": -49,
+        "ssid": "GL-MT6000-358"
+      },
+      {
+        "bssid": "5a:06:49:9f:7f:09",
+        "freq_mhz": 5180,
+        "rssi_dbm": -48,
+        "ssid": "GL-MT6000-358-5G"
+      }
+    ]
+  },
+  "triangulation": {
+    "axes": [
+      "wire RTT MikroTik\u2194Flint2 (~0.5ms) = near-zero L2 \u2192 Flint is ON House1 switch fabric",
+      "radio RSSI Pixel\u2194GL-MT6000-358 (~-43..-48 dBm) = Flint AP is physically near brain/Pixel",
+      "radio RSSI eastGate\u2194GL-MT6000-358 (signal 82\u201395%) = same room-scale",
+      "next: restore Aperture/Black Mesa on Flint2 as AP (same br-lan, DHCP off) so roam + dual-ear RSSI GIS works"
+    ],
+    "cross_gis": {
+      "gps": "Pixel float-sat agent (root) stamps WGS84",
+      "wire": "RTT + hop map on MikroTik fabric",
+      "radio": "RSSI from both ears \u2192 house1 vs garage vs house2 lobe",
+      "combine": "GPS fix + which ear is louder + wire path = body proprioception"
+    },
+    "houses": {
+      "house1_brain": {
+        "lat": 42.68854,
+        "lon": -84.54311,
+        "name": "4422 Southgate / Polaris Basecamp"
+      },
+      "house2_south": {
+        "lat": 42.6883,
+        "lon": -84.543,
+        "name": "641 Samantha / South Pole",
+        "note": "approx adjacent lot"
+      },
+      "garage_bridge_zone": {
+        "lat": 42.6884,
+        "lon": -84.54305,
+        "name": "garage / property-line radio bridge"
+      }
+    }
+  },
+  "next_human_or_agent": [
+    "Open https://192.168.8.1 (or join GL-MT6000-358) \u2014 set admin if first boot",
+    "Mode: Access Point / Extender on LAN (NOT router NAT) so it stays on 192.168.4.0/22 via MikroTik",
+    "SSIDs: Aperture Science (2.4+5) roam; Black Mesa (5) streaming; keep GAIA on main voice when .1 returns",
+    "Static DHCP reservation e.g. 192.168.4.251 flint2-ear",
+    "Then Pixel dual-ear RSSI (Aperture left vs right BSSID) triangulates LAN1 space"
+  ]
+}

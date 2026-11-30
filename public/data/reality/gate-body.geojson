@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "name": "gate-body",
-  "generated": "2026-11-30T12:26:25Z",
-  "note": "Public house/surface coords \u2014 per-NIC GNSS survey still optional",
+  "generated": "2026-11-30T22:33:22Z",
+  "note": "Public house/surface coords + wire/radio ear pins \u00b7 per-NIC GNSS still optional",
   "features": [
     {
       "type": "Feature",
@@ -551,7 +551,158 @@
         "source": "arm",
         "note": "Pixel floating satellite \u00b18m"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5565599,
+          42.7295065
+        ]
+      },
+      "properties": {
+        "id": "veteran-memorial-courthouse",
+        "name": "Veteran's Memorial Courthouse",
+        "layer": "civic",
+        "kind": "walkabout-landmark",
+        "site": "lansing-downtown",
+        "lat": 42.7295065,
+        "lon": -84.5565599,
+        "source": "osm+kevin-witness-2026-11-30",
+        "note": "Kevin dual-phone walkabout near Capitol; GNSS lived in Organic Maps (5230 fixes) but CAD trail gap",
+        "fix_ts": "2026-11-30T18:22:52Z",
+        "accuracy_m": null,
+        "provenance": "osm+witness"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.555328,
+          42.733635
+        ]
+      },
+      "properties": {
+        "id": "mi-state-capitol",
+        "name": "Michigan State Capitol",
+        "layer": "civic",
+        "kind": "walkabout-landmark",
+        "site": "lansing-downtown",
+        "lat": 42.733635,
+        "lon": -84.555328,
+        "source": "osm-adjacent",
+        "note": "Near destination of same walkabout",
+        "fix_ts": "2026-11-30T18:22:52Z",
+        "accuracy_m": null,
+        "provenance": "osm-adjacent"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431,
+          42.68905
+        ]
+      },
+      "properties": {
+        "id": "spine-mikrotik",
+        "name": "MikroTik \u00b7 H1 backbone",
+        "layer": "gate",
+        "kind": "spine",
+        "ip": "192.168.4.2",
+        "mac": "04:f4:1c:e6:7c:e8",
+        "wire_rtt_avg_ms": 0.273,
+        "house_guess": "H1_local",
+        "note": "L2 backbone",
+        "site": "hud",
+        "survey_ts": "2026-11-30T21:22:43Z",
+        "source": "wire-radio-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543208,
+          42.6885563
+        ]
+      },
+      "properties": {
+        "id": "ear-flint2-lan1",
+        "name": "Flint2 LAN1 \u00b7 basement \u00b7 4422 Southgate",
+        "layer": "gate",
+        "kind": "ear",
+        "colorLock": "red",
+        "address": "4422 Southgate Ave",
+        "ip": "192.168.4.131",
+        "mode": "ap",
+        "ssid_2g": "Aperture Science",
+        "ssid_5g": "Black Mesa",
+        "site": "hud",
+        "survey_ts": "2026-11-30T22:33:22Z",
+        "source": "cosmos-tri",
+        "note": "4422 basement \u00b7 MikroTik ear"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5433364,
+          42.6886522
+        ]
+      },
+      "properties": {
+        "id": "ear-flint7",
+        "name": "Flint7 \u00b7 garage \u00b7 4422 Southgate",
+        "layer": "gate",
+        "kind": "ear",
+        "colorLock": "green",
+        "address": "4422 Southgate Ave",
+        "ip": "192.168.4.129",
+        "mode": "ap",
+        "ssid_2g": "Aperture Science",
+        "ssid_5g": "Black Mesa",
+        "site": "hud",
+        "survey_ts": "2026-11-30T22:33:22Z",
+        "source": "cosmos-tri",
+        "note": "4422 garage \u00b7 near MikroTik"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5435265,
+          42.6885621
+        ]
+      },
+      "properties": {
+        "id": "ear-flint2-lan2",
+        "name": "Flint2 LAN2 \u00b7 main floor \u00b7 641 Samantha",
+        "layer": "gate",
+        "kind": "ear",
+        "colorLock": "blue",
+        "address": "641 Samantha Ave",
+        "ip": "192.168.1.237",
+        "mode": "ap",
+        "ssid_2g": "Aperture Science",
+        "ssid_5g": "Black Mesa",
+        "site": "hud",
+        "survey_ts": "2026-11-30T22:33:22Z",
+        "source": "cosmos-tri",
+        "note": "641 main floor \u00b7 Omada ear"
+      }
     }
   ],
-  "float_sat": "grapheneGate"
+  "float_sat": "grapheneGate",
+  "triangulation_ts": "2026-11-30T21:22:05.464750+00:00"
 }

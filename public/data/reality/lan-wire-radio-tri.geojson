@@ -1,0 +1,261 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543208,
+          42.6885563
+        ]
+      },
+      "properties": {
+        "id": "ear-flint2-lan1",
+        "name": "Flint2 LAN1 \u00b7 basement \u00b7 4422 Southgate",
+        "layer": "gate",
+        "kind": "ear",
+        "colorLock": "red",
+        "address": "4422 Southgate Ave",
+        "house": "H1",
+        "ip": "192.168.4.131",
+        "mac": "94:83:c4:e0:63:5a",
+        "wire_ok": true,
+        "wire_rtt_avg_ms": 0.59,
+        "house_guess": "H1",
+        "loss_pct": 0,
+        "ssid_2g": "Aperture Science",
+        "ssid_5g": "Black Mesa",
+        "mode": "ap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5433364,
+          42.6886522
+        ]
+      },
+      "properties": {
+        "id": "ear-flint7-garage",
+        "name": "Flint7 \u00b7 garage \u00b7 4422 Southgate",
+        "layer": "gate",
+        "kind": "ear",
+        "colorLock": "green",
+        "address": "4422 Southgate Ave",
+        "house": "H1",
+        "ip": "192.168.4.129",
+        "mac": "94:83:c4:ed:06:bc",
+        "wire_ok": true,
+        "wire_rtt_avg_ms": 0.439,
+        "house_guess": "H1",
+        "loss_pct": 0,
+        "ssid_2g": "Aperture Science",
+        "ssid_5g": "Black Mesa",
+        "mode": "ap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5435265,
+          42.6885621
+        ]
+      },
+      "properties": {
+        "id": "ear-flint2-lan2",
+        "name": "Flint2 LAN2 \u00b7 main floor \u00b7 641 Samantha",
+        "layer": "gate",
+        "kind": "ear",
+        "colorLock": "blue",
+        "address": "641 Samantha Ave",
+        "house": "H2",
+        "ip": "192.168.1.237",
+        "mac": "94:83:c4:e0:62:b0",
+        "wire_ok": true,
+        "wire_rtt_avg_ms": 0.584,
+        "house_guess": "H2",
+        "loss_pct": 0,
+        "ssid_2g": "Aperture Science",
+        "ssid_5g": "Black Mesa",
+        "mode": "ap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5433364,
+            42.6886522
+          ],
+          [
+            -84.5435265,
+            42.6885621
+          ]
+        ]
+      },
+      "properties": {
+        "id": "10g-spine",
+        "name": "10G fiber spine 4422\u2194641",
+        "layer": "spine",
+        "kind": "fiber",
+        "note": "MikroTik path \u00b7 coiled ~80m \u00b7 adjacent lots"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5425689,
+          42.6880695
+        ]
+      },
+      "properties": {
+        "id": "br-lock",
+        "name": "NW curb Southgate\u00d7Samantha \u00b7 YOUR re-anchor",
+        "layer": "gate",
+        "kind": "br",
+        "lat": 42.6880695,
+        "lon": -84.5425689
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543208,
+          42.6885563
+        ]
+      },
+      "properties": {
+        "id": "bssid-52067BD0BE7B",
+        "name": "Aperture Science (2G)",
+        "layer": "radio-ap",
+        "kind": "bssid",
+        "ssid": "Aperture Science",
+        "bssid": "52:06:7B:D0:BE:7B",
+        "signal": 92,
+        "chan": 9,
+        "band": "2G",
+        "prox": "H1_at_ear",
+        "house": "4422",
+        "house_guess": "4422",
+        "observed_from": "eastGate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543193,
+          42.688566300000005
+        ]
+      },
+      "properties": {
+        "id": "bssid-168A9379DB5C",
+        "name": "Black Mesa (5G)",
+        "layer": "radio-ap",
+        "kind": "bssid",
+        "ssid": "Black Mesa",
+        "bssid": "16:8A:93:79:DB:5C",
+        "signal": 90,
+        "chan": 52,
+        "band": "5G",
+        "prox": "H1_at_ear",
+        "house": "4422",
+        "house_guess": "4422",
+        "observed_from": "eastGate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5434965,
+          42.6885821
+        ]
+      },
+      "properties": {
+        "id": "bssid-12A03445AD0B",
+        "name": "Aperture Science (2G)",
+        "layer": "radio-ap",
+        "kind": "bssid",
+        "ssid": "Aperture Science",
+        "bssid": "12:A0:34:45:AD:0B",
+        "signal": 25,
+        "chan": 1,
+        "band": "2G",
+        "prox": "H2_or_far",
+        "house": "641",
+        "house_guess": "641",
+        "observed_from": "eastGate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5434815,
+          42.6885921
+        ]
+      },
+      "properties": {
+        "id": "bssid-4616B4E73C88",
+        "name": "Aperture Science (2G)",
+        "layer": "radio-ap",
+        "kind": "bssid",
+        "ssid": "Aperture Science",
+        "bssid": "46:16:B4:E7:3C:88",
+        "signal": 24,
+        "chan": 1,
+        "band": "2G",
+        "prox": "H2_or_far",
+        "house": "641",
+        "house_guess": "641",
+        "observed_from": "eastGate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5434665,
+          42.6886021
+        ]
+      },
+      "properties": {
+        "id": "bssid-D25B96CA7C23",
+        "name": "Aperture Science (2G)",
+        "layer": "radio-ap",
+        "kind": "bssid",
+        "ssid": "Aperture Science",
+        "bssid": "D2:5B:96:CA:7C:23",
+        "signal": 22,
+        "chan": 3,
+        "band": "2G",
+        "prox": "H2_or_far",
+        "house": "641",
+        "house_guess": "641",
+        "observed_from": "eastGate"
+      }
+    }
+  ],
+  "properties": {
+    "wave": "lan-wire-radio-tri-house-lock",
+    "ts": "2026-11-30T22:30:51.632714+00:00",
+    "observer": "eastGate",
+    "note": "LAN1+garage@4422 \u00b7 LAN2@641 \u00b7 wire RTT + radio RSSI"
+  }
+}

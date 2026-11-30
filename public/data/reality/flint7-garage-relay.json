@@ -1,0 +1,99 @@
+{
+  "ts": "2026-11-30T20:04:10Z",
+  "wave": "flint7-garage-relay-eno1",
+  "flint7": {
+    "role": "garage remote relay \u00b7 radio bridge toward Flint2 / ATT LAN2 later",
+    "mac": "94:83:C4:ED:06:BC",
+    "sn": null,
+    "model": "Flint 7 (GL)",
+    "admin": "http://192.168.8.1 via eastGate eno1 2.5GbE",
+    "eastgate_nic": "eno1",
+    "mode": "unknown",
+    "lan_ip": "192.168.8.1",
+    "wifi": [],
+    "login": "denied_with_flint2_pass \u2014 need flint7 sticker/admin pass for AP flip"
+  },
+  "flint2": {
+    "role": "House1 ear AP on MikroTik",
+    "ip": "192.168.4.131",
+    "mac": "94:83:C4:E0:63:58",
+    "ssid": [
+      "Aperture Science",
+      "Black Mesa"
+    ]
+  },
+  "topology": {
+    "eno1": "eastGate \u2194 Flint7 garage direct RJ45",
+    "enp3s0": "eastGate \u2194 MikroTik 10G \u2194 Flint2",
+    "radio_bridge_plan": "Flint7 garage \u2194 Flint2 LAN1 \u00b7 ATT@LAN2 later",
+    "wan": "ATT = organism WAN"
+  },
+  "wire": {
+    "flint7_garage_eno1": {
+      "host": "192.168.8.1",
+      "iface": "eno1",
+      "n": 30,
+      "min_ms": 0.238,
+      "avg_ms": 0.36646666666666666,
+      "max_ms": 0.447
+    },
+    "flint2_ear_mesh": {
+      "host": "192.168.4.131",
+      "iface": "enp3s0",
+      "n": 30,
+      "min_ms": 0.483,
+      "avg_ms": 0.5767,
+      "max_ms": 0.687
+    },
+    "mikrotik_spine": {
+      "host": "192.168.4.2",
+      "iface": "enp3s0",
+      "n": 20,
+      "min_ms": 0.178,
+      "avg_ms": 0.25830000000000003,
+      "max_ms": 0.339
+    }
+  },
+  "radio_eastgate": [
+    "Aperture Science:9A\\:11\\:6D\\:10\\:4A\\:96:100:11:2462 MHz",
+    "Black Mesa:FE\\:F3\\:31\\:EE\\:0F\\:1A:100:157:5785 MHz",
+    "Aperture Science:AA\\:D6\\:5C\\:83\\:C0\\:1E:99:9:2452 MHz",
+    "Black Mesa:5A\\:06\\:49\\:9F\\:7F\\:09:92:64:5320 MHz"
+  ],
+  "radio_pixel": [
+    {
+      "bssid": "aa:d6:5c:83:c0:1e",
+      "freq_mhz": 2452,
+      "rssi_dbm": -40,
+      "ssid": "Aperture",
+      "est_m_fspl": 0.97
+    },
+    {
+      "bssid": "fe:f3:31:ee:0f:1a",
+      "freq_mhz": 5180,
+      "rssi_dbm": -19,
+      "ssid": "Black",
+      "est_m_fspl": 0.04
+    },
+    {
+      "bssid": "5a:06:49:9f:7f:09",
+      "freq_mhz": 5320,
+      "rssi_dbm": -50,
+      "ssid": "GL-MT6000-358-5G",
+      "est_m_fspl": 1.42
+    },
+    {
+      "bssid": "9a:11:6d:10:4a:96",
+      "freq_mhz": 2462,
+      "rssi_dbm": -21,
+      "ssid": "Aperture",
+      "est_m_fspl": 0.11
+    }
+  ],
+  "triangulation": {
+    "law": "WIRE RTT\u2192path length (non-linear/coil). RADIO RSSI\u2192crow-flies. Cross-match = body triangulation.",
+    "flint7_wire_m_est": 35180.8,
+    "flint2_wire_m_est": 55363.2,
+    "delta_rtt_ms": 0.21
+  }
+}

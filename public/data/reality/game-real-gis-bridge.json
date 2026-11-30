@@ -1,12 +1,20 @@
 {
   "id": "game-real-gis-bridge",
-  "ts": "2026-11-30T14:30:00Z",
+  "ts": "2026-11-30T22:33:08Z",
   "law": "GIS in game world and GIS in real world cross-inform each other.",
   "real": {
     "engine": "footPrint CAD",
     "crs": "EPSG:4326",
-    "surface_null": { "lat": 42.6890292, "lon": -84.5431238, "label": "4422 Southgate · crust under feet" },
-    "house2": { "lat": 42.6881, "lon": -84.5426, "label": "641 Samantha · South Pole" },
+    "surface_null": {
+      "lat": 42.6890292,
+      "lon": -84.5431238,
+      "label": "4422 Southgate \u00b7 crust under feet"
+    },
+    "house2": {
+      "lat": 42.6881,
+      "lon": -84.5426,
+      "label": "641 Samantha \u00b7 South Pole"
+    },
     "packs": [
       "lansing-geode.json",
       "lansing-crust.geojson",
@@ -14,7 +22,10 @@
       "gate-body.geojson",
       "site-atlas.geojson",
       "mi-counties.geojson",
-      "mi-pfas-sites.geojson"
+      "mi-pfas-sites.geojson",
+      "lan-wire-radio-tri.geojson",
+      "lan1-lan2-wire-radio-tri.json",
+      "local-cosmos-tri.geojson"
     ],
     "hud": "https://hud.primals.eco/",
     "cad": "https://github.com/protoKarya/footPrint"
@@ -28,44 +39,266 @@
       "house2_z": -8.0,
       "spine": "Z between houses",
       "wan_y": 12.0,
-      "note": "House1=+Z Brain · House2=-Z Extension · fiber=spine"
+      "note": "House1=+Z Brain \u00b7 House2=-Z Extension \u00b7 fiber=spine"
     }
   },
   "crosswalk": [
     {
       "id": "eastGate",
-      "real": { "lat": 42.6891, "lon": -84.5432 },
-      "game": { "x": -4.0, "y": 0.5, "z": 8.0 },
+      "real": {
+        "lat": 42.6891,
+        "lon": -84.5432
+      },
+      "game": {
+        "x": -4.0,
+        "y": 0.5,
+        "z": 8.0
+      },
       "role": "BRAIN"
     },
     {
       "id": "northGate",
-      "real": { "lat": 42.6892, "lon": -84.5430 },
-      "game": { "x": 0.0, "y": 1.5, "z": 10.0 },
-      "role": "HEART · forges Kenshi"
+      "real": {
+        "lat": 42.6892,
+        "lon": -84.543
+      },
+      "game": {
+        "x": 0.0,
+        "y": 1.5,
+        "z": 10.0
+      },
+      "role": "HEART \u00b7 forges Kenshi"
     },
     {
       "id": "surface-null",
-      "real": { "lat": 42.6890292, "lon": -84.5431238 },
-      "game": { "x": 0.0, "y": 0.0, "z": 8.0 },
+      "real": {
+        "lat": 42.6890292,
+        "lon": -84.5431238
+      },
+      "game": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 8.0
+      },
       "role": "work face feet"
     },
     {
       "id": "house2",
-      "real": { "lat": 42.6881, "lon": -84.5426 },
-      "game": { "x": 0.0, "y": 0.0, "z": -8.0 },
+      "real": {
+        "lat": 42.6881,
+        "lon": -84.5426
+      },
+      "game": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -8.0
+      },
       "role": "South Pole"
     },
     {
       "id": "grapheneGate",
-      "real": { "lat": 42.6883, "lon": -84.5427 },
-      "game": { "x": 1.5, "y": 2.0, "z": 0.0 },
-      "role": "RIGHT EYE · float-sat · gen2"
+      "real": {
+        "lat": 42.6883,
+        "lon": -84.5427
+      },
+      "game": {
+        "x": 1.5,
+        "y": 2.0,
+        "z": 0.0
+      },
+      "role": "RIGHT EYE \u00b7 float-sat \u00b7 gen2"
+    },
+    {
+      "id": "mikrotik",
+      "real": {
+        "lat": 42.68905,
+        "lon": -84.5431
+      },
+      "game": {
+        "x": -1.0,
+        "y": 0.2,
+        "z": 8.0
+      },
+      "role": "H1 L2 spine"
+    },
+    {
+      "id": "flint2-lan1",
+      "real": {
+        "lat": 42.6885563,
+        "lon": -84.543208
+      },
+      "game": {
+        "x": -2.0,
+        "y": 0.8,
+        "z": 8.5
+      },
+      "role": "Flint2 LAN1 basement \u00b7 4422 Southgate \u00b7 House1=+Z",
+      "address": "4422 Southgate Ave",
+      "colorLock": "red"
+    },
+    {
+      "id": "flint7",
+      "real": {
+        "lat": 42.6886522,
+        "lon": -84.5433364
+      },
+      "game": {
+        "x": -3.0,
+        "y": 0.5,
+        "z": 8.2
+      },
+      "role": "Flint7 garage \u00b7 4422 Southgate \u00b7 House1=+Z",
+      "address": "4422 Southgate Ave",
+      "colorLock": "green"
+    },
+    {
+      "id": "flint2-lan2",
+      "real": {
+        "lat": 42.6885621,
+        "lon": -84.5435265
+      },
+      "game": {
+        "x": 2.0,
+        "y": 0.8,
+        "z": -8.0
+      },
+      "role": "Flint2 LAN2 main floor \u00b7 641 Samantha \u00b7 House2=-Z",
+      "address": "641 Samantha Ave",
+      "colorLock": "blue"
     }
   ],
   "protocol": {
-    "real_to_game": "gate-body.geojson + this bridge → update mercator GateSpec positions",
-    "game_to_real": "squad zone walk → POST same schema as /api/gate-survey",
-    "shared_truth": "one organism · two projections · HUD sphere + Kenshi viewport both absorb"
+    "real_to_game": "gate-body.geojson + this bridge \u2192 update mercator GateSpec positions",
+    "game_to_real": "squad zone walk \u2192 POST same schema as /api/gate-survey",
+    "shared_truth": "one organism \u00b7 two projections \u00b7 HUD sphere + Kenshi viewport both absorb"
+  },
+  "triangulation": {
+    "ts": "2026-11-30T21:22:05.464750+00:00",
+    "observer": "eastGate",
+    "h1_wire_alive": [
+      "mikrotik",
+      "sporeGate",
+      "flint7_garage",
+      "flint2_mikrotik",
+      "northGate",
+      "att_modem"
+    ],
+    "h2_wire_alive": [],
+    "h2_wire_down": [
+      "jetstream_h2",
+      "southGate",
+      "grapheneGate",
+      "frameGate"
+    ],
+    "radio_strong_h1": [
+      {
+        "ssid": "Aperture Science",
+        "bssid": "52:06:7B:D0:BE:7B",
+        "signal": 99,
+        "chan": 9,
+        "band": "2G",
+        "device": "wlp0s20f3",
+        "prox": "H1_at_ear"
+      },
+      {
+        "ssid": "Black Mesa",
+        "bssid": "16:8A:93:79:DB:5C",
+        "signal": 94,
+        "chan": 52,
+        "band": "5G",
+        "device": "wlp0s20f3",
+        "prox": "H1_at_ear"
+      }
+    ],
+    "radio_weak_far": [
+      {
+        "ssid": "Aperture Science",
+        "bssid": "46:16:B4:E7:3C:88",
+        "signal": 29,
+        "chan": 1,
+        "band": "2G",
+        "device": "wlp0s20f3",
+        "prox": "H2_or_far"
+      },
+      {
+        "ssid": "Aperture Science",
+        "bssid": "12:A0:34:45:AD:0B",
+        "signal": 27,
+        "chan": 1,
+        "band": "2G",
+        "device": "wlp0s20f3",
+        "prox": "H2_or_far"
+      }
+    ],
+    "router_gl": {
+      "ip": "192.168.4.1",
+      "ok": false,
+      "loss_pct": 100,
+      "mac": null,
+      "house_guess": "down"
+    },
+    "law": "Wire RTT + radio RSSI triangulate H1/H2 on flat LAN; GPS pins in gate-body absorb."
+  },
+  "cosmos": {
+    "ts": "2026-11-30T22:33:08Z",
+    "control": {
+      "id": "br-lock",
+      "lat": 42.6880695,
+      "lon": -84.5425689,
+      "place": "NW curb Southgate\u00d7Samantha \u00b7 YOUR re-anchor"
+    },
+    "houses": {
+      "4422_southgate": {
+        "ears": [
+          "flint2-lan1",
+          "flint7"
+        ],
+        "colorLock": [
+          "red",
+          "green"
+        ]
+      },
+      "641_samantha": {
+        "ears": [
+          "flint2-lan2"
+        ],
+        "colorLock": [
+          "blue"
+        ]
+      }
+    },
+    "bearings_from_br": {
+      "capitol": {
+        "bearing_deg": 348.26,
+        "distance_km": 5.17
+      },
+      "msu": {
+        "bearing_deg": 72.59,
+        "distance_km": 5.33
+      },
+      "skellig-michael": {
+        "bearing_deg": 52.18,
+        "distance_km": 5432.47
+      },
+      "rapa-nui": {
+        "bearing_deg": 202.93,
+        "distance_km": 8166.88
+      },
+      "giza-khufu": {
+        "bearing_deg": 51.46,
+        "distance_km": 9606.51
+      }
+    },
+    "sky_snapshot": {
+      "sun": {
+        "alt_deg": -5.11,
+        "az_deg": 244.93
+      },
+      "moon": {
+        "alt_deg": -36.94,
+        "az_deg": 343.93
+      }
+    },
+    "law": "Wire+radio local ears \u00b7 BR rays to MSU/Rapa Nui/deep \u00b7 live sun/moon az from BR"
   }
 }

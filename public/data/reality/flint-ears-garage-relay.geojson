@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "name": "flint-ears-garage-relay",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54311,
+          42.68854
+        ]
+      },
+      "properties": {
+        "id": "flint2-ear",
+        "name": "Flint2 House1 ear",
+        "ip": "192.168.4.131",
+        "kind": "mesh-ear",
+        "wire_rtt_ms": 0.5767
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54305,
+          42.6884
+        ]
+      },
+      "properties": {
+        "id": "flint7-garage-relay",
+        "name": "Flint7 garage relay",
+        "ip": "192.168.8.1",
+        "mac": "94:83:C4:ED:06:BC",
+        "nic": "eno1",
+        "kind": "garage-relay",
+        "wire_rtt_ms": 0.36646666666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54311,
+            42.68854
+          ],
+          [
+            -84.54305,
+            42.6884
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire-radio-tri",
+        "kind": "triangulation-axis",
+        "delta_rtt_ms": 0.21
+      }
+    }
+  ]
+}

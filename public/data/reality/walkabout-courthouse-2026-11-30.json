@@ -1,0 +1,100 @@
+{
+  "ts": "2026-11-30T18:22:52Z",
+  "wave": "walkabout-veteran-memorial-courthouse",
+  "human": "Kevin \u00b7 both phones (iPhone nav + Pixel tagalong)",
+  "destination": {
+    "lat": 42.7295065,
+    "lon": -84.5565599,
+    "name": "Veteran's Memorial Courthouse",
+    "address": "313 West Kalamazoo Street, Downtown Lansing, MI 48915",
+    "osm_id": "way/42511655",
+    "bbox": [
+      42.7291536,
+      42.729869,
+      -84.5567793,
+      -84.5563339
+    ]
+  },
+  "nearby": [
+    {
+      "lat": 42.733635,
+      "lon": -84.555328,
+      "name": "Michigan State Capitol"
+    }
+  ],
+  "from": {
+    "lat": 42.688541730769835,
+    "lon": -84.54311436451253,
+    "name": "House1 / eastGate gut"
+  },
+  "distance_km_approx": 4.686,
+  "pixel_on_wire": true,
+  "pixel_serial": "44251JEKB04957",
+  "what_landed": {
+    "organic_maps": {
+      "package": "app.organicmaps.web",
+      "session": "HIGH_ACCURACY fused @3s",
+      "locations_delivered": 5230,
+      "foreground_duration": "3h40m53s",
+      "started_local": "2026-11-30T08:40:24",
+      "reregistered_local": "2026-11-30T09:50:32",
+      "lansing_tile": "US_Michigan_Lansing.mwm (downloaded)",
+      "track_export": null,
+      "note": "On-device GNSS trail lived in Organic Maps RAM \u2014 no GPX/KML saved to storage; private app data not debuggable"
+    },
+    "gnss_kpi": {
+      "location_reports": 6676,
+      "ttff_mean_sec": 140.331,
+      "accuracy_mean_m": 74.8,
+      "constellations": [
+        "GPS",
+        "GLONASS",
+        "GALILEO"
+      ],
+      "last_home_fix": {
+        "lat": 42.688459,
+        "lon": -84.543203,
+        "hAcc_m": 59.18,
+        "sats": 8
+      }
+    },
+    "osm_landmark_absorbed": true
+  },
+  "what_did_not_land": {
+    "gate_survey_downtown_stamps": 0,
+    "cellular_POST_to_api_gate_survey": 0,
+    "float_sat_wan_trail": false,
+    "reason": "dual-eye / float-sat kept replaying stale iPhone home fix (42.68854,-84.54311) every ~22s while USB redox ran; no float-sat Start-live-track POSTs over cellular during downtown leg. Organic Maps held the real trail on-device only.",
+    "fix_next_walk": [
+      "On BOTH phones open https://primals.eco/float-sat.html over cellular BEFORE leaving",
+      "Tap Start live track \u2014 confirm stamps move off home coords",
+      "In Organic Maps: Start track recording \u2192 Stop \u2192 Share GPX when home on USB",
+      "Optional: STORE stamp at courthouse steps"
+    ]
+  },
+  "cad_stamps": [
+    {
+      "id": "veteran-memorial-courthouse",
+      "name": "Veteran's Memorial Courthouse",
+      "layer": "civic",
+      "kind": "walkabout-landmark",
+      "site": "lansing-downtown",
+      "lat": 42.7295065,
+      "lon": -84.5565599,
+      "source": "osm+kevin-witness-2026-11-30",
+      "note": "Kevin dual-phone walkabout near Capitol; GNSS lived in Organic Maps (5230 fixes) but CAD trail gap"
+    },
+    {
+      "id": "mi-state-capitol",
+      "name": "Michigan State Capitol",
+      "layer": "civic",
+      "kind": "walkabout-landmark",
+      "site": "lansing-downtown",
+      "lat": 42.733635,
+      "lon": -84.555328,
+      "source": "osm-adjacent",
+      "note": "Near destination of same walkabout"
+    }
+  ],
+  "status": "ABSORBED_PARTIAL \u00b7 landmark yes \u00b7 GNSS trail missing from CAD"
+}
