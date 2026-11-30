@@ -1,0 +1,385 @@
+{
+  "id": "lansing-geode",
+  "title": "Lansing City Geode \u2014 local image of the city on the crust",
+  "ts": "2026-11-30T12:16:53Z",
+  "law": "Gaia null = molten CORE (sphere center). Surface null = crust under feet (nadir). Sky = zenith. Build crust\u2192sky locally, then wrap the rest of Terra.",
+  "city": {
+    "name": "Lansing",
+    "state": "MI",
+    "country": "US",
+    "bbox": {
+      "south": 42.6,
+      "west": -84.7,
+      "north": 42.82,
+      "east": -84.4
+    },
+    "center": {
+      "lat": 42.7325,
+      "lon": -84.5555
+    },
+    "surface_null": {
+      "lat": 42.6890292,
+      "lon": -84.5431238,
+      "label": "4422 Southgate Ave \u00b7 crust under feet",
+      "role": "nadir"
+    },
+    "gaia_null": {
+      "where": "molten core of Terra",
+      "role": "sphere center",
+      "r": 0
+    },
+    "houses": [
+      {
+        "id": "house1",
+        "label": "Polaris Basecamp",
+        "lat": 42.689,
+        "lon": -84.5431
+      },
+      {
+        "id": "house2",
+        "label": "South Pole \u00b7 Samantha",
+        "lat": 42.6881,
+        "lon": -84.5426
+      }
+    ]
+  },
+  "plate_under_feet": {
+    "id": "north_america",
+    "name": "North American Plate",
+    "type": "continental",
+    "source": "/data/lithosphere.json"
+  },
+  "radial_stack": [
+    {
+      "r": 0.0,
+      "layer": "gaia-null",
+      "label": "molten core \u00b7 signal sink"
+    },
+    {
+      "r": 0.55,
+      "layer": "mantle",
+      "label": "mantle cue (schematic)"
+    },
+    {
+      "r": 0.97,
+      "layer": "lithosphere",
+      "label": "plates \u00b7 NA under feet"
+    },
+    {
+      "r": 1.0,
+      "layer": "crust",
+      "label": "surface null \u00b7 city geode CAD"
+    },
+    {
+      "r": 1.02,
+      "layer": "biosphere",
+      "label": "people \u00b7 parks \u00b7 trails"
+    },
+    {
+      "r": 1.05,
+      "layer": "sky",
+      "label": "weather \u00b7 sun/moon \u00b7 zenith"
+    },
+    {
+      "r": 1.2,
+      "layer": "far-globe",
+      "label": "rest of Terra wrapping down"
+    }
+  ],
+  "layers": [
+    {
+      "id": "roads",
+      "label": "Roads / centerlines",
+      "footPrint": "mi-roads",
+      "source": "MI Geographic Framework ArcGIS",
+      "status": "ready",
+      "priority": 1
+    },
+    {
+      "id": "buildings",
+      "label": "Buildings",
+      "footPrint": "osm-buildings",
+      "source": "OSM Overpass",
+      "status": "ready",
+      "priority": 1
+    },
+    {
+      "id": "parcels",
+      "label": "Parcels",
+      "footPrint": "parcels",
+      "source": "parcel tiles",
+      "status": "ready",
+      "priority": 1
+    },
+    {
+      "id": "zoning",
+      "label": "Zoning districts",
+      "footPrint": "lansing-zoning",
+      "source": "Lansing zoning endpoint",
+      "status": "ready",
+      "priority": 2
+    },
+    {
+      "id": "parks",
+      "label": "Parks / greenspace",
+      "footPrint": "osm-parks",
+      "osm": "leisure=park|garden|nature_reserve",
+      "source": "OSM Overpass",
+      "status": "ready",
+      "priority": 1
+    },
+    {
+      "id": "trails",
+      "label": "Trails / paths / cycleways",
+      "footPrint": "osm-trails",
+      "osm": "highway=path|footway|cycleway|bridleway",
+      "source": "OSM Overpass",
+      "status": "ready",
+      "priority": 1
+    },
+    {
+      "id": "bus",
+      "label": "CATA bus routes / stops",
+      "footPrint": "osm-bus",
+      "osm": "route=bus; highway=bus_stop",
+      "source": "OSM (CATA GTFS optional later)",
+      "status": "ready",
+      "priority": 1
+    },
+    {
+      "id": "mail",
+      "label": "Mail / postal",
+      "footPrint": "osm-mail",
+      "osm": "amenity=post_box|post_office",
+      "source": "OSM proxies (USPS carrier routes not public)",
+      "status": "ready",
+      "priority": 2,
+      "note": "True USPS carrier routes are proprietary \u2014 geode uses post boxes + offices as public stand-in"
+    },
+    {
+      "id": "utilities-power",
+      "label": "Power lines / poles / towers",
+      "footPrint": [
+        "osm-power",
+        "osm-poles"
+      ],
+      "source": "OSM",
+      "status": "ready",
+      "priority": 1
+    },
+    {
+      "id": "utilities-water",
+      "label": "Hydrants / manholes / pipelines / water",
+      "footPrint": [
+        "osm-hydrants",
+        "osm-manholes",
+        "osm-pipelines",
+        "osm-water"
+      ],
+      "source": "OSM",
+      "status": "ready",
+      "priority": 1
+    },
+    {
+      "id": "utilities-light",
+      "label": "Street lights",
+      "footPrint": "osm-streetlights",
+      "source": "OSM",
+      "status": "ready",
+      "priority": 2
+    },
+    {
+      "id": "terrain",
+      "label": "Elevation / soils / flood",
+      "footPrint": [
+        "usgs-epqs",
+        "soils",
+        "fema"
+      ],
+      "source": "USGS EPQS + NRCS + NFHL",
+      "status": "ready",
+      "priority": 2
+    },
+    {
+      "id": "weather",
+      "label": "Local weather / sun-moon shadow",
+      "footPrint": null,
+      "source": "ouroboros fleet meteo + /api/corona",
+      "status": "ready",
+      "priority": 1,
+      "r": 1.05
+    },
+    {
+      "id": "people",
+      "label": "People / walkers (LAN private)",
+      "footPrint": null,
+      "source": "/api/hubble \u00b7 membrane walkers \u2014 NEVER WAN GIS",
+      "status": "ready-private",
+      "priority": 1,
+      "visibility": "lan"
+    },
+    {
+      "id": "plates-global",
+      "label": "All tectonic plates on HUD sphere",
+      "source": "/data/lithosphere.json",
+      "status": "ready",
+      "priority": 1,
+      "r": 0.97
+    },
+    {
+      "id": "plate-local",
+      "label": "Plate under feet (North America)",
+      "source": "lithosphere.plates[north_america]",
+      "status": "ready",
+      "priority": 1,
+      "r": 0.97
+    },
+    {
+      "id": "website-atlas",
+      "label": "Full website atlas (hud\u00b7kevin\u00b7nest\u00b7detroit)",
+      "footPrint": "website-atlas",
+      "source": "/data/site-atlas.geojson",
+      "status": "ready",
+      "priority": 1,
+      "features": 205,
+      "note": "991 HUD HTML pages clustered; 169 globe pins; Kevin ME trail; site faces"
+    },
+    {
+      "id": "kevin-me",
+      "label": "Kevin artisan ME life trail",
+      "footPrint": "website-atlas",
+      "source": "/data/kevin-me.geojson",
+      "status": "ready",
+      "priority": 1,
+      "note": "Detroit 586 \u2192 Army HI \u2192 MSU \u2192 Sandia \u2192 PFAS \u2192 Yellowstone \u2192 Southgate"
+    },
+    {
+      "id": "detroit-graph",
+      "label": "Detroit public-record pins (from HUD globe)",
+      "footPrint": "website-atlas",
+      "source": "site-atlas.geojson layer=hud-pin \u00b7 detroit.primals.eco",
+      "status": "ready",
+      "priority": 1,
+      "note": "~40 Detroit pins already in gaia-globe-core; now CAD-visible"
+    },
+    {
+      "id": "mi-counties",
+      "label": "MI county boundaries (STATE MAP GAP)",
+      "footPrint": "mi-counties",
+      "source": "MI Framework layer 0 \u00b7 /data/mi-counties.geojson (83)",
+      "status": "ready",
+      "priority": 2
+    },
+    {
+      "id": "mi-hydro",
+      "label": "MI hydrography / NHD (STATE MAP GAP)",
+      "footPrint": [
+        "mi-hydro-lines",
+        "mi-hydro-polys",
+        "mi-lakes"
+      ],
+      "source": "MI OpenData hydro \u00b7 lines+polys+lakes vendored",
+      "status": "ready",
+      "priority": 2
+    },
+    {
+      "id": "pfas-egle",
+      "label": "EGLE PFAS sites (Kevin lab domain)",
+      "footPrint": "mi-pfas",
+      "source": "MPART PUBLIC FeatureServer \u00b7 /data/mi-pfas-sites.geojson (116 metro)",
+      "status": "ready",
+      "priority": 1
+    },
+    {
+      "id": "cata-gtfs",
+      "label": "CATA official GTFS",
+      "footPrint": "cata-stops",
+      "source": "OSM bus only \u2014 GTFS not ingested",
+      "status": "partial",
+      "priority": 2,
+      "note": "OSM bus stops LIVE public; official GTFS zip URL unstable \u2014 Transitland needs API key"
+    },
+    {
+      "id": "mi-rail",
+      "label": "Railroads",
+      "footPrint": "mi-rail",
+      "source": "MI Framework layer 9",
+      "status": "ready",
+      "priority": 1,
+      "features": 26
+    },
+    {
+      "id": "mi-schools",
+      "label": "School districts",
+      "footPrint": "mi-schools",
+      "source": "MI Framework layer 10",
+      "status": "ready",
+      "priority": 1,
+      "features": 14
+    },
+    {
+      "id": "gate-body",
+      "label": "Gate body (public house GPS)",
+      "footPrint": "gate-body",
+      "source": "/data/gate-body.geojson",
+      "status": "ready",
+      "priority": 1,
+      "note": "Per-NIC GNSS survey optional \u2014 houses open"
+    }
+  ],
+  "cad": {
+    "engine": "footPrint",
+    "seed": "southgate-samantha realitySeed",
+    "url": "https://footprint.primals.eco/",
+    "local_port": 3002
+  },
+  "hud": {
+    "sphere_hash": "#sphere",
+    "mode": "geode",
+    "signal": "surface_null \u2192 gaia_null (radial inward)",
+    "paint": "petalTongue WASM NODE atomic"
+  },
+  "crust": {
+    "url": "/data/lansing-crust.geojson",
+    "features": 509,
+    "note": "roads+parks+trails+bus+mail+schools+libraries+hospitals+anchors"
+  },
+  "website": {
+    "atlas": "/data/site-atlas.geojson",
+    "gap": "/data/site-atlas-gap.json",
+    "kevin_me": "/data/kevin-me.geojson",
+    "faces": [
+      "hud.primals.eco",
+      "kevin.primals.eco",
+      "nestgate.io",
+      "detroit.primals.eco",
+      "footprint.primals.eco"
+    ],
+    "wan_note": "Many HUD paths catch&release to water.primals.eco on WAN \u2014 LAN :8080/:8095 serve data live"
+  },
+  "open_streams": {
+    "live_public_no_key": [
+      "mi-counties",
+      "mi-rail",
+      "mi-schools",
+      "mi-hydro",
+      "mi-lakes",
+      "mi-pfas",
+      "cata-stops-osm",
+      "gate-body",
+      "website-atlas"
+    ],
+    "needs_human_api_key": [
+      {
+        "id": "transitland-gtfs",
+        "why": "Transitland API v2 returns 401 without key \u2014 for official CATA GTFS catalog"
+      }
+    ],
+    "needs_human_optional": [
+      {
+        "id": "gate-gnss-survey",
+        "why": "Walk Pixel/phone at each gate NIC for sub-meter pins \u2014 optional; houses already public"
+      }
+    ]
+  }
+}

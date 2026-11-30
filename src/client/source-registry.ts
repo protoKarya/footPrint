@@ -13,10 +13,17 @@ import { registerUSGSSource } from './sources/usgs.js';
 import { registerSoilsSource } from './sources/soils.js';
 import { registerMichiganSources } from './sources/michigan.js';
 import { registerInfrastructureSources } from './sources/infrastructure.js';
+import { registerLithosphereSource } from './sources/lithosphere.js';
+import { registerWebsiteAtlasSource } from './sources/website-atlas.js';
+import { registerPfasSource } from './sources/pfas.js';
+import { registerCataSource } from './sources/cata.js';
+import { registerGateBodySource } from './sources/gates.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
   readonly endpointKeys: readonly EndpointKey[];
+  /** When true, register even with no manifest endpoints (local/vendored data). */
+  readonly always?: boolean;
 }
 
 const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
@@ -28,16 +35,21 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerSoilsSource, endpointKeys: [endpointKey('nrcs-wms')] },
   { register: registerMichiganSources, endpointKeys: [endpointKey('mi-framework')] },
   { register: registerInfrastructureSources, endpointKeys: [endpointKey('overpass')] },
+  { register: registerLithosphereSource, endpointKeys: [], always: true },
+  { register: registerWebsiteAtlasSource, endpointKeys: [], always: true },
+  { register: registerPfasSource, endpointKeys: [], always: true },
+  { register: registerCataSource, endpointKeys: [endpointKey('overpass')], always: true },
+  { register: registerGateBodySource, endpointKeys: [], always: true },
 ];
-
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
+  if (keys.length === 0) return true;
   return keys.every((key) => tryGetEndpoint(key) !== undefined);
 }
 
 /** Register all data sources whose manifest endpoints are satisfied. */
 export function registerAllSources(): void {
   for (const entry of SOURCE_REGISTRARS) {
-    if (endpointsAvailable(entry.endpointKeys)) {
+    if (entry.always || endpointsAvailable(entry.endpointKeys)) {
       entry.register();
     }
   }

@@ -46,6 +46,14 @@ export function registerDefaultManifests(): void {
     endpointKey('mi-framework'),
     'https://gisagocss.state.mi.us/arcgis/rest/services/OpenData/michigan_geographic_framework/MapServer',
   );
+  registerEndpointIfAbsent(
+    endpointKey('mi-hydro'),
+    'https://gisagocss.state.mi.us/arcgis/rest/services/OpenData/hydro/MapServer',
+  );
+  registerEndpointIfAbsent(
+    endpointKey('mi-pfas'),
+    'https://services1.arcgis.com/FNjlrOFR0aGJ71Tg/arcgis/rest/services/Michigan_PFAS_Sites_and_Areas_of_Interest_PUBLIC_view/FeatureServer',
+  );
   registerEndpointIfAbsent(endpointKey('mi-gisp'), 'https://gisp.mcgi.state.mi.us/arcgis/rest/services');
   registerEndpointIfAbsent(
     endpointKey('zoning'),
@@ -146,6 +154,42 @@ export function registerDefaultManifests(): void {
     capabilities: [],
     coverage: MICHIGAN_COVERAGE,
     endpointKeys: [endpointKey('mi-framework')],
+  });
+  registerSourceManifest({
+    id: 'mi-counties',
+    capabilities: [...autoEnable],
+    coverage: MICHIGAN_COVERAGE,
+    endpointKeys: [endpointKey('mi-framework')],
+  });
+  registerSourceManifest({
+    id: 'mi-rail',
+    capabilities: [...autoEnable],
+    coverage: MICHIGAN_COVERAGE,
+    endpointKeys: [endpointKey('mi-framework')],
+  });
+  registerSourceManifest({
+    id: 'mi-schools',
+    capabilities: [...autoEnable],
+    coverage: MICHIGAN_COVERAGE,
+    endpointKeys: [endpointKey('mi-framework')],
+  });
+  registerSourceManifest({
+    id: 'mi-hydro-lines',
+    capabilities: [...autoEnable],
+    coverage: MICHIGAN_COVERAGE,
+    endpointKeys: [endpointKey('mi-hydro')],
+  });
+  registerSourceManifest({
+    id: 'mi-pfas',
+    capabilities: [...autoEnable],
+    coverage: MICHIGAN_COVERAGE,
+    endpointKeys: [endpointKey('mi-pfas')],
+  });
+  registerSourceManifest({
+    id: 'cata-stops',
+    capabilities: [...autoEnable],
+    coverage: LANSING_METRO_COVERAGE,
+    endpointKeys: [endpointKey('overpass')],
   });
 
   // ── Known locations (tutorial + E2E harness) ─────

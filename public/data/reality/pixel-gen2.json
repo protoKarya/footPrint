@@ -1,0 +1,46 @@
+{
+  "ts": "2026-11-30T13:08:01Z",
+  "gate": "grapheneGate",
+  "generation": "gen2",
+  "promoted_from": "gen0/gen1 sensor amoeba",
+  "role": "RIGHT_EYE \u00b7 floating satellite \u00b7 dual-user redox",
+  "device": {
+    "model": "Pixel 8a",
+    "codename": "akita",
+    "serial": "44251JEKB04957",
+    "os": "GrapheneOS"
+  },
+  "users": {
+    "0": {
+      "name": "ecoPrimal",
+      "android_name": "Owner",
+      "role": "HUMAN \u00b7 maps navigator companion \u00b7 left of pair with iPhone",
+      "orientation": "portrait_locked"
+    },
+    "10": {
+      "name": "gAiA",
+      "role": "AI side \u00b7 organism face \u00b7 portrait",
+      "orientation": "portrait_locked"
+    },
+    "11": {
+      "name": "Guest",
+      "role": "ephemeral",
+      "orientation": "portrait_locked"
+    }
+  },
+  "redox": {
+    "across_users": true,
+    "ignore_orientation_request": true,
+    "fixed_to_user_rotation": true,
+    "dual_eye": "iPhone navigates \u00b7 Pixel tags along learns",
+    "float_sat": "https://primals.eco/float-sat.html",
+    "organic_maps": "app.organicmaps.web (users 0+10)"
+  },
+  "policy": {
+    "accelerometer_rotation": 0,
+    "user_rotation": 0,
+    "wm_user_rotation": "lock 0"
+  },
+  "note": "gen2 = dual-user (ecoPrimal human + gAiA AI) + dual-eye (iPhone+Pixel) redox on spine",
+  "users_raw": "Users:\n\tUserInfo{0:Owner:4c13} running\n\tUserInfo{10:gAiA:410} running\n\tUserInfo{11:Guest:414}"
+}

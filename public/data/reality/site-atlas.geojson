@@ -1,0 +1,4123 @@
+{
+  "type": "FeatureCollection",
+  "name": "gaia-site-atlas",
+  "generated": "2026-11-30T12:05:23Z",
+  "sources": [
+    "https://hud.primals.eco/",
+    "https://kevin.primals.eco/",
+    "https://nestgate.io/",
+    "https://detroit.primals.eco/",
+    "https://footprint.primals.eco/"
+  ],
+  "stats": {
+    "features": 205,
+    "hud_html_pages": 991,
+    "hud_globe_pins": 169,
+    "kevin_me_pins": 12,
+    "site_faces": 7,
+    "gates": 10,
+    "page_clusters": 7
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431238,
+          42.6890292
+        ]
+      },
+      "properties": {
+        "id": "site-hud",
+        "name": "hud.primals.eco \u00b7 CIS HUD",
+        "layer": "site-face",
+        "site": "hud",
+        "kind": "face",
+        "href": "https://hud.primals.eco/",
+        "note": "GIS + SENSES \u00b7 litho desk \u00b7 geode 16/16",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5428,
+          42.6885
+        ]
+      },
+      "properties": {
+        "id": "site-nestgate",
+        "name": "nestgate.io \u00b7 TRANS tube",
+        "layer": "site-face",
+        "site": "nestgate",
+        "kind": "face",
+        "href": "https://nestgate.io/",
+        "note": "OUTER \u00b7 GUT sees OUT \u00b7 inverted HUD",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.962,
+          42.6875
+        ]
+      },
+      "properties": {
+        "id": "site-kevin",
+        "name": "kevin.primals.eco \u00b7 artisan ME",
+        "layer": "site-face",
+        "site": "kevin",
+        "kind": "face",
+        "href": "https://kevin.primals.eco/",
+        "note": "Who / What / Where / Why",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0458,
+          42.3314
+        ]
+      },
+      "properties": {
+        "id": "site-detroit",
+        "name": "detroit.primals.eco \u00b7 public record",
+        "layer": "site-face",
+        "site": "detroit",
+        "kind": "face",
+        "href": "https://detroit.primals.eco/",
+        "note": "Graph \u00b7 10k nodes \u00b7 charter pipeline",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "site-footprint",
+        "name": "footprint.primals.eco \u00b7 CAD",
+        "layer": "site-face",
+        "site": "footprint",
+        "kind": "face",
+        "href": "https://footprint.primals.eco/",
+        "note": "footPrint CAD engine",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5435,
+          42.6892
+        ]
+      },
+      "properties": {
+        "id": "site-water",
+        "name": "water.primals.eco \u00b7 catch & release",
+        "layer": "site-face",
+        "site": "water",
+        "kind": "face",
+        "href": "https://water.primals.eco/",
+        "note": "Unmapped path sink",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5553,
+          42.7335
+        ]
+      },
+      "properties": {
+        "id": "site-primals",
+        "name": "primals.eco \u00b7 root",
+        "layer": "site-face",
+        "site": "primals",
+        "kind": "face",
+        "href": "https://primals.eco/",
+        "note": "Capitol TUEBOR anchor",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.962,
+          42.6875
+        ]
+      },
+      "properties": {
+        "id": "me-metro-detroit",
+        "name": "Metro Detroit \u00b7 586",
+        "layer": "kevin-me",
+        "site": "kevin",
+        "kind": "origin",
+        "href": "https://kevin.primals.eco/",
+        "note": "Who \u00b7 586 Macomb",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.2159,
+          42.6726
+        ]
+      },
+      "properties": {
+        "id": "me-oakland-u",
+        "name": "Oakland University",
+        "layer": "kevin-me",
+        "site": "kevin",
+        "kind": "campus",
+        "href": "https://kevin.primals.eco/",
+        "note": "First college \u00b7 calculus/chem/Spanish",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4822,
+          42.7018
+        ]
+      },
+      "properties": {
+        "id": "me-msu-east",
+        "name": "Michigan State University",
+        "layer": "kevin-me",
+        "site": "kevin",
+        "kind": "campus",
+        "href": "https://kevin.primals.eco/",
+        "note": "Microbiology BS \u00b7 Bioethics \u00b7 MS Data Science",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.0622,
+          21.4955
+        ]
+      },
+      "properties": {
+        "id": "me-schofield",
+        "name": "Schofield Barracks \u00b7 25th ID",
+        "layer": "kevin-me",
+        "site": "kevin",
+        "kind": "army",
+        "href": "https://kevin.primals.eco/",
+        "note": "11B infantry \u00b7 COIST \u00b7 RTO \u00b7 2012\u20132015",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.477,
+          42.724
+        ]
+      },
+      "properties": {
+        "id": "me-rome-lab",
+        "name": "ROME Lab \u00b7 MSU rumen",
+        "layer": "kevin-me",
+        "site": "kevin",
+        "kind": "lab",
+        "href": "https://kevin.primals.eco/",
+        "note": "Undergraduate research \u00b7 carbon degraders",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4705,
+          42.7165
+        ]
+      },
+      "properties": {
+        "id": "me-hausbeck",
+        "name": "Hausbeck Plant Pathology",
+        "layer": "kevin-me",
+        "site": "kevin",
+        "kind": "lab",
+        "href": "https://kevin.primals.eco/",
+        "note": "Spore traps \u00b7 Mid-Michigan farms",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4835,
+          42.736
+        ]
+      },
+      "properties": {
+        "id": "me-msubi",
+        "name": "MSU Bioeconomy Institute",
+        "layer": "kevin-me",
+        "site": "kevin",
+        "kind": "lab",
+        "href": "https://kevin.primals.eco/",
+        "note": "2019\u20132024 \u00b7 BSL2 \u00b7 CTU AFSCME 1585",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.54,
+          35.05
+        ]
+      },
+      "properties": {
+        "id": "me-sandia",
+        "name": "Sandia National Labs \u00b7 Albuquerque",
+        "layer": "kevin-me",
+        "site": "kevin",
+        "kind": "lab",
+        "href": "https://kevin.primals.eco/",
+        "note": "Summer 2024 \u00b7 raceway algae \u00b7 HTS",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.475,
+          42.718
+        ]
+      },
+      "properties": {
+        "id": "me-pfas",
+        "name": "PFAS Research Lab \u00b7 MSU",
+        "layer": "kevin-me",
+        "site": "kevin",
+        "kind": "lab",
+        "href": "https://kevin.primals.eco/",
+        "note": "Oct 2024\u2013Oct 2025 \u00b7 forever chemicals",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.83,
+          44.46
+        ]
+      },
+      "properties": {
+        "id": "me-yellowstone",
+        "name": "Lower Geyser Basin \u00b7 Yellowstone",
+        "layer": "kevin-me",
+        "site": "kevin",
+        "kind": "me-pin",
+        "href": "https://kevin.primals.eco/",
+        "note": "Taq + beauty \u00b7 mammoths \u00b7 ME pin on HUD",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431238,
+          42.6890292
+        ]
+      },
+      "properties": {
+        "id": "me-southgate",
+        "name": "4422 Southgate \u00b7 Polaris Basecamp",
+        "layer": "kevin-me",
+        "site": "hud",
+        "kind": "home",
+        "href": "https://hud.primals.eco/",
+        "note": "Surface null \u00b7 crust under feet",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5426,
+          42.6881
+        ]
+      },
+      "properties": {
+        "id": "me-samantha",
+        "name": "641 Samantha \u00b7 South Pole",
+        "layer": "kevin-me",
+        "site": "hud",
+        "kind": "home",
+        "href": "https://hud.primals.eco/",
+        "note": "House 2 \u00b7 PNS",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5432,
+          42.6891
+        ]
+      },
+      "properties": {
+        "id": "gate-east",
+        "name": "eastGate \u00b7 BRAIN",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".244/.213 \u00b7 17 primals",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543,
+          42.6892
+        ]
+      },
+      "properties": {
+        "id": "gate-north",
+        "name": "northGate \u00b7 HEART Polaris",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".147 \u00b7 RTX 5090",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5434,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "gate-spore",
+        "name": "sporeGate \u00b7 FORGE",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".3 \u00b7 plasmidBin",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5425,
+          42.688
+        ]
+      },
+      "properties": {
+        "id": "gate-south",
+        "name": "southGate \u00b7 South Pole WS",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".148 \u00b7 RTX 4060",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5424,
+          42.6882
+        ]
+      },
+      "properties": {
+        "id": "gate-iron",
+        "name": "ironGate \u00b7 FORGE 2",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".237 \u00b7 RTX 5070",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5427,
+          42.6883
+        ]
+      },
+      "properties": {
+        "id": "gate-graphene",
+        "name": "grapheneGate \u00b7 LEFT EYE",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".202 \u00b7 Pixel 8a @ H2",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5429,
+          42.6884
+        ]
+      },
+      "properties": {
+        "id": "gate-frame",
+        "name": "frameGate \u00b7 FACE",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".181 \u00b7 Steam Frame",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54315,
+          42.68905
+        ]
+      },
+      "properties": {
+        "id": "gate-graft",
+        "name": "graftGate \u00b7 Mac Mini",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".107 \u00b7 M4",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54305,
+          42.68915
+        ]
+      },
+      "properties": {
+        "id": "gate-deck",
+        "name": "deckGate \u00b7 DISPLAY",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".176 \u00b7 Steam Deck",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54325,
+          42.68925
+        ]
+      },
+      "properties": {
+        "id": "gate-blue",
+        "name": "blueGate \u00b7 Cursor host",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".100 \u00b7 gaia-ide",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "pages-gis",
+        "name": "GIS / globe / litho desk",
+        "layer": "page-cluster",
+        "site": "hud",
+        "kind": "page-cluster",
+        "href": "https://hud.primals.eco/gis.html",
+        "note": "gis.html globe.html desk.html senses#sphere \u00b7 991 html total",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0458,
+          42.3314
+        ]
+      },
+      "properties": {
+        "id": "pages-detroit",
+        "name": "Detroit / tuebor pages",
+        "layer": "page-cluster",
+        "site": "hud",
+        "kind": "page-cluster",
+        "href": "https://hud.primals.eco/detroit.html",
+        "note": "detroit.html + detroit.primals.eco graph",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5434,
+          42.6893
+        ]
+      },
+      "properties": {
+        "id": "pages-membrane",
+        "name": "Membrane / gut / anatomy",
+        "layer": "page-cluster",
+        "site": "hud",
+        "kind": "page-cluster",
+        "href": "https://hud.primals.eco/membrane-table.html",
+        "note": "organism body pages",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5428,
+          42.6885
+        ]
+      },
+      "properties": {
+        "id": "pages-nest",
+        "name": "Nest / nestgate face",
+        "layer": "page-cluster",
+        "site": "nestgate",
+        "kind": "page-cluster",
+        "href": "https://nestgate.io/",
+        "note": "nest.html nestgate.io TRANS",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.962,
+          42.6875
+        ]
+      },
+      "properties": {
+        "id": "pages-artisan",
+        "name": "Artisan / resume / ME",
+        "layer": "page-cluster",
+        "site": "kevin",
+        "kind": "page-cluster",
+        "href": "https://hud.primals.eco/artisan.html",
+        "note": "artisan.html \u2194 kevin.primals.eco",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.83,
+          44.46
+        ]
+      },
+      "properties": {
+        "id": "pages-yellowstone",
+        "name": "Yellowstone ME pin pages",
+        "layer": "page-cluster",
+        "site": "kevin",
+        "kind": "page-cluster",
+        "href": "https://kevin.primals.eco/",
+        "note": "Lower Geyser Basin \u00b7 365 art shadow",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4822,
+          42.7018
+        ]
+      },
+      "properties": {
+        "id": "pages-sporeprint",
+        "name": "Sporeprint / science",
+        "layer": "page-cluster",
+        "site": "hud",
+        "kind": "page-cluster",
+        "href": "https://hud.primals.eco/sporeprint/",
+        "note": "MSU-anchored science corpus",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5,
+          42.7
+        ]
+      },
+      "properties": {
+        "id": "core",
+        "name": "core",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/anatomy.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4,
+          48.9
+        ]
+      },
+      "properties": {
+        "id": "starter",
+        "name": "starter",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/digest.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.5
+        ]
+      },
+      "properties": {
+        "id": "dogma",
+        "name": "dogma",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/chromosomes.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5,
+          42.7
+        ]
+      },
+      "properties": {
+        "id": "membrane",
+        "name": "membrane",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/membrane-table.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.3,
+          -27.1
+        ]
+      },
+      "properties": {
+        "id": "digest",
+        "name": "digest",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/digestive-tract.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7,
+          35.7
+        ]
+      },
+      "properties": {
+        "id": "braids",
+        "name": "braids",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/springs.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.9,
+          64.1
+        ]
+      },
+      "properties": {
+        "id": "fold",
+        "name": "fold\u00b7turn",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/klein.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5,
+          53.7
+        ]
+      },
+      "properties": {
+        "id": "zk",
+        "name": "zero knowledge",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/identity.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4,
+          -33.9
+        ]
+      },
+      "properties": {
+        "id": "chromatic",
+        "name": "chromatic",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/chromatograph.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0,
+          60.2
+        ]
+      },
+      "properties": {
+        "id": "sweetgrass",
+        "name": "sweetgrass",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/springs.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.0,
+          60.2
+        ]
+      },
+      "properties": {
+        "id": "loamspine",
+        "name": "loamspine",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/springs.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.0,
+          -60.2
+        ]
+      },
+      "properties": {
+        "id": "rhizocrypt",
+        "name": "rhizocrypt",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/klein.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          90.0
+        ]
+      },
+      "properties": {
+        "id": "heartbeat",
+        "name": "heartbeat",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/engine.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "chipmunk",
+        "name": "chipmunk",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/chat.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9,
+          13.4
+        ]
+      },
+      "properties": {
+        "id": "artisan",
+        "name": "artisan",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/easel.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.6,
+          20.7
+        ]
+      },
+      "properties": {
+        "id": "primals",
+        "name": "16 primals",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/primal.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          -90.0
+        ]
+      },
+      "properties": {
+        "id": "rss",
+        "name": "rss\u00b7feed",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/feed.xml",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8,
+          51.2
+        ]
+      },
+      "properties": {
+        "id": "visitors",
+        "name": "visitors",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1,
+          29.9
+        ]
+      },
+      "properties": {
+        "id": "intake",
+        "name": "intake",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/engine.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4,
+          37.8
+        ]
+      },
+      "properties": {
+        "id": "fleet",
+        "name": "fleet",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/golgi.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3,
+          47.6
+        ]
+      },
+      "properties": {
+        "id": "crystal",
+        "name": "crystal ball",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/crystal.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.6,
+          42.7
+        ]
+      },
+      "properties": {
+        "id": "plasmids",
+        "name": "plasmids",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/plasmids.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7,
+          35.7
+        ]
+      },
+      "properties": {
+        "id": "eye-art",
+        "name": "ART (right eye)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/easel.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.5
+        ]
+      },
+      "properties": {
+        "id": "eye-sci",
+        "name": "SCIENCE (left eye)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/index-sporeprint-eon.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0,
+          42.3
+        ]
+      },
+      "properties": {
+        "id": "eye-story",
+        "name": "STORY (3rd eye)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/detroit.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4,
+          48.9
+        ]
+      },
+      "properties": {
+        "id": "eye-thought",
+        "name": "THOUGHT (inner)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/philosophy.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9,
+          52.4
+        ]
+      },
+      "properties": {
+        "id": "library",
+        "name": "Library",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/sporeprint.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7,
+          22.5
+        ]
+      },
+      "properties": {
+        "id": "classroom",
+        "name": "Classroom",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/campus.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.3,
+          -27.1
+        ]
+      },
+      "properties": {
+        "id": "maproom",
+        "name": "Map Room",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/crystal.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0,
+          42.3
+        ]
+      },
+      "properties": {
+        "id": "courtroom",
+        "name": "Courtroom",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/detroit.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7,
+          35.7
+        ]
+      },
+      "properties": {
+        "id": "window",
+        "name": "Window",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/easel.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5,
+          42.7
+        ]
+      },
+      "properties": {
+        "id": "door",
+        "name": "Door",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "terminal",
+        "name": "Terminal",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/mcp",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.5,
+          -13.2
+        ]
+      },
+      "properties": {
+        "id": "campfire",
+        "name": "campfire",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/engine.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.0,
+          37.3
+        ]
+      },
+      "properties": {
+        "id": "apple-mac",
+        "name": "Macintosh GUI",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/nav-hub.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2,
+          37.4
+        ]
+      },
+      "properties": {
+        "id": "apple-mouse",
+        "name": "Direct Manipulation",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.8,
+          37.3
+        ]
+      },
+      "properties": {
+        "id": "apple-ipod",
+        "name": "iPod Click Wheel",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4,
+          37.2
+        ]
+      },
+      "properties": {
+        "id": "apple-iphone",
+        "name": "iPhone Multi-touch",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.6,
+          37.5
+        ]
+      },
+      "properties": {
+        "id": "apple-ipad",
+        "name": "iPad \u00b7 Clarke Newspad",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6,
+          37.1
+        ]
+      },
+      "properties": {
+        "id": "apple-siri",
+        "name": "Siri Voice Interface",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/chat.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.4,
+          37.4
+        ]
+      },
+      "properties": {
+        "id": "apple-vision",
+        "name": "Vision Pro Spatial",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9,
+          6.9
+        ]
+      },
+      "properties": {
+        "id": "clarke-sat",
+        "name": "Clarke Orbit",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/golgi.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5,
+          42.7
+        ]
+      },
+      "properties": {
+        "id": "clarke-hal",
+        "name": "HAL\u2192GAIA (inverted)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "clarke-news",
+        "name": "Newspad",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          -90.0
+        ]
+      },
+      "properties": {
+        "id": "clarke-mono",
+        "name": "The Monolith",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/identity.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.8,
+          6.9
+        ]
+      },
+      "properties": {
+        "id": "clarke-elev",
+        "name": "Space Elevator",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/engine.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0,
+          42.37
+        ]
+      },
+      "properties": {
+        "id": "zip-48214",
+        "name": "48214 \u00b7 PCA Canfield",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/path/parents/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.18,
+          42.4
+        ]
+      },
+      "properties": {
+        "id": "zip-48235",
+        "name": "48235 \u00b7 MacDowell",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/entities/macdowell-prep/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.9,
+          42.44
+        ]
+      },
+      "properties": {
+        "id": "zip-48236",
+        "name": "48236 \u00b7 GPW Banks HQ",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/actors/brian-banks/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.92,
+          42.43
+        ]
+      },
+      "properties": {
+        "id": "zip-48225",
+        "name": "48225 \u00b7 Newcastle",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/analysis/land-deal/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.02,
+          42.35
+        ]
+      },
+      "properties": {
+        "id": "zip-48207",
+        "name": "48207 \u00b7 Yancey Crescent",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/judges/tenisha-yancey/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.1,
+          42.3
+        ]
+      },
+      "properties": {
+        "id": "zip-48209",
+        "name": "48209 \u00b7 Smith Family",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/analysis/the-great-accounting/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.05,
+          42.33
+        ]
+      },
+      "properties": {
+        "id": "case-fca",
+        "name": "FCA Qui Tam $180M",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/analysis/the-great-accounting/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.08,
+          42.35
+        ]
+      },
+      "properties": {
+        "id": "case-rico",
+        "name": "RICO Enterprise",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/analysis/institutional-capture/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.98,
+          42.38
+        ]
+      },
+      "properties": {
+        "id": "case-ppo",
+        "name": "PPO Retaliation",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/analysis/one-way-door/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.12,
+          42.32
+        ]
+      },
+      "properties": {
+        "id": "case-civil",
+        "name": "Mok v Banks 4349-CZ",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/analysis/civil-suit-wayne-county/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.88,
+          42.42
+        ]
+      },
+      "properties": {
+        "id": "ent-shells",
+        "name": "9 Shells \u00d7 1 Address",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/entities/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.95,
+          42.41
+        ]
+      },
+      "properties": {
+        "id": "ent-pacs",
+        "name": "3 PACs + Dark Money",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/entities/political-action-committees/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.15,
+          42.36
+        ]
+      },
+      "properties": {
+        "id": "ent-pipeline",
+        "name": "Walton\u2192Pahara\u2192Martin",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/analysis/the-narrative-pipeline/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.04,
+          42.33
+        ]
+      },
+      "properties": {
+        "id": "bench-3rd",
+        "name": "3rd Circuit (Miller)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/judges/cylenthia-miller/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.06,
+          42.34
+        ]
+      },
+      "properties": {
+        "id": "bench-36th",
+        "name": "36th District (Yancey)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/judges/tenisha-yancey/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.03,
+          42.36
+        ]
+      },
+      "properties": {
+        "id": "bench-sabree",
+        "name": "Sabree Dynasty",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/political/eric-sabree/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.01,
+          42.37
+        ]
+      },
+      "properties": {
+        "id": "amicus-kevin",
+        "name": "Kevin (Detroit probe)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/analysis/who-i-am/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.05,
+          42.39
+        ]
+      },
+      "properties": {
+        "id": "amicus-rita",
+        "name": "Rita (Clutch Justice)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://clutchjustice.com",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.99,
+          39.74
+        ]
+      },
+      "properties": {
+        "id": "amicus-cowley",
+        "name": "AUSA Cowley (DOJ)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/analysis/the-great-accounting/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.15,
+          42.33
+        ]
+      },
+      "properties": {
+        "id": "bmf-origin",
+        "name": "BMF (05-cr-80955)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/entities/bmf/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.13,
+          42.35
+        ]
+      },
+      "properties": {
+        "id": "bmf-welch",
+        "name": "Tonesa Welch D-22",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/books/black-mafia-family/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0,
+          42.37
+        ]
+      },
+      "properties": {
+        "id": "walk-canfield",
+        "name": "WALK START \u00b7 Canfield",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/path/parents/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.005,
+          42.365
+        ]
+      },
+      "properties": {
+        "id": "walk-encyclopedia",
+        "name": "WALK 1 \u00b7 Encyclopedia",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.01,
+          42.36
+        ]
+      },
+      "properties": {
+        "id": "walk-network",
+        "name": "WALK 2 \u00b7 Entity Map",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.05,
+          42.39
+        ]
+      },
+      "properties": {
+        "id": "walk-clutch",
+        "name": "WALK 3 \u00b7 Clutch Justice",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://clutchjustice.com",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.04,
+          42.33
+        ]
+      },
+      "properties": {
+        "id": "walk-court",
+        "name": "WALK 4 \u00b7 Court Records",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/evidence/court-filings/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0,
+          42.37
+        ]
+      },
+      "properties": {
+        "id": "walk-complete",
+        "name": "WALK 5 \u00b7 Full Knowledge",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.02,
+          42.375
+        ]
+      },
+      "properties": {
+        "id": "null-bar",
+        "name": "NULL \u00b7 No Bar License",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/analysis/who-i-am/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.18,
+          42.4
+        ]
+      },
+      "properties": {
+        "id": "null-mcl507",
+        "name": "NULL \u00b7 MCL 380.507",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/entities/macdowell-prep/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.03,
+          42.38
+        ]
+      },
+      "properties": {
+        "id": "null-reggap",
+        "name": "NULL \u00b7 State Bar\u2194AGC Gap",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://clutchjustice.com/2026/10/07/mind-the-gap-state-bar-agc-unauthorized-practice/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.06,
+          42.35
+        ]
+      },
+      "properties": {
+        "id": "null-ombuds",
+        "name": "NULL \u00b7 Captured Ombudsman",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/network/political/sherry-gay-dagnogo/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.99,
+          42.37
+        ]
+      },
+      "properties": {
+        "id": "null-parents",
+        "name": "NULL \u00b7 No Parent Notice",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/path/parents/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.16,
+          39.77
+        ]
+      },
+      "properties": {
+        "id": "scatter-in",
+        "name": "SCATTER \u00b7 Indiana $44.6M",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "#",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.99,
+          39.96
+        ]
+      },
+      "properties": {
+        "id": "scatter-oh",
+        "name": "SCATTER \u00b7 Ohio $265K",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "#",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2,
+          41.17
+        ]
+      },
+      "properties": {
+        "id": "scatter-ct",
+        "name": "SCATTER \u00b7 Connecticut",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "#",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36,
+          29.76
+        ]
+      },
+      "properties": {
+        "id": "scatter-tx",
+        "name": "SCATTER \u00b7 Texas $6M+",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "#",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.14,
+          26.12
+        ]
+      },
+      "properties": {
+        "id": "scatter-fl",
+        "name": "SCATTER \u00b7 Florida systemic",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "#",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.17,
+          40.92
+        ]
+      },
+      "properties": {
+        "id": "scatter-nj",
+        "name": "SCATTER \u00b7 New Jersey",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "#",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.24,
+          43.2
+        ]
+      },
+      "properties": {
+        "id": "scatter-mi2",
+        "name": "SCATTER \u00b7 Muskegon Hts",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "#",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.9,
+          31.97
+        ]
+      },
+      "properties": {
+        "id": "fix-texas",
+        "name": "FIX \u00b7 Texas 19 TAC 100.1153",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "#",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.07,
+          42.34
+        ]
+      },
+      "properties": {
+        "id": "grid-euclidean",
+        "name": "GRID \u00b7 12\u00d710 Euclidean",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/analysis/the-enterprise/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.04,
+          42.37
+        ]
+      },
+      "properties": {
+        "id": "gossip-vine",
+        "name": "GOSSIP \u00b7 The Vine",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "https://detroit.primals.eco/",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0,
+          42.3
+        ]
+      },
+      "properties": {
+        "id": "eon-tuebor",
+        "name": "TUEBOR Eon",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/index-old-eon.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5,
+          42.7
+        ]
+      },
+      "properties": {
+        "id": "eon-sporeprint",
+        "name": "SPOREPRINT Eon",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/index-sporeprint-eon.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.0,
+          63.4
+        ]
+      },
+      "properties": {
+        "id": "eon-yggdrasil",
+        "name": "YGGDRASIL Eon",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/index-yggdrasil-eon.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8,
+          51.2
+        ]
+      },
+      "properties": {
+        "id": "relay-stonehenge",
+        "name": "Stonehenge",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/engine.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1,
+          30.0
+        ]
+      },
+      "properties": {
+        "id": "relay-giza",
+        "name": "Great Pyramid",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.3,
+          -27.1
+        ]
+      },
+      "properties": {
+        "id": "relay-easter",
+        "name": "Rapa Nui",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.9,
+          37.2
+        ]
+      },
+      "properties": {
+        "id": "relay-gobekli",
+        "name": "G\u00f6bekli Tepe",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.0,
+          -25.3
+        ]
+      },
+      "properties": {
+        "id": "relay-uluru",
+        "name": "Uluru",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.5,
+          -13.2
+        ]
+      },
+      "properties": {
+        "id": "relay-machu",
+        "name": "Machu Picchu",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          70.0
+        ]
+      },
+      "properties": {
+        "id": "geo-perp",
+        "name": "\u22a5 Perpendicular",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/chromosomes.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.0,
+          70.0
+        ]
+      },
+      "properties": {
+        "id": "geo-oblique",
+        "name": "\u2220 Oblique",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/springs.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0,
+          70.0
+        ]
+      },
+      "properties": {
+        "id": "geo-parallel",
+        "name": "\u2225 Parallel",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/klein.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          180.0,
+          70.0
+        ]
+      },
+      "properties": {
+        "id": "geo-ortho",
+        "name": "\u2295 Orthogonal",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/anatomy.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          240.0,
+          70.0
+        ]
+      },
+      "properties": {
+        "id": "geo-secant",
+        "name": "\u2300 Secant",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/digestive-tract.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          300.0,
+          70.0
+        ]
+      },
+      "properties": {
+        "id": "geo-tangent",
+        "name": "\u2299 Tangent",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/membrane-table.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          -30.0
+        ]
+      },
+      "properties": {
+        "id": "greek-earth",
+        "name": "\u03b3\u1fc6 Earth",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/digestive-tract.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "greek-water",
+        "name": "\u1f55\u03b4\u03c9\u03c1 Water",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/membrane-table.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.0,
+          30.0
+        ]
+      },
+      "properties": {
+        "id": "greek-air",
+        "name": "\u1f00\u03ae\u03c1 Air",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/klein.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          60.0
+        ]
+      },
+      "properties": {
+        "id": "greek-fire",
+        "name": "\u03c0\u1fe6\u03c1 Fire",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/engine.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "greek-aether",
+        "name": "\u03b1\u1f30\u03b8\u03ae\u03c1 Aether",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/identity.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.72,
+          37.97
+        ]
+      },
+      "properties": {
+        "id": "greek-plato",
+        "name": "\u03a0\u03bb\u03ac\u03c4\u03c9\u03bd Plato",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/philosophy.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.97,
+          40.52
+        ]
+      },
+      "properties": {
+        "id": "greek-aristotle",
+        "name": "\u1f08\u03c1\u03b9\u03c3\u03c4\u03bf\u03c4\u03ad\u03bb\u03b7\u03c2",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/philosophy.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.89,
+          37.65
+        ]
+      },
+      "properties": {
+        "id": "greek-pythagoras",
+        "name": "\u03a0\u03c5\u03b8\u03b1\u03b3\u03cc\u03c1\u03b1\u03c2",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/philosophy.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.14,
+          38.42
+        ]
+      },
+      "properties": {
+        "id": "greek-heraclitus",
+        "name": "\u1f29\u03c1\u03ac\u03ba\u03bb\u03b5\u03b9\u03c4\u03bf\u03c2",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/philosophy.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.15,
+          40.95
+        ]
+      },
+      "properties": {
+        "id": "greek-democritus",
+        "name": "\u0394\u03b7\u03bc\u03cc\u03ba\u03c1\u03b9\u03c4\u03bf\u03c2",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/philosophy.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.5,
+          38.48
+        ]
+      },
+      "properties": {
+        "id": "greek-delphi",
+        "name": "\u0394\u03b5\u03bb\u03c6\u03bf\u03af Delphi",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/explore.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.63,
+          37.64
+        ]
+      },
+      "properties": {
+        "id": "greek-olympia",
+        "name": "\u1f48\u03bb\u03c5\u03bc\u03c0\u03af\u03b1 Olympia",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/engine.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.54,
+          38.04
+        ]
+      },
+      "properties": {
+        "id": "greek-eleusis",
+        "name": "\u1f18\u03bb\u03b5\u03c5\u03c3\u03af\u03c2 Eleusis",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": "/identity.html",
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.6,
+          39.8
+        ]
+      },
+      "properties": {
+        "id": "america",
+        "name": "UCA",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.8,
+          -25.3
+        ]
+      },
+      "properties": {
+        "id": "australia",
+        "name": "AUS",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "gaia",
+        "name": "GAIA",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/gaia-globe-core.js",
+        "src": "js/gaia-globe-core.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.555,
+          42.733
+        ]
+      },
+      "properties": {
+        "id": "northGate",
+        "name": "northGate \u00b7 Lansing",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.046,
+          42.331
+        ]
+      },
+      "properties": {
+        "id": "southGate",
+        "name": "southGate \u00b7 Detroit",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.35,
+          46.56
+        ]
+      },
+      "properties": {
+        "id": "picturedRocks",
+        "name": "chipmunk \u00b7 Upper MI",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.83,
+          44.46
+        ]
+      },
+      "properties": {
+        "id": "yellowstone",
+        "name": "wetSpring \u00b7 West",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.18,
+          37.453
+        ]
+      },
+      "properties": {
+        "id": "menloCloud",
+        "name": "pacific \u00b7 Far West",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.037,
+          38.907
+        ]
+      },
+      "properties": {
+        "id": "eastCloud",
+        "name": "atlantic \u00b7 East VPS",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.54,
+          51.771
+        ]
+      },
+      "properties": {
+        "id": "skellig",
+        "name": "skellig \u00b7 Sun Edge",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.26,
+          53.35
+        ]
+      },
+      "properties": {
+        "id": "dublin",
+        "name": "farWitness \u00b7 Dublin",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.918,
+          31.2
+        ]
+      },
+      "properties": {
+        "id": "alexandria",
+        "name": "library \u00b7 Alexandria",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.65,
+          35.676
+        ]
+      },
+      "properties": {
+        "id": "tokyo",
+        "name": "kuroshio \u00b7 East Rim",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.555,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "nullAnchor",
+        "name": "nullPlumb \u00b7 0\u00b0 Equator",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5555,
+          42.7325
+        ]
+      },
+      "properties": {
+        "id": "pi-northgate",
+        "name": "northGate \u00b7 \u03c0[30] (192.168.4.147)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5548,
+          42.7318
+        ]
+      },
+      "properties": {
+        "id": "pi-graphene",
+        "name": "grapheneGate \u00b7 Pixel 8a (\u03c0[50] .9.217)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5551,
+          42.7327
+        ]
+      },
+      "properties": {
+        "id": "pi-eastgate",
+        "name": "eastGate \u00b7 \u03c0[49] (192.168.4.248)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4748,
+          42.7226
+        ]
+      },
+      "properties": {
+        "id": "sci-addrc",
+        "name": "MSU ADDRC \u00b7 Pharmacology (Gonzales)",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4833,
+          42.7313
+        ]
+      },
+      "properties": {
+        "id": "sci-wells",
+        "name": "Wells Hall MSU \u00b7 Anderson-QS",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5553,
+          42.7335
+        ]
+      },
+      "properties": {
+        "id": "sci-capitol",
+        "name": "Michigan State Capitol \u00b7 TUEBOR",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5553,
+          42.7335
+        ]
+      },
+      "properties": {
+        "id": "osint-dykema",
+        "name": "OSINT: 201 Townsend St, Lansing",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.9829,
+          42.3903
+        ]
+      },
+      "properties": {
+        "id": "osint-canfield",
+        "name": "OSINT: 10101 E. Canfield, Detroit",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.986,
+          42.4188
+        ]
+      },
+      "properties": {
+        "id": "osint-mcnichols",
+        "name": "OSINT: 13560 E. McNichols, Detroit",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.213,
+          42.4734
+        ]
+      },
+      "properties": {
+        "id": "osint-southfld",
+        "name": "OSINT: One Towne Square, Southfield",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.291,
+          42.6389
+        ]
+      },
+      "properties": {
+        "id": "osint-pontiac",
+        "name": "OSINT: 91 N Saginaw St, Pontiac",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7407,
+          42.2508
+        ]
+      },
+      "properties": {
+        "id": "osint-annarbor",
+        "name": "OSINT: 2723 S State St, Ann Arbor",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros-orthogonal-hud.js",
+        "src": "js/ouroboros-orthogonal-hud.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2093,
+          -33.8688
+        ]
+      },
+      "properties": {
+        "id": "sydney",
+        "name": "golgiSydney \u00b7 DO syd1",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros/data-math.js",
+        "src": "js/ouroboros/data-math.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.37,
+          50.476
+        ]
+      },
+      "properties": {
+        "id": "golgiHetzner",
+        "name": "golgi \u00b7 Falkenstein",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros/data-math.js",
+        "src": "js/ouroboros/data-math.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "surfaceNull",
+        "name": "SURFACE NULL \u00b7 42.6890\u00b0N 84.5431\u00b0W",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/ouroboros/data-math.js",
+        "src": "js/ouroboros/data-math.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5,
+          42.7
+        ]
+      },
+      "properties": {
+        "id": "anon-168",
+        "name": "membrane",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8,
+          51.2
+        ]
+      },
+      "properties": {
+        "id": "anon-169",
+        "name": "bingo",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1,
+          29.9
+        ]
+      },
+      "properties": {
+        "id": "anon-170",
+        "name": "go-kart",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7,
+          22.5
+        ]
+      },
+      "properties": {
+        "id": "anon-171",
+        "name": "classroom",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.6,
+          20.7
+        ]
+      },
+      "properties": {
+        "id": "anon-172",
+        "name": "arena",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9,
+          13.4
+        ]
+      },
+      "properties": {
+        "id": "anon-173",
+        "name": "self-trace",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3,
+          47.6
+        ]
+      },
+      "properties": {
+        "id": "anon-174",
+        "name": "canary:valve",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4,
+          37.8
+        ]
+      },
+      "properties": {
+        "id": "anon-175",
+        "name": "canary:steam",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.5
+        ]
+      },
+      "properties": {
+        "id": "anon-176",
+        "name": "crates.io",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.7,
+          58.2
+        ]
+      },
+      "properties": {
+        "id": "anon-177",
+        "name": "moon-loc",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.3,
+          -27.1
+        ]
+      },
+      "properties": {
+        "id": "anon-178",
+        "name": "gyro",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.5,
+          -13.2
+        ]
+      },
+      "properties": {
+        "id": "anon-179",
+        "name": "campfire",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5,
+          53.7
+        ]
+      },
+      "properties": {
+        "id": "anon-180",
+        "name": "pi-budget",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1,
+          30.0
+        ]
+      },
+      "properties": {
+        "id": "anon-181",
+        "name": "bell",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "anon-182",
+        "name": "neutron",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4,
+          -33.9
+        ]
+      },
+      "properties": {
+        "id": "anon-183",
+        "name": "globe",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7,
+          35.7
+        ]
+      },
+      "properties": {
+        "id": "anon-184",
+        "name": "easel",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.9,
+          64.1
+        ]
+      },
+      "properties": {
+        "id": "anon-185",
+        "name": "weather",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4,
+          48.9
+        ]
+      },
+      "properties": {
+        "id": "anon-186",
+        "name": "pi-sort",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5,
+          42.7
+        ]
+      },
+      "properties": {
+        "id": "anon-187",
+        "name": "grid-A1",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.5
+        ]
+      },
+      "properties": {
+        "id": "anon-188",
+        "name": "grid-B1",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1,
+          46.2
+        ]
+      },
+      "properties": {
+        "id": "anon-189",
+        "name": "grid-B2",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4,
+          37.8
+        ]
+      },
+      "properties": {
+        "id": "anon-190",
+        "name": "grid-B3",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9,
+          52.4
+        ]
+      },
+      "properties": {
+        "id": "anon-191",
+        "name": "grid-A2",
+        "layer": "hud-pin",
+        "site": "hud",
+        "kind": "globe-pin",
+        "href": null,
+        "note": "js/desk-globe.js",
+        "src": "js/desk-globe.js"
+      }
+    }
+  ]
+}

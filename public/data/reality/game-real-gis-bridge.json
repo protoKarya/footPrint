@@ -1,0 +1,71 @@
+{
+  "id": "game-real-gis-bridge",
+  "ts": "2026-11-30T14:30:00Z",
+  "law": "GIS in game world and GIS in real world cross-inform each other.",
+  "real": {
+    "engine": "footPrint CAD",
+    "crs": "EPSG:4326",
+    "surface_null": { "lat": 42.6890292, "lon": -84.5431238, "label": "4422 Southgate · crust under feet" },
+    "house2": { "lat": 42.6881, "lon": -84.5426, "label": "641 Samantha · South Pole" },
+    "packs": [
+      "lansing-geode.json",
+      "lansing-crust.geojson",
+      "lithosphere.json",
+      "gate-body.geojson",
+      "site-atlas.geojson",
+      "mi-counties.geojson",
+      "mi-pfas-sites.geojson"
+    ],
+    "hud": "https://hud.primals.eco/",
+    "cad": "https://github.com/protoKarya/footPrint"
+  },
+  "game": {
+    "engine": "KenshiReborn / ludoSpring",
+    "projection": "network Mercator (mercator.rs)",
+    "repo": "esotericWebb/KenshiReborn",
+    "axes": {
+      "house1_z": 8.0,
+      "house2_z": -8.0,
+      "spine": "Z between houses",
+      "wan_y": 12.0,
+      "note": "House1=+Z Brain · House2=-Z Extension · fiber=spine"
+    }
+  },
+  "crosswalk": [
+    {
+      "id": "eastGate",
+      "real": { "lat": 42.6891, "lon": -84.5432 },
+      "game": { "x": -4.0, "y": 0.5, "z": 8.0 },
+      "role": "BRAIN"
+    },
+    {
+      "id": "northGate",
+      "real": { "lat": 42.6892, "lon": -84.5430 },
+      "game": { "x": 0.0, "y": 1.5, "z": 10.0 },
+      "role": "HEART · forges Kenshi"
+    },
+    {
+      "id": "surface-null",
+      "real": { "lat": 42.6890292, "lon": -84.5431238 },
+      "game": { "x": 0.0, "y": 0.0, "z": 8.0 },
+      "role": "work face feet"
+    },
+    {
+      "id": "house2",
+      "real": { "lat": 42.6881, "lon": -84.5426 },
+      "game": { "x": 0.0, "y": 0.0, "z": -8.0 },
+      "role": "South Pole"
+    },
+    {
+      "id": "grapheneGate",
+      "real": { "lat": 42.6883, "lon": -84.5427 },
+      "game": { "x": 1.5, "y": 2.0, "z": 0.0 },
+      "role": "RIGHT EYE · float-sat · gen2"
+    }
+  ],
+  "protocol": {
+    "real_to_game": "gate-body.geojson + this bridge → update mercator GateSpec positions",
+    "game_to_real": "squad zone walk → POST same schema as /api/gate-survey",
+    "shared_truth": "one organism · two projections · HUD sphere + Kenshi viewport both absorb"
+  }
+}

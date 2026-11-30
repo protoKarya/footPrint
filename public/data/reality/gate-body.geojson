@@ -1,0 +1,557 @@
+{
+  "type": "FeatureCollection",
+  "name": "gate-body",
+  "generated": "2026-11-30T12:26:25Z",
+  "note": "Public house/surface coords \u2014 per-NIC GNSS survey still optional",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431238,
+          42.6890292
+        ]
+      },
+      "properties": {
+        "id": "site-hud",
+        "name": "hud.primals.eco \u00b7 CIS HUD",
+        "layer": "site-face",
+        "site": "hud",
+        "kind": "face",
+        "href": "https://hud.primals.eco/",
+        "note": "GIS + SENSES \u00b7 litho desk \u00b7 geode 16/16",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5428,
+          42.6885
+        ]
+      },
+      "properties": {
+        "id": "site-nestgate",
+        "name": "nestgate.io \u00b7 TRANS tube",
+        "layer": "site-face",
+        "site": "nestgate",
+        "kind": "face",
+        "href": "https://nestgate.io/",
+        "note": "OUTER \u00b7 GUT sees OUT \u00b7 inverted HUD",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.962,
+          42.6875
+        ]
+      },
+      "properties": {
+        "id": "site-kevin",
+        "name": "kevin.primals.eco \u00b7 artisan ME",
+        "layer": "site-face",
+        "site": "kevin",
+        "kind": "face",
+        "href": "https://kevin.primals.eco/",
+        "note": "Who / What / Where / Why",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0458,
+          42.3314
+        ]
+      },
+      "properties": {
+        "id": "site-detroit",
+        "name": "detroit.primals.eco \u00b7 public record",
+        "layer": "site-face",
+        "site": "detroit",
+        "kind": "face",
+        "href": "https://detroit.primals.eco/",
+        "note": "Graph \u00b7 10k nodes \u00b7 charter pipeline",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "site-footprint",
+        "name": "footprint.primals.eco \u00b7 CAD",
+        "layer": "site-face",
+        "site": "footprint",
+        "kind": "face",
+        "href": "https://footprint.primals.eco/",
+        "note": "footPrint CAD engine",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5435,
+          42.6892
+        ]
+      },
+      "properties": {
+        "id": "site-water",
+        "name": "water.primals.eco \u00b7 catch & release",
+        "layer": "site-face",
+        "site": "water",
+        "kind": "face",
+        "href": "https://water.primals.eco/",
+        "note": "Unmapped path sink",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5553,
+          42.7335
+        ]
+      },
+      "properties": {
+        "id": "site-primals",
+        "name": "primals.eco \u00b7 root",
+        "layer": "site-face",
+        "site": "primals",
+        "kind": "face",
+        "href": "https://primals.eco/",
+        "note": "Capitol TUEBOR anchor",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431238,
+          42.6890292
+        ]
+      },
+      "properties": {
+        "id": "me-southgate",
+        "name": "4422 Southgate \u00b7 Polaris Basecamp",
+        "layer": "kevin-me",
+        "site": "hud",
+        "kind": "home",
+        "href": "https://hud.primals.eco/",
+        "note": "Surface null \u00b7 crust under feet",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5426,
+          42.6881
+        ]
+      },
+      "properties": {
+        "id": "me-samantha",
+        "name": "641 Samantha \u00b7 South Pole",
+        "layer": "kevin-me",
+        "site": "hud",
+        "kind": "home",
+        "href": "https://hud.primals.eco/",
+        "note": "House 2 \u00b7 PNS",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5432,
+          42.6891
+        ]
+      },
+      "properties": {
+        "id": "gate-east",
+        "name": "eastGate \u00b7 BRAIN",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".244/.213 \u00b7 17 primals",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543,
+          42.6892
+        ]
+      },
+      "properties": {
+        "id": "gate-north",
+        "name": "northGate \u00b7 HEART Polaris",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".147 \u00b7 RTX 5090",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5434,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "gate-spore",
+        "name": "sporeGate \u00b7 FORGE",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".3 \u00b7 plasmidBin",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5425,
+          42.688
+        ]
+      },
+      "properties": {
+        "id": "gate-south",
+        "name": "southGate \u00b7 South Pole WS",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".148 \u00b7 RTX 4060",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5424,
+          42.6882
+        ]
+      },
+      "properties": {
+        "id": "gate-iron",
+        "name": "ironGate \u00b7 FORGE 2",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".237 \u00b7 RTX 5070",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5427,
+          42.6883
+        ]
+      },
+      "properties": {
+        "id": "gate-graphene",
+        "name": "grapheneGate \u00b7 LEFT EYE",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".202 \u00b7 Pixel 8a @ H2",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5429,
+          42.6884
+        ]
+      },
+      "properties": {
+        "id": "gate-frame",
+        "name": "frameGate \u00b7 FACE",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".181 \u00b7 Steam Frame",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54315,
+          42.68905
+        ]
+      },
+      "properties": {
+        "id": "gate-graft",
+        "name": "graftGate \u00b7 Mac Mini",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".107 \u00b7 M4",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54305,
+          42.68915
+        ]
+      },
+      "properties": {
+        "id": "gate-deck",
+        "name": "deckGate \u00b7 DISPLAY",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".176 \u00b7 Steam Deck",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54325,
+          42.68925
+        ]
+      },
+      "properties": {
+        "id": "gate-blue",
+        "name": "blueGate \u00b7 Cursor host",
+        "layer": "gate",
+        "site": "hud",
+        "kind": "gate",
+        "href": "https://hud.primals.eco/",
+        "note": ".100 \u00b7 gaia-ide",
+        "src": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5426,
+          42.6881
+        ]
+      },
+      "properties": {
+        "id": "house2",
+        "name": "641 Samantha \u00b7 South Pole",
+        "layer": "gate",
+        "kind": "home",
+        "note": "House 2 \u00b7 public address GPS approx",
+        "site": "hud"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431238,
+          42.6890292
+        ]
+      },
+      "properties": {
+        "id": "surface-null",
+        "name": "Surface null \u00b7 test stamp",
+        "layer": "gate",
+        "kind": "gnss-survey",
+        "site": "hud",
+        "accuracy_m": 3.5,
+        "altitude_m": null,
+        "heading": null,
+        "speed": null,
+        "fix_ts": "2026-11-30T12:21:32Z",
+        "survey_ts": "2026-11-30T12:21:32Z",
+        "source": "self-test",
+        "note": "Pixel floating satellite \u00b13.5m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54,
+          42.69
+        ]
+      },
+      "properties": {
+        "id": "local-hud-host",
+        "name": "local-hud-host",
+        "layer": "gate",
+        "kind": "gnss-survey",
+        "site": "hud",
+        "accuracy_m": 5,
+        "altitude_m": null,
+        "heading": null,
+        "speed": null,
+        "fix_ts": "2026-11-30T12:25:08Z",
+        "survey_ts": "2026-11-30T12:25:08Z",
+        "source": "test",
+        "note": "Pixel floating satellite \u00b15m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "wan-primals.eco",
+        "name": "WAN",
+        "layer": "gate",
+        "kind": "gnss-survey",
+        "site": "hud",
+        "accuracy_m": 12,
+        "altitude_m": null,
+        "heading": null,
+        "speed": null,
+        "fix_ts": "2026-11-30T12:25:16Z",
+        "survey_ts": "2026-11-30T12:25:16Z",
+        "source": "preflight",
+        "note": "Pixel floating satellite \u00b112m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "wan-nestgate.io",
+        "name": "WAN",
+        "layer": "gate",
+        "kind": "gnss-survey",
+        "site": "hud",
+        "accuracy_m": 12,
+        "altitude_m": null,
+        "heading": null,
+        "speed": null,
+        "fix_ts": "2026-11-30T12:25:16Z",
+        "survey_ts": "2026-11-30T12:25:16Z",
+        "source": "preflight",
+        "note": "Pixel floating satellite \u00b112m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "wan-footprint.primals.eco",
+        "name": "WAN",
+        "layer": "gate",
+        "kind": "gnss-survey",
+        "site": "hud",
+        "accuracy_m": 12,
+        "altitude_m": null,
+        "heading": null,
+        "speed": null,
+        "fix_ts": "2026-11-30T12:25:17Z",
+        "survey_ts": "2026-11-30T12:25:17Z",
+        "source": "preflight",
+        "note": "Pixel floating satellite \u00b112m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "preflight-store",
+        "name": "store preflight",
+        "layer": "gate",
+        "kind": "gnss-survey",
+        "site": "hud",
+        "accuracy_m": 8,
+        "altitude_m": null,
+        "heading": null,
+        "speed": null,
+        "fix_ts": "2026-11-30T12:26:25Z",
+        "survey_ts": "2026-11-30T12:26:25Z",
+        "source": "arm",
+        "note": "Pixel floating satellite \u00b18m"
+      }
+    }
+  ],
+  "float_sat": "grapheneGate"
+}

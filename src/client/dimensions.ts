@@ -65,7 +65,8 @@ export function initDimensions(leafletMap: L.Map): void {
   registerComputation(dimensionReactiveComputation);
 }
 
-function createDimensionEntities(shapeEntityId: EntityId): void {
+/** Create edge dimensions (ft) for a shape — used after draw and after project load. */
+export function createDimensionEntities(shapeEntityId: EntityId): void {
   const res = store.get(shapeEntityId);
   if (!res.ok || res.value.kind !== 'shape') return;
   const entity = res.value;
@@ -90,6 +91,24 @@ function createDimensionEntities(shapeEntityId: EntityId): void {
     };
 
     execute(new AddEntityCommand(dimEntity));
+  }
+}
+
+/**
+ * Dimension shapes on engineering layers (property/fencing/landscape/utilities).
+ * Skips GIS neighbor floods after Southgate load.
+ */
+export function createDimensionsForEngineeringShapes(
+  engineeringLayerIds: ReadonlySet<string>,
+): void {
+  for (const id of store.byKind('shape')) {
+    const res = store.get(id);
+    if (!res.ok || res.value.kind !== 'shape') continue;
+    const parent = res.value.parentId;
+    if (!parent || !engineeringLayerIds.has(parent)) continue;
+    const coords = extractCoords(res.value.components.geometry);
+    if (coords.length < 2 || coords.length > 24) continue;
+    createDimensionEntities(id);
   }
 }
 

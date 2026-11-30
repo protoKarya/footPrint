@@ -1,0 +1,82 @@
+{
+  "ts": "2026-11-30T13:50:47Z",
+  "wave": "dual-eye-redox",
+  "spine": "usb+usbmux \u00b7 eastGate pine",
+  "mode": "iphone_navigates \u00b7 pixel_tags_along_learns",
+  "left_eye": {
+    "role": "NAVIGATOR \u00b7 maps route",
+    "device": "ecoPrimal",
+    "product": "iPhone14,2",
+    "ios": "27.2.1",
+    "usb": true,
+    "udid": "00008110-000E49660C9B801E",
+    "last_ingest": "2026-11-14T10:06:56Z",
+    "ingest_count": 432,
+    "nav": {
+      "lat": 42.688541730769835,
+      "lon": -84.54311436451253,
+      "acc": 4.412352406736173,
+      "via": "iphone-ingest"
+    },
+    "recent_stamps": []
+  },
+  "right_eye": {
+    "role": "TAGALONG \u00b7 learn sensors + crust",
+    "device": "Pixel 8a",
+    "gate": "grapheneGate",
+    "connection": "usb",
+    "battery": {
+      "level": 100,
+      "temp_c": 30.3,
+      "voltage_mv": 4391,
+      "charging": true
+    },
+    "wifi": {
+      "ssid": "ATTypcbDbY",
+      "freq_mhz": 5785
+    },
+    "hw_sensors": 37,
+    "recent_stamps": [
+      {
+        "id": "grapheneGate",
+        "name": "Pixel tagalong \u00b7 learning from iPhone nav",
+        "layer": "gate",
+        "kind": "gnss-survey",
+        "site": "hud",
+        "accuracy_m": 4.412352406736173,
+        "altitude_m": null,
+        "heading": null,
+        "speed": null,
+        "fix_ts": "2026-11-30T13:50:24Z",
+        "survey_ts": "2026-11-30T13:50:24Z",
+        "source": "grapheneGate-tagalong-redox",
+        "note": "Pixel floating satellite \u00b14.412352406736173m"
+      }
+    ],
+    "error": null
+  },
+  "route": [
+    {
+      "id": "preflight-store",
+      "name": "store preflight",
+      "layer": "gate",
+      "kind": "gnss-survey",
+      "site": "hud",
+      "accuracy_m": 8,
+      "altitude_m": null,
+      "heading": null,
+      "speed": null,
+      "fix_ts": "2026-11-30T12:26:25Z",
+      "survey_ts": "2026-11-30T12:26:25Z",
+      "source": "arm",
+      "note": "Pixel floating satellite \u00b18m"
+    }
+  ],
+  "learning": {
+    "rule": "iPhone sets path (Maps + float-sat). Pixel follows, stamps GNSS+37 sensors, WiFi RSSI triangulation.",
+    "follow_url": "https://primals.eco/float-sat.html",
+    "iphone_ingest": "POST https://primals.eco/api/iphone/ingest",
+    "cad": "/data/gate-body.geojson"
+  },
+  "status": "LIVE"
+}

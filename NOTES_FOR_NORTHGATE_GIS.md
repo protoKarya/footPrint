@@ -1,0 +1,101 @@
+# NOTES FOR northGate — Real GIS ↔ Game GIS Cross-Inform
+
+**To:** northGate / KenshiReborn / ludoSpring  
+**From:** eastGate · Gaia · footPrint CAD  
+**When:** 2026-11-30  
+**Law:** GIS in the game world and GIS in the real world cross-inform each other.
+
+---
+
+## What landed in `protoKarya/footPrint` (push this)
+
+Canonical CAD: https://github.com/protoKarya/footPrint
+
+### New live CAD sources (always-on / Michigan open)
+
+| Source id | What | Public? |
+|---|---|---|
+| `website-atlas` | hud · kevin · nestgate · detroit faces + HUD pins | vendored GeoJSON |
+| `lithosphere-plates` | global plates + home BR | `/data/reality/lithosphere.json` |
+| `mi-counties` | MI Framework L0 | live ArcGIS + vendored |
+| `mi-rail` | Framework L9 | live + vendored Lansing |
+| `mi-schools` | Framework L10 districts | live + vendored |
+| `mi-hydro-lines` / `mi-hydro-polys` / `mi-lakes` | MI OpenData hydro | live + vendored |
+| `mi-pfas` | EGLE/MPART PUBLIC FeatureServer | live + vendored metro |
+| `cata-stops` | CATA/OSM bus (GTFS official needs key later) | Overpass + vendored |
+| `gate-body` | house / gate / GNSS survey pins | `/data/reality/gate-body.geojson` |
+
+### Reality seed pack (`public/data/reality/`)
+
+- `lansing-geode.json` · `lansing-crust.geojson` — city geode on crust  
+- `site-atlas.geojson` · `kevin-me.geojson` — full website + artisan ME trail  
+- `gate-body.geojson` · `pixel-gen2.json` · `dual-eye-redox.json` — Pixel/iPhone eyes  
+- `game-real-gis-bridge.json` — **this crosswalk** (Mercator game ↔ WGS84 real)  
+- MI counties / hydro / rail / schools / PFAS snapshots for offline CAD  
+
+HUD mirror (same organism): `https://hud.primals.eco/` litho desk · `#sphere` · geode crust.  
+Float-sat GNSS: `https://primals.eco/float-sat.html` → POST `/api/gate-survey`.
+
+---
+
+## KenshiReborn game GIS (what you already built)
+
+`pin/esotericWebb/KenshiReborn/engine/kenshi-reborn/src/mercator.rs`
+
+- House 1 (4422 Southgate) = **+Z** “North Pole / Brain”  
+- House 2 (641 Samantha) = **−Z** “South Pole / Extension”  
+- 10G spine along Z · WAN = sky · gates = cities  
+
+That Mercator is the **game cartography**. footPrint is the **real cartography**.  
+Same two houses. Same gates. Different projection.
+
+---
+
+## Cross-inform protocol (use this)
+
+1. **Real → Game**  
+   - Read `public/data/reality/gate-body.geojson` + `game-real-gis-bridge.json`  
+   - Place / update Kenshi gate meshes from live lat/lon (Pixel survey, Meijer runs, etc.)  
+   - Crust roads/parks from `lansing-crust.geojson` can become wasteland zone edges  
+
+2. **Game → Real**  
+   - When a squad walks a game zone, emit a stamp `{gate_id, game_xyz, lat, lon}` into CAD  
+   - Prefer writing the same schema as `/api/gate-survey` so HUD + footPrint absorb one shape  
+
+3. **Shared nulls**  
+   - **Surface null** (feet): ~`42.6890292, -84.5431238` (4422 Southgate curb)  
+   - **Gaia null**: sphere center (molten core) — not a lat/lon  
+   - Game origin `(0,0,0)` on spine midpoint ↔ property line between houses  
+
+4. **HUD**  
+   - `hud.primals.eco` paints real lithosphere + geode via petalTongue WASM  
+   - Kenshi viewport paints game Mercator  
+   - Both should subscribe to `gate-body` / bridge JSON — one truth, two shadows  
+
+---
+
+## Human API keys (optional later)
+
+- Official **CATA GTFS**: Transitland key or stable `google_transit.zip` URL  
+- Everything else used here is **public open** (MI Framework, EGLE PFAS PUBLIC view, OSM)
+
+---
+
+## Quick pull for northGate
+
+```bash
+git clone https://github.com/protoKarya/footPrint.git
+cd footPrint
+# reality pack
+ls public/data/reality/
+# bridge
+cat public/data/reality/game-real-gis-bridge.json
+# notes
+cat NOTES_FOR_NORTHGATE_GIS.md
+```
+
+Forgejo mirror: `forgejo:ecoPrimals/footPrint.git`
+
+---
+
+*GIS game world ⇄ GIS real world. Same organism, two projections.*

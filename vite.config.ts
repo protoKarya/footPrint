@@ -6,10 +6,11 @@ export default defineConfig({
   base: '/footprint/',
   server: {
     port: 5173,
+    // Forgejo owns :3000 on eastGate — CAD Express is :3002 (ironGate parity)
     proxy: {
-      '/ext': 'http://localhost:3000',
-      '/api': 'http://localhost:3000',
-      '/ws': { target: 'ws://localhost:3000', ws: true },
+      '/ext': 'http://localhost:3002',
+      '/api': 'http://localhost:3002',
+      '/ws': { target: 'ws://localhost:3002', ws: true },
     },
   },
   build: {

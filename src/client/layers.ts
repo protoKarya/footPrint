@@ -263,7 +263,35 @@ export function deserializeLayers(data: SerializedLayers): void {
     }
   }
 
-  const first = [...store.byKind('layer')][0];
+  // Keep residential engineering layers available after GIS project load
+  ensureEngineeringLayers();
+
+  // Prefer fencing for new draws when Southgate/GIS project loaded; else property
+  const fencing = layerIdToEntityId.get('fencing');
+  const property = layerIdToEntityId.get('property');
+  const first = fencing ?? property ?? [...store.byKind('layer')][0];
   if (first) setActiveLayer(first);
   renderLayerList();
+}
+
+/** Ensure property/fencing/landscape/utilities/notes exist for CAD engineering work. */
+export function ensureEngineeringLayers(): void {
+  for (const def of DEFAULT_LAYERS) {
+    createLayerEntity(def.id, def.name, def.color, false);
+  }
+  renderLayerList();
+}
+
+/** EntityIds for layers that accept fence/utility CAD work (not GIS neighbor dumps). */
+export function getEngineeringLayerEntityIds(): ReadonlySet<string> {
+  const ids = new Set<string>();
+  for (const key of ['property', 'fencing', 'landscape', 'utilities'] as const) {
+    const eid = layerIdToEntityId.get(key);
+    if (eid) ids.add(eid);
+  }
+  return ids;
+}
+
+export function getPropertyLayerEntityId(): EntityId | null {
+  return layerIdToEntityId.get('property') ?? null;
 }

@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import type { ProjectFile } from '../types/project.js';
-import { serializeLayers, deserializeLayers } from './layers.js';
-import { deselectShape } from './drawing.js';
+import { serializeLayers, deserializeLayers, getEngineeringLayerEntityIds } from './layers.js';
+import { deselectShape, bindAllShapeInteractions } from './drawing.js';
+import { createDimensionsForEngineeringShapes } from './dimensions.js';
 import { clearHistory } from '../core/history.js';
 import {
   listProjects as apiListProjects,
@@ -52,10 +53,20 @@ export async function autoLoadDefaultProject(): Promise<void> {
     deserializeLayers(data.layers);
     currentProject = data.name || name;
     document.title = `FootPrint \u2014 ${currentProject}`;
+    finishCadActivation();
     onProjectLoaded?.(data, name);
   } catch {
     // No project available or server unreachable — silent
   }
+}
+
+/** Bind Geoman↔ECS + edge dimensions after layers render. */
+function finishCadActivation(): void {
+  // Renderer paints async via store listeners — next tick binds CAD interactions
+  setTimeout(() => {
+    bindAllShapeInteractions();
+    createDimensionsForEngineeringShapes(getEngineeringLayerEntityIds());
+  }, 50);
 }
 
 export function initStorage(): void {
@@ -228,6 +239,7 @@ async function loadProject(name: string, hash?: string): Promise<void> {
     currentProject = data.name || name;
     document.title = `FootPrint \u2014 ${currentProject}`;
     showToast(`Loaded: ${currentProject}`);
+    finishCadActivation();
     onProjectLoaded?.(data, name);
   } catch {
     void modalAlert('Error', 'Failed to load project.');

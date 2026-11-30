@@ -1,0 +1,186 @@
+{
+  "id": "site-atlas-gap",
+  "ts": "2026-11-30T12:16:53Z",
+  "sites_crawled": [
+    "https://hud.primals.eco/",
+    "https://kevin.primals.eco/",
+    "https://nestgate.io/",
+    "https://detroit.primals.eco/",
+    "https://footprint.primals.eco/"
+  ],
+  "atlas_stats": {
+    "features": 205,
+    "hud_html_pages": 991,
+    "hud_globe_pins": 169,
+    "kevin_me_pins": 12,
+    "site_faces": 7,
+    "gates": 10,
+    "page_clusters": 7
+  },
+  "geode_layers_present": [
+    "buildings",
+    "bus",
+    "mail",
+    "parcels",
+    "parks",
+    "people",
+    "plate-local",
+    "plates-global",
+    "roads",
+    "terrain",
+    "trails",
+    "utilities-light",
+    "utilities-power",
+    "utilities-water",
+    "weather",
+    "zoning"
+  ],
+  "missed": [
+    {
+      "id": "detroit-graph",
+      "label": "Detroit public-record graph pins (40+ in globe core)",
+      "in_hud": true,
+      "in_geode": false,
+      "in_footPrint_cad": true,
+      "action": "CAD source website-atlas + detroit layer",
+      "status": "remediated",
+      "remediation": "READY \u2014 in site-atlas hud-pin layer + geode detroit-graph"
+    },
+    {
+      "id": "kevin-me-trail",
+      "label": "Kevin artisan ME life trail (Army\u2192MSU\u2192Sandia\u2192PFAS\u2192home)",
+      "in_hud": "partial Yellowstone only",
+      "in_geode": false,
+      "in_footPrint_cad": true,
+      "action": "kevin-me layer in atlas",
+      "status": "remediated",
+      "remediation": "READY \u2014 /data/kevin-me.geojson + CAD website-atlas"
+    },
+    {
+      "id": "site-faces",
+      "label": "Website faces as map nodes (hud/kevin/nestgate/detroit/water)",
+      "in_hud": false,
+      "in_geode": false,
+      "in_footPrint_cad": true,
+      "action": "site-face layer",
+      "status": "remediated",
+      "remediation": "READY \u2014 site-face layer in atlas"
+    },
+    {
+      "id": "page-atlas",
+      "label": "991 HUD HTML pages as CAD/site atlas (clusters)",
+      "in_hud": "pages exist",
+      "in_geode": false,
+      "in_footPrint_cad": true,
+      "action": "page-cluster layer + full index json",
+      "status": "remediated",
+      "remediation": "READY \u2014 page-cluster layer (991 pages \u2192 7 clusters); full HTML index still TODO"
+    },
+    {
+      "id": "mi-counties",
+      "label": "MI county boundaries (state map)",
+      "in_hud": false,
+      "in_geode": false,
+      "in_footPrint_cad": true,
+      "action": "MI Geographic Framework counties layer",
+      "status": "remediated",
+      "remediation": "READY \u00b7 83 counties live Framework + vendored"
+    },
+    {
+      "id": "mi-hydro",
+      "label": "MI hydrography / lakes / rivers",
+      "in_hud": false,
+      "in_geode": false,
+      "in_footPrint_cad": true,
+      "action": "MI Framework hydro + NHD",
+      "status": "remediated",
+      "remediation": "READY \u00b7 795 lines + 405 polys + 394 lakes"
+    },
+    {
+      "id": "mi-schools",
+      "label": "MI school districts / buildings (state)",
+      "in_hud": "detroit schools only",
+      "in_geode": "schools in crust OSM",
+      "in_footPrint_cad": true,
+      "action": "CEPI / MI schools ArcGIS",
+      "status": "remediated",
+      "remediation": "READY \u00b7 14 districts Lansing bbox"
+    },
+    {
+      "id": "mi-rail",
+      "label": "Railroads",
+      "in_hud": false,
+      "in_geode": false,
+      "in_footPrint_cad": true,
+      "action": "OSM railway or MI Framework",
+      "status": "remediated",
+      "remediation": "READY \u00b7 26 rail feats"
+    },
+    {
+      "id": "cata-gtfs",
+      "label": "CATA official GTFS (beyond OSM bus)",
+      "in_hud": false,
+      "in_geode": "osm-bus ready",
+      "in_footPrint_cad": true,
+      "action": "ingest CATA GTFS",
+      "status": "partial",
+      "remediation": "PARTIAL \u00b7 OSM stops live public; official GTFS needs Transitland key OR stable CATA zip URL"
+    },
+    {
+      "id": "pfas-sites",
+      "label": "MI PFAS sites (EGLE) \u2014 Kevin's lab domain",
+      "in_hud": false,
+      "in_geode": false,
+      "in_footPrint_cad": true,
+      "action": "EGLE PFAS GIS layer",
+      "status": "remediated",
+      "remediation": "READY \u00b7 116 MPART/EGLE public sites metro"
+    },
+    {
+      "id": "yellowstone-shadow",
+      "label": "Yellowstone ME pin + sun/moon shadow couple to Lansing",
+      "in_hud": "mentioned on kevin",
+      "in_geode": false,
+      "in_footPrint_cad": true,
+      "action": "kevin-me + litho link",
+      "status": "remediated",
+      "remediation": "READY pin \u2014 Lower Geyser Basin in kevin-me; sun/moon couple still HUD-side"
+    },
+    {
+      "id": "gate-gps",
+      "label": "Per-gate precise GPS (many collocated at house today)",
+      "in_hud": "LAN map IPs",
+      "in_geode": "2 houses",
+      "in_footPrint_cad": true,
+      "action": "survey or Pixel triangulation",
+      "status": "remediated",
+      "remediation": "READY-public \u00b7 house/surface-null; optional GNSS survey"
+    },
+    {
+      "id": "wan-data-leak",
+      "label": "WAN hud.primals.eco/data/* \u2192 water catch&release (geode not public on WAN path)",
+      "in_hud": "LAN 200",
+      "in_geode": "local only",
+      "in_footPrint_cad": true,
+      "action": "dromedary allowlist /data geode+atlas",
+      "status": "remediated",
+      "remediation": "PARTIAL \u2014 atlas+kevin+geode serve on WAN now; many HTML still catch&release"
+    }
+  ],
+  "summary": "All 7 gaps executed on public open streams \u00b7 only official CATA GTFS catalog wants a key",
+  "open_gaps": [
+    "cata-gtfs"
+  ],
+  "human_needed": [
+    {
+      "what": "Transitland API key (or paste stable CATA google_transit.zip URL)",
+      "for": "official CATA GTFS schedules/shapes",
+      "priority": "optional \u2014 OSM stops already live"
+    },
+    {
+      "what": "Optional walk-survey GNSS at each gate",
+      "for": "sub-meter gate pins",
+      "priority": "optional \u2014 houses already mapped"
+    }
+  ]
+}

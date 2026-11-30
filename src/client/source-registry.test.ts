@@ -16,10 +16,20 @@ vi.mock('./sources/usgs.js', () => ({ registerUSGSSource: vi.fn() }));
 vi.mock('./sources/soils.js', () => ({ registerSoilsSource: vi.fn() }));
 vi.mock('./sources/michigan.js', () => ({ registerMichiganSources: vi.fn() }));
 vi.mock('./sources/infrastructure.js', () => ({ registerInfrastructureSources: vi.fn() }));
+vi.mock('./sources/lithosphere.js', () => ({ registerLithosphereSource: vi.fn() }));
+vi.mock('./sources/website-atlas.js', () => ({ registerWebsiteAtlasSource: vi.fn() }));
+vi.mock('./sources/pfas.js', () => ({ registerPfasSource: vi.fn() }));
+vi.mock('./sources/cata.js', () => ({ registerCataSource: vi.fn() }));
+vi.mock('./sources/gates.js', () => ({ registerGateBodySource: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
 import { registerZoningSource } from './sources/zoning.js';
+import { registerLithosphereSource } from './sources/lithosphere.js';
+import { registerWebsiteAtlasSource } from './sources/website-atlas.js';
+import { registerPfasSource } from './sources/pfas.js';
+import { registerCataSource } from './sources/cata.js';
+import { registerGateBodySource } from './sources/gates.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -28,6 +38,11 @@ beforeEach(() => {
   vi.mocked(registerOSMSources).mockClear();
   vi.mocked(registerParcelSource).mockClear();
   vi.mocked(registerZoningSource).mockClear();
+  vi.mocked(registerLithosphereSource).mockClear();
+  vi.mocked(registerWebsiteAtlasSource).mockClear();
+  vi.mocked(registerPfasSource).mockClear();
+  vi.mocked(registerCataSource).mockClear();
+  vi.mocked(registerGateBodySource).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -37,6 +52,11 @@ describe('registerAllSources', () => {
     expect(registerOSMSources).toHaveBeenCalledTimes(1);
     expect(registerParcelSource).toHaveBeenCalledTimes(1);
     expect(registerZoningSource).toHaveBeenCalledTimes(1);
+    expect(registerLithosphereSource).toHaveBeenCalledTimes(1);
+    expect(registerWebsiteAtlasSource).toHaveBeenCalledTimes(1);
+    expect(registerPfasSource).toHaveBeenCalledTimes(1);
+    expect(registerCataSource).toHaveBeenCalledTimes(1);
+    expect(registerGateBodySource).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

@@ -227,4 +227,88 @@ export function registerOSMSources(): void {
       return html;
     },
   });
+
+  // Lansing City Geode — parks / trails / bus / mail (public OSM stand-ins)
+  registerSource({
+    id: dataSourceId('osm-parks'),
+    name: 'Parks / Greenspace',
+    category: 'Lansing Geode',
+    color: hexColorUnchecked('#4ade80'),
+    minZoom: 13,
+    fetch: (bounds) =>
+      queryOverpass(
+        `[out:json][timeout:${OVERPASS_TIMEOUT_S}];(way["leisure"~"park|garden|nature_reserve"]({bbox});relation["leisure"~"park|garden|nature_reserve"]({bbox}););out body geom;`,
+        bounds,
+      ),
+    style: () => ({ color: '#4ade80', weight: 1, opacity: 0.7, fillOpacity: 0.18 }),
+    popupContent: (f) => {
+      const p = osmProps(f);
+      return `<b>${escHtml(p['name'] ?? p['leisure'] ?? 'Park')}</b>`;
+    },
+  });
+
+  registerSource({
+    id: dataSourceId('osm-trails'),
+    name: 'Trails / Paths / Cycleways',
+    category: 'Lansing Geode',
+    color: hexColorUnchecked('#a3e635'),
+    minZoom: 14,
+    fetch: (bounds) =>
+      queryOverpass(
+        `[out:json][timeout:${OVERPASS_TIMEOUT_S}];(way["highway"~"path|footway|cycleway|bridleway"]({bbox}););out body geom;`,
+        bounds,
+      ),
+    style: (feature) => {
+      const p = feature ? osmProps(feature as GeoJSON.Feature) : {};
+      return {
+        color: p['highway'] === 'cycleway' ? '#22d3ee' : '#a3e635',
+        weight: 2,
+        opacity: 0.85,
+        dashArray: p['highway'] === 'footway' ? '3 2' : undefined,
+      };
+    },
+    popupContent: (f) => {
+      const p = osmProps(f);
+      return `<b>${escHtml(p['name'] ?? p['highway'] ?? 'Trail')}</b>`;
+    },
+  });
+
+  registerSource({
+    id: dataSourceId('osm-bus'),
+    name: 'Bus Routes / Stops (CATA)',
+    category: 'Lansing Geode',
+    color: hexColorUnchecked('#f59e0b'),
+    minZoom: 12,
+    fetch: (bounds) =>
+      queryOverpass(
+        `[out:json][timeout:${OVERPASS_TIMEOUT_S}];(node["highway"="bus_stop"]({bbox});node["public_transport"="platform"]["bus"="yes"]({bbox});relation["route"="bus"]({bbox});way["route"="bus"]({bbox}););out body geom;`,
+        bounds,
+      ),
+    style: () => ({ color: '#f59e0b', weight: 2.5, opacity: 0.8 }),
+    popupContent: (f) => {
+      const p = osmProps(f);
+      const name = p['name'] ?? p['ref'] ?? p['route'] ?? 'Bus';
+      let html = `<b>${escHtml(name)}</b>`;
+      if (p['network']) html += `<br>${escHtml(p['network'])}`;
+      if (p['operator']) html += `<br>${escHtml(p['operator'])}`;
+      return html;
+    },
+  });
+
+  registerSource({
+    id: dataSourceId('osm-mail'),
+    name: 'Mail · post boxes / offices',
+    category: 'Lansing Geode',
+    color: hexColorUnchecked('#c084fc'),
+    minZoom: 15,
+    fetch: (bounds) =>
+      queryOverpass(
+        `[out:json][timeout:${OVERPASS_TIMEOUT_S}];(node["amenity"="post_box"]({bbox});node["amenity"="post_office"]({bbox}););out body;`,
+        bounds,
+      ),
+    popupContent: (f) => {
+      const p = osmProps(f);
+      return `<b>${escHtml(p['amenity'] === 'post_office' ? 'Post Office' : 'Post Box')}</b>${p['name'] ? `<br>${escHtml(p['name'])}` : ''}`;
+    },
+  });
 }

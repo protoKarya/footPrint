@@ -259,3 +259,32 @@ export function addFixedDistanceConstraint(
   solveConstraints();
   return constraintEntity.id;
 }
+
+/**
+ * Setback constraint: keep an edge of `edgeEntity` at `distance` (map units)
+ * from a reference edge on `refEntity` (often property / neighbor boundary).
+ * vertexIndices: [edgeStart, edgeEnd, refStart, refEnd].
+ */
+export function addSetbackConstraint(
+  edgeEntity: EntityId,
+  edgeStartVertex: number,
+  edgeEndVertex: number,
+  refEntity: EntityId,
+  refStartVertex: number,
+  refEndVertex: number,
+  distance: number,
+): EntityId {
+  const constraintEntity = createEntity('constraint', null);
+  constraintEntity.components.constraint = {
+    type: 'setback',
+    entityIds: [edgeEntity, refEntity],
+    params: {
+      distance,
+      vertexIndices: [edgeStartVertex, edgeEndVertex, refStartVertex, refEndVertex],
+    },
+    satisfied: false,
+  };
+  execute(new AddEntityCommand(constraintEntity));
+  solveConstraints();
+  return constraintEntity.id;
+}

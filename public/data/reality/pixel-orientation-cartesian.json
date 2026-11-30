@@ -1,0 +1,52 @@
+{
+  "ts": "2026-11-30T13:15:41Z",
+  "gate": "grapheneGate",
+  "generation": "gen2",
+  "law": "Home/work face ANCHORS portrait. Tipping the phone does not flip the launcher. Landscape is ALLOWED when an app requests it (movies, AR, Earth). Accelerometer still SENSES landscape/oblique for those apps \u2014 it does not drive the home screen.",
+  "cartesian": {
+    "work_face": {
+      "vector": "portrait",
+      "rotation": 0,
+      "role": "HOME ANCHOR \u00b7 search \u00b7 Maps \u00b7 float-sat",
+      "driven_by": "user_rotation lock 0 + accelerometer_rotation 0"
+    },
+    "secondary_vector": {
+      "vector": "landscape",
+      "rotation": [
+        90,
+        270
+      ],
+      "role": "movies \u00b7 AR \u00b7 wide GIS/Earth when APP requests",
+      "driven_by": "app requested orientation (not home auto-tilt)"
+    },
+    "oblique": {
+      "vector": "oblique / diagonal",
+      "role": "final Cartesian \u00b7 sensor-true tilt for AR/redox",
+      "driven_by": "accelerometer + rotation_vector (sense, not WM flip)"
+    }
+  },
+  "presence_shapes": [
+    "round",
+    "square",
+    "rectangle"
+  ],
+  "policy": {
+    "accelerometer_rotation": 0,
+    "user_rotation": 0,
+    "wm_user_rotation": "lock 0",
+    "ignore_orientation_request": false,
+    "fixed_to_user_rotation": "disabled",
+    "meaning": "Home stays portrait. Movies/AR may take landscape. Accel detects tilt for apps that listen \u2014 does not rotate the launcher."
+  },
+  "users": {
+    "0": "ecoPrimal",
+    "10": "gAiA",
+    "11": "Guest"
+  },
+  "how_to_use": [
+    "Hold phone portrait \u2192 home stays portrait",
+    "Open YouTube / Google Earth / AR \u2192 those apps may go landscape on their own",
+    "Close them \u2192 back to portrait home anchor",
+    "Accel still feeds Pixel sensors / dual-eye redox while you tip"
+  ]
+}

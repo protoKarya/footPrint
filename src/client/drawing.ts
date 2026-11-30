@@ -2,8 +2,9 @@
 import * as L from 'leaflet';
 import '@geoman-io/leaflet-geoman-free';
 import type { EntityId, GeometryComponent } from '../core/entity.js';
+import { store } from '../core/store.js';
 import { execute } from '../core/history.js';
-import { createShapeEntity, RemoveEntityCommand } from '../core/commands.js';
+import { createShapeEntity, RemoveEntityCommand, UpdateComponentCommand } from '../core/commands.js';
 import { getLeafletLayer, getEntityIdForLayer } from '../core/renderer.js';
 import type { HexColor } from '../types/brands.js';
 import { layerToFeature } from './geojson.js';
@@ -13,6 +14,7 @@ let onShapeSelect: ((entityId: EntityId | null) => void) | null = null;
 let selectedEntityId: EntityId | null = null;
 let activeLayerEntityId: EntityId | null = null;
 let activeColor: HexColor | null = null;
+let syncingFromGeoman = false;
 
 export function initDrawing(leafletMap: L.Map, shapeSelectCallback: (entityId: EntityId | null) => void): void {
   map = leafletMap;
@@ -45,6 +47,42 @@ export function initDrawing(leafletMap: L.Map, shapeSelectCallback: (entityId: E
       execute(new RemoveEntityCommand(entId));
     }
   });
+
+  // Geoman edit/drag → ECS geometry (real-world engineering edits stick)
+  map.on('pm:edit', (e: { layer: L.Layer }) => {
+    syncLeafletGeometryToStore(e.layer);
+  });
+  map.on('pm:dragend', (e: { layer: L.Layer }) => {
+    syncLeafletGeometryToStore(e.layer);
+  });
+  map.on('pm:markerdragend', (e: { layer: L.Layer }) => {
+    syncLeafletGeometryToStore(e.layer);
+  });
+}
+
+/** Push Leaflet/Geoman geometry back into the shape entity. */
+export function syncLeafletGeometryToStore(layer: L.Layer): void {
+  if (syncingFromGeoman) return;
+  const entId = getEntityIdForLayer(layer);
+  if (!entId) return;
+  const res = store.get(entId);
+  if (!res.ok || res.value.kind !== 'shape') return;
+  const geo = extractGeometry(layer);
+  if (!geo) return;
+  const prev = res.value.components.geometry;
+  const radius = layer instanceof L.Circle ? layer.getRadius() : prev.radius;
+  syncingFromGeoman = true;
+  try {
+    execute(
+      new UpdateComponentCommand(entId, 'geometry', {
+        ...prev,
+        geojson: geo,
+        ...(radius != null ? { radius } : {}),
+      }),
+    );
+  } finally {
+    syncingFromGeoman = false;
+  }
 }
 
 export function setActiveLayerEntity(layerEntityId: EntityId, color: HexColor): void {
@@ -101,11 +139,29 @@ function mapShapeType(pmShape: string): GeometryComponent['shapeType'] {
   }
 }
 
-function bindShapeClick(leafletLayer: L.Layer, entityId: EntityId): void {
+export function bindShapeClick(leafletLayer: L.Layer, entityId: EntityId): void {
+  leafletLayer.off('click');
   leafletLayer.on('click', (e: L.LeafletMouseEvent) => {
     L.DomEvent.stopPropagation(e);
     selectShape(entityId);
   });
+  // Per-layer edit hooks (Geoman fires on the layer)
+  leafletLayer.off('pm:edit');
+  leafletLayer.off('pm:dragend');
+  leafletLayer.on('pm:edit', () => {
+    syncLeafletGeometryToStore(leafletLayer);
+  });
+  leafletLayer.on('pm:dragend', () => {
+    syncLeafletGeometryToStore(leafletLayer);
+  });
+}
+
+/** Bind click + edit sync for every shape currently rendered. */
+export function bindAllShapeInteractions(): void {
+  for (const id of store.byKind('shape')) {
+    const layer = getLeafletLayer(id);
+    if (layer) bindShapeClick(layer, id);
+  }
 }
 
 export function selectShape(entityId: EntityId): void {
