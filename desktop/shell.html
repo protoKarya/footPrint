@@ -12,6 +12,8 @@
       --center: #f2c85a;
       --right: #3498db;
       --text: #e8e0d4;
+      --card: #152033;
+      --accent: #e91e63;
     }
     * { box-sizing: border-box; }
     html, body {
@@ -21,16 +23,25 @@
       overflow: hidden;
     }
     #chrome {
-      height: 32px; display: flex; align-items: center; gap: 14px;
+      height: 36px; display: flex; align-items: center; gap: 14px;
       padding: 0 12px; background: var(--bar);
       border-bottom: 1px solid #2a3340; font-size: 11px; letter-spacing: 0.05em;
+      z-index: 20; position: relative;
     }
     #chrome .mark { color: var(--center); font-weight: 700; }
     #chrome .hint { opacity: 0.55; margin-left: auto; }
+    #chrome button {
+      background: transparent; border: 1px solid #3a4555; color: var(--text);
+      font: inherit; font-size: 10px; letter-spacing: 0.06em; padding: 3px 8px;
+      cursor: pointer; text-transform: uppercase;
+    }
+    #chrome button:hover { border-color: var(--center); color: var(--center); }
     #eyes {
       display: grid;
       grid-template-columns: 1fr 1fr 1fr;
-      height: calc(100% - 32px);
+      height: calc(100% - 36px);
+      position: relative;
+      z-index: 1;
     }
     .eye {
       display: flex; flex-direction: column;
@@ -49,9 +60,63 @@
     .eye iframe {
       border: 0; width: 100%; flex: 1; background: #000;
     }
+
+    /* ONE shared over-window — above all three panes */
+    #over {
+      position: fixed; inset: 36px 0 0 0;
+      z-index: 100;
+      background: rgba(6, 10, 16, 0.72);
+      display: flex; align-items: center; justify-content: center;
+      backdrop-filter: blur(2px);
+    }
+    #over.hidden { display: none; }
+    .over-card {
+      width: min(520px, 92vw);
+      background: var(--card);
+      border: 1px solid var(--accent);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.55);
+      padding: 22px 24px 20px;
+    }
+    .over-card h2 {
+      margin: 0 0 6px; font-size: 18px; color: #fff; letter-spacing: 0.04em;
+    }
+    .over-card .sub { opacity: 0.7; font-size: 12px; margin-bottom: 16px; }
+    .over-steps { margin: 0 0 16px; padding: 0; list-style: none; }
+    .over-steps li {
+      display: flex; gap: 10px; align-items: flex-start;
+      margin: 8px 0; font-size: 12px; line-height: 1.35;
+    }
+    .over-steps .n {
+      flex: 0 0 22px; height: 22px; border-radius: 50%;
+      background: var(--accent); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px; font-weight: 700;
+    }
+    .eyes-row {
+      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px;
+      margin: 14px 0 18px; font-size: 10px; letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .eyes-row span {
+      padding: 8px; text-align: center; background: #0e141c;
+      border-bottom: 2px solid;
+    }
+    .eyes-row .l { border-color: var(--left); color: var(--left); }
+    .eyes-row .c { border-color: var(--center); color: var(--center); }
+    .eyes-row .r { border-color: var(--right); color: var(--right); }
+    .over-actions { display: flex; gap: 10px; justify-content: flex-end; }
+    .over-actions button {
+      font: inherit; font-size: 12px; padding: 8px 14px; cursor: pointer;
+      border: 1px solid #4a5568; background: transparent; color: var(--text);
+    }
+    .over-actions .go {
+      background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700;
+    }
+
     @media (max-width: 1100px) {
       #eyes { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr 1fr; }
       .eye { border-right: 0; border-bottom: 1px solid #1c2430; }
+      .eyes-row { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -59,8 +124,11 @@
   <header id="chrome">
     <span class="mark">FOOTPRINT</span>
     <span>ONE APP · THREE PI-EYES · SAME EARTH</span>
+    <button type="button" id="btn-over-help" title="Show shared guide">Guide</button>
     <span class="hint" id="hub">hub…</span>
   </header>
+
+  <!-- THREE map panes beneath -->
   <main id="eyes">
     <section class="eye left">
       <div class="eye-bar">Left · Home BR</div>
@@ -75,11 +143,36 @@
       <iframe id="frame-right" title="RIGHT eye" allow="fullscreen"></iframe>
     </section>
   </main>
+
+  <!-- ONE melded over-window (shared) -->
+  <div id="over" role="dialog" aria-modal="true" aria-labelledby="over-title">
+    <div class="over-card">
+      <h2 id="over-title">Three Pi-eyes · one Earth</h2>
+      <p class="sub">Maps live in the panes under this guide. Tutorial is shared — not three copies.</p>
+      <div class="eyes-row">
+        <span class="l">Left · Home BR</span>
+        <span class="c">Center · MSU</span>
+        <span class="r">Right · Michigan</span>
+      </div>
+      <ul class="over-steps">
+        <li><span class="n">1</span><span>Each pane is the same world at a different spot — pan one, peers show as eye markers.</span></li>
+        <li><span class="n">2</span><span>Use OSINT / Pack / Places / Tours in any pane — data is one organism.</span></li>
+        <li><span class="n">3</span><span>Relaunch focuses this window. Browser/HUD floaters stay optional for the HUD team.</span></li>
+      </ul>
+      <div class="over-actions">
+        <button type="button" id="over-skip">Skip</button>
+        <button type="button" class="go" id="over-go">Enter Earth</button>
+      </div>
+    </div>
+  </div>
+
   <script>
     const params = new URLSearchParams(location.search);
     const port = params.get('port') || '3002';
     const hub = `http://127.0.0.1:${port}`;
     document.getElementById('hub').textContent = `hub ${hub} · relaunch = this window`;
+
+    // pane=1 → suppress per-iframe welcome/tutorial (shell owns over-window)
     const roles = [
       ['frame-left', 'left'],
       ['frame-center', 'center'],
@@ -87,8 +180,27 @@
     ];
     for (const [id, eye] of roles) {
       const el = document.getElementById(id);
-      el.src = `${hub}/footprint/?eye=${eye}&eyesHub=${encodeURIComponent(hub)}`;
+      el.src = `${hub}/footprint/?eye=${eye}&pane=1&eyesHub=${encodeURIComponent(hub)}`;
     }
+
+    const OVER_KEY = 'footprint_shell_over_seen_v1';
+    const over = document.getElementById('over');
+    function hideOver() {
+      over.classList.add('hidden');
+      try { localStorage.setItem(OVER_KEY, '1'); } catch (_) {}
+    }
+    function showOver() {
+      over.classList.remove('hidden');
+    }
+    document.getElementById('over-go').onclick = hideOver;
+    document.getElementById('over-skip').onclick = hideOver;
+    document.getElementById('btn-over-help').onclick = showOver;
+    over.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') hideOver();
+    });
+    try {
+      if (localStorage.getItem(OVER_KEY) === '1') hideOver();
+    } catch (_) {}
   </script>
 </body>
 </html>

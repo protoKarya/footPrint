@@ -253,6 +253,15 @@ export function resetTutorial(): void {
 }
 
 export function initTutorial(): void {
+  // Pi-eye panes under the Desktop shell: no per-pane tutorial overlay
+  try {
+    const q = new URLSearchParams(location.search);
+    if (q.get('pane') === '1' || q.get('embedded') === '1') return;
+    if (window.self !== window.top) return;
+  } catch {
+    return;
+  }
+
   const helpBtn = document.getElementById('btn-tutorial');
   helpBtn?.addEventListener('click', () => {
     resetTutorial();

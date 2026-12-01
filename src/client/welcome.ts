@@ -7,10 +7,13 @@
  */
 
 import { getKnownLocations } from '../core/manifest.js';
+import { isEmbeddedPane } from './embed.js';
 
 const STORAGE_KEY = 'footprint_welcome_seen';
 
 export function initWelcome(): void {
+  // Tri-pane Desktop shell owns the single over-window — never triple the welcome
+  if (isEmbeddedPane()) return;
   if (localStorage.getItem(STORAGE_KEY)) return;
 
   const overlay = document.createElement('div');
