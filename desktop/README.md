@@ -42,6 +42,22 @@ Window focus also nudges a refresh.
 
 Data Sources sidebar uses **GE-style folders** (OSINT · Admin · Parks · Michigan · Local · Private).
 
+## Three Pi-eyes (same Earth body)
+
+| Eye | Surface | Default spot |
+|-----|---------|--------------|
+| **LEFT** | Desktop Electron | Home BR · z18 |
+| **CENTER** | Browser `:3002/footprint/?eye=center` | MSU triad · z15 |
+| **RIGHT** | HUD `http://127.0.0.1:8080/earth-eyes.html` | Michigan body · z8 |
+
+Shared hub: `ws://127.0.0.1:3002/ws/eyes` · snapshot `GET /api/eyes`.  
+Peer FOVs paint as colored markers on each map.
+
+```bash
+npm run eyes          # ensure hub · launch/open all three
+npm run desktop:install
+```
+
 ## HUD / browser
 
 Leave floating for HUD teams:

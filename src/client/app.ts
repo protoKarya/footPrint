@@ -15,6 +15,7 @@ import { initEarthChrome } from './earth-chrome.js';
 import { initOfflinePack } from './offline-pack.js';
 import { initPlaces } from './places.js';
 import { initTours } from './tours.js';
+import { initEarthEyes } from './earth-eyes.js';
 import {
   folderForSource,
   loadCollapsedFolders,
@@ -147,6 +148,7 @@ initEarthChrome(map);
 initOfflinePack(map);
 initPlaces(map);
 initTours(map);
+initEarthEyes(map);
 
 // Parametric dimensions: clicking a dimension lets you set a constraint
 setDimensionClickHandler((dimEntityId) => {

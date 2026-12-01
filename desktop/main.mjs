@@ -243,7 +243,10 @@ async function createWindow() {
     return { action: 'deny' };
   });
 
-  await mainWindow.loadURL(`http://127.0.0.1:${port}/footprint/`);
+  // LEFT Pi-eye — home BR; eyes hub stays on organism :3002 when available
+  await mainWindow.loadURL(
+    `http://127.0.0.1:${port}/footprint/?eye=left&eyesHub=http://127.0.0.1:3002`,
+  );
 
   mainWindow.on('close', () => {
     if (!mainWindow) return;

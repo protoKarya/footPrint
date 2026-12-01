@@ -18,6 +18,7 @@
     "desktop": "npm run build && electron desktop/main.mjs",
     "desktop:run": "electron desktop/main.mjs",
     "desktop:install": "npm run build && bash scripts/install-desktop-launcher.sh",
+    "eyes": "bash scripts/launch-three-eyes.sh",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src/",
     "lint:fix": "eslint src/ --fix",

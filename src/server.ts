@@ -40,6 +40,7 @@ import {
 import { createNeuralApiClient, isNeuralApiUnavailable, NeuralApiRpcError } from './neural-api.js';
 import { cspImgSrcHosts } from './core/manifest.js';
 import { registerOfflinePackRoutes } from './server/offline-pack-routes.js';
+import { initEyesBridge, registerEyesHttp } from './server/eyes-bridge.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DEFAULT_ROOT = join(__dirname, '..');
@@ -551,6 +552,7 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
   });
 
   registerOfflinePackRoutes(app, cacheDir);
+  registerEyesHttp(app);
 
   app.get('{*path}', (_req: Request, res: Response) => {
     res.sendFile(join(root, 'dist', 'client', 'index.html'), (err) => {
@@ -574,9 +576,11 @@ export async function startServer(options: StartServerOptions = {}): Promise<Ser
     initAgentBridge(server);
   }
   initPetalBridge(server);
+  initEyesBridge(server);
 
   console.log(`FootPrint server running at http://localhost:${String(port)}`);
   console.log(`  Agent WebSocket: ws://localhost:${String(port)}${AGENT_BRIDGE_PATH}`);
+  console.log(`  Eyes WebSocket:  ws://localhost:${String(port)}/ws/eyes`);
   console.log(`  Agent REST API:  http://localhost:${String(port)}${AGENT_PATH}/`);
   console.log(`  Health check:    http://localhost:${String(port)}${HEALTH_PATH}`);
 
