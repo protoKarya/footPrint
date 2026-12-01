@@ -39,6 +39,7 @@ import {
 } from './constants.js';
 import { createNeuralApiClient, isNeuralApiUnavailable, NeuralApiRpcError } from './neural-api.js';
 import { cspImgSrcHosts } from './core/manifest.js';
+import { registerOfflinePackRoutes } from './server/offline-pack-routes.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DEFAULT_ROOT = join(__dirname, '..');
@@ -548,6 +549,8 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
       timestamp: Date.now(),
     });
   });
+
+  registerOfflinePackRoutes(app, cacheDir);
 
   app.get('{*path}', (_req: Request, res: Response) => {
     res.sendFile(join(root, 'dist', 'client', 'index.html'), (err) => {

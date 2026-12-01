@@ -52,6 +52,27 @@ function cacheDir() {
   return join(app.getPath('userData'), 'cache');
 }
 
+function placesPath() {
+  return join(app.getPath('userData'), 'places.json');
+}
+
+function toursPath() {
+  return join(app.getPath('userData'), 'tours.json');
+}
+
+function readJsonFile(path, fallback) {
+  try {
+    return JSON.parse(readFileSync(path, 'utf8'));
+  } catch {
+    return fallback;
+  }
+}
+
+function writeJsonFile(path, data) {
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, JSON.stringify(data, null, 2));
+}
+
 function readSession() {
   try {
     return JSON.parse(readFileSync(sessionPath(), 'utf8'));
@@ -76,6 +97,7 @@ function seedProjects() {
   const dest = projectsDir();
   mkdirSync(dest, { recursive: true });
   mkdirSync(cacheDir(), { recursive: true });
+  mkdirSync(join(app.getPath('userData'), 'tours'), { recursive: true });
   const src = join(ROOT, 'projects');
   if (!existsSync(src)) return;
   let existing = [];
@@ -255,6 +277,22 @@ app.whenReady().then(async () => {
 
   ipcMain.handle('footprint:get-session', () => readSession());
   ipcMain.handle('footprint:save-session', (_e, patch) => writeSession(patch ?? {}));
+  ipcMain.handle('footprint:get-places', () => {
+    const data = readJsonFile(placesPath(), []);
+    return Array.isArray(data) ? data : [];
+  });
+  ipcMain.handle('footprint:save-places', (_e, places) => {
+    writeJsonFile(placesPath(), Array.isArray(places) ? places : []);
+    return true;
+  });
+  ipcMain.handle('footprint:get-tours', () => {
+    const data = readJsonFile(toursPath(), []);
+    return Array.isArray(data) ? data : [];
+  });
+  ipcMain.handle('footprint:save-tours', (_e, tours) => {
+    writeJsonFile(toursPath(), Array.isArray(tours) ? tours : []);
+    return true;
+  });
 
   await startCadServer();
   startWatchers();

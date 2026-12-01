@@ -9,6 +9,7 @@ npm install
 npm run desktop          # build client+server, then Electron
 # or after a build:
 npm run desktop:run
+npm run desktop:install  # ~/.local/share/applications/footprint-gaia.desktop
 ```
 
 ## What persists (`~/.config/FootPrint` on Linux)
@@ -16,8 +17,10 @@ npm run desktop:run
 | Path | Role |
 |------|------|
 | `projects/` | CAD project JSON (seeded once from repo `projects/`) |
-| `cache/` | tile/proxy cache |
+| `cache/` | tile/proxy cache + **offline pack** (`offline-pack.json`, `tiles/`) |
 | `session.json` | window bounds · map view · enabled layers · last project |
+| `places.json` | My Places bookmarks |
+| `tours.json` | Recorded tours |
 
 ## Auto-refresh
 
@@ -29,12 +32,15 @@ Window focus also nudges a refresh.
 
 | Control | Action |
 |---------|--------|
-| **Legend** / `L` | Map symbol legend (OSINT rings, locks, parks, globe) |
-| **Keys** / `?` | Keyboard + mouse command guide |
-| **OSINT** / `O` | Enable default **public** OSINT pack (house-private stays OFF) |
-| **Online/Offline** | `ONLINE · UNLEASHED` vs `OFFLINE · CACHED` (local plates + proxy cache) |
+| **Legend** / `L` | Map symbol legend |
+| **Keys** / `?` | Keyboard + mouse guide |
+| **OSINT** / `O` | Default **public** OSINT pack (house-private stays OFF) |
+| **Pack** | Cache home-geode satellite+street tiles (z12–18) for offline |
+| **Places** | My Places bookmarks (Add + in sidebar) |
+| **Rec / Play / Stop** | Record and replay map tours |
+| **Online/Offline** | `ONLINE · UNLEASHED` / `OFFLINE · CACHED` / `OFFLINE · PACKED` |
 
-First desktop launch with empty layers auto-loads the OSINT pack.
+Data Sources sidebar uses **GE-style folders** (OSINT · Admin · Parks · Michigan · Local · Private).
 
 ## HUD / browser
 

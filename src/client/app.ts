@@ -12,6 +12,15 @@ import { initMap } from './map.js';
 import { initGlobeTrackball } from './globe-trackball.js';
 import { initDesktopBridge } from './desktop-bridge.js';
 import { initEarthChrome } from './earth-chrome.js';
+import { initOfflinePack } from './offline-pack.js';
+import { initPlaces } from './places.js';
+import { initTours } from './tours.js';
+import {
+  folderForSource,
+  loadCollapsedFolders,
+  saveCollapsedFolders,
+  sortFolders,
+} from './layer-folders.js';
 import { initLayers, addCustomLayer } from './layers.js';
 import { initDrawing, setActiveLayerEntity } from './drawing.js';
 import { initProperties, showShapeProperties } from './properties.js';
@@ -135,6 +144,9 @@ registerAllSources();
 
 renderDataSourceList(getAllSources());
 initEarthChrome(map);
+initOfflinePack(map);
+initPlaces(map);
+initTours(map);
 
 // Parametric dimensions: clicking a dimension lets you set a constraint
 setDimensionClickHandler((dimEntityId) => {
@@ -213,27 +225,36 @@ function renderDataSourceList(sources: SourceRegistry): void {
   if (!ul) return;
   ul.innerHTML = '';
 
-  const allSources = sources;
-  const byCategory: Record<string, (typeof allSources)[string][]> = {};
-
-  for (const src of Object.values(allSources)) {
-    const cat = src.category || 'Other';
-    const existing = byCategory[cat];
-    if (!existing) {
-      byCategory[cat] = [src];
-    } else {
-      existing.push(src);
-    }
+  const byFolder: Record<string, (typeof sources)[string][]> = {};
+  for (const src of Object.values(sources)) {
+    const folder = folderForSource(src.id, src.category || 'Other');
+    const existing = byFolder[folder];
+    if (!existing) byFolder[folder] = [src];
+    else existing.push(src);
   }
 
-  for (const [cat, items] of Object.entries(byCategory)) {
+  const collapsed = loadCollapsedFolders();
+
+  for (const folder of sortFolders(Object.keys(byFolder))) {
+    const items = byFolder[folder] ?? [];
+    const isCollapsed = collapsed.has(folder);
+
     const catEl = document.createElement('li');
-    catEl.className = 'ds-category';
-    catEl.textContent = cat;
+    catEl.className = `ds-category ds-folder${isCollapsed ? ' collapsed' : ''}`;
+    catEl.innerHTML = `<button type="button" class="ds-folder-toggle" aria-expanded="${isCollapsed ? 'false' : 'true'}">${isCollapsed ? '▸' : '▾'} ${escHtml(folder)} <span class="ds-folder-count">${String(items.length)}</span></button>`;
+    catEl.querySelector('.ds-folder-toggle')?.addEventListener('click', () => {
+      if (collapsed.has(folder)) collapsed.delete(folder);
+      else collapsed.add(folder);
+      saveCollapsedFolders(collapsed);
+      renderDataSourceList(getAllSources());
+    });
     ul.appendChild(catEl);
+
+    if (isCollapsed) continue;
 
     for (const src of items) {
       const li = document.createElement('li');
+      li.className = 'ds-item';
 
       let statusHtml = '';
       if (src.loading) {

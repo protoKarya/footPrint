@@ -39,7 +39,13 @@
       <button id="btn-legend" title="Map symbol legend (L)" aria-label="Map symbol legend">Legend</button>
       <button id="btn-keys" title="Keyboard and mouse guide (?)" aria-label="Keyboard and mouse guide">Keys</button>
       <button id="btn-osint" title="Load default public OSINT pack (O)" aria-label="Load default OSINT pack">OSINT</button>
+      <button id="btn-pack" title="Pack home geode tiles for offline" aria-label="Pack offline tiles">Pack</button>
       <button id="btn-net" title="Network mode — offline capable, online unleashed" aria-label="Network mode">Online</button>
+      <span class="separator" aria-hidden="true"></span>
+      <button id="btn-places" title="My Places bookmarks" aria-label="My Places">Places</button>
+      <button id="btn-tour-rec" title="Record tour" aria-label="Record tour">Rec</button>
+      <button id="btn-tour-play" title="Play last tour" aria-label="Play last tour">Play</button>
+      <button id="btn-tour-stop" title="Stop tour" aria-label="Stop tour">Stop</button>
     </div>
   </header>
 
@@ -53,6 +59,14 @@
         <button id="btn-add-layer" title="Add custom layer" aria-label="Add custom layer">+</button>
       </div>
       <ul id="layer-list" role="listbox" aria-labelledby="layer-panel-title"></ul>
+
+      <div class="panel-header data-header">
+        <h3 id="places-title">My Places</h3>
+        <button id="btn-place-add" title="Bookmark map center" aria-label="Add place here">+</button>
+      </div>
+      <div id="places-panel">
+        <ul id="places-list" role="list" aria-labelledby="places-title"></ul>
+      </div>
 
       <div class="panel-header data-header">
         <h3 id="data-sources-title">Data Sources</h3>

@@ -118,6 +118,68 @@ html.fp-offline #geocoder-input {
 #btn-legend,
 #btn-keys,
 #btn-osint,
-#btn-net {
-  min-width: 3.2rem;
+#btn-pack,
+#btn-net,
+#btn-places,
+#btn-tour-rec,
+#btn-tour-play,
+#btn-tour-stop {
+  min-width: 2.6rem;
+}
+
+.ds-folder-toggle {
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 11px;
+  cursor: pointer;
+  padding: 4px 0;
+  width: 100%;
+  text-align: left;
+}
+.ds-folder-count {
+  opacity: 0.55;
+  font-weight: 400;
+  margin-left: 4px;
+}
+.ds-folder.collapsed {
+  opacity: 0.85;
+}
+.place-item {
+  list-style: none;
+  margin: 4px 0 8px;
+  padding: 0 4px;
+}
+.place-fly {
+  background: transparent;
+  border: 0;
+  color: #f2c85a;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+  text-align: left;
+}
+.place-del {
+  float: right;
+  background: transparent;
+  border: 0;
+  color: #c0392b;
+  cursor: pointer;
+  font-size: 14px;
+}
+.place-meta {
+  font-size: 10px;
+  opacity: 0.6;
+  clear: both;
+}
+#places-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 8px 8px;
+  max-height: 160px;
+  overflow: auto;
 }

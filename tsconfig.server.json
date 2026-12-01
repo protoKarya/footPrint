@@ -12,11 +12,15 @@
   },
   "include": [
     "src/server.ts",
+    "src/server/**/*.ts",
     "src/neural-api.ts",
     "src/constants.ts",
     "src/types/**/*.ts",
     "src/agent/**/*.ts",
-    "src/core/entity.ts"
+    "src/core/entity.ts",
+    "src/core/offline-pack-math.ts",
+    "src/core/manifest.ts",
+    "src/core/manifest-defaults.ts"
   ],
   "exclude": ["src/client"]
 }

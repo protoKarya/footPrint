@@ -111,7 +111,8 @@ const CONTROLS_HTML = `
   <li><b>New / Save / Load</b> — projects (desktop persists under ~/.config/FootPrint)</li>
   <li><b>Grid / Snap / Measure</b> — CAD precision</li>
   <li><b>Guide</b> — first-run tutorial</li>
-  <li><b>Legend / Keys / OSINT</b> — Earth chrome</li>
+  <li><b>Legend / Keys / OSINT / Pack</b> — Earth chrome + offline tile pack</li>
+  <li><b>Places / Rec / Play / Stop</b> — bookmarks + tours</li>
   <li><b>Net</b> — offline capable · online unleashed</li>
 </ul>
 <p class="earth-note">Private house layers (inner-tri · LAN CAD · house rays) stay <b>OFF</b> unless you enable them.</p>

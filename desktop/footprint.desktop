@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=FootPrint Desktop
+GenericName=Gaia CAD Earth
+Comment=Persistent FootPrint GIS/CAD workstation — offline packs, Places, Tours
+Exec=ENV_FOOTPRINT_EXEC
+Path=ENV_FOOTPRINT_PATH
+Icon=applications-gis
+Terminal=false
+Categories=Education;Science;Geography;
+Keywords=GIS;CAD;Earth;Gaia;OSINT;
+StartupNotify=true
