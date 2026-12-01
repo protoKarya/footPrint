@@ -18,6 +18,8 @@ PRIVATE_GLOBS=(
   'gis-br-lock.json'
   'gis-corner-lock.json'
   'lan-wire-radio-tri.geojson'
+  'lan-wire-radio-cad.geojson'
+  'lan-wire-radio-cad-ingest.json'
   'lan1-lan2-wire-radio-tri.json'
   'local-cosmos-tri.geojson'
   'neighbor-houses.json'
@@ -100,7 +102,7 @@ manifest = {
   },
   "private_never_publish": [
     "gis-reality-seed", "gis-br-lock", "gis-corner-lock",
-    "lan-wire-radio-tri", "lan1-lan2-wire-radio-tri", "local-cosmos-tri",
+    "lan-wire-radio-tri", "lan-wire-radio-cad", "lan1-lan2-wire-radio-tri", "local-cosmos-tri",
     "neighbor-houses", "game-real-gis-bridge", "gate-body", "kevin-me",
     "house-beacon-rays", "house-inner-tri", "garage-*", "property-aerial",
   ],

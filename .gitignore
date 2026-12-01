@@ -17,7 +17,11 @@ Thumbs.db
 *.tsbuildinfo
 .eslintcache
 
-# Private house plates (never publish UP)
+# Private house / LAN plates (never publish UP)
 public/data/reality/house-beacon-rays.geojson
 public/data/reality/house-inner-tri.geojson
 public/data/reality/house-inner-tri-ingest.json
+public/data/reality/lan-wire-radio-cad.geojson
+public/data/reality/lan-wire-radio-cad-ingest.json
+public/data/reality/lan-wire-radio-tri.geojson
+public/data/reality/lan1-lan2-wire-radio-tri.json

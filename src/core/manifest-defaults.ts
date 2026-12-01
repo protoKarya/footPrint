@@ -274,6 +274,12 @@ export function registerDefaultManifests(): void {
     endpointKeys: [],
   });
   registerSourceManifest({
+    id: 'lan-wire-radio',
+    capabilities: [...autoEnable],
+    coverage: LANSING_METRO_COVERAGE,
+    endpointKeys: [],
+  });
+  registerSourceManifest({
     id: 'unesco-heritage',
     capabilities: [...autoEnable],
     endpointKeys: [],
@@ -536,6 +542,15 @@ export function registerDefaultManifests(): void {
     description:
       'PRIVATE — houses cross-triangle over wire · radio · land, then exit ONLY through Kendon·Hawk·MSU. Tether cut from world.',
     expectedSources: ['house-inner-tri', 'house-beacon-rays', 'lansing-privacy-triad'],
+  });
+  registerKnownLocation({
+    id: 'lan-wire-radio',
+    name: 'LAN1↔LAN2 Wire·Radio CAD (private)',
+    center: [42.6886, -84.5433],
+    zoom: 19,
+    description:
+      'PRIVATE — RADIO straight ~50 ft · WIRE meander ~80 m fiber. Track·count·time every line. OSINT self-anchored via triad.',
+    expectedSources: ['lan-wire-radio', 'house-inner-tri', 'lansing-privacy-triad'],
   });
   registerKnownLocation({
     id: 'house-beacon-link',

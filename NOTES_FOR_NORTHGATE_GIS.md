@@ -40,6 +40,7 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `osint-tri` | Floating OSINT triangulation beacons (public mesh) | `/data/reality/osint-tri-beacons.geojson` |
 | `lansing-privacy-triad` | **PUBLIC firewall** Kendon·Hawk Island·MSU | `/data/reality/lansing-privacy-triad.geojson` |
 | `house-inner-tri` | House↔house wire·radio·land (**PRIVATE**) | `/data/reality/house-inner-tri.geojson` |
+| `lan-wire-radio` | LAN1↔LAN2 CAD — radio=straight~50ft · wire=meander~80m (**PRIVATE**) | `/data/reality/lan-wire-radio-cad.geojson` |
 | `house-beacon-rays` | House → triad ONLY (**PRIVATE local**) | `/data/reality/house-beacon-rays.geojson` |
 | `unesco-heritage` | ALL UNESCO World Heritage + elev HEIGHT/DEPTH | `/data/reality/unesco-heritage-cad.geojson` |
 | `world-cad` | WORLD — continents·countries·parks·mountains·caves·lakes | `/data/reality/world-cad.geojson` |
@@ -104,15 +105,19 @@ Same two houses. Same gates. Different projection.
 ## Privacy stack · hyperlocal → Lansing → world
 
 ```
-HOUSES (private)  --wire·radio·land-->  HOUSE INNER TRI (private)
-        |                                      |
-        +---- rays ONLY ---->  KENDON · HAWK ISLAND · MSU  (PUBLIC firewall)
+HOUSES (private)  --wire·radio·land-->  LAN1↔LAN2 CAD (private · every line timed)
+        |                 RADIO = straight ~50 ft
+        |                 WIRE  = meander ~80 m fiber (×5.26)
+        |
+        +---- rays ONLY ---->  KENDON · HAWK ISLAND · MSU  (PUBLIC · OSINT self-anchored)
                                         |
                                         v
                               WORLD CAD / UNESCO / OSINT  (full power)
 ```
 
-- **Cut:** no direct house→world tether (Capitol/far/UNESCO rays from houses gone).
+- **Geometry law:** radio = straight shot; wire = meander wave (fiber path ≫ house spacing).
+- **Track·count·time:** every LAN wire/radio/land line has index, path length, and ping where live.
+- **Cut:** no direct house→world tether.
 - **Retie:** houses exit through the public triad; world attaches to the triad.
 - **Neighbors:** build their own private house→triad rays; share only public triad cross-links (`neighbor-privacy-pattern.json`).
 
