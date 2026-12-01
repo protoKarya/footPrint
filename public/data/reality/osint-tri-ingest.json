@@ -1,0 +1,25 @@
+{
+  "ts": "2026-12-01T01:06:10Z",
+  "principle": "FLOATING OSINT triangulation beacons \u2014 no house seed \u00b7 cross-anchored mesh",
+  "home_scrubbed": true,
+  "beacon_count": 83,
+  "edge_count": 291,
+  "feature_count": 374,
+  "rings": {
+    "ancient": 1,
+    "campus": 9,
+    "city": 12,
+    "divide": 9,
+    "far": 2,
+    "hinge": 1,
+    "hydro": 16,
+    "metro": 3,
+    "near": 1,
+    "ocean": 3,
+    "park": 18,
+    "region": 2,
+    "relief": 6
+  },
+  "k_knn": 4,
+  "note": "Houses link via local house-beacon-rays (private). This plate is public UP."
+}

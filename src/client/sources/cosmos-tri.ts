@@ -12,6 +12,9 @@ const LOCAL = [
   '/data/reality/local-cosmos-tri.geojson',
   '/footprint/data/reality/local-cosmos-tri.geojson',
   '/data/local-cosmos-tri.geojson',
+  // public floating beacons if local house cosmos scrubbed from HUD
+  '/data/reality/osint-tri-beacons.geojson',
+  '/footprint/data/reality/osint-tri-beacons.geojson',
 ];
 
 const COLOR_LOCK: Readonly<Record<string, string>> = {

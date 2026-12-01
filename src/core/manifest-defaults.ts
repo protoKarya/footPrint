@@ -250,6 +250,17 @@ export function registerDefaultManifests(): void {
     coverage: MICHIGAN_COVERAGE,
     endpointKeys: [],
   });
+  registerSourceManifest({
+    id: 'osint-tri',
+    capabilities: [...autoEnable],
+    endpointKeys: [],
+  });
+  registerSourceManifest({
+    id: 'house-beacon-rays',
+    capabilities: [...autoEnable],
+    coverage: LANSING_METRO_COVERAGE,
+    endpointKeys: [],
+  });
 
   // ── Known locations (tutorial + E2E harness) ─────
   registerKnownLocation({
@@ -475,6 +486,25 @@ export function registerDefaultManifests(): void {
     zoom: 9,
     description: 'Michigan ZCTA centroids + curated metro ZIP markers (Lansing/MSU…).',
     expectedSources: ['admin-zip-codes', 'admin-us-counties'],
+  });
+  registerKnownLocation({
+    id: 'osint-tri',
+    name: 'OSINT Tri Beacons — Floating Mesh',
+    center: [39.5, -98.0],
+    zoom: 4,
+    description:
+      'Floating public triangulation beacons — metro·hydro·park·relief·far·ancient. ' +
+      'No house seed. Cross-anchored mesh. Houses link via private rays.',
+    expectedSources: ['osint-tri', 'water-flow', 'depth-height'],
+  });
+  registerKnownLocation({
+    id: 'house-beacon-link',
+    name: 'Houses → OSINT Beacons',
+    center: [42.6886, -84.5433],
+    zoom: 11,
+    description:
+      'Local house nodes (RED/GREEN/BLUE/BR) ray to floating OSINT beacons — MSU, Capitol, far anchors.',
+    expectedSources: ['house-beacon-rays', 'osint-tri', 'cosmos-tri'],
   });
   registerKnownLocation({
     id: 'mi-state-parks',

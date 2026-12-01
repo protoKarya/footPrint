@@ -37,6 +37,8 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `admin-us-states` | US states artificial borders | `/data/reality/admin-us-states.geojson` |
 | `admin-us-counties` | US counties (Census FIPS) | `/data/reality/admin-us-counties.geojson` |
 | `admin-zip-codes` | MI ZCTA centroids + metro ZIP markers | `/data/reality/admin-zip-codes.geojson` |
+| `osint-tri` | Floating OSINT triangulation beacons (public mesh) | `/data/reality/osint-tri-beacons.geojson` |
+| `house-beacon-rays` | House → OSINT rays (**PRIVATE local**) | `/data/reality/house-beacon-rays.geojson` |
 
 ### Reality seed pack (`public/data/reality/`)
 

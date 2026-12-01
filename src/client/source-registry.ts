@@ -26,6 +26,7 @@ import { registerDepthHeightSource } from './sources/depth-height.js';
 import { registerWaterFlowSource } from './sources/water-flow.js';
 import { registerBodyKnnSource } from './sources/body-knn.js';
 import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
+import { registerOsintTriSources } from './sources/osint-tri.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -56,6 +57,7 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerWaterFlowSource, endpointKeys: [], always: true },
   { register: registerBodyKnnSource, endpointKeys: [], always: true },
   { register: registerAdminBoundarySources, endpointKeys: [], always: true },
+  { register: registerOsintTriSources, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;
