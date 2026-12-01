@@ -1,5 +1,6 @@
 {
   "name": "footprint",
+  "productName": "FootPrint",
   "version": "2.0.0",
   "description": "Home improvement planning tool with satellite map overlays and CAD-like drawing tools",
   "type": "module",
@@ -14,6 +15,8 @@
     "build": "vite build && tsc -p tsconfig.server.json",
     "start": "node dist/server.js",
     "start:dev": "tsx src/server.ts",
+    "desktop": "npm run build && electron desktop/main.mjs",
+    "desktop:run": "electron desktop/main.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src/",
     "lint:fix": "eslint src/ --fix",
@@ -34,8 +37,8 @@
   ],
   "license": "AGPL-3.0-or-later",
   "dependencies": {
-    "@protokarya/rustscript": "file:../rustscript",
     "@geoman-io/leaflet-geoman-free": "^2.19.2",
+    "@protokarya/rustscript": "file:../rustscript",
     "@turf/area": "^7.3.5",
     "@turf/bearing": "^7.3.5",
     "@turf/boolean-intersects": "^7.3.5",
@@ -61,6 +64,7 @@
     "@types/ws": "^8.18.1",
     "@vitest/coverage-v8": "^4.1.10",
     "concurrently": "^9.1.2",
+    "electron": "^39.2.3",
     "eslint": "^10.7.0",
     "jsdom": "^29.1.1",
     "prettier": "^3.9.5",

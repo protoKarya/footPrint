@@ -227,6 +227,29 @@ export async function fetchAllEnabled(forceBounds?: L.LatLngBounds): Promise<voi
   await Promise.allSettled(tasks);
 }
 
+/** Force re-fetch every enabled vector source (desktop plate auto-refresh). */
+export async function refreshAllEnabled(): Promise<void> {
+  for (const src of Object.values(sources)) {
+    if (src?.enabled && src.type === 'vector') {
+      src.lastBounds = null;
+    }
+  }
+  await fetchAllEnabled();
+}
+
+export function listEnabledSourceIds(): string[] {
+  return Object.values(sources)
+    .filter((s) => s.enabled)
+    .map((s) => s.id);
+}
+
+export async function restoreEnabledSources(ids: readonly string[]): Promise<void> {
+  for (const id of ids) {
+    const src = sources[id];
+    if (src && !src.enabled) await enableSource(id);
+  }
+}
+
 function notify(): void {
   if (onSourceUpdate) onSourceUpdate(sources);
 }

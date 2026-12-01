@@ -10,6 +10,7 @@ import { addFixedDistanceConstraint } from '../core/constraints.js';
 
 import { initMap } from './map.js';
 import { initGlobeTrackball } from './globe-trackball.js';
+import { initDesktopBridge } from './desktop-bridge.js';
 import { initLayers, addCustomLayer } from './layers.js';
 import { initDrawing, setActiveLayerEntity } from './drawing.js';
 import { initProperties, showShapeProperties } from './properties.js';
@@ -50,6 +51,7 @@ import { initTutorial } from './tutorial.js';
 
 const map = initMap();
 initGlobeTrackball(map);
+void initDesktopBridge(map);
 
 // Responsive sidebar toggle
 const layerPanel = document.getElementById('layer-panel');
