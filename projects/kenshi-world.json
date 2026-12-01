@@ -1,0 +1,22 @@
+{
+  "name": "kenshi-world",
+  "savedAt": "2026-11-30T22:45:00Z",
+  "notes": "Kenshi plate. No longitude and no latitude. A city is a label. The catalog is public/data/game/kenshi-plate.json. The house project is a different file and is not copied here.",
+  "layers": {
+    "cities": {
+      "name": "Cities",
+      "color": "#f2d48a",
+      "features": []
+    },
+    "sea": {
+      "name": "Sea",
+      "color": "#184e86",
+      "features": []
+    },
+    "sky": {
+      "name": "Planets and suns",
+      "color": "#fff4c2",
+      "features": []
+    }
+  }
+}

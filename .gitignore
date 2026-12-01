@@ -6,6 +6,7 @@ projects/*.json
 !projects/lansing-scuffle.json
 !projects/watering-hole.json
 !projects/southgate-samantha.json
+!projects/kenshi-world.json
 cache/*.json
 .env
 .env.*
