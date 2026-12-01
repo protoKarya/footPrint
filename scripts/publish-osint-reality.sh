@@ -1,0 +1,104 @@
+#!/usr/bin/env bash
+# Publish shared OSINT reality CAD → HUD + gaia data store.
+# HOUSE stays private — denylist never leaves the footPrint working tree.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+SRC="$ROOT/public/data/reality"
+ECO="${ECOPRIMALS_ROOT:-$(cd "$ROOT/../.." && pwd)}"
+HUD="$ECO/infra/hud/site/public/data/reality"
+SERVED="${HOME}/.local/share/gaia/data/reality"
+DATA_ROOT="$(cd "$HUD/.." && pwd)"
+
+PRIVATE_GLOBS=(
+  'gis-reality-seed.json'
+  'gis-br-lock.json'
+  'gis-corner-lock.json'
+  'lan-wire-radio-tri.geojson'
+  'lan1-lan2-wire-radio-tri.json'
+  'local-cosmos-tri.geojson'
+  'neighbor-houses.json'
+  'neighborhood-membrane.json'
+  'property-aerial.png'
+  'game-real-gis-bridge.json'
+  'gate-body.geojson'
+  'kevin-me.geojson'
+  'garage-*'
+  'flint7-garage-relay.json'
+  'flint-ears-garage-relay.geojson'
+  'flint2-mikrotik-mesh-ears.json'
+  'flint2-ap-live.json'
+)
+
+is_private() {
+  local base="$1" g
+  for g in "${PRIVATE_GLOBS[@]}"; do
+    # shellcheck disable=SC2254
+    case "$base" in
+      $g) return 0 ;;
+    esac
+  done
+  return 1
+}
+
+mkdir -p "$HUD" "$SERVED"
+
+copied=0
+skipped=0
+while IFS= read -r -d '' f; do
+  base="$(basename "$f")"
+  if is_private "$base"; then
+    skipped=$((skipped + 1))
+    continue
+  fi
+  cp -f "$f" "$HUD/$base"
+  cp -f "$f" "$SERVED/$base"
+  copied=$((copied + 1))
+done < <(find "$SRC" -maxdepth 1 -type f -print0)
+
+export HUD DATA_ROOT copied skipped
+python3 <<'PY'
+import json, os
+from datetime import datetime, timezone
+from pathlib import Path
+
+hud = Path(os.environ["HUD"])
+data_root = Path(os.environ["DATA_ROOT"])
+copied = int(os.environ["copied"])
+skipped = int(os.environ["skipped"])
+plates = sorted(p.name for p in hud.iterdir() if p.suffix in {".geojson", ".json"})
+manifest = {
+  "ts": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+  "identity": "gaia@home",
+  "principle": "OSINT UP · house PRIVATE · localhost is this body",
+  "urls": {
+    "localhost": "http://127.0.0.1:8080/data/reality/",
+    "lan": "http://192.168.4.248:8080/data/reality/",
+    "wan": "http://primals.eco/data/reality/",
+    "repo": "https://github.com/protoKarya/footPrint",
+    "forgejo": "forgejo:ecoPrimals/footPrint",
+    "notes": "NOTES_FOR_NORTHGATE_GIS.md in footPrint",
+  },
+  "amalgamate": {
+    "pull": "GET /data/reality/* + /data/footprint-osint-manifest.json",
+    "heart": "GET /data/heart-pull.json → footprint_gis",
+    "add": "gates/humans/agents may append OSINT plates; never house seed/BR/neighbors",
+  },
+  "private_never_publish": [
+    "gis-reality-seed", "gis-br-lock", "gis-corner-lock",
+    "lan-wire-radio-tri", "local-cosmos-tri", "neighbor-houses",
+    "garage-*", "property-aerial",
+  ],
+  "copied": copied,
+  "skipped_private": skipped,
+  "plate_count": len(plates),
+  "plates": plates,
+}
+text = json.dumps(manifest, indent=2) + "\n"
+(data_root / "footprint-osint-manifest.json").write_text(text)
+served = Path.home() / ".local/share/gaia/data/footprint-osint-manifest.json"
+served.write_text(text)
+print(f"manifest → {data_root / 'footprint-osint-manifest.json'} ({len(plates)} plates)")
+PY
+
+echo "published $copied OSINT files → HUD + ~/.local/share/gaia (skipped private=$skipped)"

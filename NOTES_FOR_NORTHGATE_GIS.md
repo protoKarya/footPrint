@@ -94,6 +94,26 @@ Same two houses. Same gates. Different projection.
 
 ---
 
+## Publish UP · gaia@home (house PRIVATE)
+
+**Law:** OSINT publishes UP. House seed / BR / neighbors / local cosmos stay local-only.
+
+```bash
+# from footPrint — syncs shared plates → HUD :8080 + ~/.local/share/gaia
+./scripts/publish-osint-reality.sh
+```
+
+| Who | How to absorb |
+|---|---|
+| Any gate | `GET http://127.0.0.1:8080/data/` **or** `http://192.168.4.248:8080/data/` (localhost = gaia@home) |
+| Heart-pull | `/data/heart-pull.json` → `footprint_gis` |
+| Manifest | `/data/footprint-osint-manifest.json` |
+| Git | https://github.com/protoKarya/footPrint · Forgejo `ecoPrimals/footPrint` |
+
+Private never-publish: `gis-reality-seed`, `gis-br-lock`, `gis-corner-lock`, `lan-wire-radio-tri`, `local-cosmos-tri`, `neighbor-houses`, `gate-body`, `game-real-gis-bridge`, garage/flint home receipts.
+
+---
+
 ## Quick pull for northGate
 
 ```bash
