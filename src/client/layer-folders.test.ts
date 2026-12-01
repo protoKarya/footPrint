@@ -5,6 +5,7 @@ import { folderForSource, sortFolders } from './layer-folders.js';
 describe('layer-folders', () => {
   it('maps private ids to Private', () => {
     expect(folderForSource('lan-wire-radio', 'Local')).toBe('Private');
+    expect(folderForSource('brain-triad-lan', 'Local')).toBe('Private');
     expect(folderForSource('house-inner-tri', 'Local')).toBe('Private');
   });
 

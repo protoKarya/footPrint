@@ -1,0 +1,12 @@
+{
+  "type": "sealed-pointer",
+  "v": 1,
+  "name": "footprint-private",
+  "family_id": "mitoBeacon",
+  "sealed": "footprint-private-sealed.json",
+  "talk_back": "footprint-talkback-inbox.jsonl",
+  "ciphertext_blake2b16": "556a53892fd89e082d281a11322273b2",
+  "plate_count": 7,
+  "sealed_at": "2026-12-01T14:32:51.846620+00:00",
+  "principle": "UPPER HUD can host ciphertext; only family opens it; talk back down sealed"
+}

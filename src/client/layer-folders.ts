@@ -21,6 +21,7 @@ const PRIVATE_IDS = new Set([
   'house-inner-tri',
   'house-beacon-rays',
   'lan-wire-radio',
+  'brain-triad-lan',
   'gate-body',
 ]);
 

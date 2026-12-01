@@ -37,6 +37,7 @@ export const PRIVATE_SOURCE_IDS: readonly string[] = [
   'house-inner-tri',
   'house-beacon-rays',
   'lan-wire-radio',
+  'brain-triad-lan',
   'gate-body',
 ];
 

@@ -280,6 +280,12 @@ export function registerDefaultManifests(): void {
     endpointKeys: [],
   });
   registerSourceManifest({
+    id: 'brain-triad-lan',
+    capabilities: [...autoEnable],
+    coverage: LANSING_METRO_COVERAGE,
+    endpointKeys: [],
+  });
+  registerSourceManifest({
     id: 'mercator-cad',
     capabilities: [...autoEnable],
     coverage: LANSING_METRO_COVERAGE,

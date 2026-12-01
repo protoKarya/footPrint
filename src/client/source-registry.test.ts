@@ -34,6 +34,7 @@ vi.mock('./sources/unesco-heritage.js', () => ({ registerUnescoHeritageSource: v
 vi.mock('./sources/world-cad.js', () => ({ registerWorldCadSource: vi.fn() }));
 vi.mock('./sources/privacy-triad.js', () => ({ registerPrivacyTriadSources: vi.fn() }));
 vi.mock('./sources/lan-wire-radio.js', () => ({ registerLanWireRadioSource: vi.fn() }));
+vi.mock('./sources/brain-triad.js', () => ({ registerBrainTriadSource: vi.fn() }));
 vi.mock('./sources/mercator-kenshi.js', () => ({ registerMercatorKenshiSources: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
