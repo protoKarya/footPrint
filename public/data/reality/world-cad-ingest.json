@@ -1,0 +1,45 @@
+{
+  "ts": "2026-12-01T01:28:29Z",
+  "principle": "WORLD CAD \u2014 ALL continents & countries \u00b7 parks \u00b7 mountains \u00b7 caves \u00b7 lakes \u00b7 buildings \u2014 OSINT triangulated",
+  "home_scrubbed": true,
+  "node_count": 1971,
+  "edge_count": 5627,
+  "feature_count": 7598,
+  "by_kind": {
+    "continent": 7,
+    "country": 177,
+    "mountain": 629,
+    "elevation-spot": 69,
+    "depression": 9,
+    "lake": 404,
+    "building": 215,
+    "city": 28,
+    "cave": 19,
+    "park": 409,
+    "focus": 5
+  },
+  "by_continent": {
+    "africa": 269,
+    "antarctica": 24,
+    "asia": 484,
+    "europe": 208,
+    "north-america": 387,
+    "south-america": 120,
+    "oceania": 479
+  },
+  "wikidata_parks_added": 379,
+  "focus": [
+    "south-america",
+    "africa",
+    "australia",
+    "india",
+    "china",
+    "all-continents-all-countries"
+  ],
+  "sources": [
+    "admin-nations",
+    "NE mountains/lakes/capitals",
+    "curated caves+parks",
+    "Wikidata national parks (focus countries)"
+  ]
+}

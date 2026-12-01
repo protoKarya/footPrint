@@ -40,6 +40,7 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `osint-tri` | Floating OSINT triangulation beacons (public mesh) | `/data/reality/osint-tri-beacons.geojson` |
 | `house-beacon-rays` | House → OSINT rays (**PRIVATE local**) | `/data/reality/house-beacon-rays.geojson` |
 | `unesco-heritage` | ALL UNESCO World Heritage + elev HEIGHT/DEPTH | `/data/reality/unesco-heritage-cad.geojson` |
+| `world-cad` | WORLD — continents·countries·parks·mountains·caves·lakes | `/data/reality/world-cad.geojson` |
 
 ### Reality seed pack (`public/data/reality/`)
 

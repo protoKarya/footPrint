@@ -266,6 +266,11 @@ export function registerDefaultManifests(): void {
     capabilities: [...autoEnable],
     endpointKeys: [],
   });
+  registerSourceManifest({
+    id: 'world-cad',
+    capabilities: [...autoEnable],
+    endpointKeys: [],
+  });
 
   // ── Known locations (tutorial + E2E harness) ─────
   registerKnownLocation({
@@ -519,6 +524,55 @@ export function registerDefaultManifests(): void {
     description:
       'ALL UNESCO World Heritage (1247) — Cultural·Natural·Mixed with full elevation HEIGHT/DEPTH. Folded into the BODY.',
     expectedSources: ['unesco-heritage', 'body-knn', 'osint-tri'],
+  });
+  registerKnownLocation({
+    id: 'world-cad',
+    name: 'WORLD CAD — All Continents & Countries',
+    center: [10.0, 15.0],
+    zoom: 2,
+    description:
+      'WORLD CAD — 7 continents · 177 countries triangulated via parks·mountains·caves·lakes·buildings. OSINT eat-all.',
+    expectedSources: ['world-cad', 'admin-nations', 'unesco-heritage'],
+  });
+  registerKnownLocation({
+    id: 'world-south-america',
+    name: 'South America — World CAD',
+    center: [-60.0, -15.0],
+    zoom: 3,
+    description: 'South America — countries · parks · mountains · caves · lakes.',
+    expectedSources: ['world-cad', 'unesco-heritage'],
+  });
+  registerKnownLocation({
+    id: 'world-africa',
+    name: 'Africa — World CAD',
+    center: [20.0, 5.0],
+    zoom: 3,
+    description: 'Africa — countries · parks · mountains · caves · lakes.',
+    expectedSources: ['world-cad', 'unesco-heritage'],
+  });
+  registerKnownLocation({
+    id: 'world-australia',
+    name: 'Australia / Oceania — World CAD',
+    center: [134.0, -25.0],
+    zoom: 3,
+    description: 'Australia & Oceania — countries · parks · Uluru · Barrier Reef · caves.',
+    expectedSources: ['world-cad', 'unesco-heritage'],
+  });
+  registerKnownLocation({
+    id: 'world-india',
+    name: 'India — World CAD',
+    center: [78.9, 22.5],
+    zoom: 4,
+    description: 'India — parks · mountains · heritage · lakes.',
+    expectedSources: ['world-cad', 'unesco-heritage', 'admin-nations'],
+  });
+  registerKnownLocation({
+    id: 'world-china',
+    name: 'China — World CAD',
+    center: [104.0, 35.0],
+    zoom: 3,
+    description: 'China — parks · mountains · heritage · lakes.',
+    expectedSources: ['world-cad', 'unesco-heritage', 'admin-nations'],
   });
   registerKnownLocation({
     id: 'mi-state-parks',
