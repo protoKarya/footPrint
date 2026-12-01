@@ -17,5 +17,7 @@ Thumbs.db
 *.tsbuildinfo
 .eslintcache
 
-# Private house→OSINT rays (never publish UP)
+# Private house plates (never publish UP)
 public/data/reality/house-beacon-rays.geojson
+public/data/reality/house-inner-tri.geojson
+public/data/reality/house-inner-tri-ingest.json

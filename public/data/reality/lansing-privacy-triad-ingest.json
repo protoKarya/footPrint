@@ -1,0 +1,18 @@
+{
+  "ts": "2026-12-01T01:32:12Z",
+  "principle": "PRIVACY TRIAD \u2014 Kendon \u00b7 Hawk Island \u00b7 MSU = public firewall. Houses NEVER on this plate.",
+  "home_scrubbed": true,
+  "privacy": "public-firewall",
+  "anchors": [
+    "Kendon Park",
+    "Hawk Island County Park",
+    "Michigan State University"
+  ],
+  "edge_m": {
+    "Kendon Park\u2194Hawk Island County Park": 997.7,
+    "Kendon Park\u2194Michigan State University": 5139.3,
+    "Hawk Island County Park\u2194Michigan State University": 4241.2
+  },
+  "neighbor_pattern": "Neighbors build private house\u2192triad rays locally; share only public triad cross-links.",
+  "feature_count": 11
+}

@@ -32,6 +32,7 @@ vi.mock('./sources/admin-boundaries.js', () => ({ registerAdminBoundarySources: 
 vi.mock('./sources/osint-tri.js', () => ({ registerOsintTriSources: vi.fn() }));
 vi.mock('./sources/unesco-heritage.js', () => ({ registerUnescoHeritageSource: vi.fn() }));
 vi.mock('./sources/world-cad.js', () => ({ registerWorldCadSource: vi.fn() }));
+vi.mock('./sources/privacy-triad.js', () => ({ registerPrivacyTriadSources: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -52,6 +53,7 @@ import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerOsintTriSources } from './sources/osint-tri.js';
 import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
 import { registerWorldCadSource } from './sources/world-cad.js';
+import { registerPrivacyTriadSources } from './sources/privacy-triad.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -76,6 +78,7 @@ beforeEach(() => {
   vi.mocked(registerOsintTriSources).mockClear();
   vi.mocked(registerUnescoHeritageSource).mockClear();
   vi.mocked(registerWorldCadSource).mockClear();
+  vi.mocked(registerPrivacyTriadSources).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -101,6 +104,7 @@ describe('registerAllSources', () => {
     expect(registerOsintTriSources).toHaveBeenCalledTimes(1);
     expect(registerUnescoHeritageSource).toHaveBeenCalledTimes(1);
     expect(registerWorldCadSource).toHaveBeenCalledTimes(1);
+    expect(registerPrivacyTriadSources).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

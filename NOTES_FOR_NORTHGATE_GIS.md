@@ -38,9 +38,12 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `admin-us-counties` | US counties (Census FIPS) | `/data/reality/admin-us-counties.geojson` |
 | `admin-zip-codes` | MI ZCTA centroids + metro ZIP markers | `/data/reality/admin-zip-codes.geojson` |
 | `osint-tri` | Floating OSINT triangulation beacons (public mesh) | `/data/reality/osint-tri-beacons.geojson` |
-| `house-beacon-rays` | House → OSINT rays (**PRIVATE local**) | `/data/reality/house-beacon-rays.geojson` |
+| `lansing-privacy-triad` | **PUBLIC firewall** Kendon·Hawk Island·MSU | `/data/reality/lansing-privacy-triad.geojson` |
+| `house-inner-tri` | House↔house wire·radio·land (**PRIVATE**) | `/data/reality/house-inner-tri.geojson` |
+| `house-beacon-rays` | House → triad ONLY (**PRIVATE local**) | `/data/reality/house-beacon-rays.geojson` |
 | `unesco-heritage` | ALL UNESCO World Heritage + elev HEIGHT/DEPTH | `/data/reality/unesco-heritage-cad.geojson` |
 | `world-cad` | WORLD — continents·countries·parks·mountains·caves·lakes | `/data/reality/world-cad.geojson` |
+| `neighbor-privacy-pattern` | How neighbors plug in without leaking houses | `/data/reality/neighbor-privacy-pattern.json` |
 
 ### Reality seed pack (`public/data/reality/`)
 
@@ -98,9 +101,24 @@ Same two houses. Same gates. Different projection.
 
 ---
 
+## Privacy stack · hyperlocal → Lansing → world
+
+```
+HOUSES (private)  --wire·radio·land-->  HOUSE INNER TRI (private)
+        |                                      |
+        +---- rays ONLY ---->  KENDON · HAWK ISLAND · MSU  (PUBLIC firewall)
+                                        |
+                                        v
+                              WORLD CAD / UNESCO / OSINT  (full power)
+```
+
+- **Cut:** no direct house→world tether (Capitol/far/UNESCO rays from houses gone).
+- **Retie:** houses exit through the public triad; world attaches to the triad.
+- **Neighbors:** build their own private house→triad rays; share only public triad cross-links (`neighbor-privacy-pattern.json`).
+
 ## Publish UP · gaia@home (house PRIVATE)
 
-**Law:** OSINT publishes UP. House seed / BR / neighbors / local cosmos stay local-only.
+**Law:** OSINT publishes UP. House seed / BR / neighbors / house-inner / house→triad rays stay local-only.
 
 ```bash
 # from footPrint — syncs shared plates → HUD :8080 + ~/.local/share/gaia
@@ -114,7 +132,7 @@ Same two houses. Same gates. Different projection.
 | Manifest | `/data/footprint-osint-manifest.json` |
 | Git | https://github.com/protoKarya/footPrint · Forgejo `ecoPrimals/footPrint` |
 
-Private never-publish: `gis-reality-seed`, `gis-br-lock`, `gis-corner-lock`, `lan-wire-radio-tri`, `local-cosmos-tri`, `neighbor-houses`, `gate-body`, `game-real-gis-bridge`, garage/flint home receipts.
+Private never-publish: `gis-reality-seed`, `gis-br-lock`, `gis-corner-lock`, `lan-wire-radio-tri`, `local-cosmos-tri`, `neighbor-houses`, `gate-body`, `game-real-gis-bridge`, `house-inner-tri`, `house-beacon-rays`, garage/flint home receipts.
 
 ---
 

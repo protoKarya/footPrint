@@ -2,7 +2,8 @@
 /**
  * Floating OSINT triangulation beacons — public mesh (no house seed).
  * Cross-anchored rings: metro · hydro · park · relief · far · ancient…
- * Houses link via private house-beacon-rays (local only).
+ * Houses link ONLY through Kendon·Hawk·MSU privacy triad
+ * (private house-beacon-rays + house-inner-tri — local only).
  */
 import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
@@ -111,10 +112,10 @@ export function registerOsintTriSources(): void {
   // Local-only house → beacon rays (404 on public HUD is fine)
   registerSource({
     id: dataSourceId('house-beacon-rays'),
-    name: 'House → OSINT Beacons (private)',
+    name: 'House → Privacy Triad (private)',
     category: 'Local',
     color: hexColorUnchecked('#e91e63'),
-    minZoom: 3,
+    minZoom: 12,
     fetch: () => loadUrls(HOUSE_RAYS),
     style: (feat) => {
       const p = (feat.properties ?? {}) as Record<string, unknown>;
@@ -146,7 +147,8 @@ export function registerOsintTriSources(): void {
       if (p['to_ring']) html += `<br>ring ${escHtml(String(p['to_ring']))}`;
       if (p['dist_km'] != null) html += `<br>${escHtml(String(p['dist_km']))} km`;
       if (p['bearing_deg'] != null) html += `<br>bearing ${escHtml(String(p['bearing_deg']))}°`;
-      html += `<br><i>PRIVATE house→OSINT link · not published UP</i>`;
+      if (p['to_id']) html += `<br>→ ${escHtml(String(p['to_id']))}`;
+      html += `<br><i>PRIVATE house→Kendon·Hawk·MSU only · tether cut · not published UP</i>`;
       return html;
     },
   });

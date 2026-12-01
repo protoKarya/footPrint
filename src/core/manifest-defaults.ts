@@ -262,6 +262,18 @@ export function registerDefaultManifests(): void {
     endpointKeys: [],
   });
   registerSourceManifest({
+    id: 'lansing-privacy-triad',
+    capabilities: [...autoEnable],
+    coverage: LANSING_METRO_COVERAGE,
+    endpointKeys: [],
+  });
+  registerSourceManifest({
+    id: 'house-inner-tri',
+    capabilities: [...autoEnable],
+    coverage: LANSING_METRO_COVERAGE,
+    endpointKeys: [],
+  });
+  registerSourceManifest({
     id: 'unesco-heritage',
     capabilities: [...autoEnable],
     endpointKeys: [],
@@ -508,13 +520,31 @@ export function registerDefaultManifests(): void {
     expectedSources: ['osint-tri', 'water-flow', 'depth-height'],
   });
   registerKnownLocation({
-    id: 'house-beacon-link',
-    name: 'Houses → OSINT Beacons',
-    center: [42.6886, -84.5433],
-    zoom: 11,
+    id: 'lansing-privacy-triad',
+    name: 'Lansing Privacy Triad · Kendon·Hawk·MSU',
+    center: [42.695, -84.517],
+    zoom: 12,
     description:
-      'Local house nodes (RED/GREEN/BLUE/BR) ray to floating OSINT beacons — MSU, Capitol, far anchors.',
-    expectedSources: ['house-beacon-rays', 'osint-tri', 'cosmos-tri'],
+      'PUBLIC privacy firewall — Kendon Park · Hawk Island · MSU. World CAD attaches HERE. Houses never on this plate.',
+    expectedSources: ['lansing-privacy-triad', 'osint-tri', 'lansing-city-parks'],
+  });
+  registerKnownLocation({
+    id: 'house-inner-privacy',
+    name: 'Houses Inner Tri · wire·radio·land (private)',
+    center: [42.6886, -84.5433],
+    zoom: 18,
+    description:
+      'PRIVATE — houses cross-triangle over wire · radio · land, then exit ONLY through Kendon·Hawk·MSU. Tether cut from world.',
+    expectedSources: ['house-inner-tri', 'house-beacon-rays', 'lansing-privacy-triad'],
+  });
+  registerKnownLocation({
+    id: 'house-beacon-link',
+    name: 'House → Privacy Triad (private)',
+    center: [42.6886, -84.5433],
+    zoom: 13,
+    description:
+      'PRIVATE house→Kendon·Hawk·MSU rays only. Direct world links CUT. Local only — not published UP.',
+    expectedSources: ['house-beacon-rays', 'lansing-privacy-triad', 'osint-tri'],
   });
   registerKnownLocation({
     id: 'unesco-heritage',

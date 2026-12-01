@@ -29,6 +29,7 @@ import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerOsintTriSources } from './sources/osint-tri.js';
 import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
 import { registerWorldCadSource } from './sources/world-cad.js';
+import { registerPrivacyTriadSources } from './sources/privacy-triad.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -62,6 +63,7 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerOsintTriSources, endpointKeys: [], always: true },
   { register: registerUnescoHeritageSource, endpointKeys: [], always: true },
   { register: registerWorldCadSource, endpointKeys: [], always: true },
+  { register: registerPrivacyTriadSources, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;

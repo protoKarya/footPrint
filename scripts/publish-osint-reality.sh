@@ -27,6 +27,8 @@ PRIVATE_GLOBS=(
   'gate-body.geojson'
   'kevin-me.geojson'
   'house-beacon-rays.geojson'
+  'house-inner-tri.geojson'
+  'house-inner-tri-ingest.json'
   'garage-*'
   'flint7-garage-relay.json'
   'flint-ears-garage-relay.geojson'
@@ -100,7 +102,7 @@ manifest = {
     "gis-reality-seed", "gis-br-lock", "gis-corner-lock",
     "lan-wire-radio-tri", "lan1-lan2-wire-radio-tri", "local-cosmos-tri",
     "neighbor-houses", "game-real-gis-bridge", "gate-body", "kevin-me",
-    "house-beacon-rays", "garage-*", "property-aerial",
+    "house-beacon-rays", "house-inner-tri", "garage-*", "property-aerial",
   ],
   "copied": copied,
   "skipped_private": skipped,

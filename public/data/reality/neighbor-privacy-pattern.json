@@ -1,0 +1,33 @@
+{
+  "ts": "2026-12-01T01:32:12Z",
+  "principle": "Neighbor cross-link pattern \u2014 private sites attach THROUGH shared OSINT triad",
+  "home_scrubbed": true,
+  "public_triad": [
+    {
+      "id": "triad-kendon",
+      "name": "Kendon Park",
+      "lon": -84.5403797,
+      "lat": 42.6885234
+    },
+    {
+      "id": "triad-hawk",
+      "name": "Hawk Island County Park",
+      "lon": -84.5311322,
+      "lat": 42.6943807
+    },
+    {
+      "id": "triad-msu",
+      "name": "Michigan State University",
+      "lon": -84.480387,
+      "lat": 42.702379
+    }
+  ],
+  "how": [
+    "1. Keep your house coords PRIVATE (local only).",
+    "2. Cross-triangle your houses over wire \u00b7 radio \u00b7 land locally.",
+    "3. Ray ONLY to Kendon \u00b7 Hawk Island \u00b7 MSU (or your local OSINT triad).",
+    "4. Publish the triad cross-links \u2014 never the house points.",
+    "5. World CAD attaches to the triad; privacy preserved."
+  ],
+  "stack": "hyperlocal houses \u2192 local Lansing triad \u2192 world OSINT (tether cut + retied)"
+}
