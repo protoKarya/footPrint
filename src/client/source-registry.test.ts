@@ -30,6 +30,7 @@ vi.mock('./sources/water-flow.js', () => ({ registerWaterFlowSource: vi.fn() }))
 vi.mock('./sources/body-knn.js', () => ({ registerBodyKnnSource: vi.fn() }));
 vi.mock('./sources/admin-boundaries.js', () => ({ registerAdminBoundarySources: vi.fn() }));
 vi.mock('./sources/osint-tri.js', () => ({ registerOsintTriSources: vi.fn() }));
+vi.mock('./sources/unesco-heritage.js', () => ({ registerUnescoHeritageSource: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -48,6 +49,7 @@ import { registerWaterFlowSource } from './sources/water-flow.js';
 import { registerBodyKnnSource } from './sources/body-knn.js';
 import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerOsintTriSources } from './sources/osint-tri.js';
+import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -70,6 +72,7 @@ beforeEach(() => {
   vi.mocked(registerBodyKnnSource).mockClear();
   vi.mocked(registerAdminBoundarySources).mockClear();
   vi.mocked(registerOsintTriSources).mockClear();
+  vi.mocked(registerUnescoHeritageSource).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -93,6 +96,7 @@ describe('registerAllSources', () => {
     expect(registerBodyKnnSource).toHaveBeenCalledTimes(1);
     expect(registerAdminBoundarySources).toHaveBeenCalledTimes(1);
     expect(registerOsintTriSources).toHaveBeenCalledTimes(1);
+    expect(registerUnescoHeritageSource).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

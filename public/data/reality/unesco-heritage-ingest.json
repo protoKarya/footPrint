@@ -1,0 +1,102 @@
+{
+  "ts": "2026-12-01T01:21:50Z",
+  "principle": "ALL UNESCO World Heritage \u2014 HEIGHT + DEPTH on the BODY",
+  "count": 1247,
+  "with_elevation": 1247,
+  "below_sea_level": 7,
+  "by_category": {
+    "Cultural": 971,
+    "Mixed": 41,
+    "Natural": 235
+  },
+  "elev_source": "Open-Meteo + OpenTopoData SRTM30m",
+  "identity_source": "UNESCO IHP-WINS whc-sites-2025.csv",
+  "home_scrubbed": true,
+  "highest_ft": [
+    {
+      "name": "Sagarmatha National Park",
+      "elev_ft": 22982.3,
+      "country": "Nepal"
+    },
+    {
+      "name": "Kilimanjaro National Park",
+      "elev_ft": 18713.9,
+      "country": "United Republic of Tanzania"
+    },
+    {
+      "name": "Huascar\u00e1n National Park",
+      "elev_ft": 16328.7,
+      "country": "Peru"
+    },
+    {
+      "name": "Mount Kenya National Park/Natural Forest",
+      "elev_ft": 15951.4,
+      "country": "Kenya"
+    },
+    {
+      "name": "Qinghai Hoh Xil",
+      "elev_ft": 15810.4,
+      "country": "China"
+    },
+    {
+      "name": "Xinjiang Tianshan",
+      "elev_ft": 15695.5,
+      "country": "China"
+    },
+    {
+      "name": "Great Himalayan National Park Conservation Area",
+      "elev_ft": 15643.0,
+      "country": "India"
+    },
+    {
+      "name": "Nanda Devi and Valley of Flowers National Parks",
+      "elev_ft": 15298.6,
+      "country": "India"
+    }
+  ],
+  "below_samples": [
+    {
+      "name": "Baptism Site \u201cBethany Beyond the Jordan\u201d (Al-Maghtas)",
+      "elev_ft": -1253.3,
+      "depth_ft": 1253.3,
+      "country": "Jordan"
+    },
+    {
+      "name": "Dutch Water Defence Lines",
+      "elev_ft": -6.6,
+      "depth_ft": 6.6,
+      "country": "Netherlands (Kingdom of the)"
+    },
+    {
+      "name": "Mill Network at Kinderdijk-Elshout",
+      "elev_ft": -3.3,
+      "depth_ft": 3.3,
+      "country": "Netherlands (Kingdom of the)"
+    },
+    {
+      "name": "Droogmakerij de Beemster (Beemster Polder)",
+      "elev_ft": -6.6,
+      "depth_ft": 6.6,
+      "country": "Netherlands (Kingdom of the)"
+    },
+    {
+      "name": "Danube Delta",
+      "elev_ft": -3.3,
+      "depth_ft": 3.3,
+      "country": "Romania"
+    },
+    {
+      "name": "Ancient Jericho/Tell es-Sultan",
+      "elev_ft": -689.0,
+      "depth_ft": 689.0,
+      "country": "State of Palestine"
+    },
+    {
+      "name": "Ichkeul National Park",
+      "elev_ft": -19.7,
+      "depth_ft": 19.7,
+      "country": "Tunisia"
+    }
+  ],
+  "still_missing_elev": 0
+}

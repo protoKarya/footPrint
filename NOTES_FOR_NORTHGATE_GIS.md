@@ -39,6 +39,7 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `admin-zip-codes` | MI ZCTA centroids + metro ZIP markers | `/data/reality/admin-zip-codes.geojson` |
 | `osint-tri` | Floating OSINT triangulation beacons (public mesh) | `/data/reality/osint-tri-beacons.geojson` |
 | `house-beacon-rays` | House → OSINT rays (**PRIVATE local**) | `/data/reality/house-beacon-rays.geojson` |
+| `unesco-heritage` | ALL UNESCO World Heritage + elev HEIGHT/DEPTH | `/data/reality/unesco-heritage-cad.geojson` |
 
 ### Reality seed pack (`public/data/reality/`)
 

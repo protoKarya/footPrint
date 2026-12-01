@@ -1,118 +1,24 @@
 {
-  "ts": "2026-12-01T00:56:24Z",
-  "principle": "BODY 3D cross-triangulation \u2192 KNN grid (distance | type)",
+  "ts": "2026-12-01T01:24:06Z",
+  "principle": "BODY 3D KNN \u2014 includes ALL UNESCO World Heritage (HEIGHT+DEPTH)",
   "home_scrubbed": true,
   "k_distance": 5,
   "k_type": 3,
-  "node_count": 193,
+  "node_count": 1440,
   "nodes_by_type": {
     "canyon": 3,
     "city": 24,
     "divide": 10,
+    "heritage": 1247,
     "lake": 6,
     "mountain": 3,
     "ocean": 11,
     "park": 109,
     "river": 27
   },
-  "knn_distance_edges": 645,
-  "knn_type_edges": 579,
-  "cross_type_edges": 332,
-  "feature_count": 1749,
-  "affinity": {
-    "park": [
-      "canyon",
-      "city",
-      "lake",
-      "mountain",
-      "park",
-      "river"
-    ],
-    "mountain": [
-      "canyon",
-      "divide",
-      "mountain",
-      "park",
-      "river"
-    ],
-    "canyon": [
-      "canyon",
-      "divide",
-      "mountain",
-      "park",
-      "river"
-    ],
-    "river": [
-      "canyon",
-      "city",
-      "divide",
-      "lake",
-      "mountain",
-      "ocean",
-      "park",
-      "river"
-    ],
-    "lake": [
-      "lake",
-      "ocean",
-      "park",
-      "river"
-    ],
-    "divide": [
-      "canyon",
-      "divide",
-      "mountain",
-      "river"
-    ],
-    "ocean": [
-      "lake",
-      "ocean",
-      "river"
-    ],
-    "city": [
-      "city",
-      "lake",
-      "park",
-      "river"
-    ]
-  },
-  "cross_pairs": [
-    [
-      "park",
-      "river"
-    ],
-    [
-      "park",
-      "mountain"
-    ],
-    [
-      "river",
-      "mountain"
-    ],
-    [
-      "river",
-      "ocean"
-    ],
-    [
-      "lake",
-      "ocean"
-    ],
-    [
-      "mountain",
-      "divide"
-    ],
-    [
-      "canyon",
-      "river"
-    ],
-    [
-      "city",
-      "river"
-    ],
-    [
-      "city",
-      "park"
-    ]
-  ],
-  "z_note": "3D = haversine_km \u2295 |\u0394z_ft|\u2192km; park elev defaults when EPQS unknown"
+  "knn_distance_edges": 4580,
+  "knn_type_edges": 4320,
+  "cross_type_edges": 3874,
+  "feature_count": 14214,
+  "unesco_folded": true
 }

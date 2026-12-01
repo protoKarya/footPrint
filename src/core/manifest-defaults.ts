@@ -261,6 +261,11 @@ export function registerDefaultManifests(): void {
     coverage: LANSING_METRO_COVERAGE,
     endpointKeys: [],
   });
+  registerSourceManifest({
+    id: 'unesco-heritage',
+    capabilities: [...autoEnable],
+    endpointKeys: [],
+  });
 
   // ── Known locations (tutorial + E2E harness) ─────
   registerKnownLocation({
@@ -505,6 +510,15 @@ export function registerDefaultManifests(): void {
     description:
       'Local house nodes (RED/GREEN/BLUE/BR) ray to floating OSINT beacons — MSU, Capitol, far anchors.',
     expectedSources: ['house-beacon-rays', 'osint-tri', 'cosmos-tri'],
+  });
+  registerKnownLocation({
+    id: 'unesco-heritage',
+    name: 'UNESCO World Heritage — Height+Depth',
+    center: [20.0, 10.0],
+    zoom: 2,
+    description:
+      'ALL UNESCO World Heritage (1247) — Cultural·Natural·Mixed with full elevation HEIGHT/DEPTH. Folded into the BODY.',
+    expectedSources: ['unesco-heritage', 'body-knn', 'osint-tri'],
   });
   registerKnownLocation({
     id: 'mi-state-parks',

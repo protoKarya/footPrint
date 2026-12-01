@@ -22,6 +22,7 @@ const TYPE_COLOR: Readonly<Record<string, string>> = {
   divide: '#9b59b6',
   ocean: '#2c3e50',
   city: '#f1c40f',
+  heritage: '#c0392b',
 };
 
 const EDGE_COLOR: Readonly<Record<string, string>> = {

@@ -31,6 +31,7 @@ const RING_COLOR: Readonly<Record<string, string>> = {
   relief: '#e67e22',
   far: '#e74c3c',
   ancient: '#f39c12',
+  heritage: '#c0392b',
   region: '#95a5a6',
   hinge: '#bdc3c7',
 };
