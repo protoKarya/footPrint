@@ -1,0 +1,1837 @@
+{
+  "ts": "2026-12-01T00:56:24Z",
+  "nodes": [
+    {
+      "id": "dh-grand-canyon",
+      "name": "Grand Canyon",
+      "lon": -112.144,
+      "lat": 36.054,
+      "type": "canyon",
+      "source": "depth-height",
+      "z_ft": 6849.6,
+      "site": "grand-canyon",
+      "relief_ft": 4419.5
+    },
+    {
+      "id": "dh-bryce-canyon",
+      "name": "Bryce Canyon",
+      "lon": -112.169,
+      "lat": 37.622,
+      "type": "canyon",
+      "source": "depth-height",
+      "z_ft": 7990.8,
+      "site": "bryce-canyon",
+      "relief_ft": 606.5
+    },
+    {
+      "id": "dh-great-smoky",
+      "name": "Great Smoky Mountains",
+      "lon": -83.4985,
+      "lat": 35.5628,
+      "type": "mountain",
+      "source": "depth-height",
+      "z_ft": 6643.5,
+      "site": "great-smoky",
+      "relief_ft": 5349.6
+    },
+    {
+      "id": "dh-rocky-mountain",
+      "name": "Rocky Mountain",
+      "lon": -105.6151,
+      "lat": 40.2549,
+      "type": "mountain",
+      "source": "depth-height",
+      "z_ft": 14250.5,
+      "site": "rocky-mountain",
+      "relief_ft": 6727.0
+    },
+    {
+      "id": "dh-sandia-mountains",
+      "name": "Sandia Mountains",
+      "lon": -106.4494,
+      "lat": 35.2108,
+      "type": "mountain",
+      "source": "depth-height",
+      "z_ft": 10635.4,
+      "site": "sandia-mountains",
+      "relief_ft": 5113.4
+    },
+    {
+      "id": "dh-carlsbad-caverns",
+      "name": "Carlsbad Caverns",
+      "lon": -104.444,
+      "lat": 32.175,
+      "type": "canyon",
+      "source": "depth-height",
+      "z_ft": 4404.2,
+      "site": "carlsbad-caverns",
+      "relief_ft": 27.0
+    },
+    {
+      "id": "gl-superior",
+      "name": "Lake Superior",
+      "lon": -87.5,
+      "lat": 47.7,
+      "type": "lake",
+      "source": "water-flow",
+      "z_ft": 600.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "gl-michigan",
+      "name": "Lake Michigan",
+      "lon": -87.0,
+      "lat": 44.0,
+      "type": "lake",
+      "source": "water-flow",
+      "z_ft": 600.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "gl-huron",
+      "name": "Lake Huron",
+      "lon": -82.4,
+      "lat": 44.8,
+      "type": "lake",
+      "source": "water-flow",
+      "z_ft": 600.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "gl-erie",
+      "name": "Lake Erie",
+      "lon": -81.2,
+      "lat": 42.2,
+      "type": "lake",
+      "source": "water-flow",
+      "z_ft": 600.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "gl-ontario",
+      "name": "Lake Ontario",
+      "lon": -77.9,
+      "lat": 43.7,
+      "type": "lake",
+      "source": "water-flow",
+      "z_ft": 600.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "gl-gate-st-marys",
+      "name": "St. Marys River / Soo",
+      "lon": -84.35,
+      "lat": 46.51,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "gl-gate-straits-mackinac",
+      "name": "Straits of Mackinac",
+      "lon": -84.75,
+      "lat": 45.82,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "gl-gate-st-clair",
+      "name": "Lake St. Clair",
+      "lon": -82.75,
+      "lat": 42.47,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "gl-gate-detroit-river",
+      "name": "Detroit River",
+      "lon": -83.05,
+      "lat": 42.2,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "gl-gate-niagara",
+      "name": "Niagara Falls",
+      "lon": -79.07,
+      "lat": 43.08,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "gl-gate-st-lawrence",
+      "name": "St. Lawrence River mouth",
+      "lon": -69.5,
+      "lat": 48.5,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "miss-itasca",
+      "name": "Lake Itasca (headwaters)",
+      "lon": -95.207,
+      "lat": 47.24,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "miss-minneapolis",
+      "name": "Minneapolis / Falls of St. Anthony",
+      "lon": -93.26,
+      "lat": 44.98,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "miss-st-louis",
+      "name": "St. Louis confluence (Missouri)",
+      "lon": -90.18,
+      "lat": 38.63,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "miss-cairo",
+      "name": "Cairo (Ohio confluence)",
+      "lon": -89.16,
+      "lat": 37.0,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "miss-memphis",
+      "name": "Memphis",
+      "lon": -90.05,
+      "lat": 35.15,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "miss-vicksburg",
+      "name": "Vicksburg",
+      "lon": -90.88,
+      "lat": 32.35,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "miss-baton-rouge",
+      "name": "Baton Rouge",
+      "lon": -91.19,
+      "lat": 30.45,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "miss-new-orleans",
+      "name": "New Orleans",
+      "lon": -90.07,
+      "lat": 29.95,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "miss-birdfoot",
+      "name": "Birdfoot Delta \u2192 Gulf of Mexico",
+      "lon": -89.25,
+      "lat": 29.15,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "missouri-head",
+      "name": "Missouri Headwaters (Three Forks)",
+      "lon": -111.5,
+      "lat": 45.9,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "ohio-head",
+      "name": "Ohio Head (Pittsburgh)",
+      "lon": -80.0,
+      "lat": 40.45,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "cd-triple-divide",
+      "name": "Triple Divide Peak",
+      "lon": -113.35,
+      "lat": 48.573,
+      "type": "divide",
+      "source": "water-flow",
+      "z_ft": 10000.0,
+      "group": "continental-divide"
+    },
+    {
+      "id": "cd-glacier",
+      "name": "Continental Divide @ Glacier",
+      "lon": -113.7,
+      "lat": 48.7,
+      "type": "divide",
+      "source": "water-flow",
+      "z_ft": 10000.0,
+      "group": "continental-divide"
+    },
+    {
+      "id": "cd-yellowstone",
+      "name": "Divide near Yellowstone",
+      "lon": -110.4,
+      "lat": 44.5,
+      "type": "divide",
+      "source": "water-flow",
+      "z_ft": 10000.0,
+      "group": "continental-divide"
+    },
+    {
+      "id": "cd-wind-river",
+      "name": "Wind River Range crest",
+      "lon": -109.5,
+      "lat": 43.2,
+      "type": "divide",
+      "source": "water-flow",
+      "z_ft": 10000.0,
+      "group": "continental-divide"
+    },
+    {
+      "id": "cd-independence",
+      "name": "Independence Pass / CO crest",
+      "lon": -106.56,
+      "lat": 39.11,
+      "type": "divide",
+      "source": "water-flow",
+      "z_ft": 10000.0,
+      "group": "continental-divide"
+    },
+    {
+      "id": "cd-trail-ridge",
+      "name": "Trail Ridge / RMNP divide",
+      "lon": -105.75,
+      "lat": 40.4,
+      "type": "divide",
+      "source": "water-flow",
+      "z_ft": 10000.0,
+      "group": "continental-divide"
+    },
+    {
+      "id": "cd-cumbres",
+      "name": "Cumbres Pass / NM crest",
+      "lon": -106.6,
+      "lat": 37.0,
+      "type": "divide",
+      "source": "water-flow",
+      "z_ft": 10000.0,
+      "group": "continental-divide"
+    },
+    {
+      "id": "cd-animas",
+      "name": "Animas / San Juan crest",
+      "lon": -107.6,
+      "lat": 37.7,
+      "type": "divide",
+      "source": "water-flow",
+      "z_ft": 10000.0,
+      "group": "continental-divide"
+    },
+    {
+      "id": "cd-isthmus",
+      "name": "Isthmus of Panama",
+      "lon": -79.55,
+      "lat": 9.0,
+      "type": "divide",
+      "source": "water-flow",
+      "z_ft": 10000.0,
+      "group": "continental-divide"
+    },
+    {
+      "id": "col-headwaters",
+      "name": "Colorado Headwaters (La Poudre Pass)",
+      "lon": -105.78,
+      "lat": 40.47,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "colorado"
+    },
+    {
+      "id": "col-glenwood",
+      "name": "Glenwood Canyon",
+      "lon": -107.32,
+      "lat": 39.56,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "colorado"
+    },
+    {
+      "id": "col-moab",
+      "name": "Moab / Canyonlands",
+      "lon": -109.7,
+      "lat": 38.5,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "colorado"
+    },
+    {
+      "id": "col-lees-ferry",
+      "name": "Lee's Ferry",
+      "lon": -111.588,
+      "lat": 36.865,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "colorado"
+    },
+    {
+      "id": "col-grand-canyon",
+      "name": "Grand Canyon (Phantom Ranch)",
+      "lon": -112.096,
+      "lat": 36.1,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "colorado"
+    },
+    {
+      "id": "col-lake-mead",
+      "name": "Lake Mead",
+      "lon": -114.4,
+      "lat": 36.1,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "colorado"
+    },
+    {
+      "id": "col-yuma",
+      "name": "Yuma / Colorado River",
+      "lon": -114.62,
+      "lat": 32.73,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "colorado"
+    },
+    {
+      "id": "col-delta",
+      "name": "Colorado Delta \u2192 Gulf of California",
+      "lon": -114.8,
+      "lat": 31.75,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "colorado"
+    },
+    {
+      "id": "sea-arctic",
+      "name": "Arctic Ocean",
+      "lon": 0.0,
+      "lat": 80.0,
+      "type": "ocean",
+      "source": "water-flow",
+      "z_ft": 0.0,
+      "group": "seven-seas"
+    },
+    {
+      "id": "sea-n-atlantic",
+      "name": "North Atlantic",
+      "lon": -40.0,
+      "lat": 35.0,
+      "type": "ocean",
+      "source": "water-flow",
+      "z_ft": 0.0,
+      "group": "seven-seas"
+    },
+    {
+      "id": "sea-s-atlantic",
+      "name": "South Atlantic",
+      "lon": -15.0,
+      "lat": -30.0,
+      "type": "ocean",
+      "source": "water-flow",
+      "z_ft": 0.0,
+      "group": "seven-seas"
+    },
+    {
+      "id": "sea-n-pacific",
+      "name": "North Pacific",
+      "lon": -160.0,
+      "lat": 30.0,
+      "type": "ocean",
+      "source": "water-flow",
+      "z_ft": 0.0,
+      "group": "seven-seas"
+    },
+    {
+      "id": "sea-s-pacific",
+      "name": "South Pacific",
+      "lon": -140.0,
+      "lat": -30.0,
+      "type": "ocean",
+      "source": "water-flow",
+      "z_ft": 0.0,
+      "group": "seven-seas"
+    },
+    {
+      "id": "sea-indian",
+      "name": "Indian Ocean",
+      "lon": 75.0,
+      "lat": -20.0,
+      "type": "ocean",
+      "source": "water-flow",
+      "z_ft": 0.0,
+      "group": "seven-seas"
+    },
+    {
+      "id": "sea-southern",
+      "name": "Southern Ocean",
+      "lon": 0.0,
+      "lat": -60.0,
+      "type": "ocean",
+      "source": "water-flow",
+      "z_ft": 0.0,
+      "group": "seven-seas"
+    },
+    {
+      "id": "mouth-atlantic-stlawrence",
+      "name": "Atlantic mouth \u00b7 St. Lawrence",
+      "lon": -55.0,
+      "lat": 46.0,
+      "type": "ocean",
+      "source": "water-flow",
+      "z_ft": 0.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "mouth-gulf-mississippi",
+      "name": "Gulf mouth \u00b7 Mississippi",
+      "lon": -89.25,
+      "lat": 29.15,
+      "type": "ocean",
+      "source": "water-flow",
+      "z_ft": 0.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "mouth-pacific-colorado",
+      "name": "Pacific mouth \u00b7 Colorado",
+      "lon": -114.8,
+      "lat": 31.75,
+      "type": "ocean",
+      "source": "water-flow",
+      "z_ft": 0.0,
+      "group": "colorado"
+    },
+    {
+      "id": "hub-great-lakes",
+      "name": "Great Lakes Water Flow",
+      "lon": -87.5,
+      "lat": 45.0,
+      "type": "lake",
+      "source": "water-flow",
+      "z_ft": 600.0,
+      "group": "great-lakes"
+    },
+    {
+      "id": "hub-mississippi",
+      "name": "Mississippi Basin Flow",
+      "lon": -91.0,
+      "lat": 35.0,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "mississippi"
+    },
+    {
+      "id": "hub-divide",
+      "name": "Continental Divide",
+      "lon": -108.0,
+      "lat": 40.0,
+      "type": "divide",
+      "source": "water-flow",
+      "z_ft": 10000.0,
+      "group": "continental-divide"
+    },
+    {
+      "id": "hub-canyon-ocean",
+      "name": "Canyon \u2192 Ocean (Colorado)",
+      "lon": -112.1,
+      "lat": 36.1,
+      "type": "river",
+      "source": "water-flow",
+      "z_ft": 500.0,
+      "group": "colorado"
+    },
+    {
+      "id": "hub-seven-seas",
+      "name": "Seven Seas",
+      "lon": -40.0,
+      "lat": 20.0,
+      "type": "ocean",
+      "source": "water-flow",
+      "z_ft": 0.0,
+      "group": "seven-seas"
+    },
+    {
+      "id": "nps-osm-relation-163769",
+      "name": "Olympic National Park",
+      "lon": -123.9333035,
+      "lat": 47.8725162,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-174732",
+      "name": "Death Valley National Park",
+      "lon": -117.1387735,
+      "lat": 36.470433,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-175059",
+      "name": "Kings Canyon National Park",
+      "lon": -118.6583815,
+      "lat": 36.9152371,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-175060",
+      "name": "Sequoia National Park",
+      "lon": -118.5772445,
+      "lat": 36.4958686,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-183377",
+      "name": "Grand Canyon National Park",
+      "lon": -112.7834678,
+      "lat": 36.3078832,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-215231",
+      "name": "Redwood National Park",
+      "lon": -124.0042821,
+      "lat": 41.4479762,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-390960",
+      "name": "Rocky Mountain National Park",
+      "lon": -105.7036485,
+      "lat": 40.3557785,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-395552",
+      "name": "Black Canyon of the Gunnison National Park",
+      "lon": -107.72398,
+      "lat": 38.5721055,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-1242641",
+      "name": "Glacier National Park",
+      "lon": -113.8585586,
+      "lat": 48.6174039,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-1274747",
+      "name": "Crater Lake National Park",
+      "lon": -122.1342265,
+      "lat": 42.9287235,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-1286297",
+      "name": "Cuyahoga Valley National Park",
+      "lon": -81.5696883,
+      "lat": 41.2551016,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-1399219",
+      "name": "Mount Rainier National Park",
+      "lon": -121.711268,
+      "lat": 46.8543016,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-1453306",
+      "name": "Yellowstone National Park",
+      "lon": -110.4907364,
+      "lat": 44.6202658,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-1492555",
+      "name": "Grand Teton National Park",
+      "lon": -110.6855749,
+      "lat": 43.8109644,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-1643367",
+      "name": "Yosemite National Park",
+      "lon": -119.5428337,
+      "lat": 37.8392496,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-1870066",
+      "name": "Isle Royale National Park",
+      "lon": -88.7893161,
+      "lat": 47.692521,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-1999909",
+      "name": "Wolf Trap National Park for the Performing Arts",
+      "lon": -77.2665977,
+      "lat": 38.9373285,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-2131838",
+      "name": "Great Smoky Mountains National Park",
+      "lon": -83.5059667,
+      "lat": 35.6341466,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-2163707",
+      "name": "Everglades National Park",
+      "lon": -80.9547599,
+      "lat": 25.3713209,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-2176999",
+      "name": "Acadia National Park",
+      "lon": -68.3454826,
+      "lat": 44.2164066,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-2421537",
+      "name": "North Cascades National Park",
+      "lon": -121.135945,
+      "lat": 48.6852335,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-2998186",
+      "name": "Wind Cave National Park",
+      "lon": -103.4437351,
+      "lat": 43.5789364,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-3136144",
+      "name": "Hot Springs National Park",
+      "lon": -93.0662479,
+      "lat": 34.5291591,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-3593378",
+      "name": "Lake Clark National Park",
+      "lon": -153.2618486,
+      "lat": 60.6823407,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-3610473",
+      "name": "Denali National Park",
+      "lon": -150.6029689,
+      "lat": 63.2316471,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-3636334",
+      "name": "Channel Islands National Park",
+      "lon": -119.7393816,
+      "lat": 33.848682,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-4437721",
+      "name": "Dry Tortugas National Park",
+      "lon": -82.8666228,
+      "lat": 24.646585,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-4640162",
+      "name": "Petrified Forest National Park",
+      "lon": -109.7726295,
+      "lat": 34.9748237,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-4716641",
+      "name": "Bryce Canyon National Park",
+      "lon": -112.1786245,
+      "lat": 37.5706604,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-4716642",
+      "name": "Capitol Reef National Park",
+      "lon": -111.1427227,
+      "lat": 38.0665144,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-5548542",
+      "name": "Shenandoah National Park",
+      "lon": -78.5047926,
+      "lat": 38.4719231,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-5725308",
+      "name": "Great Sand Dunes National Park",
+      "lon": -105.6129965,
+      "lat": 37.7945111,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-5731065",
+      "name": "Badlands National Park",
+      "lon": -102.3936088,
+      "lat": 43.6993012,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-5749837",
+      "name": "Mesa Verde National Park",
+      "lon": -108.447151,
+      "lat": 37.2534732,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-5758583",
+      "name": "Zion National Park",
+      "lon": -113.0457173,
+      "lat": 37.3228207,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-5868384",
+      "name": "Arches National Park",
+      "lon": -109.5954032,
+      "lat": 38.725892,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-5953459",
+      "name": "Carlsbad Caverns National Park",
+      "lon": -104.5277656,
+      "lat": 32.1200334,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-5974781",
+      "name": "Great Basin National Park",
+      "lon": -114.2442563,
+      "lat": 38.9415863,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-6077677",
+      "name": "Glacier Bay National Park",
+      "lon": -136.8655607,
+      "lat": 58.8143132,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-6145614",
+      "name": "Joshua Tree National Park",
+      "lon": -115.8601108,
+      "lat": 33.8997644,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-6183160",
+      "name": "Pinnacles National Park",
+      "lon": -121.1733661,
+      "lat": 36.4862788,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-6207158",
+      "name": "Lassen Volcanic National Park",
+      "lon": -121.4121267,
+      "lat": 40.4970612,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-6414018",
+      "name": "Indiana Dunes National Park",
+      "lon": -87.0860264,
+      "lat": 41.6167731,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-6561033",
+      "name": "Wrangell-Saint Elias National Park",
+      "lon": -142.1323982,
+      "lat": 61.1810074,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-7025660",
+      "name": "Gates of the Arctic National Park",
+      "lon": -153.3869359,
+      "lat": 67.7508447,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-7058636",
+      "name": "Kobuk Valley National Park",
+      "lon": -159.0631116,
+      "lat": 67.3913556,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-9090352",
+      "name": "Katmai National Park",
+      "lon": -154.8894509,
+      "lat": 58.5047741,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-9107419",
+      "name": "Biscayne National Park",
+      "lon": -80.2250297,
+      "lat": 25.4998438,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-9529323",
+      "name": "Saguaro National Park",
+      "lon": -110.871167,
+      "lat": 32.228045,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-9563873",
+      "name": "Kenai Fjords National Park",
+      "lon": -150.2468306,
+      "lat": 59.8685748,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-9615817",
+      "name": "Mammoth Cave National Park",
+      "lon": -86.1457741,
+      "lat": 37.1840779,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-11116441",
+      "name": "Voyageurs National Park",
+      "lon": -92.8170794,
+      "lat": 48.4655596,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-12627717",
+      "name": "Gateway Arch National Park",
+      "lon": -90.1861104,
+      "lat": 38.624448,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-12627729",
+      "name": "Congaree National Park",
+      "lon": -80.7351161,
+      "lat": 33.7940409,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-13235948",
+      "name": "Theodore Roosevelt National Park",
+      "lon": -103.4368608,
+      "lat": 47.2599166,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-13624591",
+      "name": "Canyonlands National Park",
+      "lon": -109.9495251,
+      "lat": 38.233983,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-16056592",
+      "name": "Big Bend National Park",
+      "lon": -103.3107962,
+      "lat": 29.3331899,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-16101717",
+      "name": "Guadalupe Mountains National Park",
+      "lon": -104.8682685,
+      "lat": 31.9067945,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-18288647",
+      "name": "White Sands National Park",
+      "lon": -106.3081589,
+      "lat": 32.7645198,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-osm-relation-18298779",
+      "name": "New River Gorge National Park",
+      "lon": -81.0169339,
+      "lat": 37.9368817,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-curated-haleakal\u0101-national-park",
+      "name": "Haleakal\u0101 National Park",
+      "lon": -156.253,
+      "lat": 20.7204,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-curated-hawai\u02bbi-volcanoes-national-park",
+      "name": "Hawai\u02bbi Volcanoes National Park",
+      "lon": -155.283,
+      "lat": 19.4194,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-curated-national-park-of-american-samoa",
+      "name": "National Park of American Samoa",
+      "lon": -170.685,
+      "lat": -14.2583,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "nps-curated-virgin-islands-national-park",
+      "name": "Virgin Islands National Park",
+      "lon": -64.735,
+      "lat": 18.3333,
+      "type": "park",
+      "source": "us-national-parks",
+      "z_ft": 2000.0
+    },
+    {
+      "id": "mi-lower-peninsula",
+      "name": "Lower Peninsula",
+      "lon": -84.55,
+      "lat": 43.5,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-upper-peninsula",
+      "name": "Upper Peninsula",
+      "lon": -87.5,
+      "lat": 46.5,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "UP"
+    },
+    {
+      "id": "mi-mackinac-bridge",
+      "name": "Mackinac Bridge \u00b7 LP\u2194UP hinge",
+      "lon": -84.7267,
+      "lat": 45.8178,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "HINGE"
+    },
+    {
+      "id": "mi-lansing",
+      "name": "Lansing \u00b7 capital",
+      "lon": -84.5555,
+      "lat": 42.7336,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-east-lansing",
+      "name": "East Lansing",
+      "lon": -84.4838,
+      "lat": 42.7369,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-detroit",
+      "name": "Detroit",
+      "lon": -83.0458,
+      "lat": 42.3314,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-grand-rapids",
+      "name": "Grand Rapids",
+      "lon": -85.6681,
+      "lat": 42.9634,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-ann-arbor",
+      "name": "Ann Arbor",
+      "lon": -83.743,
+      "lat": 42.2808,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-traverse-city",
+      "name": "Traverse City",
+      "lon": -85.6206,
+      "lat": 44.7631,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-mackinaw-city",
+      "name": "Mackinaw City",
+      "lon": -84.9553,
+      "lat": 45.8686,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-marquette",
+      "name": "Marquette",
+      "lon": -87.3954,
+      "lat": 46.5436,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "UP"
+    },
+    {
+      "id": "mi-houghton",
+      "name": "Houghton",
+      "lon": -88.5694,
+      "lat": 47.1211,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "UP"
+    },
+    {
+      "id": "mi-sault",
+      "name": "Sault Ste. Marie",
+      "lon": -84.3456,
+      "lat": 46.4953,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "UP"
+    },
+    {
+      "id": "mi-isle-royale-rock",
+      "name": "Isle Royale (Rock Harbor)",
+      "lon": -89.246,
+      "lat": 48.239,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "UP"
+    },
+    {
+      "id": "mi-msu",
+      "name": "Michigan State University",
+      "lon": -84.4815,
+      "lat": 42.7249,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-umich",
+      "name": "University of Michigan",
+      "lon": -83.7382,
+      "lat": 42.278,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-wayne",
+      "name": "Wayne State University",
+      "lon": -83.0665,
+      "lat": 42.357,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-cmu",
+      "name": "Central Michigan University",
+      "lon": -84.248,
+      "lat": 43.59,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-wmu",
+      "name": "Western Michigan University",
+      "lon": -85.615,
+      "lat": 42.284,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-mtu",
+      "name": "Michigan Tech",
+      "lon": -88.545,
+      "lat": 47.117,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "UP"
+    },
+    {
+      "id": "mi-nmu",
+      "name": "Northern Michigan University",
+      "lon": -87.407,
+      "lat": 46.556,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "UP"
+    },
+    {
+      "id": "mi-pictured-rocks",
+      "name": "Pictured Rocks \u00b7 Watering Hole",
+      "lon": -86.3097,
+      "lat": 46.5434,
+      "type": "park",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "UP"
+    },
+    {
+      "id": "mi-porcupine",
+      "name": "Porcupine Mountains",
+      "lon": -88.85,
+      "lat": 46.75,
+      "type": "park",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "UP"
+    },
+    {
+      "id": "mi-sleeping-bear",
+      "name": "Sleeping Bear Dunes",
+      "lon": -86.05,
+      "lat": 44.88,
+      "type": "park",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-isle-royale",
+      "name": "Isle Royale NP",
+      "lon": -88.55,
+      "lat": 48.0,
+      "type": "park",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "UP"
+    },
+    {
+      "id": "mi-kendon",
+      "name": "Kendon Park \u00b7 first rung",
+      "lon": -84.54037,
+      "lat": 42.68853,
+      "type": "park",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-flint",
+      "name": "Flint",
+      "lon": -83.6875,
+      "lat": 43.0125,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-kettering",
+      "name": "Kettering University \u00b7 Flint",
+      "lon": -83.71,
+      "lat": 43.012,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "mi-um-flint",
+      "name": "UM-Flint",
+      "lon": -83.688,
+      "lat": 43.019,
+      "type": "city",
+      "source": "michigan-cad",
+      "z_ft": 800.0,
+      "region": "LP"
+    },
+    {
+      "id": "msp-osm-node-184585860",
+      "name": "Bewabic State Park Boat Launch",
+      "lon": -88.4273147,
+      "lat": 46.089838,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-184590357",
+      "name": "Tawas Point State Park",
+      "lon": -83.442172,
+      "lat": 44.2587665,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-185453332",
+      "name": "Duck Lake State Park Boat Launch",
+      "lon": -86.4031018,
+      "lat": 43.3417178,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-185514713",
+      "name": "Clear Lake State Park Boat Launch",
+      "lon": -84.1804534,
+      "lat": 45.1305138,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-354178736",
+      "name": "Hennepin Canal Parkway State Park",
+      "lon": -89.6481771,
+      "lat": 41.7844828,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-357392658",
+      "name": "Crane Creek State Park",
+      "lon": -83.1610339,
+      "lat": 41.6211595,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-367813065",
+      "name": "State Parks Central Warehouse",
+      "lon": -84.6478047,
+      "lat": 44.7452924,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-494174803",
+      "name": "Port Crescent State Park",
+      "lon": -83.0793993,
+      "lat": 43.9959432,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-728149956",
+      "name": "Holland State Park",
+      "lon": -86.2074342,
+      "lat": 42.7733086,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-791229406",
+      "name": "Pontiac Lake State Recreation Area",
+      "lon": -83.4394508,
+      "lat": 42.6701148,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-2412106950",
+      "name": "Lake Gogebic State Park Boat Launch",
+      "lon": -89.5655911,
+      "lat": 46.4558821,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-2412107320",
+      "name": "Porcupine Mountain State Park Boat Launch",
+      "lon": -89.6374762,
+      "lat": 46.8212842,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-2412107495",
+      "name": "Van Riper State Park Boat Launch",
+      "lon": -87.9936114,
+      "lat": 46.5206339,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-2919707575",
+      "name": "Straits State Park Modern",
+      "lon": -84.7219762,
+      "lat": 45.8544054,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-3296519578",
+      "name": "Lake Kegonsa State Park Boat Ramp",
+      "lon": -89.2241477,
+      "lat": 42.9696737,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-3381577059",
+      "name": "RV Camping @ Big Foot Beach State Park",
+      "lon": -88.4256133,
+      "lat": 42.5712604,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-3598828307",
+      "name": "Brimley State Park Boat Launch",
+      "lon": -84.5600296,
+      "lat": 46.4162438,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-3657825422",
+      "name": "Roche",
+      "lon": -89.8199274,
+      "lat": 44.0016471,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-3738133958",
+      "name": "Tahquamenon Falls State Park: Visitor Center",
+      "lon": -85.222748,
+      "lat": 46.6003922,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-3784474173",
+      "name": "Milliken State Park Lighthouse",
+      "lon": -83.0249649,
+      "lat": 42.3322574,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-4174645691",
+      "name": "State Park Service Center",
+      "lon": -82.7067197,
+      "lat": 41.6180704,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-4328272688",
+      "name": "Group Camp @ Potawatomi State Park",
+      "lon": -87.4116719,
+      "lat": 44.852613,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-4748120624",
+      "name": "State Park Meadows",
+      "lon": -88.307313,
+      "lat": 44.2344401,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-5310361081",
+      "name": "Lakeport State Park",
+      "lon": -82.4932432,
+      "lat": 43.1216012,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-5424716756",
+      "name": "Judge C.R. Magney State Park Historical Marker",
+      "lon": -90.0551087,
+      "lat": 47.8186345,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-7685257238",
+      "name": "Rib Mountain State Park Self",
+      "lon": -89.6834079,
+      "lat": 44.9204469,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-8088897406",
+      "name": "Bellevue State Park",
+      "lon": -90.4181473,
+      "lat": 42.2487739,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-9332786215",
+      "name": "Prophetstown State Park",
+      "lon": -89.9315763,
+      "lat": 41.6728849,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-10971461864",
+      "name": "South Haven Trailhead (Kal",
+      "lon": -86.2630814,
+      "lat": 42.4115433,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-11214380145",
+      "name": "State Park Footbridge at Pinestead Reef Resort",
+      "lon": -85.5513196,
+      "lat": 44.7476837,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-12023322543",
+      "name": "Fayette Historic State Park Contact Station",
+      "lon": -86.6632159,
+      "lat": 45.7193374,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-12365720990",
+      "name": "Fort Wilkins State Park Boat Launch",
+      "lon": -87.8762637,
+      "lat": 47.4655253,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-14278289742",
+      "name": "Warren Dunes State Park Gift Shop",
+      "lon": -86.6065149,
+      "lat": 41.9071901,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-node-14320311615",
+      "name": "Plants of Governor Nelson State Park",
+      "lon": -89.43741,
+      "lat": 43.1414404,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-way-6902010",
+      "name": "Rock Island State Park Road",
+      "lon": -86.8582031,
+      "lat": 45.4002713,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-way-8626571",
+      "name": "Lakelands Trail State Park",
+      "lon": -83.9669622,
+      "lat": 42.4608219,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-way-17508369",
+      "name": "East State Park Boundary Road",
+      "lon": -87.0097037,
+      "lat": 41.6788681,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-way-17761909",
+      "name": "South State Park Road",
+      "lon": -83.6782926,
+      "lat": 46.0427761,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-way-17789547",
+      "name": "Petoskey State Park",
+      "lon": -84.9078066,
+      "lat": 45.4083514,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    },
+    {
+      "id": "msp-osm-way-17810839",
+      "name": "McClain State Park Road",
+      "lon": -88.6120832,
+      "lat": 47.2358173,
+      "type": "park",
+      "source": "mi-state-parks",
+      "z_ft": 700.0
+    }
+  ]
+}

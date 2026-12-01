@@ -24,6 +24,7 @@ import { registerMichiganCadSource } from './sources/michigan-cad.js';
 import { registerParksSources } from './sources/parks.js';
 import { registerDepthHeightSource } from './sources/depth-height.js';
 import { registerWaterFlowSource } from './sources/water-flow.js';
+import { registerBodyKnnSource } from './sources/body-knn.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -52,6 +53,7 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerParksSources, endpointKeys: [], always: true },
   { register: registerDepthHeightSource, endpointKeys: [], always: true },
   { register: registerWaterFlowSource, endpointKeys: [], always: true },
+  { register: registerBodyKnnSource, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;

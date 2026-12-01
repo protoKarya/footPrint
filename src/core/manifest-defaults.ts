@@ -224,6 +224,11 @@ export function registerDefaultManifests(): void {
     capabilities: [...autoEnable],
     endpointKeys: [],
   });
+  registerSourceManifest({
+    id: 'body-knn',
+    capabilities: [...autoEnable],
+    endpointKeys: [],
+  });
 
   // ── Known locations (tutorial + E2E harness) ─────
   registerKnownLocation({
@@ -393,6 +398,16 @@ export function registerDefaultManifests(): void {
     description:
       'Arctic · North/South Atlantic · North/South Pacific · Indian · Southern — world ocean.',
     expectedSources: ['water-flow'],
+  });
+  registerKnownLocation({
+    id: 'body-knn',
+    name: 'Body KNN 3D — Distance · Type',
+    center: [39.5, -98.0],
+    zoom: 4,
+    description:
+      'Full 3D body grid — parks · rivers · mountains · canyons · divide · lakes · seas. ' +
+      'Neighbors by distance (k=5) OR type affinity (park↔river↔mountain…).',
+    expectedSources: ['body-knn', 'water-flow', 'depth-height', 'us-national-parks'],
   });
   registerKnownLocation({
     id: 'mi-state-parks',
