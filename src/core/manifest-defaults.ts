@@ -219,6 +219,11 @@ export function registerDefaultManifests(): void {
     capabilities: [...autoEnable],
     endpointKeys: [endpointKey('epqs')],
   });
+  registerSourceManifest({
+    id: 'water-flow',
+    capabilities: [...autoEnable],
+    endpointKeys: [],
+  });
 
   // ── Known locations (tutorial + E2E harness) ─────
   registerKnownLocation({
@@ -337,6 +342,57 @@ export function registerDefaultManifests(): void {
     zoom: 13,
     description: 'Carlsbad — surface HEIGHT + cavern DEPTH (~750 ft to Big Room).',
     expectedSources: ['depth-height', 'us-national-parks'],
+  });
+  registerKnownLocation({
+    id: 'water-flow',
+    name: 'Water Flow — Lakes · Divide · Seas',
+    center: [40.0, -95.0],
+    zoom: 3,
+    description:
+      'WATER FLOW CAD — Great Lakes · Mississippi · Continental Divide · ' +
+      'Colorado canyon→ocean · Seven Seas.',
+    expectedSources: ['water-flow', 'depth-height'],
+  });
+  registerKnownLocation({
+    id: 'great-lakes',
+    name: 'Great Lakes — Water Flow',
+    center: [45.0, -84.0],
+    zoom: 5,
+    description: 'All five Great Lakes → Niagara → St. Lawrence → Atlantic.',
+    expectedSources: ['water-flow'],
+  });
+  registerKnownLocation({
+    id: 'mississippi-river',
+    name: 'Mississippi — Headwaters to Gulf',
+    center: [37.0, -91.0],
+    zoom: 5,
+    description: 'Mississippi + Missouri + Ohio → Gulf of Mexico.',
+    expectedSources: ['water-flow'],
+  });
+  registerKnownLocation({
+    id: 'continental-divide',
+    name: 'Continental Divide',
+    center: [42.0, -110.0],
+    zoom: 4,
+    description: 'HEIGHT ridge — rain east→Atlantic/Gulf · rain west→Pacific.',
+    expectedSources: ['water-flow', 'depth-height'],
+  });
+  registerKnownLocation({
+    id: 'colorado-canyon-ocean',
+    name: 'Colorado — Canyon → Ocean',
+    center: [36.5, -112.0],
+    zoom: 5,
+    description: 'Rockies HEIGHT → Grand Canyon DEPTH → Gulf of California / Pacific.',
+    expectedSources: ['water-flow', 'depth-height', 'us-national-parks'],
+  });
+  registerKnownLocation({
+    id: 'seven-seas',
+    name: 'Seven Seas',
+    center: [10.0, -20.0],
+    zoom: 2,
+    description:
+      'Arctic · North/South Atlantic · North/South Pacific · Indian · Southern — world ocean.',
+    expectedSources: ['water-flow'],
   });
   registerKnownLocation({
     id: 'mi-state-parks',

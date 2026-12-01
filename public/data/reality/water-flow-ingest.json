@@ -1,0 +1,13 @@
+{
+  "ts": "2026-12-01T00:53:59Z",
+  "principle": "WATER FLOW \u2014 lakes \u00b7 rivers \u00b7 divide \u00b7 canyon\u2192ocean \u00b7 seven seas",
+  "groups": {
+    "great-lakes": 5,
+    "mississippi": 9,
+    "continental-divide": 9,
+    "colorado": 8,
+    "seven-seas": 7
+  },
+  "feature_count": 61,
+  "home_scrubbed": true
+}

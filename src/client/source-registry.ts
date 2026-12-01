@@ -23,6 +23,7 @@ import { registerCosmosTriSource } from './sources/cosmos-tri.js';
 import { registerMichiganCadSource } from './sources/michigan-cad.js';
 import { registerParksSources } from './sources/parks.js';
 import { registerDepthHeightSource } from './sources/depth-height.js';
+import { registerWaterFlowSource } from './sources/water-flow.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -50,6 +51,7 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerMichiganCadSource, endpointKeys: [], always: true },
   { register: registerParksSources, endpointKeys: [], always: true },
   { register: registerDepthHeightSource, endpointKeys: [], always: true },
+  { register: registerWaterFlowSource, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;
