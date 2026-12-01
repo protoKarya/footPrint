@@ -214,6 +214,11 @@ export function registerDefaultManifests(): void {
     coverage: LANSING_METRO_COVERAGE,
     endpointKeys: [],
   });
+  registerSourceManifest({
+    id: 'depth-height',
+    capabilities: [...autoEnable],
+    endpointKeys: [endpointKey('epqs')],
+  });
 
   // ── Known locations (tutorial + E2E harness) ─────
   registerKnownLocation({
@@ -274,6 +279,64 @@ export function registerDefaultManifests(): void {
       'All US National Parks (OSINT centroids) — Yellowstone to Isle Royale to Hawaiʻi. ' +
       'Parks CAD layer · BR@4422 remains control.',
     expectedSources: ['us-national-parks', 'mi-cad'],
+  });
+  registerKnownLocation({
+    id: 'depth-height',
+    name: 'Depth · Height — Canyon Peak Cave',
+    center: [36.5, -108.5],
+    zoom: 5,
+    description:
+      'DEPTH+HEIGHT CAD — Grand Canyon · Bryce · Smokies · Rockies · Sandia · Carlsbad. ' +
+      'USGS EPQS rim/peak ASL vs river/valley/cavern relief.',
+    expectedSources: ['depth-height', 'us-national-parks'],
+  });
+  registerKnownLocation({
+    id: 'grand-canyon',
+    name: 'Grand Canyon — Depth+Height',
+    center: [36.1, -112.1],
+    zoom: 11,
+    description: 'Grand Canyon — South/North Rim HEIGHT vs Colorado River DEPTH (EPQS relief).',
+    expectedSources: ['depth-height', 'us-national-parks', 'usgs-elevation'],
+  });
+  registerKnownLocation({
+    id: 'bryce-canyon',
+    name: 'Bryce Canyon — Depth+Height',
+    center: [37.62, -112.16],
+    zoom: 13,
+    description: 'Bryce Canyon — plateau rim HEIGHT vs amphitheater floor DEPTH.',
+    expectedSources: ['depth-height', 'us-national-parks'],
+  });
+  registerKnownLocation({
+    id: 'great-smoky',
+    name: 'Great Smoky Mountains — Height',
+    center: [35.56, -83.50],
+    zoom: 11,
+    description: 'Great Smokies — Clingmans Dome HEIGHT vs valley relief.',
+    expectedSources: ['depth-height', 'us-national-parks'],
+  });
+  registerKnownLocation({
+    id: 'rocky-mountain',
+    name: 'Rocky Mountain — Height',
+    center: [40.35, -105.65],
+    zoom: 11,
+    description: 'Rocky Mountain — Longs Peak / Trail Ridge HEIGHT vs Estes valley.',
+    expectedSources: ['depth-height', 'us-national-parks'],
+  });
+  registerKnownLocation({
+    id: 'sandia-mountains',
+    name: 'Sandia Mountains — Height',
+    center: [35.21, -106.45],
+    zoom: 11,
+    description: 'Sandia Crest HEIGHT vs Albuquerque foothills face relief.',
+    expectedSources: ['depth-height'],
+  });
+  registerKnownLocation({
+    id: 'carlsbad-caverns',
+    name: 'Carlsbad Caverns — Depth',
+    center: [32.175, -104.444],
+    zoom: 13,
+    description: 'Carlsbad — surface HEIGHT + cavern DEPTH (~750 ft to Big Room).',
+    expectedSources: ['depth-height', 'us-national-parks'],
   });
   registerKnownLocation({
     id: 'mi-state-parks',

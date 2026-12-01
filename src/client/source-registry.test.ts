@@ -25,6 +25,7 @@ vi.mock('./sources/mesh-ears.js', () => ({ registerMeshEarsSource: vi.fn() }));
 vi.mock('./sources/cosmos-tri.js', () => ({ registerCosmosTriSource: vi.fn() }));
 vi.mock('./sources/michigan-cad.js', () => ({ registerMichiganCadSource: vi.fn() }));
 vi.mock('./sources/parks.js', () => ({ registerParksSources: vi.fn() }));
+vi.mock('./sources/depth-height.js', () => ({ registerDepthHeightSource: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -38,6 +39,7 @@ import { registerMeshEarsSource } from './sources/mesh-ears.js';
 import { registerCosmosTriSource } from './sources/cosmos-tri.js';
 import { registerMichiganCadSource } from './sources/michigan-cad.js';
 import { registerParksSources } from './sources/parks.js';
+import { registerDepthHeightSource } from './sources/depth-height.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -55,6 +57,7 @@ beforeEach(() => {
   vi.mocked(registerCosmosTriSource).mockClear();
   vi.mocked(registerMichiganCadSource).mockClear();
   vi.mocked(registerParksSources).mockClear();
+  vi.mocked(registerDepthHeightSource).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -73,6 +76,7 @@ describe('registerAllSources', () => {
     expect(registerCosmosTriSource).toHaveBeenCalledTimes(1);
     expect(registerMichiganCadSource).toHaveBeenCalledTimes(1);
     expect(registerParksSources).toHaveBeenCalledTimes(1);
+    expect(registerDepthHeightSource).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

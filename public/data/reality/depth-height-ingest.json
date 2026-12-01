@@ -1,0 +1,191 @@
+{
+  "ts": "2026-12-01T00:49:14Z",
+  "summaries": [
+    {
+      "id": "grand-canyon",
+      "name": "Grand Canyon",
+      "kind": "canyon",
+      "height_ft": 6849.6,
+      "low_ft": 2430.0,
+      "relief_ft": 4419.5,
+      "depth_ft": 4419.5,
+      "cave_depth_ft": null,
+      "samples": [
+        {
+          "role": "south-rim",
+          "lon": -112.144,
+          "lat": 36.054,
+          "elev_ft": 6849.558491259355
+        },
+        {
+          "role": "north-rim",
+          "lon": -112.148,
+          "lat": 36.214,
+          "elev_ft": 6684.397112867236
+        },
+        {
+          "role": "colorado-river",
+          "lon": -112.09,
+          "lat": 36.1,
+          "elev_ft": 2430.0493432241747
+        },
+        {
+          "role": "phantom-ranch",
+          "lon": -112.096,
+          "lat": 36.1,
+          "elev_ft": 2594.9443936648586
+        }
+      ]
+    },
+    {
+      "id": "bryce-canyon",
+      "name": "Bryce Canyon",
+      "kind": "canyon",
+      "height_ft": 7990.8,
+      "low_ft": 7384.3,
+      "relief_ft": 606.5,
+      "depth_ft": 606.5,
+      "cave_depth_ft": null,
+      "samples": [
+        {
+          "role": "sunrise-point-rim",
+          "lon": -112.165,
+          "lat": 37.628,
+          "elev_ft": 7961.566208621816
+        },
+        {
+          "role": "inspiration-point",
+          "lon": -112.169,
+          "lat": 37.622,
+          "elev_ft": 7990.794199737559
+        },
+        {
+          "role": "amphitheater-floor",
+          "lon": -112.158,
+          "lat": 37.62,
+          "elev_ft": 7384.292157996816
+        }
+      ]
+    },
+    {
+      "id": "great-smoky",
+      "name": "Great Smoky Mountains",
+      "kind": "mountain",
+      "height_ft": 6643.5,
+      "low_ft": 1293.9,
+      "relief_ft": 5349.6,
+      "depth_ft": 5349.6,
+      "cave_depth_ft": null,
+      "samples": [
+        {
+          "role": "clingmans-dome",
+          "lon": -83.4985,
+          "lat": 35.5628,
+          "elev_ft": 6643.49114158121
+        },
+        {
+          "role": "newfound-gap",
+          "lon": -83.425,
+          "lat": 35.611,
+          "elev_ft": 5041.204098198447
+        },
+        {
+          "role": "gatlinburg-valley",
+          "lon": -83.51,
+          "lat": 35.714,
+          "elev_ft": 1293.9311363992333
+        }
+      ]
+    },
+    {
+      "id": "rocky-mountain",
+      "name": "Rocky Mountain",
+      "kind": "mountain",
+      "height_ft": 14250.5,
+      "low_ft": 7523.4,
+      "relief_ft": 6727.0,
+      "depth_ft": 6727.0,
+      "cave_depth_ft": null,
+      "samples": [
+        {
+          "role": "longs-peak",
+          "lon": -105.6151,
+          "lat": 40.2549,
+          "elev_ft": 14250.469513593749
+        },
+        {
+          "role": "trail-ridge-road",
+          "lon": -105.754,
+          "lat": 40.42,
+          "elev_ft": 11859.221750321854
+        },
+        {
+          "role": "estes-park-valley",
+          "lon": -105.521,
+          "lat": 40.377,
+          "elev_ft": 7523.422682206211
+        }
+      ]
+    },
+    {
+      "id": "sandia-mountains",
+      "name": "Sandia Mountains",
+      "kind": "mountain",
+      "height_ft": 10635.4,
+      "low_ft": 5522.0,
+      "relief_ft": 5113.4,
+      "depth_ft": 5113.4,
+      "cave_depth_ft": null,
+      "samples": [
+        {
+          "role": "sandia-crest",
+          "lon": -106.4494,
+          "lat": 35.2108,
+          "elev_ft": 10635.400346484375
+        },
+        {
+          "role": "sandia-peak-tram",
+          "lon": -106.48,
+          "lat": 35.193,
+          "elev_ft": 6511.712870878086
+        },
+        {
+          "role": "albuquerque-foothills",
+          "lon": -106.54,
+          "lat": 35.14,
+          "elev_ft": 5521.999345601611
+        }
+      ]
+    },
+    {
+      "id": "carlsbad-caverns",
+      "name": "Carlsbad Caverns",
+      "kind": "cavern",
+      "height_ft": 4404.2,
+      "low_ft": 4377.2,
+      "relief_ft": 27.0,
+      "depth_ft": 750,
+      "cave_depth_ft": 750,
+      "samples": [
+        {
+          "role": "visitor-center-surface",
+          "lon": -104.444,
+          "lat": 32.175,
+          "elev_ft": 4404.202099057822
+        },
+        {
+          "role": "natural-entrance",
+          "lon": -104.445,
+          "lat": 32.176,
+          "elev_ft": 4377.314189503183
+        },
+        {
+          "role": "big-room-projection",
+          "lon": -104.442,
+          "lat": 32.177,
+          "elev_ft": 4377.1764198531055
+        }
+      ]
+    }
+  ]
+}

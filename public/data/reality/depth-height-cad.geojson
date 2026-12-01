@@ -1,0 +1,937 @@
+{
+  "type": "FeatureCollection",
+  "name": "depth-height-cad",
+  "meta": {
+    "ts": "2026-12-01T00:49:14Z",
+    "principle": "DEPTH + HEIGHT \u2014 rim/peak ASL vs floor/river/cavern relief",
+    "source": "USGS EPQS feet + NPS cavern depth note",
+    "sites": [
+      "grand-canyon",
+      "bryce-canyon",
+      "great-smoky",
+      "rocky-mountain",
+      "sandia-mountains",
+      "carlsbad-caverns"
+    ],
+    "home_scrubbed": true
+  },
+  "summaries": [
+    {
+      "id": "grand-canyon",
+      "name": "Grand Canyon",
+      "kind": "canyon",
+      "height_ft": 6849.6,
+      "low_ft": 2430.0,
+      "relief_ft": 4419.5,
+      "depth_ft": 4419.5,
+      "cave_depth_ft": null,
+      "samples": [
+        {
+          "role": "south-rim",
+          "lon": -112.144,
+          "lat": 36.054,
+          "elev_ft": 6849.558491259355
+        },
+        {
+          "role": "north-rim",
+          "lon": -112.148,
+          "lat": 36.214,
+          "elev_ft": 6684.397112867236
+        },
+        {
+          "role": "colorado-river",
+          "lon": -112.09,
+          "lat": 36.1,
+          "elev_ft": 2430.0493432241747
+        },
+        {
+          "role": "phantom-ranch",
+          "lon": -112.096,
+          "lat": 36.1,
+          "elev_ft": 2594.9443936648586
+        }
+      ]
+    },
+    {
+      "id": "bryce-canyon",
+      "name": "Bryce Canyon",
+      "kind": "canyon",
+      "height_ft": 7990.8,
+      "low_ft": 7384.3,
+      "relief_ft": 606.5,
+      "depth_ft": 606.5,
+      "cave_depth_ft": null,
+      "samples": [
+        {
+          "role": "sunrise-point-rim",
+          "lon": -112.165,
+          "lat": 37.628,
+          "elev_ft": 7961.566208621816
+        },
+        {
+          "role": "inspiration-point",
+          "lon": -112.169,
+          "lat": 37.622,
+          "elev_ft": 7990.794199737559
+        },
+        {
+          "role": "amphitheater-floor",
+          "lon": -112.158,
+          "lat": 37.62,
+          "elev_ft": 7384.292157996816
+        }
+      ]
+    },
+    {
+      "id": "great-smoky",
+      "name": "Great Smoky Mountains",
+      "kind": "mountain",
+      "height_ft": 6643.5,
+      "low_ft": 1293.9,
+      "relief_ft": 5349.6,
+      "depth_ft": 5349.6,
+      "cave_depth_ft": null,
+      "samples": [
+        {
+          "role": "clingmans-dome",
+          "lon": -83.4985,
+          "lat": 35.5628,
+          "elev_ft": 6643.49114158121
+        },
+        {
+          "role": "newfound-gap",
+          "lon": -83.425,
+          "lat": 35.611,
+          "elev_ft": 5041.204098198447
+        },
+        {
+          "role": "gatlinburg-valley",
+          "lon": -83.51,
+          "lat": 35.714,
+          "elev_ft": 1293.9311363992333
+        }
+      ]
+    },
+    {
+      "id": "rocky-mountain",
+      "name": "Rocky Mountain",
+      "kind": "mountain",
+      "height_ft": 14250.5,
+      "low_ft": 7523.4,
+      "relief_ft": 6727.0,
+      "depth_ft": 6727.0,
+      "cave_depth_ft": null,
+      "samples": [
+        {
+          "role": "longs-peak",
+          "lon": -105.6151,
+          "lat": 40.2549,
+          "elev_ft": 14250.469513593749
+        },
+        {
+          "role": "trail-ridge-road",
+          "lon": -105.754,
+          "lat": 40.42,
+          "elev_ft": 11859.221750321854
+        },
+        {
+          "role": "estes-park-valley",
+          "lon": -105.521,
+          "lat": 40.377,
+          "elev_ft": 7523.422682206211
+        }
+      ]
+    },
+    {
+      "id": "sandia-mountains",
+      "name": "Sandia Mountains",
+      "kind": "mountain",
+      "height_ft": 10635.4,
+      "low_ft": 5522.0,
+      "relief_ft": 5113.4,
+      "depth_ft": 5113.4,
+      "cave_depth_ft": null,
+      "samples": [
+        {
+          "role": "sandia-crest",
+          "lon": -106.4494,
+          "lat": 35.2108,
+          "elev_ft": 10635.400346484375
+        },
+        {
+          "role": "sandia-peak-tram",
+          "lon": -106.48,
+          "lat": 35.193,
+          "elev_ft": 6511.712870878086
+        },
+        {
+          "role": "albuquerque-foothills",
+          "lon": -106.54,
+          "lat": 35.14,
+          "elev_ft": 5521.999345601611
+        }
+      ]
+    },
+    {
+      "id": "carlsbad-caverns",
+      "name": "Carlsbad Caverns",
+      "kind": "cavern",
+      "height_ft": 4404.2,
+      "low_ft": 4377.2,
+      "relief_ft": 27.0,
+      "depth_ft": 750,
+      "cave_depth_ft": 750,
+      "samples": [
+        {
+          "role": "visitor-center-surface",
+          "lon": -104.444,
+          "lat": 32.175,
+          "elev_ft": 4404.202099057822
+        },
+        {
+          "role": "natural-entrance",
+          "lon": -104.445,
+          "lat": 32.176,
+          "elev_ft": 4377.314189503183
+        },
+        {
+          "role": "big-room-projection",
+          "lon": -104.442,
+          "lat": 32.177,
+          "elev_ft": 4377.1764198531055
+        }
+      ]
+    }
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.144,
+          36.054
+        ]
+      },
+      "properties": {
+        "id": "grand-canyon-south-rim",
+        "name": "Grand Canyon \u00b7 south-rim",
+        "site": "grand-canyon",
+        "site_name": "Grand Canyon",
+        "kind": "elev-sample",
+        "role": "south-rim",
+        "elev_ft": 6849.6,
+        "elev_m": 2087.7,
+        "park": "Grand Canyon National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.148,
+          36.214
+        ]
+      },
+      "properties": {
+        "id": "grand-canyon-north-rim",
+        "name": "Grand Canyon \u00b7 north-rim",
+        "site": "grand-canyon",
+        "site_name": "Grand Canyon",
+        "kind": "elev-sample",
+        "role": "north-rim",
+        "elev_ft": 6684.4,
+        "elev_m": 2037.4,
+        "park": "Grand Canyon National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.09,
+          36.1
+        ]
+      },
+      "properties": {
+        "id": "grand-canyon-colorado-river",
+        "name": "Grand Canyon \u00b7 colorado-river",
+        "site": "grand-canyon",
+        "site_name": "Grand Canyon",
+        "kind": "elev-sample",
+        "role": "colorado-river",
+        "elev_ft": 2430.0,
+        "elev_m": 740.7,
+        "park": "Grand Canyon National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.096,
+          36.1
+        ]
+      },
+      "properties": {
+        "id": "grand-canyon-phantom-ranch",
+        "name": "Grand Canyon \u00b7 phantom-ranch",
+        "site": "grand-canyon",
+        "site_name": "Grand Canyon",
+        "kind": "elev-sample",
+        "role": "phantom-ranch",
+        "elev_ft": 2594.9,
+        "elev_m": 790.9,
+        "park": "Grand Canyon National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -112.144,
+            36.054
+          ],
+          [
+            -112.09,
+            36.1
+          ]
+        ]
+      },
+      "properties": {
+        "id": "grand-canyon-relief-axis",
+        "name": "Grand Canyon \u00b7 height\u2194depth axis",
+        "site": "grand-canyon",
+        "kind": "relief-axis",
+        "high_ft": 6849.6,
+        "low_ft": 2430.0,
+        "relief_ft": 4419.5,
+        "depth_ft": 4419.5,
+        "high_role": "south-rim",
+        "low_role": "colorado-river"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.144,
+          36.054
+        ]
+      },
+      "properties": {
+        "id": "grand-canyon-hub",
+        "name": "Grand Canyon",
+        "site": "grand-canyon",
+        "kind": "depth-height-hub",
+        "mountain_kind": "canyon",
+        "height_ft": 6849.6,
+        "height_m": 2087.7,
+        "depth_ft": 4419.5,
+        "depth_m": 1347.1,
+        "relief_ft": 4419.5,
+        "high_role": "south-rim",
+        "low_role": "colorado-river",
+        "cave_depth_ft": null,
+        "park": "Grand Canyon National Park",
+        "note": "HEIGHT = rim ASL \u00b7 DEPTH = rim\u2192river relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.165,
+          37.628
+        ]
+      },
+      "properties": {
+        "id": "bryce-canyon-sunrise-point-rim",
+        "name": "Bryce Canyon \u00b7 sunrise-point-rim",
+        "site": "bryce-canyon",
+        "site_name": "Bryce Canyon",
+        "kind": "elev-sample",
+        "role": "sunrise-point-rim",
+        "elev_ft": 7961.6,
+        "elev_m": 2426.7,
+        "park": "Bryce Canyon National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.169,
+          37.622
+        ]
+      },
+      "properties": {
+        "id": "bryce-canyon-inspiration-point",
+        "name": "Bryce Canyon \u00b7 inspiration-point",
+        "site": "bryce-canyon",
+        "site_name": "Bryce Canyon",
+        "kind": "elev-sample",
+        "role": "inspiration-point",
+        "elev_ft": 7990.8,
+        "elev_m": 2435.6,
+        "park": "Bryce Canyon National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.158,
+          37.62
+        ]
+      },
+      "properties": {
+        "id": "bryce-canyon-amphitheater-floor",
+        "name": "Bryce Canyon \u00b7 amphitheater-floor",
+        "site": "bryce-canyon",
+        "site_name": "Bryce Canyon",
+        "kind": "elev-sample",
+        "role": "amphitheater-floor",
+        "elev_ft": 7384.3,
+        "elev_m": 2250.7,
+        "park": "Bryce Canyon National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -112.169,
+            37.622
+          ],
+          [
+            -112.158,
+            37.62
+          ]
+        ]
+      },
+      "properties": {
+        "id": "bryce-canyon-relief-axis",
+        "name": "Bryce Canyon \u00b7 height\u2194depth axis",
+        "site": "bryce-canyon",
+        "kind": "relief-axis",
+        "high_ft": 7990.8,
+        "low_ft": 7384.3,
+        "relief_ft": 606.5,
+        "depth_ft": 606.5,
+        "high_role": "inspiration-point",
+        "low_role": "amphitheater-floor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.169,
+          37.622
+        ]
+      },
+      "properties": {
+        "id": "bryce-canyon-hub",
+        "name": "Bryce Canyon",
+        "site": "bryce-canyon",
+        "kind": "depth-height-hub",
+        "mountain_kind": "canyon",
+        "height_ft": 7990.8,
+        "height_m": 2435.6,
+        "depth_ft": 606.5,
+        "depth_m": 184.9,
+        "relief_ft": 606.5,
+        "high_role": "inspiration-point",
+        "low_role": "amphitheater-floor",
+        "cave_depth_ft": null,
+        "park": "Bryce Canyon National Park",
+        "note": "HEIGHT = plateau rim \u00b7 DEPTH = amphitheater hoodoo relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.4985,
+          35.5628
+        ]
+      },
+      "properties": {
+        "id": "great-smoky-clingmans-dome",
+        "name": "Great Smoky Mountains \u00b7 clingmans-dome",
+        "site": "great-smoky",
+        "site_name": "Great Smoky Mountains",
+        "kind": "elev-sample",
+        "role": "clingmans-dome",
+        "elev_ft": 6643.5,
+        "elev_m": 2024.9,
+        "park": "Great Smoky Mountains National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.425,
+          35.611
+        ]
+      },
+      "properties": {
+        "id": "great-smoky-newfound-gap",
+        "name": "Great Smoky Mountains \u00b7 newfound-gap",
+        "site": "great-smoky",
+        "site_name": "Great Smoky Mountains",
+        "kind": "elev-sample",
+        "role": "newfound-gap",
+        "elev_ft": 5041.2,
+        "elev_m": 1536.6,
+        "park": "Great Smoky Mountains National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.51,
+          35.714
+        ]
+      },
+      "properties": {
+        "id": "great-smoky-gatlinburg-valley",
+        "name": "Great Smoky Mountains \u00b7 gatlinburg-valley",
+        "site": "great-smoky",
+        "site_name": "Great Smoky Mountains",
+        "kind": "elev-sample",
+        "role": "gatlinburg-valley",
+        "elev_ft": 1293.9,
+        "elev_m": 394.4,
+        "park": "Great Smoky Mountains National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.4985,
+            35.5628
+          ],
+          [
+            -83.51,
+            35.714
+          ]
+        ]
+      },
+      "properties": {
+        "id": "great-smoky-relief-axis",
+        "name": "Great Smoky Mountains \u00b7 height\u2194depth axis",
+        "site": "great-smoky",
+        "kind": "relief-axis",
+        "high_ft": 6643.5,
+        "low_ft": 1293.9,
+        "relief_ft": 5349.6,
+        "depth_ft": 5349.6,
+        "high_role": "clingmans-dome",
+        "low_role": "gatlinburg-valley"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.4985,
+          35.5628
+        ]
+      },
+      "properties": {
+        "id": "great-smoky-hub",
+        "name": "Great Smoky Mountains",
+        "site": "great-smoky",
+        "kind": "depth-height-hub",
+        "mountain_kind": "mountain",
+        "height_ft": 6643.5,
+        "height_m": 2024.9,
+        "depth_ft": 5349.6,
+        "depth_m": 1630.5,
+        "relief_ft": 5349.6,
+        "high_role": "clingmans-dome",
+        "low_role": "gatlinburg-valley",
+        "cave_depth_ft": null,
+        "park": "Great Smoky Mountains National Park",
+        "note": "HEIGHT = Clingmans Dome \u00b7 DEPTH = ridge\u2192valley relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.6151,
+          40.2549
+        ]
+      },
+      "properties": {
+        "id": "rocky-mountain-longs-peak",
+        "name": "Rocky Mountain \u00b7 longs-peak",
+        "site": "rocky-mountain",
+        "site_name": "Rocky Mountain",
+        "kind": "elev-sample",
+        "role": "longs-peak",
+        "elev_ft": 14250.5,
+        "elev_m": 4343.5,
+        "park": "Rocky Mountain National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.754,
+          40.42
+        ]
+      },
+      "properties": {
+        "id": "rocky-mountain-trail-ridge-road",
+        "name": "Rocky Mountain \u00b7 trail-ridge-road",
+        "site": "rocky-mountain",
+        "site_name": "Rocky Mountain",
+        "kind": "elev-sample",
+        "role": "trail-ridge-road",
+        "elev_ft": 11859.2,
+        "elev_m": 3614.7,
+        "park": "Rocky Mountain National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.521,
+          40.377
+        ]
+      },
+      "properties": {
+        "id": "rocky-mountain-estes-park-valley",
+        "name": "Rocky Mountain \u00b7 estes-park-valley",
+        "site": "rocky-mountain",
+        "site_name": "Rocky Mountain",
+        "kind": "elev-sample",
+        "role": "estes-park-valley",
+        "elev_ft": 7523.4,
+        "elev_m": 2293.1,
+        "park": "Rocky Mountain National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -105.6151,
+            40.2549
+          ],
+          [
+            -105.521,
+            40.377
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rocky-mountain-relief-axis",
+        "name": "Rocky Mountain \u00b7 height\u2194depth axis",
+        "site": "rocky-mountain",
+        "kind": "relief-axis",
+        "high_ft": 14250.5,
+        "low_ft": 7523.4,
+        "relief_ft": 6727.0,
+        "depth_ft": 6727.0,
+        "high_role": "longs-peak",
+        "low_role": "estes-park-valley"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.6151,
+          40.2549
+        ]
+      },
+      "properties": {
+        "id": "rocky-mountain-hub",
+        "name": "Rocky Mountain",
+        "site": "rocky-mountain",
+        "kind": "depth-height-hub",
+        "mountain_kind": "mountain",
+        "height_ft": 14250.5,
+        "height_m": 4343.5,
+        "depth_ft": 6727.0,
+        "depth_m": 2050.4,
+        "relief_ft": 6727.0,
+        "high_role": "longs-peak",
+        "low_role": "estes-park-valley",
+        "cave_depth_ft": null,
+        "park": "Rocky Mountain National Park",
+        "note": "HEIGHT = Longs Peak \u00b7 DEPTH = peak\u2192valley relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.4494,
+          35.2108
+        ]
+      },
+      "properties": {
+        "id": "sandia-mountains-sandia-crest",
+        "name": "Sandia Mountains \u00b7 sandia-crest",
+        "site": "sandia-mountains",
+        "site_name": "Sandia Mountains",
+        "kind": "elev-sample",
+        "role": "sandia-crest",
+        "elev_ft": 10635.4,
+        "elev_m": 3241.7,
+        "park": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.48,
+          35.193
+        ]
+      },
+      "properties": {
+        "id": "sandia-mountains-sandia-peak-tram",
+        "name": "Sandia Mountains \u00b7 sandia-peak-tram",
+        "site": "sandia-mountains",
+        "site_name": "Sandia Mountains",
+        "kind": "elev-sample",
+        "role": "sandia-peak-tram",
+        "elev_ft": 6511.7,
+        "elev_m": 1984.8,
+        "park": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.54,
+          35.14
+        ]
+      },
+      "properties": {
+        "id": "sandia-mountains-albuquerque-foothills",
+        "name": "Sandia Mountains \u00b7 albuquerque-foothills",
+        "site": "sandia-mountains",
+        "site_name": "Sandia Mountains",
+        "kind": "elev-sample",
+        "role": "albuquerque-foothills",
+        "elev_ft": 5522.0,
+        "elev_m": 1683.1,
+        "park": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -106.4494,
+            35.2108
+          ],
+          [
+            -106.54,
+            35.14
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sandia-mountains-relief-axis",
+        "name": "Sandia Mountains \u00b7 height\u2194depth axis",
+        "site": "sandia-mountains",
+        "kind": "relief-axis",
+        "high_ft": 10635.4,
+        "low_ft": 5522.0,
+        "relief_ft": 5113.4,
+        "depth_ft": 5113.4,
+        "high_role": "sandia-crest",
+        "low_role": "albuquerque-foothills"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.4494,
+          35.2108
+        ]
+      },
+      "properties": {
+        "id": "sandia-mountains-hub",
+        "name": "Sandia Mountains",
+        "site": "sandia-mountains",
+        "kind": "depth-height-hub",
+        "mountain_kind": "mountain",
+        "height_ft": 10635.4,
+        "height_m": 3241.7,
+        "depth_ft": 5113.4,
+        "depth_m": 1558.6,
+        "relief_ft": 5113.4,
+        "high_role": "sandia-crest",
+        "low_role": "albuquerque-foothills",
+        "cave_depth_ft": null,
+        "park": null,
+        "note": "HEIGHT = Sandia Crest \u00b7 DEPTH = crest\u2192Rio Grande valley face"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.444,
+          32.175
+        ]
+      },
+      "properties": {
+        "id": "carlsbad-caverns-visitor-center-surface",
+        "name": "Carlsbad Caverns \u00b7 visitor-center-surface",
+        "site": "carlsbad-caverns",
+        "site_name": "Carlsbad Caverns",
+        "kind": "elev-sample",
+        "role": "visitor-center-surface",
+        "elev_ft": 4404.2,
+        "elev_m": 1342.4,
+        "park": "Carlsbad Caverns National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.445,
+          32.176
+        ]
+      },
+      "properties": {
+        "id": "carlsbad-caverns-natural-entrance",
+        "name": "Carlsbad Caverns \u00b7 natural-entrance",
+        "site": "carlsbad-caverns",
+        "site_name": "Carlsbad Caverns",
+        "kind": "elev-sample",
+        "role": "natural-entrance",
+        "elev_ft": 4377.3,
+        "elev_m": 1334.2,
+        "park": "Carlsbad Caverns National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.442,
+          32.177
+        ]
+      },
+      "properties": {
+        "id": "carlsbad-caverns-big-room-projection",
+        "name": "Carlsbad Caverns \u00b7 big-room-projection",
+        "site": "carlsbad-caverns",
+        "site_name": "Carlsbad Caverns",
+        "kind": "elev-sample",
+        "role": "big-room-projection",
+        "elev_ft": 4377.2,
+        "elev_m": 1334.2,
+        "park": "Carlsbad Caverns National Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -104.444,
+            32.175
+          ],
+          [
+            -104.442,
+            32.177
+          ]
+        ]
+      },
+      "properties": {
+        "id": "carlsbad-caverns-relief-axis",
+        "name": "Carlsbad Caverns \u00b7 height\u2194depth axis",
+        "site": "carlsbad-caverns",
+        "kind": "relief-axis",
+        "high_ft": 4404.2,
+        "low_ft": 4377.2,
+        "relief_ft": 27.0,
+        "depth_ft": 750,
+        "high_role": "visitor-center-surface",
+        "low_role": "big-room-projection"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.444,
+          32.175
+        ]
+      },
+      "properties": {
+        "id": "carlsbad-caverns-hub",
+        "name": "Carlsbad Caverns",
+        "site": "carlsbad-caverns",
+        "kind": "depth-height-hub",
+        "mountain_kind": "cavern",
+        "height_ft": 4404.2,
+        "height_m": 1342.4,
+        "depth_ft": 750,
+        "depth_m": 228.6,
+        "relief_ft": 27.0,
+        "high_role": "visitor-center-surface",
+        "low_role": "big-room-projection",
+        "cave_depth_ft": 750,
+        "park": "Carlsbad Caverns National Park",
+        "note": "HEIGHT = Guadalupe surface \u00b7 DEPTH = cavern below entrance (NPS ~750 ft to Big Room)"
+      }
+    }
+  ]
+}

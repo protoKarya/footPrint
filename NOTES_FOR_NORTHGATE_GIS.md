@@ -30,6 +30,7 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `us-national-parks` | All US National Parks (centroids) | `/data/reality/us-national-parks.geojson` |
 | `mi-state-parks` | Michigan State Parks / Rec Areas | `/data/reality/mi-state-parks.geojson` |
 | `lansing-city-parks` | Lansing metro city parks | `/data/reality/lansing-city-parks.geojson` |
+| `depth-height` | Canyon/peak/cave HEIGHT+DEPTH (EPQS) | `/data/reality/depth-height-cad.geojson` |
 
 ### Reality seed pack (`public/data/reality/`)
 
