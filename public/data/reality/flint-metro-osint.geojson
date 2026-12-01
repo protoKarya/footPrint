@@ -1,0 +1,650 @@
+{
+  "type": "FeatureCollection",
+  "name": "flint-metro-osint",
+  "meta": {
+    "ts": "2026-11-30T23:50:21Z",
+    "source": "Overpass"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6900211,
+          43.0161693
+        ]
+      },
+      "properties": {
+        "id": "osm-node-27023456",
+        "name": "Flint",
+        "kind": "tour-osm",
+        "osm": "node/27023456"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7335488,
+          43.0147301
+        ]
+      },
+      "properties": {
+        "id": "osm-node-61807551",
+        "name": "Ballenger Highway at McLaren Flint Hospital",
+        "kind": "tour-osm",
+        "osm": "node/61807551"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6524549,
+          43.0105829
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354004089",
+        "name": "WWCK-AM (Flint)",
+        "kind": "tour-osm",
+        "osm": "node/354004089"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6432881,
+          43.0208605
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354004146",
+        "name": "WFLT-AM (Flint)",
+        "kind": "tour-osm",
+        "osm": "node/354004146"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6899563,
+          43.0158606
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354005410",
+        "name": "WDZZ-FM (Flint)",
+        "kind": "tour-osm",
+        "osm": "node/354005410"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6524549,
+          43.0105829
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354005433",
+        "name": "WWCK-FM (Flint)",
+        "kind": "tour-osm",
+        "osm": "node/354005433"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6777338,
+          43.0203051
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354005451",
+        "name": "WFBE-FM (Flint)",
+        "kind": "tour-osm",
+        "osm": "node/354005451"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.66761,
+          43.0333011
+        ]
+      },
+      "properties": {
+        "id": "osm-node-367813548",
+        "name": "Flint Fire Station #5",
+        "kind": "tour-osm",
+        "osm": "node/367813548"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6515119,
+          43.0154753
+        ]
+      },
+      "properties": {
+        "id": "osm-node-1538895353",
+        "name": "Flint",
+        "kind": "tour-osm",
+        "osm": "node/1538895353"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.733333,
+          42.989083
+        ]
+      },
+      "properties": {
+        "id": "osm-node-4689174453",
+        "name": "Unitarian Universalist Congregation of Flint",
+        "kind": "tour-osm",
+        "osm": "node/4689174453"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6515957,
+          43.0156909
+        ]
+      },
+      "properties": {
+        "id": "osm-node-7030190951",
+        "name": "Flint",
+        "kind": "tour-osm",
+        "osm": "node/7030190951"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6516221,
+          43.0157225
+        ]
+      },
+      "properties": {
+        "id": "osm-node-8105727952",
+        "name": "Flint",
+        "kind": "tour-osm",
+        "osm": "node/8105727952"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7126632,
+          42.9886892
+        ]
+      },
+      "properties": {
+        "id": "osm-node-8173852302",
+        "name": "Flint Petroleum",
+        "kind": "tour-osm",
+        "osm": "node/8173852302"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7102772,
+          43.010957
+        ]
+      },
+      "properties": {
+        "id": "osm-node-9321302765",
+        "name": "Kettering University Mobility Research Center",
+        "kind": "tour-osm",
+        "osm": "node/9321302765"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7470378,
+          42.9859227
+        ]
+      },
+      "properties": {
+        "id": "osm-node-10847453085",
+        "name": "Miller Road at DEFY Flint",
+        "kind": "tour-osm",
+        "osm": "node/10847453085"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7471271,
+          42.9860189
+        ]
+      },
+      "properties": {
+        "id": "osm-node-10847453086",
+        "name": "Miller Road at DEFY Flint",
+        "kind": "tour-osm",
+        "osm": "node/10847453086"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6988979,
+          42.9975125
+        ]
+      },
+      "properties": {
+        "id": "osm-node-10873986750",
+        "name": "Flint Southwestern Academy",
+        "kind": "tour-osm",
+        "osm": "node/10873986750"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6989251,
+          42.9975559
+        ]
+      },
+      "properties": {
+        "id": "osm-node-10873986751",
+        "name": "Flint Southwestern Academy",
+        "kind": "tour-osm",
+        "osm": "node/10873986751"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6456189,
+          43.0484278
+        ]
+      },
+      "properties": {
+        "id": "osm-node-10874607816",
+        "name": "Averill Avenue at Boys and Girls Club of Greater Flint",
+        "kind": "tour-osm",
+        "osm": "node/10874607816"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6457351,
+          43.0484219
+        ]
+      },
+      "properties": {
+        "id": "osm-node-10874607817",
+        "name": "Averill Avenue at Boys and Girls Club of Greater Flint",
+        "kind": "tour-osm",
+        "osm": "node/10874607817"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.73337,
+          43.0147078
+        ]
+      },
+      "properties": {
+        "id": "osm-node-10895055973",
+        "name": "Ballenger Highway at McLaren Flint Hospital",
+        "kind": "tour-osm",
+        "osm": "node/10895055973"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7437931,
+          43.0466608
+        ]
+      },
+      "properties": {
+        "id": "osm-node-11100511309",
+        "name": "Flint Post Office",
+        "kind": "tour-osm",
+        "osm": "node/11100511309"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7388461,
+          42.9858609
+        ]
+      },
+      "properties": {
+        "id": "osm-node-12092050150",
+        "name": "Swartz Creek at Claude Avenue at Flint",
+        "kind": "tour-osm",
+        "osm": "node/12092050150"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6382421,
+          43.0217012
+        ]
+      },
+      "properties": {
+        "id": "osm-way-71730983",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/71730983"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6749617,
+          43.0471546
+        ]
+      },
+      "properties": {
+        "id": "osm-way-72012033",
+        "name": "Flint River",
+        "kind": "tour-osm",
+        "osm": "way/72012033"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.8338368,
+          43.1596464
+        ]
+      },
+      "properties": {
+        "id": "osm-way-72012034",
+        "name": "Flint River",
+        "kind": "tour-osm",
+        "osm": "way/72012034"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6945501,
+          43.0176502
+        ]
+      },
+      "properties": {
+        "id": "osm-way-72012081",
+        "name": "Flint River Trail",
+        "kind": "tour-osm",
+        "osm": "way/72012081"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6788413,
+          43.0041013
+        ]
+      },
+      "properties": {
+        "id": "osm-way-128687438",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/128687438"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6771186,
+          43.0047177
+        ]
+      },
+      "properties": {
+        "id": "osm-way-128687446",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/128687446"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6797742,
+          43.003765
+        ]
+      },
+      "properties": {
+        "id": "osm-way-128687454",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/128687454"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6779613,
+          43.0044164
+        ]
+      },
+      "properties": {
+        "id": "osm-way-128687457",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/128687457"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6932034,
+          42.9989425
+        ]
+      },
+      "properties": {
+        "id": "osm-way-161079326",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/161079326"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6822466,
+          43.0028755
+        ]
+      },
+      "properties": {
+        "id": "osm-way-161079344",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/161079344"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6869694,
+          43.0011784
+        ]
+      },
+      "properties": {
+        "id": "osm-way-161079345",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/161079345"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7107764,
+          42.9912686
+        ]
+      },
+      "properties": {
+        "id": "osm-way-161079351",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/161079351"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.683804,
+          43.0023175
+        ]
+      },
+      "properties": {
+        "id": "osm-way-161079353",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/161079353"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6830117,
+          43.0026005
+        ]
+      },
+      "properties": {
+        "id": "osm-way-161079356",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/161079356"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7110683,
+          42.9910983
+        ]
+      },
+      "properties": {
+        "id": "osm-way-161079360",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/161079360"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.730926,
+          42.9824096
+        ]
+      },
+      "properties": {
+        "id": "osm-way-161079363",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/161079363"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6657544,
+          43.0095583
+        ]
+      },
+      "properties": {
+        "id": "osm-way-179324820",
+        "name": "Flint Subdivision",
+        "kind": "tour-osm",
+        "osm": "way/179324820"
+      }
+    }
+  ]
+}

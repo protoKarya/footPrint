@@ -1,0 +1,1451 @@
+{
+  "type": "FeatureCollection",
+  "name": "msu-campus-osint",
+  "meta": {
+    "ts": "2026-11-30T22:53:03Z",
+    "source": "Overpass",
+    "bbox": "MSU"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4871356,
+          42.7288698
+        ]
+      },
+      "properties": {
+        "id": "osm-way-25886451",
+        "name": "IM Sports West",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/25886451"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4760425,
+          42.7256156
+        ]
+      },
+      "properties": {
+        "id": "osm-way-25886456",
+        "name": "Abrams Planetarium",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "planetarium",
+        "osm": "way/25886456"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4706333,
+          42.7264438
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26023442",
+        "name": "Floyd W. Owen Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26023442"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4709756,
+          42.7273685
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26023443",
+        "name": "Sarah Van Hoosen Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26023443"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4887829,
+          42.7296283
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26072749",
+        "name": "Demonstration Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26072749"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4900238,
+          42.7308874
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26072751",
+        "name": "Frederick Cowles Jenison Gymnasium & Field House",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/26072751"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4858609,
+          42.7317027
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26072752",
+        "name": "IM Sports Circle",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/26072752"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4832392,
+          42.7308764
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26072753",
+        "name": "Michigan State University Main Library",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "library",
+        "osm": "way/26072753"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4815682,
+          42.7296566
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26072755",
+        "name": "John A. Hannah Administration Building",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26072755"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.481739,
+          42.7304414
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26072756",
+        "name": "R. E. Olds Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26072756"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.481691,
+          42.7315533
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26072757",
+        "name": "Michigan State University Museum",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/26072757"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.490195,
+          42.7243297
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26094585",
+        "name": "Wallace K. and Grace Wonders Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26094585"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4885866,
+          42.7245149
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26094586",
+        "name": "Albert H. and Sarah A. Case Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26094586"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4890362,
+          42.7227927
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26094587",
+        "name": "Mathilda R. and Alfred G. Wilson Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26094587"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4885225,
+          42.7211803
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26094588",
+        "name": "James and Lynelle Holden Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26094588"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4819255,
+          42.7274851
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26094589",
+        "name": "Wells Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26094589"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.480885,
+          42.7265949
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26094590",
+        "name": "International Center",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26094590"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.47928,
+          42.7270777
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26094591",
+        "name": "Erickson Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26094591"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.482293,
+          42.7319553
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26095337",
+        "name": "John W. Beaumont Memorial Tower",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/26095337"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4920585,
+          42.7281547
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262201",
+        "name": "Jack Breslin Student Events Center",
+        "kind": "msu-osm",
+        "building": "stadium",
+        "amenity": null,
+        "osm": "way/26262201"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4893637,
+          42.7281652
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262203",
+        "name": "Munn Ice Arena",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/26262203"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4840499,
+          42.7325352
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262246",
+        "name": "Music Practice",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26262246"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4804136,
+          42.7320781
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262261",
+        "name": "Linton Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26262261"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4828334,
+          42.734194
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262298",
+        "name": "MSU Union",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26262298"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.486499,
+          42.7338253
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262303",
+        "name": "Elida Yakeley Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26262303"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4851429,
+          42.7339298
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262308",
+        "name": "Linda E. Landon Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26262308"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4845115,
+          42.7344859
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262314",
+        "name": "Louise H. Campbell Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26262314"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4861283,
+          42.7348143
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262318",
+        "name": "Mary Anne Mayo Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26262318"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4883146,
+          42.7342185
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262319",
+        "name": "Sarah Langdon Williams Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26262319"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4755051,
+          42.7247383
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262388",
+        "name": "Chemistry",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26262388"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4772091,
+          42.7247163
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262393",
+        "name": "Farrall Agricultural Engineering",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26262393"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4761775,
+          42.7240139
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262396",
+        "name": "Biomedical and Physical Sciences",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26262396"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4749095,
+          42.7237083
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262399",
+        "name": "Biochemistry",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26262399"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4734463,
+          42.7257253
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26262467",
+        "name": "Law College",
+        "kind": "msu-osm",
+        "building": "college",
+        "amenity": null,
+        "osm": "way/26262467"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4803784,
+          42.7291474
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26270807",
+        "name": "Computer Center",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26270807"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4765337,
+          42.7287613
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26270851",
+        "name": "Auditorium and Fairchild Theater",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "theatre",
+        "osm": "way/26270851"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4792514,
+          42.7310242
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26270890",
+        "name": "Justin S. Morrill Hall of Agriculture",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26270890"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4729488,
+          42.7312721
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26270903",
+        "name": "Theophilus Abbot Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26270903"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4740958,
+          42.7314287
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26270910",
+        "name": "Stevens T. Mason Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26270910"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4735749,
+          42.729275
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26270917",
+        "name": "Baker Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26270917"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.472916,
+          42.7292641
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26270922",
+        "name": "Geography",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26270922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4753879,
+          42.730598
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26270985",
+        "name": "Psychology",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26270985"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4754126,
+          42.7267055
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26270995",
+        "name": "Robert S. Shaw Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/26270995"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4812741,
+          42.7224279
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26271051",
+        "name": "Communication Arts and Sciences",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26271051"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4789347,
+          42.7224987
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26271064",
+        "name": "Natural Resources",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26271064"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4816044,
+          42.733998
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26363003",
+        "name": "Human Ecology",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26363003"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4792049,
+          42.7333287
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26363073",
+        "name": "Olin Memorial Health Center",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "clinic",
+        "osm": "way/26363073"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4779142,
+          42.733037
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26363092",
+        "name": "William Berkey Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26363092"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4764313,
+          42.7319528
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26363115",
+        "name": "Student Services",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26363115"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4781684,
+          42.7322742
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26363134",
+        "name": "Old Horticulture",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/26363134"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4750303,
+          42.7284548
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26363156",
+        "name": "Kresge Arts Center",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "arts_centre",
+        "osm": "way/26363156"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4791803,
+          42.7237038
+        ]
+      },
+      "properties": {
+        "id": "osm-way-32944853",
+        "name": "Trout Food Science",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/32944853"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4785621,
+          42.7241538
+        ]
+      },
+      "properties": {
+        "id": "osm-way-32944860",
+        "name": "Anthony Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/32944860"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4858823,
+          42.7213527
+        ]
+      },
+      "properties": {
+        "id": "osm-way-32944877",
+        "name": "Physical Plant",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/32944877"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4767992,
+          42.731181
+        ]
+      },
+      "properties": {
+        "id": "osm-way-34132897",
+        "name": "Natural Sciences Building",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/34132897"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4766063,
+          42.7301548
+        ]
+      },
+      "properties": {
+        "id": "osm-way-34132973",
+        "name": "Giltner Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/34132973"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.474305,
+          42.7226438
+        ]
+      },
+      "properties": {
+        "id": "osm-way-38698590",
+        "name": "Plant Biology Laboratories",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/38698590"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4698744,
+          42.7241063
+        ]
+      },
+      "properties": {
+        "id": "osm-way-97790972",
+        "name": "Ramp 3 (Lot 19)",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "parking",
+        "osm": "way/97790972"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4706257,
+          42.7239102
+        ]
+      },
+      "properties": {
+        "id": "osm-way-97790973",
+        "name": "Wharton Center for Performing Arts",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "arts_centre",
+        "osm": "way/97790973"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4802213,
+          42.7350113
+        ]
+      },
+      "properties": {
+        "id": "osm-way-103084137",
+        "name": "Charles Street Garage",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "parking",
+        "osm": "way/103084137"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4789242,
+          42.7346565
+        ]
+      },
+      "properties": {
+        "id": "osm-way-103084138",
+        "name": "Division Street Garage",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "parking",
+        "osm": "way/103084138"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4803517,
+          42.7335122
+        ]
+      },
+      "properties": {
+        "id": "osm-way-103086066",
+        "name": "Grand River Avenue Ramp",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "parking",
+        "osm": "way/103086066"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4791161,
+          42.7245513
+        ]
+      },
+      "properties": {
+        "id": "osm-way-103094516",
+        "name": "Anthony Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/103094516"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4809433,
+          42.7243358
+        ]
+      },
+      "properties": {
+        "id": "osm-way-103094635",
+        "name": "Engineering Building",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/103094635"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4790446,
+          42.7323162
+        ]
+      },
+      "properties": {
+        "id": "osm-way-104086443",
+        "name": "Marshall-Adams Hall",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/104086443"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4796037,
+          42.7325765
+        ]
+      },
+      "properties": {
+        "id": "osm-way-104086449",
+        "name": "Eustace-Cole Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/104086449"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4866476,
+          42.7248233
+        ]
+      },
+      "properties": {
+        "id": "osm-way-104218927",
+        "name": "Skandalaris Football Center",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/104218927"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4845492,
+          42.7223568
+        ]
+      },
+      "properties": {
+        "id": "osm-way-104220270",
+        "name": "IPF Landscape services",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/104220270"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.483177,
+          42.72144
+        ]
+      },
+      "properties": {
+        "id": "osm-way-104220541",
+        "name": "Public Safety",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "police",
+        "osm": "way/104220541"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4833909,
+          42.7227876
+        ]
+      },
+      "properties": {
+        "id": "osm-way-104221259",
+        "name": "Oyer Speech and Hearing",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/104221259"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4771808,
+          42.7242478
+        ]
+      },
+      "properties": {
+        "id": "osm-way-104221487",
+        "name": "Farral Agricultural Engineering Hall Prototype Assembly Building",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/104221487"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4845916,
+          42.7330102
+        ]
+      },
+      "properties": {
+        "id": "osm-way-109826387",
+        "name": "Alice B. Cowles House",
+        "kind": "msu-osm",
+        "building": "detached",
+        "amenity": null,
+        "osm": "way/109826387"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4708483,
+          42.7199729
+        ]
+      },
+      "properties": {
+        "id": "osm-way-156019849",
+        "name": "Regional Chilled Water Plant No. 1",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/156019849"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4765537,
+          42.7327462
+        ]
+      },
+      "properties": {
+        "id": "osm-way-224318338",
+        "name": "Eli and Edythe Broad Art Museum",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/224318338"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4873018,
+          42.7338169
+        ]
+      },
+      "properties": {
+        "id": "osm-way-241731111",
+        "name": "Maude Gilchrist Hall",
+        "kind": "msu-osm",
+        "building": "dormitory",
+        "amenity": null,
+        "osm": "way/241731111"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4793849,
+          42.7317582
+        ]
+      },
+      "properties": {
+        "id": "osm-way-241731333",
+        "name": "Chittenden Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/241731333"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4795153,
+          42.7314872
+        ]
+      },
+      "properties": {
+        "id": "osm-way-241731334",
+        "name": "Cook Hall",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/241731334"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4740159,
+          42.728439
+        ]
+      },
+      "properties": {
+        "id": "osm-way-241731335",
+        "name": "Alumni Memorial Chapel",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": "place_of_worship",
+        "osm": "way/241731335"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4731413,
+          42.722781
+        ]
+      },
+      "properties": {
+        "id": "osm-way-264550933",
+        "name": "Molecular Plant Sciences",
+        "kind": "msu-osm",
+        "building": "university",
+        "amenity": null,
+        "osm": "way/264550933"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.47115,
+          42.7209402
+        ]
+      },
+      "properties": {
+        "id": "osm-way-264550934",
+        "name": "Pegasus Critical Care",
+        "kind": "msu-osm",
+        "building": "yes",
+        "amenity": null,
+        "osm": "way/264550934"
+      }
+    }
+  ]
+}

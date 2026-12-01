@@ -1,0 +1,650 @@
+{
+  "type": "FeatureCollection",
+  "name": "detroit-metro-osint",
+  "meta": {
+    "ts": "2026-11-30T23:50:21Z",
+    "source": "Overpass"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0466403,
+          42.3315509
+        ]
+      },
+      "properties": {
+        "id": "osm-node-18994998",
+        "name": "Detroit",
+        "kind": "tour-osm",
+        "osm": "node/18994998"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0724358,
+          42.3677671
+        ]
+      },
+      "properties": {
+        "id": "osm-node-62748947",
+        "name": "Detroit",
+        "kind": "tour-osm",
+        "osm": "node/62748947"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.036163,
+          42.3154814
+        ]
+      },
+      "properties": {
+        "id": "osm-node-253570601",
+        "name": "Detroit-Windsor tunnel",
+        "kind": "tour-osm",
+        "osm": "node/253570601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0420555,
+          42.3285858
+        ]
+      },
+      "properties": {
+        "id": "osm-node-333433423",
+        "name": "Detroit-Windsor tunnel",
+        "kind": "tour-osm",
+        "osm": "node/333433423"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0397489,
+          42.3289817
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354005061",
+        "name": "WMXD-FM (Detroit)",
+        "kind": "tour-osm",
+        "osm": "node/354005061"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.1142727,
+          42.3737683
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354005065",
+        "name": "WDTR-FM (Detroit)",
+        "kind": "tour-osm",
+        "osm": "node/354005065"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0653181,
+          42.3574797
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354005093",
+        "name": "WGPR-FM (Detroit)",
+        "kind": "tour-osm",
+        "osm": "node/354005093"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.039773,
+          42.3289778
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354005124",
+        "name": "WWWW-FM (Detroit)",
+        "kind": "tour-osm",
+        "osm": "node/354005124"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0433073,
+          42.3297366
+        ]
+      },
+      "properties": {
+        "id": "osm-node-367813915",
+        "name": "Detroit Municipal Reference Library",
+        "kind": "tour-osm",
+        "osm": "node/367813915"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0436649,
+          42.3296818
+        ]
+      },
+      "properties": {
+        "id": "osm-node-367815302",
+        "name": "Detroit City Hall Adminstrative Office",
+        "kind": "tour-osm",
+        "osm": "node/367815302"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0791,
+          42.3733
+        ]
+      },
+      "properties": {
+        "id": "osm-node-367815306",
+        "name": "Detroit North End City Hall",
+        "kind": "tour-osm",
+        "osm": "node/367815306"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.040024,
+          42.3301679
+        ]
+      },
+      "properties": {
+        "id": "osm-node-604108306",
+        "name": "Renaissance Center",
+        "kind": "tour-osm",
+        "osm": "node/604108306"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.032007,
+          42.3304376
+        ]
+      },
+      "properties": {
+        "id": "osm-node-850894688",
+        "name": "Wheelhouse Detroit",
+        "kind": "tour-osm",
+        "osm": "node/850894688"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0445519,
+          42.3293043
+        ]
+      },
+      "properties": {
+        "id": "osm-node-1293799469",
+        "name": "The Spirit of Detroit",
+        "kind": "tour-osm",
+        "osm": "node/1293799469"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0724074,
+          42.3677258
+        ]
+      },
+      "properties": {
+        "id": "osm-node-1763554946",
+        "name": "Detroit",
+        "kind": "tour-osm",
+        "osm": "node/1763554946"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0630889,
+          42.3515575
+        ]
+      },
+      "properties": {
+        "id": "osm-node-2094258409",
+        "name": "WDET-FM (Detroit)",
+        "kind": "tour-osm",
+        "osm": "node/2094258409"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0617334,
+          42.3399572
+        ]
+      },
+      "properties": {
+        "id": "osm-node-2247220511",
+        "name": "An Office in Detroit Coworking Space",
+        "kind": "tour-osm",
+        "osm": "node/2247220511"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0577532,
+          42.3300386
+        ]
+      },
+      "properties": {
+        "id": "osm-node-2365997488",
+        "name": "Detroit Police Department HQ",
+        "kind": "tour-osm",
+        "osm": "node/2365997488"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0578873,
+          42.3302408
+        ]
+      },
+      "properties": {
+        "id": "osm-node-2365998223",
+        "name": "Detroit Fire Department HQ",
+        "kind": "tour-osm",
+        "osm": "node/2365998223"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0527996,
+          42.3323336
+        ]
+      },
+      "properties": {
+        "id": "osm-node-2411073461",
+        "name": "Detroit Police",
+        "kind": "tour-osm",
+        "osm": "node/2411073461"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.063996,
+          42.3594618
+        ]
+      },
+      "properties": {
+        "id": "osm-node-2558982038",
+        "name": "Detroit Film Theater",
+        "kind": "tour-osm",
+        "osm": "node/2558982038"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.9971851,
+          42.3551662
+        ]
+      },
+      "properties": {
+        "id": "osm-node-3308360566",
+        "name": "The Red Hook Detroit",
+        "kind": "tour-osm",
+        "osm": "node/3308360566"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0612132,
+          42.354497
+        ]
+      },
+      "properties": {
+        "id": "osm-node-3371173515",
+        "name": "Socra Tea Detroit",
+        "kind": "tour-osm",
+        "osm": "node/3371173515"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0658284,
+          42.3510967
+        ]
+      },
+      "properties": {
+        "id": "osm-node-3584317841",
+        "name": "Shinola Detroit",
+        "kind": "tour-osm",
+        "osm": "node/3584317841"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0472825,
+          42.3321342
+        ]
+      },
+      "properties": {
+        "id": "osm-node-3714088675",
+        "name": "Campus Martius",
+        "kind": "tour-osm",
+        "osm": "node/3714088675"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0516898,
+          42.3290691
+        ]
+      },
+      "properties": {
+        "id": "osm-node-3836283919",
+        "name": "I Am Detroit",
+        "kind": "tour-osm",
+        "osm": "node/3836283919"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0555064,
+          42.3303412
+        ]
+      },
+      "properties": {
+        "id": "osm-node-3838312721",
+        "name": "City Connect Detroit",
+        "kind": "tour-osm",
+        "osm": "node/3838312721"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0499231,
+          42.3335384
+        ]
+      },
+      "properties": {
+        "id": "osm-node-3838342342",
+        "name": "Detroit Institute of Music Education",
+        "kind": "tour-osm",
+        "osm": "node/3838342342"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0775604,
+          42.325468
+        ]
+      },
+      "properties": {
+        "id": "osm-node-4011519836",
+        "name": "Our/Detroit Distillery & Tasting Room",
+        "kind": "tour-osm",
+        "osm": "node/4011519836"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0570793,
+          42.3457613
+        ]
+      },
+      "properties": {
+        "id": "osm-node-4119748255",
+        "name": "Detroit One Coney Island",
+        "kind": "tour-osm",
+        "osm": "node/4119748255"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0420431,
+          42.3315929
+        ]
+      },
+      "properties": {
+        "id": "osm-node-4320277291",
+        "name": "City Market Detroit",
+        "kind": "tour-osm",
+        "osm": "node/4320277291"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0475231,
+          42.3326341
+        ]
+      },
+      "properties": {
+        "id": "osm-node-4505154725",
+        "name": "Campus Martius",
+        "kind": "tour-osm",
+        "osm": "node/4505154725"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.049804,
+          42.3359406
+        ]
+      },
+      "properties": {
+        "id": "osm-node-4661181833",
+        "name": "Detroit Sports Bar & Grill",
+        "kind": "tour-osm",
+        "osm": "node/4661181833"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0376416,
+          42.3282566
+        ]
+      },
+      "properties": {
+        "id": "osm-node-5005747022",
+        "name": "Ren Cen Plaza & Detroit Riverwalk",
+        "kind": "tour-osm",
+        "osm": "node/5005747022"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0460069,
+          42.3321383
+        ]
+      },
+      "properties": {
+        "id": "osm-node-5005747028",
+        "name": "Monroe Ave & Campus Martius",
+        "kind": "tour-osm",
+        "osm": "node/5005747028"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0690985,
+          42.3606226
+        ]
+      },
+      "properties": {
+        "id": "osm-node-5087399021",
+        "name": "Detroit Smoke & Vape Convenience Store",
+        "kind": "tour-osm",
+        "osm": "node/5087399021"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0773315,
+          42.3701652
+        ]
+      },
+      "properties": {
+        "id": "osm-node-5348331042",
+        "name": "Pure Detroit",
+        "kind": "tour-osm",
+        "osm": "node/5348331042"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0772474,
+          42.3700455
+        ]
+      },
+      "properties": {
+        "id": "osm-node-5349817297",
+        "name": "Detroit Gallery of Contemporary Crafts",
+        "kind": "tour-osm",
+        "osm": "node/5349817297"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0614342,
+          42.325095
+        ]
+      },
+      "properties": {
+        "id": "osm-node-5802645308",
+        "name": "Detroit Shawarma",
+        "kind": "tour-osm",
+        "osm": "node/5802645308"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0597404,
+          42.3262081
+        ]
+      },
+      "properties": {
+        "id": "osm-node-5802669233",
+        "name": "Studio Detroit",
+        "kind": "tour-osm",
+        "osm": "node/5802669233"
+      }
+    }
+  ]
+}

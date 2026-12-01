@@ -1,0 +1,569 @@
+{
+  "type": "FeatureCollection",
+  "name": "michigan-cad-anchors",
+  "meta": {
+    "ts": "2026-11-30T23:50:21Z",
+    "principle": "MY POINT = REALITY \u00b7 BR@4422 \u00b7 CAD expands to Lansing/MSU/LP/UP via OSINT",
+    "ingest": "curated OSINT anchors + EGLE PFAS + live MI Framework/Hydro via proxy",
+    "tour": "detroit-flint-lansing-mackinaw-sault",
+    "home_scrubbed": true,
+    "note": "Public CAD plate \u2014 home BR/houses omitted for shared HUD"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.55,
+          43.5
+        ]
+      },
+      "properties": {
+        "id": "lower-peninsula",
+        "name": "Lower Peninsula",
+        "kind": "region",
+        "region": "LP",
+        "zoom": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.5,
+          46.5
+        ]
+      },
+      "properties": {
+        "id": "upper-peninsula",
+        "name": "Upper Peninsula",
+        "kind": "region",
+        "region": "UP",
+        "zoom": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7267,
+          45.8178
+        ]
+      },
+      "properties": {
+        "id": "mackinac-bridge",
+        "name": "Mackinac Bridge \u00b7 LP\u2194UP hinge",
+        "kind": "hinge",
+        "region": "HINGE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5555,
+            42.7336
+          ],
+          [
+            -84.4815,
+            42.7249
+          ],
+          [
+            -83.0458,
+            42.3314
+          ],
+          [
+            -85.6681,
+            42.9634
+          ],
+          [
+            -85.6206,
+            44.7631
+          ],
+          [
+            -84.7267,
+            45.8178
+          ],
+          [
+            -87.3954,
+            46.5436
+          ],
+          [
+            -88.5694,
+            47.1211
+          ],
+          [
+            -84.3456,
+            46.4953
+          ]
+        ]
+      },
+      "properties": {
+        "id": "mi-organism-spine",
+        "name": "Michigan organism spine \u00b7 home\u2192Capitol\u2192MSU\u2192cities\u2192UP",
+        "kind": "spine",
+        "region": "MI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5555,
+          42.7336
+        ]
+      },
+      "properties": {
+        "id": "lansing",
+        "name": "Lansing \u00b7 capital",
+        "kind": "city",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4838,
+          42.7369
+        ]
+      },
+      "properties": {
+        "id": "east-lansing",
+        "name": "East Lansing",
+        "kind": "city",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0458,
+          42.3314
+        ]
+      },
+      "properties": {
+        "id": "detroit",
+        "name": "Detroit",
+        "kind": "city",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.6681,
+          42.9634
+        ]
+      },
+      "properties": {
+        "id": "grand-rapids",
+        "name": "Grand Rapids",
+        "kind": "city",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.743,
+          42.2808
+        ]
+      },
+      "properties": {
+        "id": "ann-arbor",
+        "name": "Ann Arbor",
+        "kind": "city",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.6206,
+          44.7631
+        ]
+      },
+      "properties": {
+        "id": "traverse-city",
+        "name": "Traverse City",
+        "kind": "city",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.9553,
+          45.8686
+        ]
+      },
+      "properties": {
+        "id": "mackinaw-city",
+        "name": "Mackinaw City",
+        "kind": "city",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.3954,
+          46.5436
+        ]
+      },
+      "properties": {
+        "id": "marquette",
+        "name": "Marquette",
+        "kind": "city",
+        "region": "UP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.5694,
+          47.1211
+        ]
+      },
+      "properties": {
+        "id": "houghton",
+        "name": "Houghton",
+        "kind": "city",
+        "region": "UP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3456,
+          46.4953
+        ]
+      },
+      "properties": {
+        "id": "sault",
+        "name": "Sault Ste. Marie",
+        "kind": "city",
+        "region": "UP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.246,
+          48.239
+        ]
+      },
+      "properties": {
+        "id": "isle-royale-rock",
+        "name": "Isle Royale (Rock Harbor)",
+        "kind": "city",
+        "region": "UP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4815,
+          42.7249
+        ]
+      },
+      "properties": {
+        "id": "msu",
+        "name": "Michigan State University",
+        "kind": "campus",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7382,
+          42.278
+        ]
+      },
+      "properties": {
+        "id": "umich",
+        "name": "University of Michigan",
+        "kind": "campus",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0665,
+          42.357
+        ]
+      },
+      "properties": {
+        "id": "wayne",
+        "name": "Wayne State University",
+        "kind": "campus",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.248,
+          43.59
+        ]
+      },
+      "properties": {
+        "id": "cmu",
+        "name": "Central Michigan University",
+        "kind": "campus",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.615,
+          42.284
+        ]
+      },
+      "properties": {
+        "id": "wmu",
+        "name": "Western Michigan University",
+        "kind": "campus",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.545,
+          47.117
+        ]
+      },
+      "properties": {
+        "id": "mtu",
+        "name": "Michigan Tech",
+        "kind": "campus",
+        "region": "UP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.407,
+          46.556
+        ]
+      },
+      "properties": {
+        "id": "nmu",
+        "name": "Northern Michigan University",
+        "kind": "campus",
+        "region": "UP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.3097,
+          46.5434
+        ]
+      },
+      "properties": {
+        "id": "pictured-rocks",
+        "name": "Pictured Rocks \u00b7 Watering Hole",
+        "kind": "park",
+        "region": "UP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.85,
+          46.75
+        ]
+      },
+      "properties": {
+        "id": "porcupine",
+        "name": "Porcupine Mountains",
+        "kind": "park",
+        "region": "UP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.05,
+          44.88
+        ]
+      },
+      "properties": {
+        "id": "sleeping-bear",
+        "name": "Sleeping Bear Dunes",
+        "kind": "park",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.55,
+          48.0
+        ]
+      },
+      "properties": {
+        "id": "isle-royale",
+        "name": "Isle Royale NP",
+        "kind": "park",
+        "region": "UP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54037,
+          42.68853
+        ]
+      },
+      "properties": {
+        "id": "kendon",
+        "name": "Kendon Park \u00b7 first rung",
+        "kind": "park",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6875,
+          43.0125
+        ]
+      },
+      "properties": {
+        "id": "flint",
+        "name": "Flint",
+        "kind": "city",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.71,
+          43.012
+        ]
+      },
+      "properties": {
+        "id": "kettering",
+        "name": "Kettering University \u00b7 Flint",
+        "kind": "campus",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.688,
+          43.019
+        ]
+      },
+      "properties": {
+        "id": "um-flint",
+        "name": "UM-Flint",
+        "kind": "campus",
+        "region": "LP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.0458,
+            42.3314
+          ],
+          [
+            -83.6875,
+            43.0125
+          ],
+          [
+            -84.5555,
+            42.7336
+          ],
+          [
+            -84.9553,
+            45.8686
+          ],
+          [
+            -84.7267,
+            45.8178
+          ],
+          [
+            -84.3456,
+            46.4953
+          ]
+        ]
+      },
+      "properties": {
+        "id": "mi-tour-detroit-flint-lansing-mackinaw-sault",
+        "name": "Tour \u00b7 Detroit\u2192Flint\u2192Lansing\u2192Mackinaw\u2192Sault",
+        "kind": "spine",
+        "region": "LP",
+        "tour": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,970 @@
+{
+  "type": "FeatureCollection",
+  "name": "lansing-metro-osint",
+  "meta": {
+    "ts": "2026-11-30T22:53:03Z",
+    "source": "Overpass"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5276482,
+          42.7178052
+        ]
+      },
+      "properties": {
+        "id": "osm-way-26261543",
+        "name": "Potter Park Zoo",
+        "kind": "lansing-osm",
+        "osm": "way/26261543"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.551142,
+          42.7292825
+        ]
+      },
+      "properties": {
+        "id": "osm-way-33643907",
+        "name": "CATA Transportation Center (CTC)",
+        "kind": "lansing-osm",
+        "osm": "way/33643907"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5534249,
+          42.7365916
+        ]
+      },
+      "properties": {
+        "id": "osm-way-39659734",
+        "name": "North Capitol Ramp",
+        "kind": "lansing-osm",
+        "osm": "way/39659734"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5534573,
+          42.7295216
+        ]
+      },
+      "properties": {
+        "id": "osm-way-39660181",
+        "name": "Capital Area District Library - Downtown Lansing",
+        "kind": "lansing-osm",
+        "osm": "way/39660181"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5554585,
+          42.7336054
+        ]
+      },
+      "properties": {
+        "id": "osm-way-39704561",
+        "name": "Michigan State Capitol",
+        "kind": "lansing-osm",
+        "osm": "way/39704561"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5339856,
+          42.7178715
+        ]
+      },
+      "properties": {
+        "id": "osm-way-40160609",
+        "name": "Potter Park",
+        "kind": "lansing-osm",
+        "osm": "way/40160609"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5583539,
+          42.7343081
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42164251",
+        "name": "Murray Van Wagner Transportation Building",
+        "kind": "lansing-osm",
+        "osm": "way/42164251"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5592124,
+          42.7340452
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42164253",
+        "name": "G. Mennen Williams State Office Building",
+        "kind": "lansing-osm",
+        "osm": "way/42164253"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5592567,
+          42.7331028
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42164254",
+        "name": "Stevens T. Mason State Office Building",
+        "kind": "lansing-osm",
+        "osm": "way/42164254"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.558138,
+          42.7329489
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42164255",
+        "name": "Richard H. Austin State Office Building",
+        "kind": "lansing-osm",
+        "osm": "way/42164255"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5481828,
+          42.7343002
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42276575",
+        "name": "Lansing Center",
+        "kind": "lansing-osm",
+        "osm": "way/42276575"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5533846,
+          42.7332768
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503687",
+        "name": "Romney Building",
+        "kind": "lansing-osm",
+        "osm": "way/42503687"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5511312,
+          42.7352553
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503689",
+        "name": "North Grand Ramp",
+        "kind": "lansing-osm",
+        "osm": "way/42503689"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5518398,
+          42.7356869
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503690",
+        "name": "230 North",
+        "kind": "lansing-osm",
+        "osm": "way/42503690"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.556203,
+          42.7320542
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503698",
+        "name": "Downtown Lansing Post Office",
+        "kind": "lansing-osm",
+        "osm": "way/42503698"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5550379,
+          42.7323478
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503699",
+        "name": "Michigan Senate Binsfeld Office Building",
+        "kind": "lansing-osm",
+        "osm": "way/42503699"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5543359,
+          42.7316294
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503701",
+        "name": "Blue Cross Blue Shield Blue Care Network of Michigan",
+        "kind": "lansing-osm",
+        "osm": "way/42503701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5518079,
+          42.7348832
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503754",
+        "name": "Capitol National Center",
+        "kind": "lansing-osm",
+        "osm": "way/42503754"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5576449,
+          42.7306435
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503774",
+        "name": "Elliott-Larsen Building",
+        "kind": "lansing-osm",
+        "osm": "way/42503774"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5498568,
+          42.7352558
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503975",
+        "name": "Accident Fund",
+        "kind": "lansing-osm",
+        "osm": "way/42503975"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5502795,
+          42.7331824
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503977",
+        "name": "GrandView Plaza",
+        "kind": "lansing-osm",
+        "osm": "way/42503977"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5502651,
+          42.7324888
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503978",
+        "name": "South Grand Ramp",
+        "kind": "lansing-osm",
+        "osm": "way/42503978"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5501631,
+          42.7314061
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503979",
+        "name": "State of Michigan Grand Tower",
+        "kind": "lansing-osm",
+        "osm": "way/42503979"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5518416,
+          42.7296521
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503980",
+        "name": "The Arbaugh",
+        "kind": "lansing-osm",
+        "osm": "way/42503980"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5517952,
+          42.7340612
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42503981",
+        "name": "One Michigan Ave.",
+        "kind": "lansing-osm",
+        "osm": "way/42503981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5533635,
+          42.7383178
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504156",
+        "name": "Mackinaw Building",
+        "kind": "lansing-osm",
+        "osm": "way/42504156"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5527474,
+          42.7393814
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504157",
+        "name": "Health and Human Services",
+        "kind": "lansing-osm",
+        "osm": "way/42504157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5532736,
+          42.7387308
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504158",
+        "name": "Dart Auditorium",
+        "kind": "lansing-osm",
+        "osm": "way/42504158"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5514283,
+          42.7383799
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504159",
+        "name": "Gannon Building",
+        "kind": "lansing-osm",
+        "osm": "way/42504159"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5500278,
+          42.7304906
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504162",
+        "name": "Michigan Department of Health and Human Services",
+        "kind": "lansing-osm",
+        "osm": "way/42504162"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5512723,
+          42.7369229
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504163",
+        "name": "Lansing Fire Station #1",
+        "kind": "lansing-osm",
+        "osm": "way/42504163"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5526881,
+          42.7378959
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504164",
+        "name": "Brent M. Knight Arts & Sciences Building",
+        "kind": "lansing-osm",
+        "osm": "way/42504164"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5533825,
+          42.7377111
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504165",
+        "name": "Abel B. Sykes, Jr. Technology and Learning Center",
+        "kind": "lansing-osm",
+        "osm": "way/42504165"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5527717,
+          42.7362394
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504381",
+        "name": "Washington Court Place",
+        "kind": "lansing-osm",
+        "osm": "way/42504381"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5511776,
+          42.7365074
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504383",
+        "name": "Academic and Office Facility",
+        "kind": "lansing-osm",
+        "osm": "way/42504383"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5544613,
+          42.7376934
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504385",
+        "name": "University Center",
+        "kind": "lansing-osm",
+        "osm": "way/42504385"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5527013,
+          42.7333671
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504706",
+        "name": "Washington Square Building",
+        "kind": "lansing-osm",
+        "osm": "way/42504706"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5560215,
+          42.7356288
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504709",
+        "name": "Saint Mary Cathedral",
+        "kind": "lansing-osm",
+        "osm": "way/42504709"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5565889,
+          42.7356932
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504710",
+        "name": "Diocesan Center",
+        "kind": "lansing-osm",
+        "osm": "way/42504710"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5564835,
+          42.7353656
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504713",
+        "name": "Saint Mary Cathedral Parish Hall",
+        "kind": "lansing-osm",
+        "osm": "way/42504713"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5549944,
+          42.7355457
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504722",
+        "name": "Roosevelt Parking Ramp",
+        "kind": "lansing-osm",
+        "osm": "way/42504722"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5549855,
+          42.7350043
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504912",
+        "name": "St. Paul's Episcopal Church",
+        "kind": "lansing-osm",
+        "osm": "way/42504912"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5515711,
+          42.7362116
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504915",
+        "name": "MEDC",
+        "kind": "lansing-osm",
+        "osm": "way/42504915"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5525483,
+          42.7369654
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504917",
+        "name": "Huron Building",
+        "kind": "lansing-osm",
+        "osm": "way/42504917"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.554342,
+          42.7350113
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504924",
+        "name": "Central United Methodist Church",
+        "kind": "lansing-osm",
+        "osm": "way/42504924"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5530692,
+          42.7354505
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42504928",
+        "name": "AT&T Lansing Main central office",
+        "kind": "lansing-osm",
+        "osm": "way/42504928"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.554421,
+          42.7309893
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42505110",
+        "name": "Cooley Law School",
+        "kind": "lansing-osm",
+        "osm": "way/42505110"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5534555,
+          42.7328639
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42505344",
+        "name": "Boji Tower",
+        "kind": "lansing-osm",
+        "osm": "way/42505344"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5528412,
+          42.7328636
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42505346",
+        "name": "Hollister Building",
+        "kind": "lansing-osm",
+        "osm": "way/42505346"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5529016,
+          42.730978
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42505359",
+        "name": "Knapp's Center",
+        "kind": "lansing-osm",
+        "osm": "way/42505359"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5534131,
+          42.7318795
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42505360",
+        "name": "Masonic Temple",
+        "kind": "lansing-osm",
+        "osm": "way/42505360"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5535883,
+          42.7323333
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42505361",
+        "name": "Billie S. Farnum Building",
+        "kind": "lansing-osm",
+        "osm": "way/42505361"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5490745,
+          42.7325218
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42505614",
+        "name": "Riverwalk Theatre",
+        "kind": "lansing-osm",
+        "osm": "way/42505614"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5483952,
+          42.7321536
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42505616",
+        "name": "Impression 5 Science Center",
+        "kind": "lansing-osm",
+        "osm": "way/42505616"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5480331,
+          42.7311825
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42505618",
+        "name": "R. E. Olds Transportation Museum",
+        "kind": "lansing-osm",
+        "osm": "way/42505618"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5491373,
+          42.733266
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42505619",
+        "name": "Chandler Plaza",
+        "kind": "lansing-osm",
+        "osm": "way/42505619"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5516134,
+          42.7319001
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42506267",
+        "name": "Atrium Office Center",
+        "kind": "lansing-osm",
+        "osm": "way/42506267"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5573036,
+          42.7368656
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42506270",
+        "name": "Ferris Park Towers Apartments",
+        "kind": "lansing-osm",
+        "osm": "way/42506270"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5544673,
+          42.7304398
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42511611",
+        "name": "South Capitol Ramp",
+        "kind": "lansing-osm",
+        "osm": "way/42511611"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5551479,
+          42.7301911
+        ]
+      },
+      "properties": {
+        "id": "osm-way-42511616",
+        "name": "Midtown Apartments",
+        "kind": "lansing-osm",
+        "osm": "way/42511616"
+      }
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+{
+  "type": "FeatureCollection",
+  "name": "mackinaw-sault-osint",
+  "meta": {
+    "ts": "2026-11-30T23:52:04Z",
+    "source": "Overpass-or-curated"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.727828,
+          45.783901
+        ]
+      },
+      "properties": {
+        "id": "osm-node-153963876",
+        "name": "Mackinaw City",
+        "kind": "tour-osm",
+        "osm": "node/153963876"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3536111,
+          46.4658333
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354017753",
+        "name": "Sault Ste Marie Living Word Church",
+        "kind": "tour-osm",
+        "osm": "node/354017753"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3447222,
+          46.4916667
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354017784",
+        "name": "Sault Ste Marie Wesleyan Church",
+        "kind": "tour-osm",
+        "osm": "node/354017784"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7270958,
+          45.7812326
+        ]
+      },
+      "properties": {
+        "id": "osm-node-354036266",
+        "name": "Mackinaw City Post Office",
+        "kind": "tour-osm",
+        "osm": "node/354036266"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3458616,
+          46.4974234
+        ]
+      },
+      "properties": {
+        "id": "osm-node-367814805",
+        "name": "Sault Ste Marie Police Department",
+        "kind": "tour-osm",
+        "osm": "node/367814805"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3241024,
+          46.5045883
+        ]
+      },
+      "properties": {
+        "id": "osm-node-1042029222",
+        "name": "Sault Ste. Marie Seaplane Base",
+        "kind": "tour-osm",
+        "osm": "node/1042029222"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3526943,
+          46.5135508
+        ]
+      },
+      "properties": {
+        "id": "osm-node-1386334664",
+        "name": "Sault Ste. Marie Canal National Historic Site",
+        "kind": "tour-osm",
+        "osm": "node/1386334664"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3377478,
+          46.5096875
+        ]
+      },
+      "properties": {
+        "id": "osm-node-1925799898",
+        "name": "Delta Hotels by Marriott Sault Ste. Marie Waterfront",
+        "kind": "tour-osm",
+        "osm": "node/1925799898"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.2978613,
+          46.4692017
+        ]
+      },
+      "properties": {
+        "id": "osm-node-2412107365",
+        "name": "Sault Ste Marie Boat Launch",
+        "kind": "tour-osm",
+        "osm": "node/2412107365"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3330301,
+          46.5126554
+        ]
+      },
+      "properties": {
+        "id": "osm-node-2698992940",
+        "name": "Sault Ste. Marie",
+        "kind": "tour-osm",
+        "osm": "node/2698992940"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4871504,
+          46.4962414
+        ]
+      },
+      "properties": {
+        "id": "osm-node-2698999341",
+        "name": "NAV Canada - Sault Ste. Marie Radiocommunication Site",
+        "kind": "tour-osm",
+        "osm": "node/2698999341"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3226582,
+          46.4941133
+        ]
+      },
+      "properties": {
+        "id": "osm-node-2919707574",
+        "name": "Soo Locks Campground",
+        "kind": "tour-osm",
+        "osm": "node/2919707574"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7163553,
+          45.8506178
+        ]
+      },
+      "properties": {
+        "id": "osm-node-3721629887",
+        "name": "Mackinac Bridge Overlook",
+        "kind": "tour-osm",
+        "osm": "node/3721629887"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7263831,
+          45.7811669
+        ]
+      },
+      "properties": {
+        "id": "osm-node-4139569682",
+        "name": "Mackinaw City Police Department",
+        "kind": "tour-osm",
+        "osm": "node/4139569682"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3453568,
+          46.4952422
+        ]
+      },
+      "properties": {
+        "id": "osm-node-4295625817",
+        "name": "Bethany Christian Services Sault Ste. Marie",
+        "kind": "tour-osm",
+        "osm": "node/4295625817"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3392194,
+          46.5120627
+        ]
+      },
+      "properties": {
+        "id": "osm-node-4545145090",
+        "name": "Galaxy Cinemas Sault Ste Marie",
+        "kind": "tour-osm",
+        "osm": "node/4545145090"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3355872,
+          46.5120569
+        ]
+      },
+      "properties": {
+        "id": "osm-node-4723246345",
+        "name": "Days Inn & Suites Sault Ste. Marie, ON",
+        "kind": "tour-osm",
+        "osm": "node/4723246345"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7306173,
+          45.7804378
+        ]
+      },
+      "properties": {
+        "id": "osm-node-5118425547",
+        "name": "Mackinaw City Trailhead",
+        "kind": "tour-osm",
+        "osm": "node/5118425547"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3224548,
+          46.4709666
+        ]
+      },
+      "properties": {
+        "id": "osm-node-6693414150",
+        "name": "Sault Ste. Marie Tribe of Chippewa Indians Enrollment Department",
+        "kind": "tour-osm",
+        "osm": "node/6693414150"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3384971,
+          46.5128214
+        ]
+      },
+      "properties": {
+        "id": "osm-node-6709190561",
+        "name": "Sault Ste. Marie Police -  Satellite Office",
+        "kind": "tour-osm",
+        "osm": "node/6709190561"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3384804,
+          46.5125437
+        ]
+      },
+      "properties": {
+        "id": "osm-node-6709190571",
+        "name": "Sault Ste. Marie Safe Communities Partnership",
+        "kind": "tour-osm",
+        "osm": "node/6709190571"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7263544,
+          45.7812457
+        ]
+      },
+      "properties": {
+        "id": "osm-node-8822745755",
+        "name": "Mackinaw City Fire Department Station 1",
+        "kind": "tour-osm",
+        "osm": "node/8822745755"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3405452,
+          46.4982121
+        ]
+      },
+      "properties": {
+        "id": "osm-node-9207647997",
+        "name": "Soo Locks, Sault Ste Marie, Michigan USA",
+        "kind": "tour-osm",
+        "osm": "node/9207647997"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3157938,
+          46.5276584
+        ]
+      },
+      "properties": {
+        "id": "osm-node-9837709623",
+        "name": "Primary Digital Marketing - Sault Ste. Marie",
+        "kind": "tour-osm",
+        "osm": "node/9837709623"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3593558,
+          46.4913522
+        ]
+      },
+      "properties": {
+        "id": "osm-node-10743962854",
+        "name": "Sault Ste. Marie Seventh-day Adventist Church",
+        "kind": "tour-osm",
+        "osm": "node/10743962854"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7273477,
+          45.7817935
+        ]
+      },
+      "properties": {
+        "id": "osm-node-11012516830",
+        "name": "Mackinaw City Popcorn Factory",
+        "kind": "tour-osm",
+        "osm": "node/11012516830"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7265565,
+          45.781229
+        ]
+      },
+      "properties": {
+        "id": "osm-node-11012516857",
+        "name": "Zips Mackinaw City Harley-Davidson",
+        "kind": "tour-osm",
+        "osm": "node/11012516857"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7250224,
+          45.7812617
+        ]
+      },
+      "properties": {
+        "id": "osm-node-11012516886",
+        "name": "Mackinaw City",
+        "kind": "tour-osm",
+        "osm": "node/11012516886"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3152778,
+          46.4983333
+        ]
+      },
+      "properties": {
+        "id": "osm-node-12092055378",
+        "name": "St. Marys River at Sault Ste. Marie",
+        "kind": "tour-osm",
+        "osm": "node/12092055378"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7209852,
+          45.7774591
+        ]
+      },
+      "properties": {
+        "id": "osm-node-12215100935",
+        "name": "Mackinaw City",
+        "kind": "tour-osm",
+        "osm": "node/12215100935"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7268792,
+          45.7767399
+        ]
+      },
+      "properties": {
+        "id": "osm-node-13327353617",
+        "name": "Tuck's Of Mackinaw City",
+        "kind": "tour-osm",
+        "osm": "node/13327353617"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3134411,
+          46.4914272
+        ]
+      },
+      "properties": {
+        "id": "osm-node-14407944971",
+        "name": "Original Soo Locks Boat Tours",
+        "kind": "tour-osm",
+        "osm": "node/14407944971"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3494529,
+          46.4993441
+        ]
+      },
+      "properties": {
+        "id": "osm-way-95348548",
+        "name": "Sault Ste Marie Post Office",
+        "kind": "tour-osm",
+        "osm": "way/95348548"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3480717,
+          46.4992745
+        ]
+      },
+      "properties": {
+        "id": "osm-way-95364810",
+        "name": "Sault Ste Mare Fire Station",
+        "kind": "tour-osm",
+        "osm": "way/95364810"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3402683,
+          46.5156955
+        ]
+      },
+      "properties": {
+        "id": "osm-way-178621822",
+        "name": "Sault Ste. Marie Fire Station 1",
+        "kind": "tour-osm",
+        "osm": "way/178621822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3088271,
+          46.5121034
+        ]
+      },
+      "properties": {
+        "id": "osm-way-200233653",
+        "name": "Sault Ste Marie Armoury",
+        "kind": "tour-osm",
+        "osm": "way/200233653"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3093075,
+          46.5115556
+        ]
+      },
+      "properties": {
+        "id": "osm-way-200233671",
+        "name": "Sault Ste Marie Armoury",
+        "kind": "tour-osm",
+        "osm": "way/200233671"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7236854,
+          45.7807999
+        ]
+      },
+      "properties": {
+        "id": "osm-way-223364847",
+        "name": "Mackinaw City Municipal Marina",
+        "kind": "tour-osm",
+        "osm": "way/223364847"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.6569338,
+          45.8138634
+        ]
+      },
+      "properties": {
+        "id": "osm-way-223482321",
+        "name": "Mackinaw City Ferry Route",
+        "kind": "tour-osm",
+        "osm": "way/223482321"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3938211,
+          46.4219383
+        ]
+      },
+      "properties": {
+        "id": "osm-way-262755871",
+        "name": "Sault Ste. Marie Rest Area",
+        "kind": "tour-osm",
+        "osm": "way/262755871"
+      }
+    }
+  ]
+}

@@ -146,7 +146,7 @@ export function registerMichiganSources(): void {
     name: 'Road Centerlines',
     category: 'Michigan',
     color: hexColorUnchecked('#78909C'),
-    minZoom: 15,
+    minZoom: 12,
     fetch: async (bounds) => {
       try {
         return await liveFramework(FW_LAYERS.roads, bounds, 'NME,LABEL');

@@ -191,6 +191,29 @@ export function registerDefaultManifests(): void {
     coverage: LANSING_METRO_COVERAGE,
     endpointKeys: [endpointKey('overpass')],
   });
+  registerSourceManifest({
+    id: 'mi-cad',
+    capabilities: [...autoEnable],
+    coverage: MICHIGAN_COVERAGE,
+    endpointKeys: [],
+  });
+  registerSourceManifest({
+    id: 'us-national-parks',
+    capabilities: [...autoEnable],
+    endpointKeys: [],
+  });
+  registerSourceManifest({
+    id: 'mi-state-parks',
+    capabilities: [...autoEnable],
+    coverage: MICHIGAN_COVERAGE,
+    endpointKeys: [],
+  });
+  registerSourceManifest({
+    id: 'lansing-city-parks',
+    capabilities: [...autoEnable],
+    coverage: LANSING_METRO_COVERAGE,
+    endpointKeys: [],
+  });
 
   // ── Known locations (tutorial + E2E harness) ─────
   registerKnownLocation({
@@ -242,6 +265,124 @@ export function registerDefaultManifests(): void {
     expectedSources: ['osm-buildings', 'parcels', 'mi-roads'],
   });
 
+  registerKnownLocation({
+    id: 'us-national-parks',
+    name: 'US National Parks — Nationwide',
+    center: [39.8, -98.5],
+    zoom: 4,
+    description:
+      'All US National Parks (OSINT centroids) — Yellowstone to Isle Royale to Hawaiʻi. ' +
+      'Parks CAD layer · BR@4422 remains control.',
+    expectedSources: ['us-national-parks', 'mi-cad'],
+  });
+  registerKnownLocation({
+    id: 'mi-state-parks',
+    name: 'Michigan State Parks',
+    center: [44.3, -85.5],
+    zoom: 7,
+    description:
+      'Michigan State Parks + Recreation Areas — DNR OSINT plate across LP and UP.',
+    expectedSources: ['mi-state-parks', 'mi-counties', 'mi-cad'],
+  });
+
+  // ── Michigan CAD scale — Lansing · MSU · LP · UP ──
+  registerKnownLocation({
+    id: 'lansing-metro',
+    name: 'Lansing Metro — Capital CAD',
+    center: [42.72, -84.53],
+    zoom: 12,
+    description:
+      'Lansing + East Lansing metro — Capitol, Red Cedar, city parks, CATA, zoning, PFAS. ' +
+      'OSINT pours in; BR@4422 remains control.',
+    expectedSources: ['lansing-city-parks', 'mi-cad', 'mi-counties', 'mi-pfas', 'lansing-zoning', 'cata-stops'],
+  });
+  registerKnownLocation({
+    id: 'msu-wide',
+    name: 'MSU Campus — Wide CAD',
+    center: [42.7249, -84.4815],
+    zoom: 14,
+    description:
+      'Michigan State University wide plate — OSM campus ingest + parcels + power. ' +
+      'Spartan Stadium · Red Cedar · East Lansing edge.',
+    expectedSources: ['mi-cad', 'osm-buildings', 'osm-power', 'parcels', 'mi-roads'],
+  });
+  registerKnownLocation({
+    id: 'lower-peninsula',
+    name: 'Lower Peninsula — Statewide CAD',
+    center: [43.5, -84.55],
+    zoom: 7,
+    description:
+      'Lower Peninsula organism view — counties, PFAS, hydro, rail, CAD spine from 4422. ' +
+      'Live MI Geographic Framework + EGLE OSINT.',
+    expectedSources: ['mi-cad', 'mi-counties', 'mi-pfas', 'mi-rail', 'mi-lakes'],
+  });
+  registerKnownLocation({
+    id: 'upper-peninsula',
+    name: 'Upper Peninsula — Superior CAD',
+    center: [46.5, -87.5],
+    zoom: 7,
+    description:
+      'Upper Peninsula — Marquette, Houghton/MTU, Pictured Rocks, Isle Royale, Soo. ' +
+      'Watering Hole + Lake Superior CAD.',
+    expectedSources: ['mi-cad', 'mi-counties', 'mi-pfas', 'mi-lakes', 'osm-water'],
+  });
+  registerKnownLocation({
+    id: 'detroit',
+    name: 'Detroit — Metro Anchor',
+    center: [42.3314, -83.0458],
+    zoom: 12,
+    description:
+      'Detroit metro — Wayne State, Campus Martius, Belle Isle, riverfront. ' +
+      'Tour stop 1 · southeast LP CAD hinge.',
+    expectedSources: ['mi-cad', 'mi-counties', 'mi-roads', 'osm-buildings', 'mi-pfas'],
+  });
+  registerKnownLocation({
+    id: 'flint',
+    name: 'Flint — Genesee CAD',
+    center: [43.0125, -83.6875],
+    zoom: 12,
+    description:
+      'Flint — Kettering · UM-Flint · tour stop Detroit→Lansing. ' +
+      'Genesee County CAD on the organism spine.',
+    expectedSources: ['mi-cad', 'mi-counties', 'mi-roads', 'osm-buildings', 'mi-pfas'],
+  });
+  registerKnownLocation({
+    id: 'mackinaw-city',
+    name: 'Mackinaw City — Straits Gate',
+    center: [45.8686, -84.9553],
+    zoom: 12,
+    description:
+      'Mackinaw City — tip of Lower Peninsula before the Bridge. ' +
+      'Tour stop · LP gate toward the Soo.',
+    expectedSources: ['mi-cad', 'mi-counties', 'mi-roads', 'osm-water'],
+  });
+  registerKnownLocation({
+    id: 'sault-ste-marie',
+    name: 'Sault Ste. Marie — Soo Locks',
+    center: [46.4953, -84.3456],
+    zoom: 12,
+    description:
+      'Sault Ste. Marie — Soo Locks · International Bridge · UP east gate. ' +
+      'Tour end · Superior shipping hinge.',
+    expectedSources: ['mi-cad', 'mi-counties', 'mi-lakes', 'osm-water', 'osm-buildings'],
+  });
+  registerKnownLocation({
+    id: 'marquette',
+    name: 'Marquette — UP Heart',
+    center: [46.5436, -87.3954],
+    zoom: 12,
+    description: 'Marquette + NMU — Upper Peninsula heart city on Superior.',
+    expectedSources: ['mi-cad', 'mi-counties', 'osm-buildings', 'mi-lakes'],
+  });
+  registerKnownLocation({
+    id: 'mackinac',
+    name: 'Mackinac Bridge — LP↔UP Hinge',
+    center: [45.8178, -84.7267],
+    zoom: 11,
+    description: 'Mackinac Bridge — Lower↔Upper Peninsula hinge on the organism spine.',
+    expectedSources: ['mi-cad', 'mi-counties', 'mi-roads', 'osm-water'],
+  });
+
   // ── The Watering Hole — Lake Superior, Upper Peninsula ──
   registerKnownLocation({
     id: 'watering-hole',
@@ -252,7 +393,7 @@ export function registerDefaultManifests(): void {
       'Pictured Rocks, Lake Superior — where all primals meet. ' +
       'Freshwater meeting point, ecoPrimals shared knowledge layer. ' +
       'Grand Portal Point on the largest freshwater lake on Earth.',
-    expectedSources: ['osm-water', 'usgs-elevation', 'osm-buildings'],
+    expectedSources: ['mi-cad', 'osm-water', 'usgs-elevation', 'osm-buildings'],
   });
 
   // ── Gaia Basecamps — Two Houses, One Organism ──
@@ -280,10 +421,10 @@ export function registerDefaultManifests(): void {
   registerKnownLocation({
     id: 'southgate-samantha',
     name: 'Southgate × Samantha — Reality Seed Corner',
-    center: [42.68807, -84.54257],
-    zoom: 18,
+    center: [42.6886042, -84.5432722],
+    zoom: 19,
     description:
-      'NW curb Southgate×Samantha · IMAGE BR LOCK · cropped aerial georef. ' +
+      '4422 Southgate RED/GREEN cosmos control · BR mid House1+garage (not SE curb artifact). ' +
       'Project: projects/southgate-samantha.json · canonical protoKarya/footPrint.',
     expectedSources: ['osm-buildings', 'parcels', 'osm-power'],
   });

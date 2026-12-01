@@ -20,6 +20,8 @@ import { registerCataSource } from './sources/cata.js';
 import { registerGateBodySource } from './sources/gates.js';
 import { registerMeshEarsSource } from './sources/mesh-ears.js';
 import { registerCosmosTriSource } from './sources/cosmos-tri.js';
+import { registerMichiganCadSource } from './sources/michigan-cad.js';
+import { registerParksSources } from './sources/parks.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -44,6 +46,8 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerGateBodySource, endpointKeys: [], always: true },
   { register: registerMeshEarsSource, endpointKeys: [], always: true },
   { register: registerCosmosTriSource, endpointKeys: [], always: true },
+  { register: registerMichiganCadSource, endpointKeys: [], always: true },
+  { register: registerParksSources, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;

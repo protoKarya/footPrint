@@ -1,0 +1,21 @@
+{
+  "ts": "2026-11-30T22:53:03Z",
+  "wave": "michigan-cad-osint-live",
+  "pfas": 0,
+  "cad_anchors": 30,
+  "live_endpoints": [
+    "mi-framework (counties/roads/rail/schools)",
+    "mi-hydro (lines/polys/lakes)",
+    "mi-pfas",
+    "overpass OSM"
+  ],
+  "knowns_next": [
+    "lansing-metro",
+    "msu-wide",
+    "lower-peninsula",
+    "upper-peninsula",
+    "detroit",
+    "marquette",
+    "mackinac"
+  ]
+}

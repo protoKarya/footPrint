@@ -26,6 +26,10 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `gate-body` | house / gate / GNSS survey pins | `/data/reality/gate-body.geojson` |
 | `mesh-ears` | Flint2/7 + LAN wire RTT + radio BSSID tri | `/data/reality/lan-wire-radio-tri.geojson` |
 | `cosmos-tri` | 4422/641 ears · BR rays to MSU/Rapa Nui · sun/moon | `/data/reality/local-cosmos-tri.geojson` |
+| `mi-cad` | LP·UP·MSU·Lansing CAD anchors + spine + OSM campus/metro | `/data/reality/michigan-cad-anchors.geojson` + msu/lansing osint |
+| `us-national-parks` | All US National Parks (centroids) | `/data/reality/us-national-parks.geojson` |
+| `mi-state-parks` | Michigan State Parks / Rec Areas | `/data/reality/mi-state-parks.geojson` |
+| `lansing-city-parks` | Lansing metro city parks | `/data/reality/lansing-city-parks.geojson` |
 
 ### Reality seed pack (`public/data/reality/`)
 
