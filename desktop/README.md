@@ -1,68 +1,45 @@
-# FootPrint Desktop
+# FootPrint Desktop — ONE app · THREE Pi-eyes
 
-Persistent CAD workstation for Gaia. Browser/HUD stays floating on `:3002` / Vite.
+One Electron window. Three panes. Same Earth body. Relaunch focuses this window.
 
 ## Run
 
 ```bash
 npm install
-npm run desktop          # build client+server, then Electron
-# or after a build:
-npm run desktop:run
-npm run desktop:install  # ~/.local/share/applications/footprint-gaia.desktop
+npm run desktop          # build + launch ONE app
+npm run eyes             # same — one app, three internal eyes
+npm run desktop:install  # ~/.local/share/applications launcher
 ```
 
-## What persists (`~/.config/FootPrint` on Linux)
+**Not** three browsers. Browser/HUD floating views stay optional for the HUD team.
+
+## Layout (always)
+
+| Pane | Eye | Default spot |
+|------|-----|--------------|
+| Left | `?eye=left` | Home BR · z18 |
+| Center | `?eye=center` | MSU triad · z15 |
+| Right | `?eye=right` | Michigan body · z8 |
+
+Shared hub = the app’s own CAD server (`:3002` if free, else ephemeral).  
+Peers paint on each map via `/ws/eyes`.
+
+## Persist (`~/.config/FootPrint`)
 
 | Path | Role |
 |------|------|
-| `projects/` | CAD project JSON (seeded once from repo `projects/`) |
-| `cache/` | tile/proxy cache + **offline pack** (`offline-pack.json`, `tiles/`) |
-| `session.json` | window bounds · map view · enabled layers · last project |
-| `places.json` | My Places bookmarks |
-| `tours.json` | Recorded tours |
+| `projects/` | CAD projects |
+| `cache/` | tiles + offline pack |
+| `session.json` | window bounds · `triPane: true` |
+| `places.json` / `tours.json` | bookmarks · tours |
 
-## Auto-refresh
+## Single instance
 
-Watches `public/data`, repo `data/`, desktop `projects/`, and `dist/client`.
-Plate writes → soft re-fetch of enabled layers (no full reload).
-Window focus also nudges a refresh.
+`requestSingleInstanceLock` — second launch focuses the existing window.
 
-## Earth chrome (Google Earth desktop parity)
-
-| Control | Action |
-|---------|--------|
-| **Legend** / `L` | Map symbol legend |
-| **Keys** / `?` | Keyboard + mouse guide |
-| **OSINT** / `O` | Default **public** OSINT pack (house-private stays OFF) |
-| **Pack** | Cache home-geode satellite+street tiles (z12–18) for offline |
-| **Places** | My Places bookmarks (Add + in sidebar) |
-| **Rec / Play / Stop** | Record and replay map tours |
-| **Online/Offline** | `ONLINE · UNLEASHED` / `OFFLINE · CACHED` / `OFFLINE · PACKED` |
-
-Data Sources sidebar uses **GE-style folders** (OSINT · Admin · Parks · Michigan · Local · Private).
-
-## Three Pi-eyes (same Earth body)
-
-| Eye | Surface | Default spot |
-|-----|---------|--------------|
-| **LEFT** | Desktop Electron | Home BR · z18 |
-| **CENTER** | Browser `:3002/footprint/?eye=center` | MSU triad · z15 |
-| **RIGHT** | HUD `http://127.0.0.1:8080/earth-eyes.html` | Michigan body · z8 |
-
-Shared hub: `ws://127.0.0.1:3002/ws/eyes` · snapshot `GET /api/eyes`.  
-Peer FOVs paint as colored markers on each map.
+## HUD / browser (floating, optional)
 
 ```bash
-npm run eyes          # ensure hub · launch/open all three
-npm run desktop:install
-```
-
-## HUD / browser
-
-Leave floating for HUD teams:
-
-```bash
-npm run build && PORT=3002 npm start
-# or npm run dev
+PORT=3002 npm start   # or use desktop’s :3002 when it owns the port
+# http://127.0.0.1:8080/earth-eyes.html  — optional RIGHT mirror for HUD machines
 ```

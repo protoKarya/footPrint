@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FootPrint — One Earth · Three Pi-eyes</title>
+  <style>
+    :root {
+      --bg: #0a0e14;
+      --bar: #121820;
+      --left: #e74c3c;
+      --center: #f2c85a;
+      --right: #3498db;
+      --text: #e8e0d4;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; height: 100%;
+      background: var(--bg); color: var(--text);
+      font-family: ui-monospace, 'IBM Plex Mono', monospace;
+      overflow: hidden;
+    }
+    #chrome {
+      height: 32px; display: flex; align-items: center; gap: 14px;
+      padding: 0 12px; background: var(--bar);
+      border-bottom: 1px solid #2a3340; font-size: 11px; letter-spacing: 0.05em;
+    }
+    #chrome .mark { color: var(--center); font-weight: 700; }
+    #chrome .hint { opacity: 0.55; margin-left: auto; }
+    #eyes {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      height: calc(100% - 32px);
+    }
+    .eye {
+      display: flex; flex-direction: column;
+      border-right: 1px solid #1c2430;
+      min-width: 0;
+    }
+    .eye:last-child { border-right: 0; }
+    .eye-bar {
+      height: 26px; display: flex; align-items: center; gap: 8px;
+      padding: 0 10px; font-size: 10px; letter-spacing: 0.08em;
+      background: #0e141c; text-transform: uppercase;
+    }
+    .eye.left .eye-bar { border-bottom: 2px solid var(--left); color: var(--left); }
+    .eye.center .eye-bar { border-bottom: 2px solid var(--center); color: var(--center); }
+    .eye.right .eye-bar { border-bottom: 2px solid var(--right); color: var(--right); }
+    .eye iframe {
+      border: 0; width: 100%; flex: 1; background: #000;
+    }
+    @media (max-width: 1100px) {
+      #eyes { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr 1fr; }
+      .eye { border-right: 0; border-bottom: 1px solid #1c2430; }
+    }
+  </style>
+</head>
+<body>
+  <header id="chrome">
+    <span class="mark">FOOTPRINT</span>
+    <span>ONE APP · THREE PI-EYES · SAME EARTH</span>
+    <span class="hint" id="hub">hub…</span>
+  </header>
+  <main id="eyes">
+    <section class="eye left">
+      <div class="eye-bar">Left · Home BR</div>
+      <iframe id="frame-left" title="LEFT eye" allow="fullscreen"></iframe>
+    </section>
+    <section class="eye center">
+      <div class="eye-bar">Center · MSU triad</div>
+      <iframe id="frame-center" title="CENTER eye" allow="fullscreen"></iframe>
+    </section>
+    <section class="eye right">
+      <div class="eye-bar">Right · Michigan body</div>
+      <iframe id="frame-right" title="RIGHT eye" allow="fullscreen"></iframe>
+    </section>
+  </main>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const port = params.get('port') || '3002';
+    const hub = `http://127.0.0.1:${port}`;
+    document.getElementById('hub').textContent = `hub ${hub} · relaunch = this window`;
+    const roles = [
+      ['frame-left', 'left'],
+      ['frame-center', 'center'],
+      ['frame-right', 'right'],
+    ];
+    for (const [id, eye] of roles) {
+      const el = document.getElementById(id);
+      el.src = `${hub}/footprint/?eye=${eye}&eyesHub=${encodeURIComponent(hub)}`;
+    }
+  </script>
+</body>
+</html>

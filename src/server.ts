@@ -81,11 +81,18 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
           "font-src 'self'",
           "frame-src 'none'",
           "object-src 'none'",
+          "frame-ancestors 'none'",
         ].join('; '),
+      );
+      res.setHeader('X-Frame-Options', 'DENY');
+    } else {
+      // Desktop tri-pane shell (file://) embeds three /footprint/ eyes as iframes
+      res.setHeader(
+        'Content-Security-Policy',
+        "frame-ancestors 'self' file: http://127.0.0.1:* http://localhost:*",
       );
     }
     res.setHeader('X-Content-Type-Options', 'nosniff');
-    res.setHeader('X-Frame-Options', 'DENY');
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
     next();
   });

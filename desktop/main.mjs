@@ -1,12 +1,9 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * FootPrint DESKTOP — Electron shell.
+ * FootPrint DESKTOP — ONE app, THREE Pi-eyes (same Earth body).
  *
- * - Persistent projects/cache/session under Electron userData
- * - Local Express CAD server (same as browser, rooted in this repo)
- * - Auto-refresh when reality plates / projects change on disk
- *
- * Browser/HUD keeps floating Vite+HTTP; this is the durable CAD workstation.
+ * Single window · single instance · three panes (left/center/right).
+ * Relaunch focuses the existing window — does not open three apps.
  */
 import { app, BrowserWindow, ipcMain, shell } from 'electron';
 import { spawn } from 'node:child_process';
@@ -26,8 +23,8 @@ import { fileURLToPath } from 'node:url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
 const PRELOAD = join(__dirname, 'preload.mjs');
+const SHELL = join(__dirname, 'shell.html');
 
-// Durable identity — not the generic "Electron" userData folder
 app.setName('FootPrint');
 app.setPath('userData', join(app.getPath('appData'), 'FootPrint'));
 
@@ -40,22 +37,30 @@ const watchers = [];
 let plateTimer = null;
 let port = 0;
 
+const gotLock = app.requestSingleInstanceLock();
+if (!gotLock) {
+  app.quit();
+} else {
+  app.on('second-instance', () => {
+    if (!mainWindow) return;
+    if (mainWindow.isMinimized()) mainWindow.restore();
+    mainWindow.show();
+    mainWindow.focus();
+  });
+}
+
 function sessionPath() {
   return join(app.getPath('userData'), 'session.json');
 }
-
 function projectsDir() {
   return join(app.getPath('userData'), 'projects');
 }
-
 function cacheDir() {
   return join(app.getPath('userData'), 'cache');
 }
-
 function placesPath() {
   return join(app.getPath('userData'), 'places.json');
 }
-
 function toursPath() {
   return join(app.getPath('userData'), 'tours.json');
 }
@@ -88,6 +93,7 @@ function writeSession(patch) {
   if (patch.enabledSources) next.enabledSources = patch.enabledSources;
   if ('lastProject' in patch) next.lastProject = patch.lastProject;
   if (patch.windowBounds) next.windowBounds = patch.windowBounds;
+  if (patch.triPane) next.triPane = true;
   mkdirSync(dirname(sessionPath()), { recursive: true });
   writeFileSync(sessionPath(), JSON.stringify(next, null, 2));
   return next;
@@ -113,7 +119,19 @@ function seedProjects() {
   }
 }
 
-function freePort() {
+function portFree(p) {
+  return new Promise((resolve) => {
+    const s = createServer();
+    s.once('error', () => resolve(false));
+    s.listen(p, '127.0.0.1', () => {
+      s.close(() => resolve(true));
+    });
+  });
+}
+
+async function pickPort() {
+  // Prefer 3002 so one hub matches browser/HUD docs; else ephemeral
+  if (await portFree(3002)) return 3002;
   return new Promise((resolve, reject) => {
     const s = createServer();
     s.listen(0, '127.0.0.1', () => {
@@ -125,7 +143,7 @@ function freePort() {
   });
 }
 
-function waitForHealth(p, tries = 60) {
+function waitForHealth(p, tries = 80) {
   return new Promise((resolve, reject) => {
     let n = 0;
     const tick = async () => {
@@ -147,30 +165,25 @@ function waitForHealth(p, tries = 60) {
 }
 
 async function startCadServer() {
-  port = await freePort();
+  port = await pickPort();
   const env = {
     ...process.env,
     PORT: String(port),
     FOOTPRINT_PROJECTS_DIR: projectsDir(),
     FOOTPRINT_CACHE_DIR: cacheDir(),
-    SKIP_CSP: '1', // desktop loads via localhost; preload needs inline bridge already injected
+    SKIP_CSP: '1',
   };
   const entry = join(ROOT, 'dist', 'server.js');
   if (!existsSync(entry)) {
     throw new Error('dist/server.js missing — run npm run build first');
   }
-  // Run Express under Electron's Node (ELECTRON_RUN_AS_NODE) — no separate node PATH needed
   serverProc = spawn(process.execPath, [entry], {
     cwd: ROOT,
     env: { ...env, ELECTRON_RUN_AS_NODE: '1' },
     stdio: ['ignore', 'pipe', 'pipe'],
   });
-  serverProc.stdout?.on('data', (buf) => {
-    process.stdout.write(`[fp-server] ${buf}`);
-  });
-  serverProc.stderr?.on('data', (buf) => {
-    process.stderr.write(`[fp-server] ${buf}`);
-  });
+  serverProc.stdout?.on('data', (buf) => process.stdout.write(`[fp-server] ${buf}`));
+  serverProc.stderr?.on('data', (buf) => process.stderr.write(`[fp-server] ${buf}`));
   serverProc.on('exit', (code) => {
     console.error(`[fp-server] exited ${code}`);
     serverProc = null;
@@ -187,6 +200,10 @@ function emitPlatesChanged(path) {
         path: path ?? '',
         at: new Date().toISOString(),
       });
+      // nudge iframes via executeJavaScript on shell (optional)
+      void mainWindow.webContents.executeJavaScript(
+        `window.dispatchEvent(new CustomEvent('fp-plates',{detail:${JSON.stringify({ path: path ?? '' })}}))`,
+      ).catch(() => {});
     }
   }, 450);
 }
@@ -214,27 +231,27 @@ function startWatchers() {
   watchDir(join(ROOT, 'public', 'data'));
   watchDir(join(ROOT, 'data'));
   watchDir(projectsDir());
-  // UI rebuilds — soft notify (renderer refreshes layers; full reload optional)
   watchDir(join(ROOT, 'dist', 'client'));
 }
 
 async function createWindow() {
   const session = readSession();
-  const bounds = session.windowBounds ?? { width: 1440, height: 900 };
+  const bounds = session.windowBounds ?? { width: 1680, height: 960 };
   mainWindow = new BrowserWindow({
-    width: bounds.width ?? 1440,
-    height: bounds.height ?? 900,
+    width: bounds.width ?? 1680,
+    height: bounds.height ?? 960,
     x: bounds.x,
     y: bounds.y,
-    minWidth: 960,
-    minHeight: 640,
-    title: 'FootPrint Desktop — Gaia CAD',
-    backgroundColor: '#0d1117',
+    minWidth: 1100,
+    minHeight: 700,
+    title: 'FootPrint — One Earth · Three Pi-eyes',
+    backgroundColor: '#0a0e14',
     webPreferences: {
       preload: PRELOAD,
       contextIsolation: true,
       nodeIntegration: false,
       sandbox: false,
+      webviewTag: false,
     },
   });
 
@@ -243,14 +260,12 @@ async function createWindow() {
     return { action: 'deny' };
   });
 
-  // LEFT Pi-eye — home BR; eyes hub stays on organism :3002 when available
-  await mainWindow.loadURL(
-    `http://127.0.0.1:${port}/footprint/?eye=left&eyesHub=http://127.0.0.1:3002`,
-  );
+  await mainWindow.loadFile(SHELL, { query: { port: String(port) } });
+  writeSession({ triPane: true });
 
   mainWindow.on('close', () => {
     if (!mainWindow) return;
-    writeSession({ windowBounds: mainWindow.getBounds() });
+    writeSession({ windowBounds: mainWindow.getBounds(), triPane: true });
   });
 
   mainWindow.on('focus', () => {
@@ -275,42 +290,48 @@ function stopServer() {
   }
 }
 
-app.whenReady().then(async () => {
-  seedProjects();
+if (gotLock) {
+  app.whenReady().then(async () => {
+    seedProjects();
 
-  ipcMain.handle('footprint:get-session', () => readSession());
-  ipcMain.handle('footprint:save-session', (_e, patch) => writeSession(patch ?? {}));
-  ipcMain.handle('footprint:get-places', () => {
-    const data = readJsonFile(placesPath(), []);
-    return Array.isArray(data) ? data : [];
-  });
-  ipcMain.handle('footprint:save-places', (_e, places) => {
-    writeJsonFile(placesPath(), Array.isArray(places) ? places : []);
-    return true;
-  });
-  ipcMain.handle('footprint:get-tours', () => {
-    const data = readJsonFile(toursPath(), []);
-    return Array.isArray(data) ? data : [];
-  });
-  ipcMain.handle('footprint:save-tours', (_e, tours) => {
-    writeJsonFile(toursPath(), Array.isArray(tours) ? tours : []);
-    return true;
+    ipcMain.handle('footprint:get-session', () => readSession());
+    ipcMain.handle('footprint:save-session', (_e, patch) => writeSession(patch ?? {}));
+    ipcMain.handle('footprint:get-places', () => {
+      const data = readJsonFile(placesPath(), []);
+      return Array.isArray(data) ? data : [];
+    });
+    ipcMain.handle('footprint:save-places', (_e, places) => {
+      writeJsonFile(placesPath(), Array.isArray(places) ? places : []);
+      return true;
+    });
+    ipcMain.handle('footprint:get-tours', () => {
+      const data = readJsonFile(toursPath(), []);
+      return Array.isArray(data) ? data : [];
+    });
+    ipcMain.handle('footprint:save-tours', (_e, tours) => {
+      writeJsonFile(toursPath(), Array.isArray(tours) ? tours : []);
+      return true;
+    });
+
+    await startCadServer();
+    startWatchers();
+    await createWindow();
+
+    app.on('activate', () => {
+      if (BrowserWindow.getAllWindows().length === 0) void createWindow();
+      else {
+        mainWindow?.show();
+        mainWindow?.focus();
+      }
+    });
   });
 
-  await startCadServer();
-  startWatchers();
-  await createWindow();
-
-  app.on('activate', () => {
-    if (BrowserWindow.getAllWindows().length === 0) void createWindow();
+  app.on('window-all-closed', () => {
+    stopServer();
+    if (process.platform !== 'darwin') app.quit();
   });
-});
 
-app.on('window-all-closed', () => {
-  stopServer();
-  if (process.platform !== 'darwin') app.quit();
-});
-
-app.on('before-quit', () => {
-  stopServer();
-});
+  app.on('before-quit', () => {
+    stopServer();
+  });
+}
