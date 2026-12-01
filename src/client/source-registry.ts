@@ -31,6 +31,7 @@ import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
 import { registerWorldCadSource } from './sources/world-cad.js';
 import { registerPrivacyTriadSources } from './sources/privacy-triad.js';
 import { registerLanWireRadioSource } from './sources/lan-wire-radio.js';
+import { registerMercatorKenshiSources } from './sources/mercator-kenshi.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -66,6 +67,7 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerWorldCadSource, endpointKeys: [], always: true },
   { register: registerPrivacyTriadSources, endpointKeys: [], always: true },
   { register: registerLanWireRadioSource, endpointKeys: [], always: true },
+  { register: registerMercatorKenshiSources, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;

@@ -45,6 +45,10 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `unesco-heritage` | ALL UNESCO World Heritage + elev HEIGHT/DEPTH | `/data/reality/unesco-heritage-cad.geojson` |
 | `world-cad` | WORLD — continents·countries·parks·mountains·caves·lakes | `/data/reality/world-cad.geojson` |
 | `neighbor-privacy-pattern` | How neighbors plug in without leaking houses | `/data/reality/neighbor-privacy-pattern.json` |
+| `mercator-cad` | KenshiReborn Mercator gates · network as world | `/data/reality/mercator-cad.geojson` |
+| `kenshi-atlas` | Kenshi symbolic cities/sky (labels, not Earth) | `/data/reality/kenshi-atlas.geojson` |
+| `kenshi-reborn-digest` | ORC mesh census (3277 meshes…) | `/data/game/kenshi-reborn-digest.json` |
+| desk globe | Corner Earth trackball · FOV localizer | UI `#globe-trackball` |
 
 ### Reality seed pack (`public/data/reality/`)
 

@@ -34,6 +34,7 @@ vi.mock('./sources/unesco-heritage.js', () => ({ registerUnescoHeritageSource: v
 vi.mock('./sources/world-cad.js', () => ({ registerWorldCadSource: vi.fn() }));
 vi.mock('./sources/privacy-triad.js', () => ({ registerPrivacyTriadSources: vi.fn() }));
 vi.mock('./sources/lan-wire-radio.js', () => ({ registerLanWireRadioSource: vi.fn() }));
+vi.mock('./sources/mercator-kenshi.js', () => ({ registerMercatorKenshiSources: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -56,6 +57,7 @@ import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
 import { registerWorldCadSource } from './sources/world-cad.js';
 import { registerPrivacyTriadSources } from './sources/privacy-triad.js';
 import { registerLanWireRadioSource } from './sources/lan-wire-radio.js';
+import { registerMercatorKenshiSources } from './sources/mercator-kenshi.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -82,6 +84,7 @@ beforeEach(() => {
   vi.mocked(registerWorldCadSource).mockClear();
   vi.mocked(registerPrivacyTriadSources).mockClear();
   vi.mocked(registerLanWireRadioSource).mockClear();
+  vi.mocked(registerMercatorKenshiSources).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -109,6 +112,7 @@ describe('registerAllSources', () => {
     expect(registerWorldCadSource).toHaveBeenCalledTimes(1);
     expect(registerPrivacyTriadSources).toHaveBeenCalledTimes(1);
     expect(registerLanWireRadioSource).toHaveBeenCalledTimes(1);
+    expect(registerMercatorKenshiSources).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

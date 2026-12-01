@@ -1,6 +1,6 @@
 {
   "id": "game-real-gis-bridge",
-  "ts": "2026-11-30T22:33:08Z",
+  "ts": "2026-12-01T10:57:00Z",
   "law": "GIS in game world and GIS in real world cross-inform each other.",
   "real": {
     "engine": "footPrint CAD",
@@ -25,7 +25,12 @@
       "mi-pfas-sites.geojson",
       "lan-wire-radio-tri.geojson",
       "lan1-lan2-wire-radio-tri.json",
-      "local-cosmos-tri.geojson"
+      "local-cosmos-tri.geojson",
+      "mercator-cad.geojson",
+      "kenshi-atlas.geojson",
+      "lansing-privacy-triad.geojson",
+      "world-cad.geojson",
+      "unesco-heritage-cad.geojson"
     ],
     "hud": "https://hud.primals.eco/",
     "cad": "https://github.com/protoKarya/footPrint"
@@ -240,12 +245,12 @@
     "law": "Wire RTT + radio RSSI triangulate H1/H2 on flat LAN; GPS pins in gate-body absorb."
   },
   "cosmos": {
-    "ts": "2026-11-30T22:33:08Z",
+    "ts": "2026-11-30T22:42:09.769467+00:00",
     "control": {
       "id": "br-lock",
-      "lat": 42.6880695,
-      "lon": -84.5425689,
-      "place": "NW curb Southgate\u00d7Samantha \u00b7 YOUR re-anchor"
+      "lat": 42.68860425,
+      "lon": -84.5432722,
+      "place": "4422 Southgate \u00b7 RED/GREEN cosmos control (House 1 + garage)"
     },
     "houses": {
       "4422_southgate": {
@@ -300,5 +305,17 @@
       }
     },
     "law": "Wire+radio local ears \u00b7 BR rays to MSU/Rapa Nui/deep \u00b7 live sun/moon az from BR"
+  },
+  "redox": {
+    "ts": "2026-12-01T10:57:00Z",
+    "ingested": [
+      "mercator-cad",
+      "kenshi-atlas",
+      "kenshi-reborn-digest"
+    ],
+    "globe_trackball": "desk corner FOV localizer",
+    "privacy": "house-inner / lan-wire-radio PRIVATE \u00b7 mercator gates public scrubbed",
+    "hud_kenshi": "https://hud.primals.eco/kenshi-reborn.html",
+    "kenshi_subdomain": "kenshi.primals.eco \u2192 404 (use HUD reborn until vhost)"
   }
 }

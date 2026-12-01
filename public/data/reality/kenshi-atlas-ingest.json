@@ -1,0 +1,14 @@
+{
+  "ts": "2026-12-01T10:57:00Z",
+  "principle": "Kenshi plate atlas \u2014 labels on symbolic ocean pad. Not real Earth. ORC engine separate.",
+  "home_scrubbed": true,
+  "cities": 84,
+  "sky": 21,
+  "feature_count": 105,
+  "atlas_center": {
+    "lat": 28.0,
+    "lon": -20.0
+  },
+  "plate": "public/data/game/kenshi-plate.json",
+  "digest": "public/data/game/kenshi-reborn-digest.json"
+}

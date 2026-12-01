@@ -1,0 +1,31 @@
+{
+  "ts": "2026-12-01T10:57:00Z",
+  "ingested_from": "data/body/kenshi-reborn-digest.json",
+  "engine": "KenshiReborn",
+  "version": "0.2.0",
+  "wave": 258,
+  "gpu": {
+    "backend": "Vulkan",
+    "name": "NVIDIA GeForce RTX 4070"
+  },
+  "data": {
+    "hitboxes": 3995,
+    "meshes": 3277,
+    "skeletons": 33,
+    "textures": 1907,
+    "zones": 701
+  },
+  "mesh_analysis": {
+    "parsed": 3277,
+    "submeshes": 3524,
+    "total_indices": 22707042,
+    "total_vertices": 22406095,
+    "triangles": 7569014
+  },
+  "timing_ms": {
+    "mesh_parse": 2850,
+    "total": 2950
+  },
+  "footprint": "game layer \u00b7 ORC mesh census",
+  "hud": "https://hud.primals.eco/kenshi-reborn.html"
+}

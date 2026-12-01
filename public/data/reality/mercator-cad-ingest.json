@@ -1,0 +1,15 @@
+{
+  "ts": "2026-12-01T10:57:00Z",
+  "principle": "REDOX INGEST \u2014 KenshiReborn Mercator \u2194 footPrint CAD. Network as world. Houses private elsewhere.",
+  "home_scrubbed": true,
+  "gate_count": 16,
+  "conn_count": 11,
+  "feature_count": 29,
+  "sources": [
+    "pin/esotericWebb/KenshiReborn mercator.rs Wave 245",
+    "game-real-gis-bridge.json",
+    "ecosystem map IPs"
+  ],
+  "hud": "https://hud.primals.eco/kenshi-reborn.html",
+  "engine": "KenshiReborn ORC / Mercator"
+}

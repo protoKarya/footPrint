@@ -280,6 +280,17 @@ export function registerDefaultManifests(): void {
     endpointKeys: [],
   });
   registerSourceManifest({
+    id: 'mercator-cad',
+    capabilities: [...autoEnable],
+    coverage: LANSING_METRO_COVERAGE,
+    endpointKeys: [],
+  });
+  registerSourceManifest({
+    id: 'kenshi-atlas',
+    capabilities: [...autoEnable],
+    endpointKeys: [],
+  });
+  registerSourceManifest({
     id: 'unesco-heritage',
     capabilities: [...autoEnable],
     endpointKeys: [],
@@ -551,6 +562,24 @@ export function registerDefaultManifests(): void {
     description:
       'PRIVATE — RADIO straight ~50 ft · WIRE meander ~80 m fiber. Track·count·time every line. OSINT self-anchored via triad.',
     expectedSources: ['lan-wire-radio', 'house-inner-tri', 'lansing-privacy-triad'],
+  });
+  registerKnownLocation({
+    id: 'mercator-cad',
+    name: 'Mercator Gates · KenshiReborn ORC',
+    center: [42.6886, -84.5433],
+    zoom: 17,
+    description:
+      'Network as world — Mercator gates from KenshiReborn Wave 245. Crosswalk with footPrint CAD + HUD kenshi-reborn.',
+    expectedSources: ['mercator-cad', 'lansing-privacy-triad', 'lan-wire-radio'],
+  });
+  registerKnownLocation({
+    id: 'kenshi-atlas',
+    name: 'Kenshi Atlas · symbolic cities',
+    center: [28.0, -20.0],
+    zoom: 4,
+    description:
+      'Kenshi city/faction labels on a symbolic ocean pad — not real Earth. ORC digest ingested alongside.',
+    expectedSources: ['kenshi-atlas'],
   });
   registerKnownLocation({
     id: 'house-beacon-link',

@@ -1,22 +1,2352 @@
 {
   "name": "kenshi-world",
-  "savedAt": "2026-11-30T22:45:00Z",
-  "notes": "Kenshi plate. No longitude and no latitude. A city is a label. The catalog is public/data/game/kenshi-plate.json. The house project is a different file and is not copied here.",
+  "savedAt": "2026-12-01T10:57:00Z",
+  "notes": "Redox ingest: Kenshi atlas + Mercator gates. Cities are symbolic labels. Mercator gates are real LAN CAD.",
   "layers": {
     "cities": {
       "name": "Cities",
       "color": "#f2d48a",
-      "features": []
-    },
-    "sea": {
-      "name": "Sea",
-      "color": "#184e86",
-      "features": []
-    },
-    "sky": {
-      "name": "Planets and suns",
-      "color": "#fff4c2",
-      "features": []
+      "features": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.0,
+              28.449155587495508
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-0-Bad-Teeth",
+            "name": "Bad Teeth",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": "Pass between Okran's Pride and Skinner's Roam",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.961984788950247,
+              28.447899657375665
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-1-Blister-Hill",
+            "name": "Blister Hill",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": "Holy Nation capital",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.92418217438108,
+              28.444138890686816
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-2-Stack",
+            "name": "Stack",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": "Edge of Holy Nation territory",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.84152498938628,
+              28.613052046826514
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-3-Holy-Farm",
+            "name": "Holy Farm",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": "Scattered across Holy Nation land",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.790081191181827,
+              28.600881210968648
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-4-Holy-Military-Base",
+            "name": "Holy Military Base",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": "Edges of Holy Nation land",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.739811344107256,
+              28.585350003639007
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-5-Holy-Mines",
+            "name": "Holy Mines",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": "Scattered across Holy Nation land",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.690996577538748,
+              28.566545281649024
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-6-Holy-Mine-Ruin",
+            "name": "Holy Mine Ruin",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": null,
+            "city_kind": "ruin",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.643909883452064,
+              28.54457220863197
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-7-Farm-Ruins",
+            "name": "Farm Ruins",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": null,
+            "city_kind": "ruin",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.59881458974067,
+              28.51955366692526
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-8-Ruined-Farm",
+            "name": "Ruined Farm",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": null,
+            "city_kind": "ruin",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.555962887579348,
+              28.491629570362576
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-9-Ruined-Holy-Outpost",
+            "name": "Ruined Holy Outpost",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": null,
+            "city_kind": "ruin",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.515594421068847,
+              28.46095608181897
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-10-Narko's-Trap",
+            "name": "Narko's Trap",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.47793494704887,
+              28.427704739884696
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-11-Okran's-Fist",
+            "name": "Okran's Fist",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.443195072574227,
+              28.392061499551843
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-12-Okran's-Shield",
+            "name": "Okran's Shield",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.411569077114784,
+              28.354225692278597
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-13-Rebirth",
+            "name": "Rebirth",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": "Rebirth",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.38323382606585,
+              28.314408911246858
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-14-Tiny-Settlement",
+            "name": "Tiny Settlement",
+            "kind": "kenshi-city",
+            "faction": "named by the Map of the Border Zone",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.35834778164513,
+              28.272833828047332
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-15-Watchtower",
+            "name": "Watchtower",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.526464369076958,
+              28.1640949624355
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-16-Admag",
+            "name": "Admag",
+            "kind": "kenshi-city",
+            "faction": "Shek Kingdom",
+            "region": "Northern Stenn Desert",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.513899954596535,
+              28.13239093352987
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-17-Squin",
+            "name": "Squin",
+            "kind": "kenshi-city",
+            "faction": "Shek Kingdom",
+            "region": "Border Zone",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.305675612250674,
+              28.139925129149677
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-18-Last-Stand",
+            "name": "Last Stand",
+            "kind": "kenshi-city",
+            "faction": "Shek Kingdom",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.2957742316866,
+              28.09372043327643
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-19-Old-Frontlines",
+            "name": "Old Frontlines",
+            "kind": "kenshi-city",
+            "faction": "Shek Kingdom",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.289811167279417,
+              28.046991614723765
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-20-Shek-Ruins",
+            "name": "Shek Ruins",
+            "kind": "kenshi-city",
+            "faction": "Shek Kingdom",
+            "region": null,
+            "city_kind": "ruin",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.287819766904125,
+              28.0
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-21-The-Great-Fortress",
+            "name": "The Great Fortress",
+            "kind": "kenshi-city",
+            "faction": "Shek Kingdom",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.49272226234244,
+              27.966434560911594
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-22-Drifter's-Last",
+            "name": "Drifter's Last",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": "The Hook",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.496981594061857,
+              27.93305683337398
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-23-Catun",
+            "name": "Catun",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": "Bonefields",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.504054008750483,
+              27.9000534791788
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-24-Clownsteady",
+            "name": "Clownsteady",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": "Southwest of The Hook",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.513899954596535,
+              27.86760906647013
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-25-Bark",
+            "name": "Bark",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": "The Great Desert",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.526464369076958,
+              27.8359050375645
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-26-Brink",
+            "name": "Brink",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": "Stormgap Coast",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.541676986889378,
+              27.805118694251906
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-27-Sho-Battai",
+            "name": "Sho-Battai",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": "The Great Desert",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.559452732904177,
+              27.775422206252244
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-28-Stoat",
+            "name": "Stoat",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": "The Great Desert",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.57969219793913,
+              27.74698164837243
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-29-Heft",
+            "name": "Heft",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": "Southern Great Desert",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.602282194695874,
+              27.719956071748683
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-30-Heng",
+            "name": "Heng",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": "Heng",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.477934947048865,
+              27.572295260115304
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-31-Abandoned-Town",
+            "name": "Abandoned Town",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": null,
+            "city_kind": "ruin",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.515594421068847,
+              27.53904391818103
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-32-Bast",
+            "name": "Bast",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.555962887579348,
+              27.508370429637424
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-33-Drin",
+            "name": "Drin",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": "Bast",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.59881458974067,
+              27.48044633307474
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-34-Endin",
+            "name": "Endin",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.643909883452064,
+              27.45542779136803
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-35-Farming-Village",
+            "name": "Farming Village",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": "Stormgap Coast",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.690996577538748,
+              27.433454718350976
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-36-Free-Settlement",
+            "name": "Free Settlement",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.739811344107256,
+              27.414649996360993
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-37-Tengu's-Vault",
+            "name": "Tengu's Vault",
+            "kind": "kenshi-city",
+            "faction": "United Cities",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.790081191181827,
+              27.399118789031352
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-38-Eyesocket",
+            "name": "Eyesocket",
+            "kind": "kenshi-city",
+            "faction": "Slave Traders",
+            "region": "Stormgap Coast",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.84152498938628,
+              27.386947953173486
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-39-Slave-Markets",
+            "name": "Slave Markets",
+            "kind": "kenshi-city",
+            "faction": "Slave Traders",
+            "region": "South Wetlands",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.893855044133513,
+              27.378205553038455
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-40-Port-North",
+            "name": "Port North",
+            "kind": "kenshi-city",
+            "faction": "Slave Traders",
+            "region": null,
+            "city_kind": "camp",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.946778704530345,
+              27.37294047967407
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-41-Port-South",
+            "name": "Port South",
+            "kind": "kenshi-city",
+            "faction": "Slave Traders",
+            "region": null,
+            "city_kind": "camp",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.0,
+              27.371182177506288
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-42-Slave-Farm",
+            "name": "Slave Farm",
+            "kind": "kenshi-city",
+            "faction": "Slave Traders",
+            "region": null,
+            "city_kind": "camp",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.053221295469655,
+              27.37294047967407
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-43-Slave-Farm-South",
+            "name": "Slave Farm South",
+            "kind": "kenshi-city",
+            "faction": "Slave Traders",
+            "region": null,
+            "city_kind": "camp",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.106144955866483,
+              27.378205553038455
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-44-South-Stone-Camp",
+            "name": "South Stone Camp",
+            "kind": "kenshi-city",
+            "faction": "Slave Traders",
+            "region": null,
+            "city_kind": "camp",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.15847501061372,
+              27.386947953173486
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-45-Stone-Camp",
+            "name": "Stone Camp",
+            "kind": "kenshi-city",
+            "faction": "Slave Traders",
+            "region": null,
+            "city_kind": "camp",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.149942006298694,
+              27.570799135022394
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-46-Black-Scratch",
+            "name": "Black Scratch",
+            "kind": "kenshi-city",
+            "faction": "Tech Hunters",
+            "region": "The Outlands",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.18584903992339,
+              27.581892854543565
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-47-Flats-Lagoon",
+            "name": "Flats Lagoon",
+            "kind": "kenshi-city",
+            "faction": "Tech Hunters",
+            "region": "Flats Lagoon",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.220716730329467,
+              27.595324798822126
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-48-Mourn",
+            "name": "Mourn",
+            "kind": "kenshi-city",
+            "faction": "Tech Hunters",
+            "region": "Bonefields",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.254350083248525,
+              27.611019850977165
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-49-World's-End",
+            "name": "World's End",
+            "kind": "kenshi-city",
+            "faction": "Tech Hunters",
+            "region": "North of Holy Nation land",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.40118541025933,
+              27.48044633307474
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-50-Waystation,-Border-Zone",
+            "name": "Waystation, Border Zone",
+            "kind": "kenshi-city",
+            "faction": "Tech Hunters",
+            "region": "Border Zone",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.444037112420652,
+              27.508370429637424
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-51-Waystation,-Grey-Desert",
+            "name": "Waystation, Grey Desert",
+            "kind": "kenshi-city",
+            "faction": "Tech Hunters",
+            "region": "Grey Desert",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.484405578931153,
+              27.53904391818103
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-52-Waystation,-The-Hook",
+            "name": "Waystation, The Hook",
+            "kind": "kenshi-city",
+            "faction": "Tech Hunters",
+            "region": "The Hook",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.522065052951135,
+              27.572295260115304
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-53-Waystation,-Stenn-Desert",
+            "name": "Waystation, Stenn Desert",
+            "kind": "kenshi-city",
+            "faction": "Tech Hunters",
+            "region": "Stenn Desert",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.397717805304126,
+              27.719956071748683
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-54-The-Hub",
+            "name": "The Hub",
+            "kind": "kenshi-city",
+            "faction": "Holy Nation Outlaws",
+            "region": "Border Zone",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.42030780206087,
+              27.74698164837243
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-55-Mongrel",
+            "name": "Mongrel",
+            "kind": "kenshi-city",
+            "faction": "Mongrel",
+            "region": "Fog Islands",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.440547267095823,
+              27.775422206252244
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-56-Shark",
+            "name": "Shark",
+            "kind": "kenshi-city",
+            "faction": "The Swamp",
+            "region": "The Swamp",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.64165221835487,
+              27.727166171952668
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-57-Grayflayer-Village",
+            "name": "Grayflayer Village",
+            "kind": "kenshi-city",
+            "faction": null,
+            "region": "The Swamp",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.66294988329226,
+              27.770267052590302
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-58-Mud-Town",
+            "name": "Mud Town",
+            "kind": "kenshi-city",
+            "faction": null,
+            "region": "The Swamp",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.68054006356485,
+              27.814652693058182
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-59-Red-Sabre-Hideout",
+            "name": "Red Sabre Hideout",
+            "kind": "kenshi-city",
+            "faction": null,
+            "region": "The Swamp",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.694324387749326,
+              27.860074870850323
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-60-Rot",
+            "name": "Rot",
+            "kind": "kenshi-city",
+            "faction": null,
+            "region": "The Swamp",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.7042257683134,
+              27.90627956672357
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-61-Stone-Rat-Village",
+            "name": "Stone Rat Village",
+            "kind": "kenshi-city",
+            "faction": null,
+            "region": "The Swamp",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.710188832720583,
+              27.953008385276235
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-62-Swamp-Village",
+            "name": "Swamp Village",
+            "kind": "kenshi-city",
+            "faction": null,
+            "region": "Northwest of The Swamp",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.508700166497054,
+              28.0
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-63-Spring",
+            "name": "Spring",
+            "kind": "kenshi-city",
+            "faction": "Anti-Slavers",
+            "region": "Stobe's Gamble",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.50727773765756,
+              28.033565439088406
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-64-Black-Desert-City",
+            "name": "Black Desert City",
+            "kind": "kenshi-city",
+            "faction": "Skeletons",
+            "region": "Deadlands",
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.7042257683134,
+              28.09372043327643
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-65-Fishing-Village",
+            "name": "Fishing Village",
+            "kind": "kenshi-city",
+            "faction": "Deadcat",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.694324387749326,
+              28.139925129149677
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-66-Gatherer-Village",
+            "name": "Gatherer Village",
+            "kind": "kenshi-city",
+            "faction": "Deadcat",
+            "region": "Northwest, past the Fog Islands",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.68054006356485,
+              28.185347306941818
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-67-Ghost-Village",
+            "name": "Ghost Village",
+            "kind": "kenshi-city",
+            "faction": "Deadcat",
+            "region": null,
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.66294988329226,
+              28.229732947409698
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-68-Flotsam-Village",
+            "name": "Flotsam Village",
+            "kind": "kenshi-city",
+            "faction": "Flotsam Ninjas",
+            "region": "Hidden Forest",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.64165221835487,
+              28.272833828047332
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-69-Flotsam-Safehouse",
+            "name": "Flotsam Safehouse",
+            "kind": "kenshi-city",
+            "faction": "Flotsam Ninjas",
+            "region": "North of Rebirth",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.61676617393415,
+              28.314408911246854
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-70-Scout-Post",
+            "name": "Scout Post",
+            "kind": "kenshi-city",
+            "faction": "Flotsam Ninjas",
+            "region": "Hidden Forest",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.588430922885216,
+              28.354225692278597
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-71-Crab-Town",
+            "name": "Crab Town",
+            "kind": "kenshi-city",
+            "faction": "Crab Raiders",
+            "region": "The Pits",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.556804927425773,
+              28.392061499551843
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-72-Crab-Village,-Stobe's-Garden",
+            "name": "Crab Village, Stobe's Garden",
+            "kind": "kenshi-city",
+            "faction": "Crab Raiders",
+            "region": "Stobe's Garden",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.522065052951135,
+              28.427704739884696
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-73-Crab-Village,-Greenbeach",
+            "name": "Crab Village, Greenbeach",
+            "kind": "kenshi-city",
+            "faction": "Crab Raiders",
+            "region": "Greenbeach",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.484405578931153,
+              28.46095608181897
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-74-Hive-Village",
+            "name": "Hive Village",
+            "kind": "kenshi-city",
+            "faction": "Western Hive",
+            "region": "Vain, Dreg, and Sinkuun",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.317169366014753,
+              28.351163978830414
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-75-Cannibal-Capital",
+            "name": "Cannibal Capital",
+            "kind": "kenshi-city",
+            "faction": "Cannibals",
+            "region": null,
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.401185410259334,
+              28.51955366692526
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-76-Fish-Isle",
+            "name": "Fish Isle",
+            "kind": "kenshi-city",
+            "faction": "Fishmen",
+            "region": null,
+            "city_kind": "ruin",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.254350083248525,
+              28.388980149022835
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-77-Southern-Hive",
+            "name": "Southern Hive",
+            "kind": "kenshi-city",
+            "faction": "Southern Hive",
+            "region": null,
+            "city_kind": "major",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.309003422461252,
+              28.566545281649024
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-78-Cat-Lon's-Exile",
+            "name": "Cat-Lon's Exile",
+            "kind": "kenshi-city",
+            "faction": "Second Empire Exile",
+            "region": null,
+            "city_kind": "ruin",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.260188655892744,
+              28.585350003639007
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-79-Ark",
+            "name": "Ark",
+            "kind": "kenshi-city",
+            "faction": null,
+            "region": "Southeast",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.209918808818173,
+              28.600881210968648
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-80-Iron-HQ",
+            "name": "Iron HQ",
+            "kind": "kenshi-city",
+            "faction": null,
+            "region": "Southeast",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.15847501061372,
+              28.613052046826514
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-81-Reaver-Camp",
+            "name": "Reaver Camp",
+            "kind": "kenshi-city",
+            "faction": null,
+            "region": "Southeast",
+            "city_kind": "camp",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.106144955866487,
+              28.621794446961545
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-82-Skinhouse",
+            "name": "Skinhouse",
+            "kind": "kenshi-city",
+            "faction": null,
+            "region": "Southeast",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.053221295469655,
+              28.62705952032593
+            ]
+          },
+          "properties": {
+            "id": "kenshi-city-83-Skinhouse-HQ",
+            "name": "Skinhouse HQ",
+            "kind": "kenshi-city",
+            "faction": null,
+            "region": "Southeast",
+            "city_kind": "minor",
+            "crs": "symbolic-atlas",
+            "law": "Labels only \u2014 not real geography. Kenshi plate returned to CAD.",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "source": "kenshi-plate.json"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.0,
+              37.07797340998922
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-0",
+            "name": "1 Mercury",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Solaris",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.607253935725815,
+              37.030082075946254
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-1",
+            "name": "2 Venus",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Solaris",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.24940508280011,
+              36.89066342901473
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-2",
+            "name": "3 Earth",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Solaris",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -18.95824988219915,
+              36.67210542780316
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-3",
+            "name": "4 Mars",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Solaris",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -18.759658751209894,
+              36.3938279098452
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-4",
+            "name": "5 Jupiter",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Solaris",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -18.671277383323552,
+              36.08055705381217
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-5",
+            "name": "6 Saturn",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Solaris",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -18.700958850932075,
+              35.76012835002913
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-6",
+            "name": "7 Uranus",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Solaris",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -18.84606582538347,
+              35.46101329500539
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-7",
+            "name": "8 Neptune",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Solaris",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.093704915206256,
+              35.20978957402462
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-8",
+            "name": "dwarf Pluto",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Solaris",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.421872300523443,
+              35.0287795171731
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-9",
+            "name": "Oort",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Solaris",
+            "note": "Comet shell. The ring is the opened mark. Inner edge about 2000 AU.",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -19.80140886901074,
+              34.93406666235164
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-10",
+            "name": "Luna",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Earth",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.198591130989257,
+              34.93406666235164
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-11",
+            "name": "Phobos",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Mars",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.578127699476557,
+              35.0287795171731
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-12",
+            "name": "Deimos",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Mars",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.906295084793744,
+              35.20978957402462
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-13",
+            "name": "Io",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Jupiter",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -21.15393417461653,
+              35.46101329500539
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-14",
+            "name": "Europa",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Jupiter",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -21.299041149067925,
+              35.76012835002913
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-15",
+            "name": "Ganymede",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Jupiter",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -21.328722616676448,
+              36.08055705381217
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-16",
+            "name": "Callisto",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Jupiter",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -21.240341248790106,
+              36.3938279098452
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-17",
+            "name": "Titan",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Saturn",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -21.04175011780085,
+              36.67210542780316
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-18",
+            "name": "Titania",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Uranus",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.75059491719989,
+              36.89066342901473
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-19",
+            "name": "Triton",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Neptune",
+            "placed": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -20.392746064274185,
+              37.030082075946254
+            ]
+          },
+          "properties": {
+            "id": "kenshi-sky-20",
+            "name": "Charon",
+            "kind": "kenshi-sky",
+            "layer": "kenshi-atlas",
+            "home_scrubbed": true,
+            "parent": "Pluto",
+            "placed": false
+          }
+        }
+      ]
     }
+  },
+  "linked": {
+    "mercator": "/data/reality/mercator-cad.geojson",
+    "atlas": "/data/reality/kenshi-atlas.geojson",
+    "digest": "/data/game/kenshi-reborn-digest.json",
+    "bridge": "/data/reality/game-real-gis-bridge.json",
+    "hud": "https://hud.primals.eco/kenshi-reborn.html"
   }
 }
