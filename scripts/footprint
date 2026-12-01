@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# FootPrint LIVE APP — human types: footprint   (0 code, 0 npm)
+set -euo pipefail
+
+DATA_HOME="${XDG_DATA_HOME:-$HOME/.local/share}"
+INSTALLED="$DATA_HOME/footprint-app/current"
+
+# 1) Installed live app pointer
+# 2) Else: this script lives in repo scripts/ during development
+SRC="${BASH_SOURCE[0]}"
+while [[ -L "$SRC" ]]; do
+  DIR="$(cd -P "$(dirname "$SRC")" && pwd)"
+  SRC="$(readlink "$SRC")"
+  [[ "$SRC" != /* ]] && SRC="$DIR/$SRC"
+done
+SCRIPT_DIR="$(cd -P "$(dirname "$SRC")" && pwd)"
+
+if [[ -d "$INSTALLED/desktop" && -f "$INSTALLED/desktop/main.mjs" ]]; then
+  ROOT="$INSTALLED"
+elif [[ -f "$SCRIPT_DIR/../desktop/main.mjs" ]]; then
+  ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+else
+  echo "FootPrint: app not installed. Ask Gaia: bash scripts/install-live-app.sh" >&2
+  exit 1
+fi
+
+export DISPLAY="${DISPLAY:-:1}"
+export ELECTRON_OZONE_PLATFORM_HINT="${ELECTRON_OZONE_PLATFORM_HINT:-auto}"
+
+ELECTRON_BIN="$ROOT/node_modules/electron/dist/electron"
+MAIN="$ROOT/desktop/main.mjs"
+SERVER="$ROOT/dist/server.js"
+
+if [[ ! -x "$ELECTRON_BIN" ]]; then
+  echo "FootPrint: runtime missing. Ask Gaia to reinstall the live app." >&2
+  exit 1
+fi
+if [[ ! -f "$MAIN" || ! -f "$SERVER" ]]; then
+  echo "FootPrint: build missing. Ask Gaia to reinstall the live app." >&2
+  exit 1
+fi
+
+exec "$ELECTRON_BIN" "$MAIN" --no-sandbox "$@"
