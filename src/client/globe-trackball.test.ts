@@ -21,4 +21,18 @@ describe('globe-trackball math', () => {
     expect(_globeMath.wrapLon(190)).toBe(-170);
     expect(_globeMath.clampLat(95)).toBe(85);
   });
+
+  it('slerpArc densifies great-circle between two points', () => {
+    const pts = _globeMath.slerpArc([-84.5, 42.7], [0, 51.5], 8);
+    expect(pts.length).toBe(9);
+    expect(pts[0]![0]).toBeCloseTo(-84.5, 3);
+    expect(pts[pts.length - 1]![1]).toBeCloseTo(51.5, 3);
+  });
+
+  it('skyProject puts zenith near center', () => {
+    const p = _globeMath.skyProject(90, 0, 90, 0, 100, 100, 50);
+    expect(p).not.toBeNull();
+    expect(Math.abs(p!.sx - 100)).toBeLessThan(3);
+    expect(Math.abs(p!.sy - 100)).toBeLessThan(3);
+  });
 });

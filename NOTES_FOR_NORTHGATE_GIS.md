@@ -48,7 +48,8 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `mercator-cad` | KenshiReborn Mercator gates · network as world | `/data/reality/mercator-cad.geojson` |
 | `kenshi-atlas` | Kenshi symbolic cities/sky (labels, not Earth) | `/data/reality/kenshi-atlas.geojson` |
 | `kenshi-reborn-digest` | ORC mesh census (3277 meshes…) | `/data/game/kenshi-reborn-digest.json` |
-| desk globe | Corner Earth trackball · FOV localizer | UI `#globe-trackball` |
+| desk globe | Corner Earth trackball · **triangulation web** · FOV · **SKY look↑** | UI `#globe-trackball` |
+| path follow | Click/dbl-click any CAD **line** → ride its path | `path-follow.ts` + source popups |
 
 ### Reality seed pack (`public/data/reality/`)
 

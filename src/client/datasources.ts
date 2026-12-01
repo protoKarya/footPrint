@@ -3,6 +3,7 @@ import * as L from 'leaflet';
 import type { DataSourceDef, DataSourceState, SourceRegistry, SourceUpdateCallback } from '../types/source.js';
 import { isTileSource, isVectorSource, isWmsSource } from '../types/source.js';
 import { escHtml } from './html.js';
+import { followPath, stopPathFollow } from './path-follow.js';
 
 let map: L.Map | null = null;
 const sources: SourceRegistry = {};
@@ -58,8 +59,14 @@ export function registerSource(def: DataSourceDef): DataSourceState {
       onEachFeature: (feature: GeoJSON.Feature, featureLayer: L.Layer) => {
         if (!(featureLayer instanceof L.Path)) return;
         const path = featureLayer;
+        const geomType = feature.geometry?.type;
+        const isLine = geomType === 'LineString' || geomType === 'MultiLineString';
+        const followBtn = isLine
+          ? `<br><button type="button" class="fp-follow-path" data-fp-follow="1">Follow path →</button>` +
+            `<br><i>dbl-click line to ride</i>`
+          : '';
         if (vecDef.popupContent) {
-          path.bindPopup(vecDef.popupContent(feature), { maxWidth: 300, className: 'data-popup' });
+          path.bindPopup(vecDef.popupContent(feature) + followBtn, { maxWidth: 300, className: 'data-popup' });
         } else {
           const props = feature.properties ?? {};
           const rows = Object.entries(props)
@@ -67,12 +74,35 @@ export function registerSource(def: DataSourceDef): DataSourceState {
             .slice(0, 12)
             .map(([k, v]) => `<tr><td>${escHtml(k)}</td><td>${escHtml(String(v ?? ''))}</td></tr>`)
             .join('');
-          if (rows) {
-            path.bindPopup(`<div class="data-popup-content"><table>${rows}</table></div>`, {
-              maxWidth: 300,
-              className: 'data-popup',
-            });
+          if (rows || followBtn) {
+            path.bindPopup(
+              `<div class="data-popup-content">${rows ? `<table>${rows}</table>` : ''}${followBtn}</div>`,
+              {
+                maxWidth: 300,
+                className: 'data-popup',
+              },
+            );
           }
+        }
+        if (isLine && map) {
+          const m = map;
+          path.on('popupopen', (ev: L.PopupEvent) => {
+            const el = ev.popup.getElement();
+            const btn = el?.querySelector('[data-fp-follow]');
+            if (!(btn instanceof HTMLElement)) return;
+            btn.onclick = (e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              path.closePopup();
+              followPath(m, feature);
+            };
+          });
+          path.on('dblclick', (e: L.LeafletMouseEvent) => {
+            L.DomEvent.stopPropagation(e);
+            L.DomEvent.preventDefault(e);
+            stopPathFollow();
+            followPath(m, feature);
+          });
         }
       },
     });

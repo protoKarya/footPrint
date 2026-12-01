@@ -1,10 +1,10 @@
-/* Desk-corner Earth globe trackball / voxel localizer */
+/* Desk-corner Earth globe trackball / voxel localizer / sky look-up */
 .globe-trackball {
   position: fixed;
   right: 18px;
   bottom: 40px;
   width: 148px;
-  height: 168px;
+  height: 188px;
   z-index: 900;
   pointer-events: auto;
   user-select: none;
@@ -22,13 +22,43 @@
 .globe-trackball.globe-dragging canvas {
   cursor: grabbing;
 }
+.globe-trackball.globe-sky canvas {
+  box-shadow: 0 0 0 2px rgba(120, 160, 255, 0.35), inset 0 0 24px rgba(40, 80, 160, 0.35);
+}
 .globe-trackball-badge {
   margin-top: 2px;
   font-family: 'Consolas', 'Fira Code', ui-monospace, monospace;
   font-size: 9px;
   letter-spacing: 0.08em;
-  color: rgba(230, 220, 200, 0.75);
+  color: rgba(230, 220, 200, 0.85);
   text-transform: uppercase;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+.globe-trackball-badge:hover {
+  color: #f2c85a;
+}
+.globe-trackball-hint {
+  font-family: 'Consolas', 'Fira Code', ui-monospace, monospace;
+  font-size: 8px;
+  letter-spacing: 0.04em;
+  color: rgba(180, 190, 210, 0.55);
+  margin-top: 0;
+}
+.fp-follow-path {
+  margin-top: 6px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  background: #1a3a5c;
+  color: #f2e8d5;
+  border: 1px solid #f2c85a;
+  padding: 4px 8px;
+}
+.fp-follow-path:hover {
+  background: #2a5080;
 }
 @media (max-width: 640px) {
   .globe-trackball {
