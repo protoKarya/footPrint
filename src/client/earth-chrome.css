@@ -1,0 +1,123 @@
+/* Google-Earth-parity chrome — legend, keys, net */
+.earth-panel {
+  position: fixed;
+  top: 56px;
+  right: 18px;
+  width: min(340px, calc(100vw - 36px));
+  max-height: calc(100vh - 110px);
+  overflow: auto;
+  z-index: 1100;
+  background: rgba(10, 14, 20, 0.94);
+  color: #e8e0d4;
+  border: 1px solid rgba(242, 200, 90, 0.45);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  font-size: 13px;
+}
+.earth-panel.hidden {
+  display: none;
+}
+.earth-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.earth-panel-head h3 {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #f2c85a;
+}
+.earth-panel-close {
+  background: transparent;
+  border: 0;
+  color: #c8c0b4;
+  font-size: 20px;
+  cursor: pointer;
+  line-height: 1;
+}
+.earth-panel-body {
+  padding: 10px 14px 16px;
+}
+.earth-panel-body ul {
+  margin: 0 0 12px;
+  padding-left: 18px;
+}
+.earth-panel-body li {
+  margin: 4px 0;
+}
+.earth-legend-sec {
+  margin-bottom: 12px;
+}
+.earth-legend-title {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(242, 200, 90, 0.85);
+  margin-bottom: 6px;
+}
+.earth-legend-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0;
+}
+.earth-swatch {
+  width: 18px;
+  height: 10px;
+  flex: 0 0 auto;
+  background: var(--sw, #ccc);
+}
+.earth-swatch-point {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.earth-swatch-line {
+  height: 3px;
+  border-radius: 1px;
+}
+.earth-swatch-fill {
+  opacity: 0.75;
+}
+.earth-note {
+  font-size: 12px;
+  color: rgba(200, 190, 170, 0.8);
+  margin: 8px 0 0;
+}
+.earth-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 52px;
+  transform: translateX(-50%);
+  z-index: 1200;
+  background: rgba(12, 18, 28, 0.92);
+  color: #f2e8d5;
+  border: 1px solid #f2c85a;
+  padding: 8px 14px;
+  font: 12px ui-monospace, monospace;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s;
+}
+.earth-toast.show {
+  opacity: 1;
+}
+#status-net.net-online {
+  color: #2ecc71;
+}
+#status-net.net-offline {
+  color: #e67e22;
+}
+html.fp-offline #geocoder-input {
+  opacity: 0.55;
+}
+#btn-legend,
+#btn-keys,
+#btn-osint,
+#btn-net {
+  min-width: 3.2rem;
+}

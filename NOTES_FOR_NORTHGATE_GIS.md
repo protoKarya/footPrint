@@ -51,6 +51,8 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | desk globe | Corner Earth trackball · **triangulation web** · FOV · **SKY look↑** | UI `#globe-trackball` |
 | path follow | Click/dbl-click any CAD **line** → ride its path | `path-follow.ts` + source popups |
 | **DESKTOP app** | Electron shell · **persistent** projects/session · **auto-refresh** on plate updates | `npm run desktop` · `desktop/` — browser stays floating for HUD |
+| Earth chrome | **Legend** · **Keys** · **OSINT pack** · **ONLINE/OFFLINE** status | toolbar + `L` `?` `O` · private house layers stay off |
+| Offline / Online | Offline = local plates + proxy cache · Online = unleashed tiles/geocoder/Overpass | status-bar `ONLINE · UNLEASHED` / `OFFLINE · CACHED` |
 
 ### Reality seed pack (`public/data/reality/`)
 

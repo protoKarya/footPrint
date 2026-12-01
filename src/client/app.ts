@@ -11,6 +11,7 @@ import { addFixedDistanceConstraint } from '../core/constraints.js';
 import { initMap } from './map.js';
 import { initGlobeTrackball } from './globe-trackball.js';
 import { initDesktopBridge } from './desktop-bridge.js';
+import { initEarthChrome } from './earth-chrome.js';
 import { initLayers, addCustomLayer } from './layers.js';
 import { initDrawing, setActiveLayerEntity } from './drawing.js';
 import { initProperties, showShapeProperties } from './properties.js';
@@ -133,6 +134,7 @@ initDataSources(map, renderDataSourceList);
 registerAllSources();
 
 renderDataSourceList(getAllSources());
+initEarthChrome(map);
 
 // Parametric dimensions: clicking a dimension lets you set a constraint
 setDimensionClickHandler((dimEntityId) => {
