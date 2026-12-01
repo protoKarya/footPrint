@@ -229,6 +229,27 @@ export function registerDefaultManifests(): void {
     capabilities: [...autoEnable],
     endpointKeys: [],
   });
+  registerSourceManifest({
+    id: 'admin-nations',
+    capabilities: [...autoEnable],
+    endpointKeys: [],
+  });
+  registerSourceManifest({
+    id: 'admin-us-states',
+    capabilities: [...autoEnable],
+    endpointKeys: [],
+  });
+  registerSourceManifest({
+    id: 'admin-us-counties',
+    capabilities: [...autoEnable],
+    endpointKeys: [],
+  });
+  registerSourceManifest({
+    id: 'admin-zip-codes',
+    capabilities: [...autoEnable],
+    coverage: MICHIGAN_COVERAGE,
+    endpointKeys: [],
+  });
 
   // ── Known locations (tutorial + E2E harness) ─────
   registerKnownLocation({
@@ -408,6 +429,52 @@ export function registerDefaultManifests(): void {
       'Full 3D body grid — parks · rivers · mountains · canyons · divide · lakes · seas. ' +
       'Neighbors by distance (k=5) OR type affinity (park↔river↔mountain…).',
     expectedSources: ['body-knn', 'water-flow', 'depth-height', 'us-national-parks'],
+  });
+  registerKnownLocation({
+    id: 'admin-boundaries',
+    name: 'Artificial Boundaries — Nations·States·Counties·ZIP',
+    center: [39.8, -98.5],
+    zoom: 4,
+    description:
+      'ARTIFICIAL BOUNDARIES — world nations · US states · US counties · MI/metro ZIP centroids.',
+    expectedSources: [
+      'admin-nations',
+      'admin-us-states',
+      'admin-us-counties',
+      'admin-zip-codes',
+    ],
+  });
+  registerKnownLocation({
+    id: 'admin-nations',
+    name: 'Nations — World',
+    center: [20.0, 0.0],
+    zoom: 2,
+    description: 'World nations — Natural Earth 110m artificial borders.',
+    expectedSources: ['admin-nations'],
+  });
+  registerKnownLocation({
+    id: 'admin-us-states',
+    name: 'US States',
+    center: [39.8, -98.5],
+    zoom: 4,
+    description: 'Fifty states + DC/PR — artificial state boundaries.',
+    expectedSources: ['admin-us-states', 'admin-nations'],
+  });
+  registerKnownLocation({
+    id: 'admin-us-counties',
+    name: 'US Counties',
+    center: [44.3, -85.5],
+    zoom: 6,
+    description: 'US counties (Census FIPS) — zoom Michigan for county mesh.',
+    expectedSources: ['admin-us-counties', 'admin-us-states', 'mi-counties'],
+  });
+  registerKnownLocation({
+    id: 'admin-zip-codes',
+    name: 'ZIP Codes — MI · Metro',
+    center: [42.73, -84.55],
+    zoom: 9,
+    description: 'Michigan ZCTA centroids + curated metro ZIP markers (Lansing/MSU…).',
+    expectedSources: ['admin-zip-codes', 'admin-us-counties'],
   });
   registerKnownLocation({
     id: 'mi-state-parks',

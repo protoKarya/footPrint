@@ -28,6 +28,7 @@ vi.mock('./sources/parks.js', () => ({ registerParksSources: vi.fn() }));
 vi.mock('./sources/depth-height.js', () => ({ registerDepthHeightSource: vi.fn() }));
 vi.mock('./sources/water-flow.js', () => ({ registerWaterFlowSource: vi.fn() }));
 vi.mock('./sources/body-knn.js', () => ({ registerBodyKnnSource: vi.fn() }));
+vi.mock('./sources/admin-boundaries.js', () => ({ registerAdminBoundarySources: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -44,6 +45,7 @@ import { registerParksSources } from './sources/parks.js';
 import { registerDepthHeightSource } from './sources/depth-height.js';
 import { registerWaterFlowSource } from './sources/water-flow.js';
 import { registerBodyKnnSource } from './sources/body-knn.js';
+import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -64,6 +66,7 @@ beforeEach(() => {
   vi.mocked(registerDepthHeightSource).mockClear();
   vi.mocked(registerWaterFlowSource).mockClear();
   vi.mocked(registerBodyKnnSource).mockClear();
+  vi.mocked(registerAdminBoundarySources).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -85,6 +88,7 @@ describe('registerAllSources', () => {
     expect(registerDepthHeightSource).toHaveBeenCalledTimes(1);
     expect(registerWaterFlowSource).toHaveBeenCalledTimes(1);
     expect(registerBodyKnnSource).toHaveBeenCalledTimes(1);
+    expect(registerAdminBoundarySources).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

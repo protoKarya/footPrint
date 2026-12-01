@@ -1,0 +1,17 @@
+{
+  "ts": "2026-12-01T00:58:43Z",
+  "principle": "ARTIFICIAL BOUNDARIES \u2014 nations \u00b7 states \u00b7 counties \u00b7 ZIP codes",
+  "home_scrubbed": true,
+  "layers": {
+    "admin-nations": 177,
+    "admin-us-states": 52,
+    "admin-us-counties": 3221,
+    "admin-zip-codes": 1010
+  },
+  "sources": {
+    "nations": "Natural Earth 110m",
+    "states": "PublicaMundi us-states",
+    "counties": "Census via plotly geojson-counties-fips",
+    "zips": "Census ZCTA5 MI centroids + curated metro"
+  }
+}

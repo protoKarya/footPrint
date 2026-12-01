@@ -33,6 +33,10 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `depth-height` | Canyon/peak/cave HEIGHT+DEPTH (EPQS) | `/data/reality/depth-height-cad.geojson` |
 | `water-flow` | Great Lakes · Mississippi · Divide · canyon→ocean · 7 seas | `/data/reality/water-flow-cad.geojson` |
 | `body-knn` | Body 3D KNN — neighbors by distance \| type | `/data/reality/body-knn-cad.geojson` |
+| `admin-nations` | World nations (Natural Earth 110m) | `/data/reality/admin-nations.geojson` |
+| `admin-us-states` | US states artificial borders | `/data/reality/admin-us-states.geojson` |
+| `admin-us-counties` | US counties (Census FIPS) | `/data/reality/admin-us-counties.geojson` |
+| `admin-zip-codes` | MI ZCTA centroids + metro ZIP markers | `/data/reality/admin-zip-codes.geojson` |
 
 ### Reality seed pack (`public/data/reality/`)
 
