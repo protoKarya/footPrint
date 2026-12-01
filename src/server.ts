@@ -88,8 +88,14 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
     next();
   });
 
-  app.use(express.static(join(root, 'public')));
-  app.use(express.static(join(root, 'dist', 'client')));
+  // Vite base is `/footprint/` — assets + public must resolve under that prefix
+  // as well as at repo root (Express static + SPA fallback).
+  const clientDir = join(root, 'dist', 'client');
+  const publicDir = join(root, 'public');
+  app.use('/footprint', express.static(clientDir));
+  app.use('/footprint', express.static(publicDir));
+  app.use(express.static(publicDir));
+  app.use(express.static(clientDir));
 
   await mkdir(projectsDir, { recursive: true });
   await mkdir(cacheDir, { recursive: true });

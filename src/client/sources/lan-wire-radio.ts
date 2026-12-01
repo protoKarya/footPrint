@@ -44,10 +44,20 @@ export function registerLanWireRadioSource(): void {
     fetch: load,
     style: (feat) => {
       const p = (feat.properties ?? {}) as Record<string, unknown>;
+      const kind = String(p['kind'] ?? '');
       const ch = String(p['channel'] ?? '');
       const c = CH_COLOR[ch] ?? '#95a5a6';
-      const isFace = String(p['kind'] ?? '').includes('face');
+      const isFace = kind.includes('face');
       const isMeander = p['geometry_model'] === 'meander-wave';
+      if (kind === 'lan-membrane') {
+        return { color: '#e74c3c', weight: 2, opacity: 0.7, fillColor: '#e74c3c', fillOpacity: 0.04, dashArray: '12 6' };
+      }
+      if (kind === 'lan-predict-cm') {
+        return { color: '#f1c40f', weight: 1.5, opacity: 0.95, fillColor: '#f1c40f', fillOpacity: 0.25 };
+      }
+      if (kind === 'lan-predict-raw') {
+        return { color: '#95a5a6', weight: 1, opacity: 0.5, fillColor: '#bdc3c7', fillOpacity: 0.08, dashArray: '3 3' };
+      }
       if (isFace) {
         return { color: c, weight: 1.5, opacity: 0.5, fillColor: c, fillOpacity: 0.08 };
       }
@@ -99,10 +109,17 @@ export function registerLanWireRadioSource(): void {
         const ping = p['ping'] as Record<string, unknown>;
         if (ping['avg_ms'] != null) html += `<br>ping ${escHtml(String(ping['avg_ms']))} ms`;
       }
+      if (p['radius_mi'] != null) html += `<br>radius ${escHtml(String(p['radius_mi']))} mi (${escHtml(String(p['radius_m']))} m)`;
+      if (p['radius_cm'] != null && p['kind'] === 'lan-predict-cm') {
+        html += `<br>cm-target ±${escHtml(String(p['radius_cm']))} cm`;
+      }
+      if (p['rtt_path_m_est'] != null) html += `<br>RTT→path ~${escHtml(String(p['rtt_path_m_est']))} m`;
       if (p['kind'] === 'osint-self-anchor') {
         html += `<br><i>OSINT self-anchor · LAN exits through triad</i>`;
+      } else if (String(p['kind'] ?? '').startsWith('lan-predict')) {
+        html += `<br><i>Gate prediction · calibrate wire against CAD for cm</i>`;
       } else {
-        html += `<br><i>PRIVATE LAN CAD · radio=straight · wire=meander</i>`;
+        html += `<br><i>PRIVATE LAN CAD · radio=straight · wire=meander · ¼ mi zone</i>`;
       }
       return html;
     },
