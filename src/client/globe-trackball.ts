@@ -7,6 +7,7 @@
  * FOV footprint + home pin stay locked to the map view.
  */
 import type * as L from 'leaflet';
+import './globe-trackball.css';
 
 const SIZE = 148;
 const HOME = { lat: 42.68860425, lon: -84.5432722 }; // BR lock

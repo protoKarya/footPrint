@@ -1,0 +1,40 @@
+/* Desk-corner Earth globe trackball / voxel localizer */
+.globe-trackball {
+  position: fixed;
+  right: 18px;
+  bottom: 40px;
+  width: 148px;
+  height: 168px;
+  z-index: 900;
+  pointer-events: auto;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.55));
+}
+.globe-trackball canvas {
+  display: block;
+  border-radius: 50%;
+  cursor: grab;
+  touch-action: none;
+}
+.globe-trackball.globe-dragging canvas {
+  cursor: grabbing;
+}
+.globe-trackball-badge {
+  margin-top: 2px;
+  font-family: 'Consolas', 'Fira Code', ui-monospace, monospace;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  color: rgba(230, 220, 200, 0.75);
+  text-transform: uppercase;
+}
+@media (max-width: 640px) {
+  .globe-trackball {
+    right: 10px;
+    bottom: 34px;
+    transform: scale(0.82);
+    transform-origin: bottom right;
+  }
+}
