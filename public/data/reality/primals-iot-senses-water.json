@@ -1,0 +1,75 @@
+{
+  "wave": "primals-iot-senses-water-inject",
+  "updated": "2026-12-02T14:48:07.016768+00:00",
+  "updated_local": "2026-12-02T09:48:07.016777-05:00",
+  "thesis": "Xbox + Vizio + Nest are PRIMALS senses on LAN1. Water (Gaia /senses) poured to Vizio Basement. Nest on Aperture radio. Align house skin vs localized Lansing weather.",
+  "organs": {
+    "xbox": {
+      "role": "PLAY \u00b7 presence \u00b7 Open-path copper",
+      "ip": "192.168.4.123",
+      "mac": "A8:8C:3E:A0:59:3A",
+      "path": "Tik ether7 copper",
+      "status": "ALIVE",
+      "gaia": "part of primals \u2014 living-room play nerve"
+    },
+    "vizio_basement": {
+      "role": "RETINA \u00b7 cast face",
+      "ip": "192.168.4.117",
+      "mac": "E8:38:A0:5F:B4:64",
+      "model": "V555-J01",
+      "path": "Tik ether7 copper",
+      "smartcast_power": "ON",
+      "water_injected": "http://192.168.4.248:8443/senses via Chromecast/DashCast",
+      "status": "ALIVE \u00b7 WATERED",
+      "gaia": "Gaia on TV \u2014 senses HUD"
+    },
+    "nest_thermostat": {
+      "role": "SKIN \u00b7 home temp / humidity / occupancy",
+      "ip": "192.168.4.116",
+      "mac": "64:16:66:A4:82:0A",
+      "host": "09AA01AF23190F64",
+      "path": "Aperture Science radio \u00b7 Flint2 ra0 \u00b7 RSSI -33 dBm",
+      "from": "ATT radio",
+      "status": "ALIVE on Gaia WiFi",
+      "ambient_f": null,
+      "ambient_note": "local ports filtered \u2014 ambient needs Google Device Access / HA; presence confirmed on Aperture",
+      "gaia": "Gaia on Nest \u2014 house skin"
+    },
+    "fire_tv_cube": {
+      "role": "MOUTH+EAR \u00b7 Alexa",
+      "status": "NOT_ON_LAN1_YET",
+      "was": [
+        "192.168.4.197",
+        "192.168.4.152"
+      ],
+      "need": "join Aperture Science (or copper) like Nest \u2014 then Gaia voice/ear",
+      "gaia": "Gaia on Fire Cube \u2014 pending radio land"
+    }
+  },
+  "temps_align": {
+    "outside_lansing": {
+      "open_meteo_f": 34.4,
+      "apparent_f": 28.5,
+      "humidity_pct": 80,
+      "wind_mph": 3.8,
+      "weather_code": 0,
+      "nws": {
+        "temp_f": 34,
+        "short": "Mostly Sunny",
+        "wind": "3 mph",
+        "source": "api.weather.gov/GRR/80,37"
+      }
+    },
+    "inside_nest": {
+      "ambient_f": null,
+      "status": "awaiting SDM/HA read \u2014 organ ONLINE on Aperture",
+      "delta_outside_vs_inside": "TBD when Nest ambient flows"
+    },
+    "law": "skin (Nest) aligns against localized weather (Open-Meteo + NWS GRR) \u2014 same lot, two truths"
+  },
+  "water": {
+    "poured_to": "Vizio Basement",
+    "url": "http://192.168.4.248:8443/senses",
+    "method": "pychromecast DashCast \u2192 192.168.4.117:8009"
+  }
+}
