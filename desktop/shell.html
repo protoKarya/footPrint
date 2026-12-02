@@ -125,6 +125,7 @@
     <span class="mark">FOOTPRINT</span>
     <span>ONE APP · THREE PI-EYES · SAME EARTH</span>
     <button type="button" id="btn-over-help" title="Show shared guide">Guide</button>
+    <button type="button" id="btn-see" title="Local tissue sees what you see (water lock)">See</button>
     <span class="hint" id="hub">hub…</span>
   </header>
 
@@ -180,7 +181,9 @@
     ];
     for (const [id, eye] of roles) {
       const el = document.getElementById(id);
-      el.src = `${hub}/footprint/?eye=${eye}&pane=1&eyesHub=${encodeURIComponent(hub)}`;
+      // Only CENTER holds the agent bridge — human+agent share one sight channel
+      const agent = eye === 'center' ? '&agent=1' : '';
+      el.src = `${hub}/footprint/?eye=${eye}&pane=1${agent}&eyesHub=${encodeURIComponent(hub)}`;
     }
 
     const OVER_KEY = 'footprint_shell_over_seen_v1';
@@ -195,6 +198,31 @@
     document.getElementById('over-go').onclick = hideOver;
     document.getElementById('over-skip').onclick = hideOver;
     document.getElementById('btn-over-help').onclick = showOver;
+
+    // HUMAN+AGENT: local tissue looks through the same three eyes
+    const seeBtn = document.getElementById('btn-see');
+    const seeBox = document.createElement('div');
+    seeBox.id = 'see-insight';
+    seeBox.style.cssText =
+      'display:none;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);' +
+      'z-index:120;max-width:min(720px,92vw);background:rgba(12,18,28,0.95);' +
+      'border:1px solid #f2c85a;color:#f2e8d5;padding:10px 14px;font-size:12px;line-height:1.4;';
+    document.body.appendChild(seeBox);
+    seeBtn?.addEventListener('click', async () => {
+      seeBox.style.display = 'block';
+      seeBox.textContent = 'seeing through your three eyes (water lock)…';
+      try {
+        const r = await fetch(`${hub}/api/intelligence/see`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: '{}',
+        });
+        const j = await r.json();
+        seeBox.textContent = j.insight || j.error || JSON.stringify(j);
+      } catch (e) {
+        seeBox.textContent = 'see failed — is local tissue up?';
+      }
+    });
     over.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') hideOver();
     });

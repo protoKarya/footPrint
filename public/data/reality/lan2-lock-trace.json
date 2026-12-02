@@ -1,0 +1,26 @@
+{
+  "ts": "2026-12-01T19:35:33Z",
+  "lan2_gates_visible": false,
+  "from_eastGate": {
+    "alive_lan2": [],
+    "alive_mid": [
+      "milkGate .125"
+    ],
+    "flint7": "ARP .122 only, no ICMP"
+  },
+  "from_milkGate": {
+    "end0": "UP 100M full \u2014 talks to Tik/eastGate (LAN1)",
+    "enP2p1s0": "NO-CARRIER DOWN \u2014 second NIC toward Omada/fiber NOT LINKED",
+    "omada_arp": "FAILED",
+    "lan2_gates": "all DN"
+  },
+  "omada_lights": "local H2 island can blink while uplink to garage is not in our .4 broadcast domain",
+  "lock": "break between MokerLink/milk and Omada L2 \u2014 not DHCP hairpin; milk second NIC dark; Omada not ARPing on .4",
+  "rj45_sfp_gotcha": "most copper SFP modules are 1000BASE-T only \u2014 need true 1G other end; 100M PoE port \u2192 copper SFP often fails or false-lights",
+  "need_another_crs310": {
+    "required": false,
+    "helpful": "optional media-converter in garage (RJ45\u2194SFP) IF milkGate enP2p1s0 cannot take the Omada drop",
+    "preferred": "plug Omada copper-SFP path into milkGate enP2p1s0 (or MokerLink 1G\u2194Omada 1G SFP) and bridge/forward \u2014 milk was designed as hip go-between"
+  },
+  "att2_wan": "no LAN2 gates seen on ATT .1 from eastGate wifi this pulse"
+}

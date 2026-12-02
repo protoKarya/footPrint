@@ -1,0 +1,19 @@
+{
+  "ts": "2026-12-01T19:03:24Z",
+  "mokerlink": "DEFAULT \u00b7 spine in on 100M \u00b7 out on other uplink",
+  "clear": "partial",
+  "new": {
+    "ip": "192.168.4.125",
+    "mac": "50:0a:52:0d:1b:63",
+    "rtt_ms": 0.51,
+    "likely": "milkGate (prior Tik DHCP .125)"
+  },
+  "still_dark": [
+    "192.168.4.111 Omada",
+    "192.168.4.148 south",
+    "192.168.4.237 iron",
+    "192.168.4.100 swift"
+  ],
+  "wiring_ok": true,
+  "note": "DEFAULT+spine correct; midbrain .125 answering \u2014 H2 towers/Omada still no ICMP"
+}

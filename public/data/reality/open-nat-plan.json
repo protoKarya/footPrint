@@ -1,0 +1,46 @@
+{
+  "ts": "2026-12-01T17:01:00Z",
+  "verdict": "Strict NAT is real — and yes it couples to dual-router + DHCP chaos",
+  "measured": {
+    "public_ipv4": "162.226.225.148",
+    "cgnat": false,
+    "default_path": "wifi → ATT modem 192.168.1.254 → WAN",
+    "stun_mapped": "162.226.225.148 (matches public) — one NAT layer from ATT, not CGNAT",
+    "upnp_igd": "NONE on gateway — only random host UPnP at .1.188",
+    "gl_router": "192.168.4.1 / .1.237 DOWN — not currently the NAT edge",
+    "xbox_symptom": "Strict NAT = inbound UDP hole-punch blocked; same class of fail as peer mesh / dual-homed DHCP weirdness"
+  },
+  "why_strict_and_dhcp_dual_router_linked": {
+    "double_nat": "ATT modem NAT + second router NAT = Strict/Moderate for Xbox + broken end-to-end",
+    "two_dhcp_gods": "ATT serves .1.0/24 attlocal.net; organism Tik/.4; milkGate took BOTH → dual default routes",
+    "upnp_dead": "Xbox Open NAT needs UPnP or manual forwards on THE single NAT box — ATT often locks this; second router never sees WAN",
+    "extend_mode": "AP/extend without bridge clarity still leaves ATT as strict outer NAT"
+  },
+  "want_open_nat": {
+    "goal": "ONE NAT edge with UPnP (or DMZ) — Open for Xbox + clean DHCP + dual ATT ingress/egress without fighting"
+  },
+  "execute_plan": {
+    "preferred": [
+      "1. ATT1 (H1): enable IP Passthrough / DMZplus / Bridge to ONE device (GL-MT6000 or eastGate) — ATT stops NATing",
+      "2. That one device becomes THE NAT + UPnP IGD (Open NAT for Xbox)",
+      "3. Organism LAN stays 192.168.4.0/22 from Tik/GL — ATT LAN .1.x only for passthrough host",
+      "4. ATT2 (H2 ~5G): same pattern later — passthrough to H2 edge OR policy-route; never second DHCP on organism .4",
+      "5. milkGate: static .160 on organism RJ45; WAN face(s) to ATT only as optional outer; ip_forward/policy later — no dual default DHCP"
+    ],
+    "fast_xbox_workaround": [
+      "ATT DMZ / IP passthrough to the Xbox or to GL",
+      "Or manual UDP forwards for Xbox Live on ATT (painful; prefer UPnP on single NAT)"
+    ],
+    "do_not": [
+      "Run ATT router-mode NAT + GL NAT + milkGate DHCP defaults",
+      "Expect Open NAT while UPnP IGD is missing",
+      "Flat one DHCP across ATT1 + .4 + ATT2"
+    ]
+  },
+  "answers": {
+    "need_open_nat": true,
+    "impacts_xbox": true,
+    "impacts_dhcp_dual_router": true,
+    "copper_plus_att_outer_spine_still_valid": true
+  }
+}

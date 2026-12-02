@@ -1,0 +1,74 @@
+{
+  "ts": "2026-12-01T16:01:00Z",
+  "wave": "dual-att-outer-spine",
+  "principle": "BOTH ATTs — ingress+egress mix. Inner organism spine (Tik↔milk↔JetStream) + OUTER utility fiber spine (ATT1↔ATT2).",
+  "want": "ATT1 (LAN1 · ~1Gb) AND ATT2 (LAN2 · ~5Gb) — not pick one.",
+  "dhcp_diagnosis": {
+    "problem": "Two DHCP gods on milkGate right now — fights defaults.",
+    "end0_RJ45": {
+      "lease": "192.168.4.125/22",
+      "server": "192.168.4.2 MikroTik",
+      "gateway": "192.168.4.2",
+      "dns": "192.168.4.2 + 1.1.1.1",
+      "meaning": "INNER organism LAN (forebrain copper)"
+    },
+    "enP2p1s0_10G": {
+      "lease": "192.168.1.120/24",
+      "server": "192.168.1.254 ATT1 modem",
+      "gateway": "192.168.1.254 (metric 100 — WINS default)",
+      "domain": "attlocal.net",
+      "meaning": "OUTER ATT1 face — currently plugged into ATT1 LAN, NOT Omada/ATT2 yet"
+    },
+    "fix": "Do NOT let both faces take a default route blindly. Policy-route: ATT1 for WAN1, ATT2 for WAN2, .4 for organism. Static .160 on organism face."
+  },
+  "geometry": {
+    "inner_spine_coil": {
+      "path": "Tik → garage (milk/Flint7) → JetStream/Omada → H2",
+      "fiber_m": 80,
+      "straight_ft": 49.9,
+      "meander_ratio": 5.26,
+      "note": "coiled property wire — land≈radio 50ft, wire meanders ~80m"
+    },
+    "outer_spine_utility": {
+      "path": "ATT1 (H1 fiber drop) ··· utility easement ··· ATT2 (H2 fiber drop)",
+      "role": "ISP/metro fiber between houses — more LINEAR crow-flies than 80m coil",
+      "compare": "outer RTT/utility path vs inner coil RTT — second triangulation axis (wire·radio·utility)"
+    },
+    "midbrain": {
+      "place": "garage between H1 and H2",
+      "nodes": ["unmanaged RJ45 SW", "Flint7 tail", "milkGate go-between"],
+      "job": "meet INNER spine + stitch toward OUTER ATT faces without DHCP war"
+    }
+  },
+  "target_topology": {
+    "diagram": [
+      "ATT1 ~1Gb (H1)                         ATT2 ~5Gb (H2)",
+      "   modem .1.254                            modem (LAN2 side)",
+      "      │ OUTER utility fiber spine │",
+      "      │   (linear easement)        │",
+      "      ▼                            ▼",
+      "   FOREBRAIN                      HINDBRAIN",
+      "   Tik / eastGate                 JetStream / Omada / gates",
+      "      │ INNER coil ~80m            │",
+      "      └──────► [ MIDBRAIN ] ◄──────┘",
+      "               milkGate + Flint7",
+      "               unmanaged SW"
+    ],
+    "milkGate_faces": {
+      "organism_RJ45": "static 192.168.4.160 · DHCP off · gw Tik or none · INNER",
+      "att1_or_att2_10G": "one WAN face at a time until policy routing — OR dual WAN with metric/policy",
+      "sfp_to_omada": "INNER fiber hop H2 — separate from ATT2 modem LAN"
+    },
+    "ingress_egress_mix": {
+      "ingress": "WAN → ATT1 and/or ATT2 → dromedary/eastGate OR H2 edge",
+      "egress": "organism chooses ATT1 (1G) or ATT2 (5G) by policy (speed/latency/failover)",
+      "tether_next": "outer distance (utility spine) + inner distance (coil) + radio fog = three-ruler triangulation"
+    }
+  },
+  "answers": {
+    "both_att": true,
+    "midpoint_milk_flint": true,
+    "outer_utility_more_linear_than_80m_coil": true,
+    "dhcp": "split domains — never one flat DHCP across ATT1+organism+.4+ATT2"
+  }
+}

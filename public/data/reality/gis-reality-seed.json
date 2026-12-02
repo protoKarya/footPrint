@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-30T08:10:49Z",
+  "ts": "2026-12-01T14:30:00Z",
   "principle": "MY POINT = REALITY. Local 3pt paint lock is the control. All far knowns (MSU, Capitol, parks, Skellig, Giza, Sumer) back-check FROM this seed \u2014 never the other way around.",
   "colorLock": {
     "red": {
@@ -18,16 +18,17 @@
     },
     "green": {
       "place": "garage",
-      "role": "garage \u00b7 spine coil \u00b7 SOON: spore+milk+Slate7 beacon \u00b7 LATER: GPS/sat + telescope",
+      "role": "MIDBRAIN \u00b7 Flint7+milkGate \u00b7 Tik\u2192Flint7\u2192milk\u2192fiber\u2192Omada \u00b7 SETI@home \u00b7 LATER GPS/sat",
       "lat": 42.6886522,
       "lon": -84.5433364,
-      "osm_way": 737634272
+      "osm_way": 737634272,
+      "brain": "midbrain"
     }
   },
   "cornerBR": {
-    "lat": 42.6880695,
-    "lon": -84.5425689,
-    "place": "NW curb Southgate\u00d7Samantha \u00b7 YOUR re-anchor"
+    "lat": 42.68860425,
+    "lon": -84.5432722,
+    "place": "4422 Southgate \u00b7 RED/GREEN cosmos control (House 1 + garage)"
   },
   "meters": {
     "w": 83.72,
@@ -113,5 +114,6 @@
     "kept_garage_plan": true,
     "note": "coords from paint lock \u2014 NOT Nominatim gis-footprint.json"
   },
-  "authoritative": "projects/southgate-samantha.json realitySeed \u00b7 Kevin re-anchor BR"
+  "authoritative": "projects/southgate-samantha.json realitySeed \u00b7 Kevin re-anchor BR",
+  "note_br_fix": "2026-11-30: moved BR from SE neighbor-yard artifact onto 4422 red/green cluster per Kevin aerial"
 }

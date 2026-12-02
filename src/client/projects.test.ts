@@ -115,8 +115,8 @@ describe('sample projects', () => {
       expect(project.name).toMatch(/Southgate/);
       expect(project.savedAt).toBeTruthy();
       expect(project.layers).toBeTruthy();
-      expect(project.realitySeed?.cornerBR?.lat).toBeCloseTo(42.6880695, 6);
-      expect(project.realitySeed?.cornerBR?.lon).toBeCloseTo(-84.5425689, 6);
+      expect(project.realitySeed?.cornerBR?.lat).toBeCloseTo(42.6886042, 6);
+      expect(project.realitySeed?.cornerBR?.lon).toBeCloseTo(-84.5432722, 6);
       expect(project.realitySeed?.meters?.w).toBeCloseTo(83.72, 1);
       expect(project.realitySeed?.meters?.h).toBeCloseTo(71.78, 1);
     });

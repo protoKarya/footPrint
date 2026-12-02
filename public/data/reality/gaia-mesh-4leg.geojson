@@ -1,0 +1,269 @@
+{
+  "type": "FeatureCollection",
+  "name": "gaia-mesh-4leg",
+  "meta": {
+    "ts": "2026-12-01T17:41:17Z",
+    "private": true,
+    "principle": "BT \u00b7 WiFi \u00b7 copper \u00b7 fiber \u2014 one mesh, four distances",
+    "dual_home": true,
+    "igd": "see open-nat-igd-plan.json"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543208,
+          42.6885563
+        ]
+      },
+      "properties": {
+        "id": "gaia-bt-controller",
+        "name": "GAIA BT radio (eastgate)",
+        "kind": "lan1-bt-node",
+        "channel": "bluetooth",
+        "medium": "bluetooth",
+        "colorLock": "purple",
+        "landform": "flank",
+        "private": true,
+        "illuminated_at": "2026-12-01T17:41:17Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54320312195122,
+          42.68855899493353
+        ]
+      },
+      "properties": {
+        "id": "bt-ecoprimal",
+        "name": "ecoPrimal",
+        "kind": "lan1-bt-node",
+        "channel": "bluetooth",
+        "medium": "bluetooth",
+        "colorLock": "purple",
+        "landform": "flank",
+        "private": true,
+        "illuminated_at": "2026-12-01T17:41:17Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54317751219513,
+          42.68854282533238
+        ]
+      },
+      "properties": {
+        "id": "bt-polaris",
+        "name": "POLARIS BT",
+        "kind": "lan1-bt-node",
+        "channel": "bluetooth",
+        "medium": "bluetooth",
+        "colorLock": "purple",
+        "landform": "flank",
+        "private": true,
+        "illuminated_at": "2026-12-01T17:41:17Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54324458536585,
+          42.688551808444124
+        ]
+      },
+      "properties": {
+        "id": "bt-epson",
+        "name": "ET-2400 BT mouth",
+        "kind": "lan1-bt-node",
+        "channel": "bluetooth",
+        "medium": "bluetooth",
+        "colorLock": "purple",
+        "landform": "flank",
+        "private": true,
+        "illuminated_at": "2026-12-01T17:41:17Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54320312195122,
+            42.68855899493353
+          ]
+        ]
+      },
+      "properties": {
+        "id": "bt-ray-bt-ecoprimal",
+        "name": "BT ecoPrimal",
+        "kind": "lan1-bt-ray",
+        "channel": "bluetooth",
+        "medium": "bluetooth",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ]
+        ]
+      },
+      "properties": {
+        "id": "bt-ray-bt-polaris",
+        "name": "BT POLARIS BT",
+        "kind": "lan1-bt-ray",
+        "channel": "bluetooth",
+        "medium": "bluetooth",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54324458536585,
+            42.688551808444124
+          ]
+        ]
+      },
+      "properties": {
+        "id": "bt-ray-bt-epson",
+        "name": "BT ET-2400 BT mouth",
+        "kind": "lan1-bt-ray",
+        "channel": "bluetooth",
+        "medium": "bluetooth",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54318970731708,
+            42.68860121555875
+          ]
+        ]
+      },
+      "properties": {
+        "id": "mesh-leg-wifi",
+        "name": "Gaia mesh leg \u00b7 wifi",
+        "kind": "gaia-mesh-leg",
+        "channel": "wifi",
+        "medium": "wifi",
+        "color": "#f1c40f",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.543208,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "mesh-leg-copper",
+        "name": "Gaia mesh leg \u00b7 copper",
+        "kind": "gaia-mesh-leg",
+        "channel": "copper",
+        "medium": "copper",
+        "color": "#1abc9c",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.5431104390244,
+            42.688574266223505
+          ]
+        ]
+      },
+      "properties": {
+        "id": "mesh-leg-fiber",
+        "name": "Gaia mesh leg \u00b7 fiber",
+        "kind": "gaia-mesh-leg",
+        "channel": "fiber",
+        "medium": "fiber",
+        "color": "#3498db",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54320190243904,
+            42.68856079155588
+          ]
+        ]
+      },
+      "properties": {
+        "id": "mesh-leg-bluetooth",
+        "name": "Gaia mesh leg \u00b7 bluetooth",
+        "kind": "gaia-mesh-leg",
+        "channel": "bluetooth",
+        "medium": "bluetooth",
+        "color": "#9b59b6",
+        "private": true
+      }
+    }
+  ]
+}

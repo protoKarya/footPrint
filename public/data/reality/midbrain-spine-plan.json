@@ -1,0 +1,122 @@
+{
+  "ts": "2026-12-01T16:01:00Z",
+  "wave": "midbrain-unmanaged-tail",
+  "principle": "INNER coil Tik\u2194milk\u2194JetStream + OUTER ATT1\u2194ATT2 utility spine \u00b7 milk/Flint midbrain \u00b7 BOTH ATTs",
+  "note": "Not a router \u2014 unmanaged L2 switch only. milkGate does media convert / spine; Flint7 hangs as AP tail.",
+  "colorLock": "green",
+  "house": "garage",
+  "lobe": "midbrain",
+  "path": {
+    "fore": "MikroTik (.2) / eastGate LAN1",
+    "into_garage": "RJ45 (or fiber\u2192milk SFP) into milkGate or into unmanaged switch",
+    "garage_copper": "unmanaged RJ45 switch",
+    "tail": "Flint7 on switch port \u2014 radio ear for garage / property fog",
+    "go_between": "milkGate \u2014 RJ45 on switch side + SFP+/fiber toward Omada H2",
+    "hind": "Omada/JetStream (.111) \u2192 House 2 gates"
+  },
+  "diagram": [
+    "LAN1 (Tik / eastGate)",
+    "        | RJ45 or fiber",
+    "   [ milkGate \u00b7 go-between ]",
+    "    RJ45 |          | SFP+/fiber",
+    "  [unmanaged SW]     Omada (.111) H2",
+    "        |",
+    "     Flint7 (tail AP)"
+  ],
+  "alt_if_lan1_is_copper_to_switch": [
+    "LAN1 RJ45 \u2500\u2500\u25ba unmanaged SW \u2500\u2500\u252c\u2500\u2500 Flint7 (tail)",
+    "                             \u2514\u2500\u2500 milkGate RJ45",
+    "                                    \u2514\u2500\u2500 milkGate SFP+ fiber \u2500\u2500\u25ba Omada H2"
+  ],
+  "why_eno1_failed": "eastGate eno1 was direct to Flint7 .8 island \u2014 NO-CARRIER. New plan: no dedicated .8 island; Flint7 joins flat LAN via unmanaged switch + milkGate bridging.",
+  "poke_after_plug": [
+    "ip link show eno1 OR ping 192.168.4.160 (milkGate on flat)",
+    "ping Flint7 DHCP/static on .4.x (not .8.1 island)",
+    "ping 192.168.4.111 Omada \u2014 proves milkGate fiber hop",
+    "radio: hear Flint7 BSSID for Aperture/Black Mesa from H1"
+  ],
+  "ips_expected": {
+    "milkGate": "192.168.4.160",
+    "flint7": "192.168.4.x via DHCP/static on flat LAN (retire 192.168.8.1 island)",
+    "omada": "192.168.4.111",
+    "unmanaged_switch": "no IP (L2 only)"
+  },
+  "dual_att_outer_spine": {
+    "ts": "2026-12-01T16:01:00Z",
+    "wave": "dual-att-outer-spine",
+    "principle": "BOTH ATTs \u2014 ingress+egress mix. Inner organism spine (Tik\u2194milk\u2194JetStream) + OUTER utility fiber spine (ATT1\u2194ATT2).",
+    "want": "ATT1 (LAN1 \u00b7 ~1Gb) AND ATT2 (LAN2 \u00b7 ~5Gb) \u2014 not pick one.",
+    "dhcp_diagnosis": {
+      "problem": "Two DHCP gods on milkGate right now \u2014 fights defaults.",
+      "end0_RJ45": {
+        "lease": "192.168.4.125/22",
+        "server": "192.168.4.2 MikroTik",
+        "gateway": "192.168.4.2",
+        "dns": "192.168.4.2 + 1.1.1.1",
+        "meaning": "INNER organism LAN (forebrain copper)"
+      },
+      "enP2p1s0_10G": {
+        "lease": "192.168.1.120/24",
+        "server": "192.168.1.254 ATT1 modem",
+        "gateway": "192.168.1.254 (metric 100 \u2014 WINS default)",
+        "domain": "attlocal.net",
+        "meaning": "OUTER ATT1 face \u2014 currently plugged into ATT1 LAN, NOT Omada/ATT2 yet"
+      },
+      "fix": "Do NOT let both faces take a default route blindly. Policy-route: ATT1 for WAN1, ATT2 for WAN2, .4 for organism. Static .160 on organism face."
+    },
+    "geometry": {
+      "inner_spine_coil": {
+        "path": "Tik \u2192 garage (milk/Flint7) \u2192 JetStream/Omada \u2192 H2",
+        "fiber_m": 80,
+        "straight_ft": 49.9,
+        "meander_ratio": 5.26,
+        "note": "coiled property wire \u2014 land\u2248radio 50ft, wire meanders ~80m"
+      },
+      "outer_spine_utility": {
+        "path": "ATT1 (H1 fiber drop) \u00b7\u00b7\u00b7 utility easement \u00b7\u00b7\u00b7 ATT2 (H2 fiber drop)",
+        "role": "ISP/metro fiber between houses \u2014 more LINEAR crow-flies than 80m coil",
+        "compare": "outer RTT/utility path vs inner coil RTT \u2014 second triangulation axis (wire\u00b7radio\u00b7utility)"
+      },
+      "midbrain": {
+        "place": "garage between H1 and H2",
+        "nodes": [
+          "unmanaged RJ45 SW",
+          "Flint7 tail",
+          "milkGate go-between"
+        ],
+        "job": "meet INNER spine + stitch toward OUTER ATT faces without DHCP war"
+      }
+    },
+    "target_topology": {
+      "diagram": [
+        "ATT1 ~1Gb (H1)                         ATT2 ~5Gb (H2)",
+        "   modem .1.254                            modem (LAN2 side)",
+        "      \u2502 OUTER utility fiber spine \u2502",
+        "      \u2502   (linear easement)        \u2502",
+        "      \u25bc                            \u25bc",
+        "   FOREBRAIN                      HINDBRAIN",
+        "   Tik / eastGate                 JetStream / Omada / gates",
+        "      \u2502 INNER coil ~80m            \u2502",
+        "      \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u25ba [ MIDBRAIN ] \u25c4\u2500\u2500\u2500\u2500\u2500\u2500\u2518",
+        "               milkGate + Flint7",
+        "               unmanaged SW"
+      ],
+      "milkGate_faces": {
+        "organism_RJ45": "static 192.168.4.160 \u00b7 DHCP off \u00b7 gw Tik or none \u00b7 INNER",
+        "att1_or_att2_10G": "one WAN face at a time until policy routing \u2014 OR dual WAN with metric/policy",
+        "sfp_to_omada": "INNER fiber hop H2 \u2014 separate from ATT2 modem LAN"
+      },
+      "ingress_egress_mix": {
+        "ingress": "WAN \u2192 ATT1 and/or ATT2 \u2192 dromedary/eastGate OR H2 edge",
+        "egress": "organism chooses ATT1 (1G) or ATT2 (5G) by policy (speed/latency/failover)",
+        "tether_next": "outer distance (utility spine) + inner distance (coil) + radio fog = three-ruler triangulation"
+      }
+    },
+    "answers": {
+      "both_att": true,
+      "midpoint_milk_flint": true,
+      "outer_utility_more_linear_than_80m_coil": true,
+      "dhcp": "split domains \u2014 never one flat DHCP across ATT1+organism+.4+ATT2"
+    }
+  }
+}

@@ -68,7 +68,8 @@ export async function deleteProject(name: string): Promise<DeleteResponse> {
 
 export function agentWsUrl(): string {
   const proto = location.protocol === 'https:' ? 'wss:' : 'ws:';
-  return `${proto}//${location.host}${AGENT_BRIDGE_PATH}`;
+  // agent=1 gate matches server — floating multi-eyes without this are rejected
+  return `${proto}//${location.host}${AGENT_BRIDGE_PATH}?agent=1`;
 }
 
 export function petalTongueWsUrl(): string {

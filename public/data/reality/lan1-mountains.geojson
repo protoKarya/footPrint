@@ -1,0 +1,5156 @@
+{
+  "type": "FeatureCollection",
+  "name": "lan1-mountains",
+  "meta": {
+    "ts": "2026-12-01T17:36:57Z",
+    "private": true,
+    "privacy": "house-inner",
+    "principle": "ENUMERATE \u00b7 TRIANGULATE 2D wire/radio \u00b7 OBLIQUE outer/inner \u00b7 ELEVATION = house relief",
+    "mantra": "molehills \u2192 mountains \u00b7 valleys \u00b7 volcanoes \u00b7 pits",
+    "floors_m": {
+      "basement": 0.0,
+      "main": 3.05,
+      "attic": 5.5
+    },
+    "delta_z_main_minus_basement_m": 3.05,
+    "alive": 17,
+    "down": 9,
+    "inventory": 4,
+    "alive_ids": [
+      "att-modem",
+      "gl-mt6000",
+      "aperture-near",
+      "black-mesa",
+      "crs310",
+      "crs309",
+      "eastGate",
+      "northGate",
+      "northGate-alt",
+      "sporeGate",
+      "sporeGate-nic2",
+      "xbox",
+      "firetv-a",
+      "firetv-b",
+      "vizio-basement",
+      "eastgate-wifi",
+      "spore-wifi"
+    ],
+    "down_ids": [
+      "gl-lan-face",
+      "xbox-att-stale",
+      "epson-et2400",
+      "graftGate",
+      "deckGate",
+      "milkGate",
+      "omada",
+      "flint7",
+      "polaris-wifi"
+    ],
+    "inventory_ids": [
+      "aperture-far",
+      "sony-bdp",
+      "nest-thermostat",
+      "alexa-echo"
+    ],
+    "wifi_aps_heard": [
+      "A2:90:DA:71:99:EC",
+      "EC:C3:02:E1:11:84",
+      "26:AE:4C:EA:51:AE",
+      "EC:C3:02:E1:11:88",
+      "EC:C3:02:E1:11:8C",
+      "38:A0:67:45:E3:B4",
+      "B8:3A:9D:65:41:E6"
+    ],
+    "landforms": {
+      "volcano": "ATT WAN mouth (main floor)",
+      "mountain": "Flint/GL main-floor tether",
+      "ridge": "Aperture / Black Mesa radio ears",
+      "valley": "CRS310+CRS309+gates basement spine",
+      "caldera": "Xbox gaming pit",
+      "fumarole": "Fire TV / Nest / Alexa IoT vents",
+      "pit": "dark / midbrain / H2 sinks"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431836097561,
+          42.68861469022637
+        ]
+      },
+      "properties": {
+        "id": "att-modem",
+        "name": "ATT BGW \u00b7 VOLCANO (WAN mouth)",
+        "kind": "lan1-node",
+        "role": "modem",
+        "node_kind": "infra",
+        "ip": "192.168.1.254",
+        "mac": "ec:c3:02:e1:11:81",
+        "house": "h1",
+        "floor": "main",
+        "z_m": 3.05,
+        "landform": "volcano",
+        "colorLock": "grey",
+        "media": "wan",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 1.165,
+          "min_ms": 0.801,
+          "max_ms": 1.53,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 4.0,
+        "xy_m": [
+          2.0,
+          6.5
+        ],
+        "note": "main floor ABOVE basement \u00b7 public IP erupts here",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54318970731708,
+          42.68860840204815
+        ]
+      },
+      "properties": {
+        "id": "gl-mt6000",
+        "name": "GL-MT6000 \u00b7 MOUNTAIN (Flint voice / main-floor tether)",
+        "kind": "lan1-node",
+        "role": "router",
+        "node_kind": "radio",
+        "ip": "192.168.1.192",
+        "mac": "94:83:c4:e0:63:5a",
+        "house": "h1",
+        "floor": "main",
+        "z_m": 3.05,
+        "landform": "mountain",
+        "colorLock": "red",
+        "media": "ethernet+wifi",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 3.23,
+          "min_ms": 2.77,
+          "max_ms": 3.69,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 10.19,
+        "xy_m": [
+          1.5,
+          5.8
+        ],
+        "note": "wired to ATT on main floor \u00b7 Gaia .4.1 face currently dark",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54319336585367,
+          42.688605707114625
+        ]
+      },
+      "properties": {
+        "id": "gl-lan-face",
+        "name": "GL br-lan \u00b7 .4.1 (dark face)",
+        "kind": "lan1-node",
+        "role": "router-lan",
+        "node_kind": "infra",
+        "ip": "192.168.4.1",
+        "mac": null,
+        "house": "h1",
+        "floor": "main",
+        "z_m": 3.05,
+        "landform": "pit",
+        "colorLock": "grey",
+        "media": "ethernet",
+        "alive": false,
+        "ping": {
+          "alive": false,
+          "avg_ms": null,
+          "loss_pct": 100
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          1.2,
+          5.5
+        ],
+        "note": "expected Gaia gateway \u00b7 DOWN after ATT reboot",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54320190243904,
+          42.68860121555875
+        ]
+      },
+      "properties": {
+        "id": "aperture-near",
+        "name": "Aperture ear \u00b7 NEAR ridge (Ch8)",
+        "kind": "lan1-node",
+        "role": "ap",
+        "node_kind": "radio",
+        "ip": null,
+        "mac": null,
+        "house": "h1",
+        "floor": "main",
+        "z_m": 3.05,
+        "landform": "ridge",
+        "colorLock": "gold",
+        "media": "wifi-2g",
+        "alive": true,
+        "ping": {
+          "alive": null,
+          "avg_ms": null
+        },
+        "radio": {
+          "ssid": "Aperture Science",
+          "signal": 87,
+          "chan": 8,
+          "freq": "2447 MHz",
+          "dist_m_est": 0.5
+        },
+        "rtt_path_m_est": null,
+        "xy_m": [
+          0.5,
+          5.0
+        ],
+        "note": "main-floor Flint radio \u00b7 tether end A",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431860487805,
+          42.688609300359325
+        ]
+      },
+      "properties": {
+        "id": "black-mesa",
+        "name": "Black Mesa \u00b7 router 5G voice",
+        "kind": "lan1-node",
+        "role": "ap",
+        "node_kind": "radio",
+        "ip": null,
+        "mac": null,
+        "house": "h1",
+        "floor": "main",
+        "z_m": 3.05,
+        "landform": "ridge",
+        "colorLock": "gold",
+        "media": "wifi-5g",
+        "alive": true,
+        "ping": {
+          "alive": null,
+          "avg_ms": null
+        },
+        "radio": {
+          "ssid": "Black Mesa",
+          "signal": 79,
+          "chan": 56,
+          "freq": "5280 MHz",
+          "dist_m_est": 0.5
+        },
+        "rtt_path_m_est": null,
+        "xy_m": [
+          1.8,
+          5.9
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54325068292684,
+          42.688547316888254
+        ]
+      },
+      "properties": {
+        "id": "aperture-far",
+        "name": "Aperture ear \u00b7 FAR (other tether)",
+        "kind": "lan1-node",
+        "role": "ap",
+        "node_kind": "radio",
+        "ip": null,
+        "mac": null,
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.4,
+        "landform": "flank",
+        "colorLock": "gold",
+        "media": "wifi-2g",
+        "alive": null,
+        "ping": {
+          "alive": null,
+          "avg_ms": null
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          -3.5,
+          -1.0
+        ],
+        "note": "weaker ear \u00b7 may be basement/other end",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543208,
+          42.6885563
+        ]
+      },
+      "properties": {
+        "id": "crs310",
+        "name": "MikroTik CRS310 \u00b7 VALLEY spine L2",
+        "kind": "lan1-node",
+        "role": "switch",
+        "node_kind": "infra",
+        "ip": "192.168.4.2",
+        "mac": "04:f4:1c:e6:7c:e8",
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "valley",
+        "colorLock": "red",
+        "media": "ethernet",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 0.217,
+          "min_ms": 0.196,
+          "max_ms": 0.239,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 1.15,
+        "xy_m": [
+          0.0,
+          0.0
+        ],
+        "note": "LAN1 backbone \u00b7 basement floor",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54319824390245,
+          42.6885598932447
+        ]
+      },
+      "properties": {
+        "id": "crs309",
+        "name": "MikroTik CRS309 \u00b7 VALLEY WAN (passthrough)",
+        "kind": "lan1-node",
+        "role": "switch-wan",
+        "node_kind": "infra",
+        "ip": "162.226.225.148",
+        "mac": null,
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "valley",
+        "colorLock": "red",
+        "media": "ethernet",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": null,
+          "note": "ATT passthrough ON"
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          0.8,
+          0.4
+        ],
+        "note": "holds public IP via ATT IP Passthrough \u00b7 basement",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54322263414635,
+          42.68855091013295
+        ]
+      },
+      "properties": {
+        "id": "eastGate",
+        "name": "eastGate \u00b7 BRAIN (valley floor)",
+        "kind": "lan1-node",
+        "role": "gate",
+        "node_kind": "gate",
+        "ip": "192.168.4.248",
+        "mac": null,
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "valley",
+        "colorLock": "red",
+        "media": "ethernet",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 0.03,
+          "min_ms": 0.023,
+          "max_ms": 0.037,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 0.65,
+        "xy_m": [
+          -1.2,
+          -0.6
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54317751219513,
+          42.68854282533238
+        ]
+      },
+      "properties": {
+        "id": "northGate",
+        "name": "northGate \u00b7 HEART Polaris (valley)",
+        "kind": "lan1-node",
+        "role": "gate",
+        "node_kind": "gate",
+        "ip": "192.168.4.147",
+        "mac": "bc:fc:e7:ea:d9:34",
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "valley",
+        "colorLock": "red",
+        "media": "ethernet",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 0.324,
+          "min_ms": 0.304,
+          "max_ms": 0.343,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 1.47,
+        "xy_m": [
+          2.5,
+          -1.5
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54317507317074,
+          42.688544621954726
+        ]
+      },
+      "properties": {
+        "id": "northGate-alt",
+        "name": "northGate alt NIC",
+        "kind": "lan1-node",
+        "role": "gate-nic",
+        "node_kind": "gate",
+        "ip": "192.168.4.168",
+        "mac": "bc:fc:e7:ea:d9:34",
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "valley",
+        "colorLock": "red",
+        "media": "ethernet",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 2.02,
+          "min_ms": 1.62,
+          "max_ms": 2.42,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 6.56,
+        "xy_m": [
+          2.7,
+          -1.3
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54323239024392,
+          42.6885634864894
+        ]
+      },
+      "properties": {
+        "id": "sporeGate",
+        "name": "sporeGate \u00b7 FORGE (valley)",
+        "kind": "lan1-node",
+        "role": "gate",
+        "node_kind": "gate",
+        "ip": "192.168.4.3",
+        "mac": "38:32:7a:38:23:bf",
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "valley",
+        "colorLock": "red",
+        "media": "ethernet",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 0.292,
+          "min_ms": 0.268,
+          "max_ms": 0.317,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 1.38,
+        "xy_m": [
+          -2.0,
+          0.8
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5432348292683,
+          42.68856528311175
+        ]
+      },
+      "properties": {
+        "id": "sporeGate-nic2",
+        "name": "sporeGate NIC2",
+        "kind": "lan1-node",
+        "role": "gate-nic",
+        "node_kind": "gate",
+        "ip": "192.168.4.132",
+        "mac": "84:47:09:38:97:54",
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "valley",
+        "colorLock": "red",
+        "media": "ethernet",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 0.303,
+          "min_ms": 0.179,
+          "max_ms": 0.428,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 1.41,
+        "xy_m": [
+          -2.2,
+          1.0
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54318970731708,
+          42.68853384222063
+        ]
+      },
+      "properties": {
+        "id": "xbox",
+        "name": "Xbox \u00b7 CALDERA (gaming pit)",
+        "kind": "lan1-node",
+        "role": "iot-console",
+        "node_kind": "iot",
+        "ip": "192.168.4.123",
+        "mac": "a8:8c:3e:a0:59:3a",
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "caldera",
+        "colorLock": "cyan",
+        "media": "ethernet",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 0.613,
+          "min_ms": 0.488,
+          "max_ms": 0.739,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 2.34,
+        "xy_m": [
+          1.5,
+          -2.5
+        ],
+        "note": "Microsoft OUI a8:8c:3e \u00b7 UPnP client \u00b7 Open NAT needs CRS309 IGD",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54318726829268,
+          42.68853204559828
+        ]
+      },
+      "properties": {
+        "id": "xbox-att-stale",
+        "name": "Xbox ATT lease \u00b7 .1.188 (stale)",
+        "kind": "lan1-node",
+        "role": "iot-console",
+        "node_kind": "iot",
+        "ip": "192.168.1.188",
+        "mac": null,
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "pit",
+        "colorLock": "grey",
+        "media": "wifi",
+        "alive": false,
+        "ping": {
+          "alive": false,
+          "avg_ms": null,
+          "loss_pct": 100
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          1.7,
+          -2.7
+        ],
+        "note": "ATT remembers \u00b7 currently off on ATT LAN",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54322019512196,
+          42.688592232447
+        ]
+      },
+      "properties": {
+        "id": "firetv-a",
+        "name": "Amazon Fire TV \u00b7 fumarole A",
+        "kind": "lan1-node",
+        "role": "iot-tv",
+        "node_kind": "iot",
+        "ip": "192.168.1.64",
+        "mac": "a0:d0:dc:ee:ee:39",
+        "house": "h1",
+        "floor": "main",
+        "z_m": 3.05,
+        "landform": "fumarole",
+        "colorLock": "orange",
+        "media": "wifi",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 6.03,
+          "min_ms": 5.13,
+          "max_ms": 6.93,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 18.59,
+        "xy_m": [
+          -1.0,
+          4.0
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54317141463416,
+          42.68859402906935
+        ]
+      },
+      "properties": {
+        "id": "firetv-b",
+        "name": "Amazon Fire TV \u00b7 fumarole B",
+        "kind": "lan1-node",
+        "role": "iot-tv",
+        "node_kind": "iot",
+        "ip": "192.168.1.239",
+        "mac": "ac:41:6a:5c:b4:cf",
+        "house": "h1",
+        "floor": "main",
+        "z_m": 3.05,
+        "landform": "fumarole",
+        "colorLock": "orange",
+        "media": "wifi",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 50.395,
+          "min_ms": 4.49,
+          "max_ms": 96.3,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 24.5,
+        "xy_m": [
+          3.0,
+          4.2
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54321409756098,
+          42.68852935066475
+        ]
+      },
+      "properties": {
+        "id": "vizio-basement",
+        "name": "Vizio Cast \u00b7 Basement (valley TV)",
+        "kind": "lan1-node",
+        "role": "iot-tv",
+        "node_kind": "iot",
+        "ip": "192.168.1.213",
+        "mac": "e8:38:a0:53:ea:d8",
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "valley",
+        "colorLock": "orange",
+        "media": "wifi",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 5.47,
+          "min_ms": 4.02,
+          "max_ms": 6.92,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 16.91,
+        "xy_m": [
+          -0.5,
+          -3.0
+        ],
+        "note": "mDNS name literally 'Basement' \u00b7 CastTV.local / Sony BDP share",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54321165853659,
+          42.6885275540424
+        ]
+      },
+      "properties": {
+        "id": "sony-bdp",
+        "name": "Sony BDP \u00b7 bluray flank",
+        "kind": "lan1-node",
+        "role": "iot-bluray",
+        "node_kind": "iot",
+        "ip": "192.168.1.213",
+        "mac": null,
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "flank",
+        "colorLock": "orange",
+        "media": "wifi",
+        "alive": null,
+        "ping": {
+          "alive": null,
+          "avg_ms": null
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          -0.3,
+          -3.2
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543208,
+          42.68858774089113
+        ]
+      },
+      "properties": {
+        "id": "nest-thermostat",
+        "name": "Nest Thermostat \u00b7 sense (inventory)",
+        "kind": "lan1-node",
+        "role": "iot-climate",
+        "node_kind": "iot",
+        "ip": null,
+        "mac": null,
+        "house": "h1",
+        "floor": "main",
+        "z_m": 3.05,
+        "landform": "fumarole",
+        "colorLock": "orange",
+        "media": "wifi",
+        "alive": null,
+        "ping": {
+          "alive": null,
+          "avg_ms": null
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          0.0,
+          3.5
+        ],
+        "note": "not advertising on mDNS/ATT ON this pulse \u00b7 known house IoT",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54319824390245,
+          42.68859043582465
+        ]
+      },
+      "properties": {
+        "id": "alexa-echo",
+        "name": "Alexa / Echo \u00b7 voice (inventory)",
+        "kind": "lan1-node",
+        "role": "iot-voice",
+        "node_kind": "iot",
+        "ip": null,
+        "mac": null,
+        "house": "h1",
+        "floor": "main",
+        "z_m": 3.05,
+        "landform": "fumarole",
+        "colorLock": "orange",
+        "media": "wifi",
+        "alive": null,
+        "ping": {
+          "alive": null,
+          "avg_ms": null
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          0.8,
+          3.8
+        ],
+        "note": "not advertising this pulse \u00b7 known house IoT",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54324458536585,
+          42.688551808444124
+        ]
+      },
+      "properties": {
+        "id": "epson-et2400",
+        "name": "Epson ET-2400 \u00b7 print mouth",
+        "kind": "lan1-node",
+        "role": "iot-printer",
+        "node_kind": "iot",
+        "ip": "192.168.4.200",
+        "mac": null,
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "pit",
+        "colorLock": "orange",
+        "media": "ethernet",
+        "alive": false,
+        "ping": {
+          "alive": false,
+          "avg_ms": null,
+          "loss_pct": 100
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          -3.0,
+          -0.5
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54316531707317,
+          42.68856079155588
+        ]
+      },
+      "properties": {
+        "id": "graftGate",
+        "name": "graftGate \u00b7 Mac Mini",
+        "kind": "lan1-node",
+        "role": "gate",
+        "node_kind": "gate",
+        "ip": "192.168.4.107",
+        "mac": null,
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "pit",
+        "colorLock": "red",
+        "media": "ethernet",
+        "alive": false,
+        "ping": {
+          "alive": false,
+          "avg_ms": null,
+          "loss_pct": 100
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          3.5,
+          0.5
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54323848780489,
+          42.68859672400288
+        ]
+      },
+      "properties": {
+        "id": "deckGate",
+        "name": "deckGate \u00b7 Steam Deck display",
+        "kind": "lan1-node",
+        "role": "gate",
+        "node_kind": "gate",
+        "ip": "192.168.4.176",
+        "mac": null,
+        "house": "h1",
+        "floor": "main",
+        "z_m": 3.05,
+        "landform": "pit",
+        "colorLock": "red",
+        "media": "ethernet",
+        "alive": false,
+        "ping": {
+          "alive": false,
+          "avg_ms": null,
+          "loss_pct": 100
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          -2.5,
+          4.5
+        ],
+        "note": "mounted display \u00b7 currently dark",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431104390244,
+          42.688574266223505
+        ]
+      },
+      "properties": {
+        "id": "milkGate",
+        "name": "milkGate \u00b7 midbrain PIT",
+        "kind": "lan1-node",
+        "role": "gate",
+        "node_kind": "gate",
+        "ip": "192.168.4.160",
+        "mac": null,
+        "house": "garage",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "pit",
+        "colorLock": "green",
+        "media": "10GbE",
+        "alive": false,
+        "ping": {
+          "alive": false,
+          "avg_ms": null,
+          "loss_pct": 100
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          8.0,
+          2.0
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54306165853659,
+          42.6885563
+        ]
+      },
+      "properties": {
+        "id": "omada",
+        "name": "Omada/JetStream \u00b7 H2 PIT",
+        "kind": "lan1-node",
+        "role": "switch",
+        "node_kind": "infra",
+        "ip": "192.168.4.111",
+        "mac": null,
+        "house": "h2",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "pit",
+        "colorLock": "blue",
+        "media": "10G-fiber",
+        "alive": false,
+        "ping": {
+          "alive": false,
+          "avg_ms": null,
+          "loss_pct": 100
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          12.0,
+          0.0
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54312263414634,
+          42.68856977466763
+        ]
+      },
+      "properties": {
+        "id": "flint7",
+        "name": "Flint7 \u00b7 garage (dark)",
+        "kind": "lan1-node",
+        "role": "ap",
+        "node_kind": "radio",
+        "ip": "192.168.1.207",
+        "mac": null,
+        "house": "garage",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "pit",
+        "colorLock": "green",
+        "media": "wifi",
+        "alive": false,
+        "ping": {
+          "alive": false,
+          "avg_ms": null,
+          "loss_pct": 100
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          7.0,
+          1.5
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54322019512196,
+          42.6885563
+        ]
+      },
+      "properties": {
+        "id": "eastgate-wifi",
+        "name": "eastGate WiFi face on ATT",
+        "kind": "lan1-node",
+        "role": "gate-wifi",
+        "node_kind": "gate",
+        "ip": "192.168.1.194",
+        "mac": null,
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.5,
+        "landform": "flank",
+        "colorLock": "red",
+        "media": "wifi",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 0.031,
+          "min_ms": 0.031,
+          "max_ms": 0.031,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 0.65,
+        "xy_m": [
+          -1.0,
+          0.0
+        ],
+        "note": "radio climb toward main-floor ATT",
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54317385365854,
+          42.688547316888254
+        ]
+      },
+      "properties": {
+        "id": "polaris-wifi",
+        "name": "POLARIS WiFi on ATT",
+        "kind": "lan1-node",
+        "role": "gate-wifi",
+        "node_kind": "gate",
+        "ip": "192.168.1.231",
+        "mac": null,
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "flank",
+        "colorLock": "red",
+        "media": "wifi",
+        "alive": false,
+        "ping": {
+          "alive": false,
+          "avg_ms": null,
+          "loss_pct": 100
+        },
+        "radio": null,
+        "rtt_path_m_est": null,
+        "xy_m": [
+          2.8,
+          -1.0
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54322995121952,
+          42.6885670797341
+        ]
+      },
+      "properties": {
+        "id": "spore-wifi",
+        "name": "sporeGate WiFi on ATT",
+        "kind": "lan1-node",
+        "role": "gate-wifi",
+        "node_kind": "gate",
+        "ip": "192.168.1.187",
+        "mac": "4c:50:dd:9b:c1:ec",
+        "house": "h1",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "flank",
+        "colorLock": "red",
+        "media": "wifi",
+        "alive": true,
+        "ping": {
+          "alive": true,
+          "avg_ms": 58.055,
+          "min_ms": 8.11,
+          "max_ms": 108.0,
+          "loss_pct": 0
+        },
+        "radio": null,
+        "rtt_path_m_est": 24.5,
+        "xy_m": [
+          -1.8,
+          1.2
+        ],
+        "note": null,
+        "private": true,
+        "privacy": "house-inner",
+        "illuminated_at": "2026-12-01T17:36:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__gl-mt6000",
+        "name": "att-modem \u2194 gl-mt6000",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "att-modem",
+        "to_id": "gl-mt6000",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 3.23,
+        "path_m_est": 7.09,
+        "floor_a": "main",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.543208,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__crs310",
+        "name": "att-modem \u2194 crs310",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "att-modem",
+        "to_id": "crs310",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 0.217,
+        "path_m_est": 2.57,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__crs309",
+        "name": "att-modem \u2194 crs309",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "att-modem",
+        "to_id": "crs309",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": null,
+        "path_m_est": 2.25,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__eastGate",
+        "name": "att-modem \u2194 eastGate",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "att-modem",
+        "to_id": "eastGate",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 0.03,
+        "path_m_est": 2.29,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__northGate",
+        "name": "att-modem \u2194 northGate",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "att-modem",
+        "to_id": "northGate",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 0.324,
+        "path_m_est": 2.73,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__northGate-alt",
+        "name": "att-modem \u2194 northGate-alt",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "att-modem",
+        "to_id": "northGate-alt",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 2.02,
+        "path_m_est": 5.28,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__sporeGate",
+        "name": "att-modem \u2194 sporeGate",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "att-modem",
+        "to_id": "sporeGate",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 0.292,
+        "path_m_est": 2.69,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__sporeGate-nic2",
+        "name": "att-modem \u2194 sporeGate-nic2",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "att-modem",
+        "to_id": "sporeGate-nic2",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 0.303,
+        "path_m_est": 2.7,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__xbox",
+        "name": "att-modem \u2194 xbox",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "att-modem",
+        "to_id": "xbox",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 0.613,
+        "path_m_est": 3.17,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__firetv-a",
+        "name": "att-modem \u2194 firetv-a",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "att-modem",
+        "to_id": "firetv-a",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 6.03,
+        "path_m_est": 11.29,
+        "floor_a": "main",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__firetv-b",
+        "name": "att-modem \u2194 firetv-b",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "att-modem",
+        "to_id": "firetv-b",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 50.395,
+        "path_m_est": 24.5,
+        "floor_a": "main",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__vizio-basement",
+        "name": "att-modem \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "att-modem",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 10.45,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__eastgate-wifi",
+        "name": "att-modem \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "att-modem",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 2.29,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-att-modem__spore-wifi",
+        "name": "att-modem \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "att-modem",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 1.165,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.543208,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__crs310",
+        "name": "gl-mt6000 \u2194 crs310",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "gl-mt6000",
+        "to_id": "crs310",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 0.217,
+        "path_m_est": 5.67,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__crs309",
+        "name": "gl-mt6000 \u2194 crs309",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "gl-mt6000",
+        "to_id": "crs309",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": null,
+        "path_m_est": 5.34,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__eastGate",
+        "name": "gl-mt6000 \u2194 eastGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "gl-mt6000",
+        "to_id": "eastGate",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 0.03,
+        "path_m_est": 5.39,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__northGate",
+        "name": "gl-mt6000 \u2194 northGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "gl-mt6000",
+        "to_id": "northGate",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 0.324,
+        "path_m_est": 5.83,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__northGate-alt",
+        "name": "gl-mt6000 \u2194 northGate-alt",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "gl-mt6000",
+        "to_id": "northGate-alt",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 2.02,
+        "path_m_est": 8.38,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__sporeGate",
+        "name": "gl-mt6000 \u2194 sporeGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "gl-mt6000",
+        "to_id": "sporeGate",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 0.292,
+        "path_m_est": 5.78,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__sporeGate-nic2",
+        "name": "gl-mt6000 \u2194 sporeGate-nic2",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "gl-mt6000",
+        "to_id": "sporeGate-nic2",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 0.303,
+        "path_m_est": 5.8,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__xbox",
+        "name": "gl-mt6000 \u2194 xbox",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "gl-mt6000",
+        "to_id": "xbox",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 0.613,
+        "path_m_est": 6.26,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__firetv-a",
+        "name": "gl-mt6000 \u2194 firetv-a",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "gl-mt6000",
+        "to_id": "firetv-a",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 6.03,
+        "path_m_est": 14.39,
+        "floor_a": "main",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__firetv-b",
+        "name": "gl-mt6000 \u2194 firetv-b",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "gl-mt6000",
+        "to_id": "firetv-b",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 50.395,
+        "path_m_est": 24.5,
+        "floor_a": "main",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__vizio-basement",
+        "name": "gl-mt6000 \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "gl-mt6000",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 13.55,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__eastgate-wifi",
+        "name": "gl-mt6000 \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "gl-mt6000",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 5.39,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-gl-mt6000__spore-wifi",
+        "name": "gl-mt6000 \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "gl-mt6000",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 3.23,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__crs309",
+        "name": "crs310 \u2194 crs309",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs310",
+        "to_id": "crs309",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": null,
+        "path_m_est": 0.83,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__eastGate",
+        "name": "crs310 \u2194 eastGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs310",
+        "to_id": "eastGate",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": 0.03,
+        "path_m_est": 0.87,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__northGate",
+        "name": "crs310 \u2194 northGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs310",
+        "to_id": "northGate",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": 0.324,
+        "path_m_est": 1.31,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__northGate-alt",
+        "name": "crs310 \u2194 northGate-alt",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs310",
+        "to_id": "northGate-alt",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": 2.02,
+        "path_m_est": 3.86,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__sporeGate",
+        "name": "crs310 \u2194 sporeGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs310",
+        "to_id": "sporeGate",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": 0.292,
+        "path_m_est": 1.26,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__sporeGate-nic2",
+        "name": "crs310 \u2194 sporeGate-nic2",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs310",
+        "to_id": "sporeGate-nic2",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": 0.303,
+        "path_m_est": 1.28,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__xbox",
+        "name": "crs310 \u2194 xbox",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs310",
+        "to_id": "xbox",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": 0.613,
+        "path_m_est": 1.74,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__firetv-a",
+        "name": "crs310 \u2194 firetv-a",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "crs310",
+        "to_id": "firetv-a",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": 6.03,
+        "path_m_est": 9.87,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__firetv-b",
+        "name": "crs310 \u2194 firetv-b",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "crs310",
+        "to_id": "firetv-b",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": 50.395,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__vizio-basement",
+        "name": "crs310 \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "crs310",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 9.03,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__eastgate-wifi",
+        "name": "crs310 \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "crs310",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 0.87,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs310__spore-wifi",
+        "name": "crs310 \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "crs310",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 0.217,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs309__eastGate",
+        "name": "crs309 \u2194 eastGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs309",
+        "to_id": "eastGate",
+        "rtt_a_ms": null,
+        "rtt_b_ms": 0.03,
+        "path_m_est": 0.65,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs309__northGate",
+        "name": "crs309 \u2194 northGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs309",
+        "to_id": "northGate",
+        "rtt_a_ms": null,
+        "rtt_b_ms": 0.324,
+        "path_m_est": 0.99,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs309__northGate-alt",
+        "name": "crs309 \u2194 northGate-alt",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs309",
+        "to_id": "northGate-alt",
+        "rtt_a_ms": null,
+        "rtt_b_ms": 2.02,
+        "path_m_est": 3.53,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs309__sporeGate",
+        "name": "crs309 \u2194 sporeGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs309",
+        "to_id": "sporeGate",
+        "rtt_a_ms": null,
+        "rtt_b_ms": 0.292,
+        "path_m_est": 0.94,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs309__sporeGate-nic2",
+        "name": "crs309 \u2194 sporeGate-nic2",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs309",
+        "to_id": "sporeGate-nic2",
+        "rtt_a_ms": null,
+        "rtt_b_ms": 0.303,
+        "path_m_est": 0.95,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs309__xbox",
+        "name": "crs309 \u2194 xbox",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "crs309",
+        "to_id": "xbox",
+        "rtt_a_ms": null,
+        "rtt_b_ms": 0.613,
+        "path_m_est": 1.42,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs309__firetv-a",
+        "name": "crs309 \u2194 firetv-a",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "crs309",
+        "to_id": "firetv-a",
+        "rtt_a_ms": null,
+        "rtt_b_ms": 6.03,
+        "path_m_est": 9.54,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs309__firetv-b",
+        "name": "crs309 \u2194 firetv-b",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "crs309",
+        "to_id": "firetv-b",
+        "rtt_a_ms": null,
+        "rtt_b_ms": 50.395,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs309__vizio-basement",
+        "name": "crs309 \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "crs309",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": null,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 8.71,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs309__eastgate-wifi",
+        "name": "crs309 \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "crs309",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": null,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 0.65,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-crs309__spore-wifi",
+        "name": "crs309 \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "crs309",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": null,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-eastGate__northGate",
+        "name": "eastGate \u2194 northGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "eastGate",
+        "to_id": "northGate",
+        "rtt_a_ms": 0.03,
+        "rtt_b_ms": 0.324,
+        "path_m_est": 1.03,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-eastGate__northGate-alt",
+        "name": "eastGate \u2194 northGate-alt",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "eastGate",
+        "to_id": "northGate-alt",
+        "rtt_a_ms": 0.03,
+        "rtt_b_ms": 2.02,
+        "path_m_est": 3.57,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-eastGate__sporeGate",
+        "name": "eastGate \u2194 sporeGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "eastGate",
+        "to_id": "sporeGate",
+        "rtt_a_ms": 0.03,
+        "rtt_b_ms": 0.292,
+        "path_m_est": 0.98,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-eastGate__sporeGate-nic2",
+        "name": "eastGate \u2194 sporeGate-nic2",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "eastGate",
+        "to_id": "sporeGate-nic2",
+        "rtt_a_ms": 0.03,
+        "rtt_b_ms": 0.303,
+        "path_m_est": 1.0,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-eastGate__xbox",
+        "name": "eastGate \u2194 xbox",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "eastGate",
+        "to_id": "xbox",
+        "rtt_a_ms": 0.03,
+        "rtt_b_ms": 0.613,
+        "path_m_est": 1.46,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-eastGate__firetv-a",
+        "name": "eastGate \u2194 firetv-a",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "eastGate",
+        "to_id": "firetv-a",
+        "rtt_a_ms": 0.03,
+        "rtt_b_ms": 6.03,
+        "path_m_est": 9.59,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-eastGate__firetv-b",
+        "name": "eastGate \u2194 firetv-b",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "eastGate",
+        "to_id": "firetv-b",
+        "rtt_a_ms": 0.03,
+        "rtt_b_ms": 50.395,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-eastGate__vizio-basement",
+        "name": "eastGate \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "eastGate",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": 0.03,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 8.75,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-eastGate__eastgate-wifi",
+        "name": "eastGate \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "eastGate",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 0.03,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 0.65,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-eastGate__spore-wifi",
+        "name": "eastGate \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "eastGate",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 0.03,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ],
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate__northGate-alt",
+        "name": "northGate \u2194 northGate-alt",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "northGate",
+        "to_id": "northGate-alt",
+        "rtt_a_ms": 0.324,
+        "rtt_b_ms": 2.02,
+        "path_m_est": 4.02,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ],
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate__sporeGate",
+        "name": "northGate \u2194 sporeGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "northGate",
+        "to_id": "sporeGate",
+        "rtt_a_ms": 0.324,
+        "rtt_b_ms": 0.292,
+        "path_m_est": 1.42,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ],
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate__sporeGate-nic2",
+        "name": "northGate \u2194 sporeGate-nic2",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "northGate",
+        "to_id": "sporeGate-nic2",
+        "rtt_a_ms": 0.324,
+        "rtt_b_ms": 0.303,
+        "path_m_est": 1.44,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ],
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate__xbox",
+        "name": "northGate \u2194 xbox",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "northGate",
+        "to_id": "xbox",
+        "rtt_a_ms": 0.324,
+        "rtt_b_ms": 0.613,
+        "path_m_est": 1.91,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate__firetv-a",
+        "name": "northGate \u2194 firetv-a",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "northGate",
+        "to_id": "firetv-a",
+        "rtt_a_ms": 0.324,
+        "rtt_b_ms": 6.03,
+        "path_m_est": 10.03,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate__firetv-b",
+        "name": "northGate \u2194 firetv-b",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "northGate",
+        "to_id": "firetv-b",
+        "rtt_a_ms": 0.324,
+        "rtt_b_ms": 50.395,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate__vizio-basement",
+        "name": "northGate \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "northGate",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": 0.324,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 9.19,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate__eastgate-wifi",
+        "name": "northGate \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "northGate",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 0.324,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 1.03,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate__spore-wifi",
+        "name": "northGate \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "northGate",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 0.324,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ],
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate-alt__sporeGate",
+        "name": "northGate-alt \u2194 sporeGate",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "northGate-alt",
+        "to_id": "sporeGate",
+        "rtt_a_ms": 2.02,
+        "rtt_b_ms": 0.292,
+        "path_m_est": 3.97,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ],
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate-alt__sporeGate-nic2",
+        "name": "northGate-alt \u2194 sporeGate-nic2",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "northGate-alt",
+        "to_id": "sporeGate-nic2",
+        "rtt_a_ms": 2.02,
+        "rtt_b_ms": 0.303,
+        "path_m_est": 3.98,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ],
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate-alt__xbox",
+        "name": "northGate-alt \u2194 xbox",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "northGate-alt",
+        "to_id": "xbox",
+        "rtt_a_ms": 2.02,
+        "rtt_b_ms": 0.613,
+        "path_m_est": 4.45,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate-alt__firetv-a",
+        "name": "northGate-alt \u2194 firetv-a",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "northGate-alt",
+        "to_id": "firetv-a",
+        "rtt_a_ms": 2.02,
+        "rtt_b_ms": 6.03,
+        "path_m_est": 12.58,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate-alt__firetv-b",
+        "name": "northGate-alt \u2194 firetv-b",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "northGate-alt",
+        "to_id": "firetv-b",
+        "rtt_a_ms": 2.02,
+        "rtt_b_ms": 50.395,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate-alt__vizio-basement",
+        "name": "northGate-alt \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "northGate-alt",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": 2.02,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 11.73,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate-alt__eastgate-wifi",
+        "name": "northGate-alt \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "northGate-alt",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 2.02,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 3.58,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317507317074,
+            42.688544621954726
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-northGate-alt__spore-wifi",
+        "name": "northGate-alt \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "northGate-alt",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 2.02,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ],
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate__sporeGate-nic2",
+        "name": "sporeGate \u2194 sporeGate-nic2",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "sporeGate",
+        "to_id": "sporeGate-nic2",
+        "rtt_a_ms": 0.292,
+        "rtt_b_ms": 0.303,
+        "path_m_est": 1.39,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ],
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate__xbox",
+        "name": "sporeGate \u2194 xbox",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "sporeGate",
+        "to_id": "xbox",
+        "rtt_a_ms": 0.292,
+        "rtt_b_ms": 0.613,
+        "path_m_est": 1.86,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate__firetv-a",
+        "name": "sporeGate \u2194 firetv-a",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "sporeGate",
+        "to_id": "firetv-a",
+        "rtt_a_ms": 0.292,
+        "rtt_b_ms": 6.03,
+        "path_m_est": 9.98,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate__firetv-b",
+        "name": "sporeGate \u2194 firetv-b",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "sporeGate",
+        "to_id": "firetv-b",
+        "rtt_a_ms": 0.292,
+        "rtt_b_ms": 50.395,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate__vizio-basement",
+        "name": "sporeGate \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "sporeGate",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": 0.292,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 9.14,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate__eastgate-wifi",
+        "name": "sporeGate \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "sporeGate",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 0.292,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 0.98,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate__spore-wifi",
+        "name": "sporeGate \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "sporeGate",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 0.292,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ],
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate-nic2__xbox",
+        "name": "sporeGate-nic2 \u2194 xbox",
+        "kind": "lan1-wire-2d",
+        "channel": "wire",
+        "from_id": "sporeGate-nic2",
+        "to_id": "xbox",
+        "rtt_a_ms": 0.303,
+        "rtt_b_ms": 0.613,
+        "path_m_est": 1.87,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate-nic2__firetv-a",
+        "name": "sporeGate-nic2 \u2194 firetv-a",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "sporeGate-nic2",
+        "to_id": "firetv-a",
+        "rtt_a_ms": 0.303,
+        "rtt_b_ms": 6.03,
+        "path_m_est": 10.0,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate-nic2__firetv-b",
+        "name": "sporeGate-nic2 \u2194 firetv-b",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "sporeGate-nic2",
+        "to_id": "firetv-b",
+        "rtt_a_ms": 0.303,
+        "rtt_b_ms": 50.395,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate-nic2__vizio-basement",
+        "name": "sporeGate-nic2 \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "sporeGate-nic2",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": 0.303,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 9.16,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate-nic2__eastgate-wifi",
+        "name": "sporeGate-nic2 \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "sporeGate-nic2",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 0.303,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 1.0,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432348292683,
+            42.68856528311175
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-sporeGate-nic2__spore-wifi",
+        "name": "sporeGate-nic2 \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "sporeGate-nic2",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 0.303,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-xbox__firetv-a",
+        "name": "xbox \u2194 firetv-a",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "xbox",
+        "to_id": "firetv-a",
+        "rtt_a_ms": 0.613,
+        "rtt_b_ms": 6.03,
+        "path_m_est": 10.46,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-xbox__firetv-b",
+        "name": "xbox \u2194 firetv-b",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "xbox",
+        "to_id": "firetv-b",
+        "rtt_a_ms": 0.613,
+        "rtt_b_ms": 50.395,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-xbox__vizio-basement",
+        "name": "xbox \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "xbox",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": 0.613,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 9.62,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-xbox__eastgate-wifi",
+        "name": "xbox \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "xbox",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 0.613,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 1.47,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-xbox__spore-wifi",
+        "name": "xbox \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "mixed",
+        "from_id": "xbox",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 0.613,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322019512196,
+            42.688592232447
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-firetv-a__firetv-b",
+        "name": "firetv-a \u2194 firetv-b",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "firetv-a",
+        "to_id": "firetv-b",
+        "rtt_a_ms": 6.03,
+        "rtt_b_ms": 50.395,
+        "path_m_est": 24.5,
+        "floor_a": "main",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322019512196,
+            42.688592232447
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-firetv-a__vizio-basement",
+        "name": "firetv-a \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "firetv-a",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": 6.03,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 17.75,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322019512196,
+            42.688592232447
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-firetv-a__eastgate-wifi",
+        "name": "firetv-a \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "firetv-a",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 6.03,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 9.59,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322019512196,
+            42.688592232447
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-firetv-a__spore-wifi",
+        "name": "firetv-a \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "firetv-a",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 6.03,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-firetv-b__vizio-basement",
+        "name": "firetv-b \u2194 vizio-basement",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "firetv-b",
+        "to_id": "vizio-basement",
+        "rtt_a_ms": 50.395,
+        "rtt_b_ms": 5.47,
+        "path_m_est": 24.5,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-firetv-b__eastgate-wifi",
+        "name": "firetv-b \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "firetv-b",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 50.395,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 24.5,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-firetv-b__spore-wifi",
+        "name": "firetv-b \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "firetv-b",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 50.395,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "main",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ],
+          [
+            -84.54322019512196,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-vizio-basement__eastgate-wifi",
+        "name": "vizio-basement \u2194 eastgate-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "vizio-basement",
+        "to_id": "eastgate-wifi",
+        "rtt_a_ms": 5.47,
+        "rtt_b_ms": 0.031,
+        "path_m_est": 8.75,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-vizio-basement__spore-wifi",
+        "name": "vizio-basement \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "vizio-basement",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 5.47,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322019512196,
+            42.6885563
+          ],
+          [
+            -84.54322995121952,
+            42.6885670797341
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire2d-eastgate-wifi__spore-wifi",
+        "name": "eastgate-wifi \u2194 spore-wifi",
+        "kind": "lan1-wire-2d",
+        "channel": "radio",
+        "from_id": "eastgate-wifi",
+        "to_id": "spore-wifi",
+        "rtt_a_ms": 0.031,
+        "rtt_b_ms": 58.055,
+        "path_m_est": 24.5,
+        "floor_a": "basement",
+        "floor_b": "basement",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322019512196,
+            42.6885563
+          ],
+          [
+            -84.54320190243904,
+            42.68860121555875
+          ]
+        ]
+      },
+      "properties": {
+        "id": "radio2d-eastgate-wifi__aperture-near",
+        "name": "RSSI aperture-near \u2190 eastgate-wifi",
+        "kind": "lan1-radio-2d",
+        "channel": "radio",
+        "signal": 87,
+        "ssid": "Aperture Science",
+        "chan": 8,
+        "dist_m_est": 0.5,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.54319580487807,
+              42.68860121555875
+            ],
+            [
+              -84.54319601264741,
+              42.68860237805895
+            ],
+            [
+              -84.54319662179633,
+              42.68860346133668
+            ],
+            [
+              -84.54319759081233,
+              42.68860439156837
+            ],
+            [
+              -84.54319885365855,
+              42.68860510536024
+            ],
+            [
+              -84.54320032427412,
+              42.688605554068566
+            ],
+            [
+              -84.54320190243904,
+              42.688605707114625
+            ],
+            [
+              -84.54320348060395,
+              42.688605554068566
+            ],
+            [
+              -84.54320495121952,
+              42.68860510536024
+            ],
+            [
+              -84.54320621406575,
+              42.68860439156837
+            ],
+            [
+              -84.54320718308175,
+              42.68860346133668
+            ],
+            [
+              -84.54320779223066,
+              42.68860237805895
+            ],
+            [
+              -84.543208,
+              42.68860121555875
+            ],
+            [
+              -84.54320779223066,
+              42.68860005305854
+            ],
+            [
+              -84.54320718308175,
+              42.68859896978081
+            ],
+            [
+              -84.54320621406575,
+              42.68859803954913
+            ],
+            [
+              -84.54320495121952,
+              42.68859732575726
+            ],
+            [
+              -84.54320348060395,
+              42.68859687704893
+            ],
+            [
+              -84.54320190243904,
+              42.68859672400287
+            ],
+            [
+              -84.54320032427412,
+              42.68859687704893
+            ],
+            [
+              -84.54319885365855,
+              42.68859732575726
+            ],
+            [
+              -84.54319759081233,
+              42.68859803954913
+            ],
+            [
+              -84.54319662179633,
+              42.68859896978081
+            ],
+            [
+              -84.54319601264741,
+              42.68860005305854
+            ],
+            [
+              -84.54319580487807,
+              42.68860121555875
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "radio-ring-aperture-near",
+        "name": "aperture-near radio ~0.5 m",
+        "kind": "lan1-radio-ring",
+        "channel": "radio",
+        "dist_m_est": 0.5,
+        "signal": 87,
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322019512196,
+            42.6885563
+          ],
+          [
+            -84.5431860487805,
+            42.688609300359325
+          ]
+        ]
+      },
+      "properties": {
+        "id": "radio2d-eastgate-wifi__black-mesa",
+        "name": "RSSI black-mesa \u2190 eastgate-wifi",
+        "kind": "lan1-radio-2d",
+        "channel": "radio",
+        "signal": 79,
+        "ssid": "Black Mesa",
+        "chan": 56,
+        "dist_m_est": 0.5,
+        "floor_a": "basement",
+        "floor_b": "main",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.54317995121953,
+              42.688609300359325
+            ],
+            [
+              -84.54318015898887,
+              42.68861046285953
+            ],
+            [
+              -84.54318076813779,
+              42.68861154613726
+            ],
+            [
+              -84.54318173715379,
+              42.688612476368945
+            ],
+            [
+              -84.54318300000001,
+              42.688613190160815
+            ],
+            [
+              -84.54318447061559,
+              42.68861363886914
+            ],
+            [
+              -84.5431860487805,
+              42.6886137919152
+            ],
+            [
+              -84.54318762694541,
+              42.68861363886914
+            ],
+            [
+              -84.54318909756098,
+              42.688613190160815
+            ],
+            [
+              -84.54319036040721,
+              42.688612476368945
+            ],
+            [
+              -84.54319132942321,
+              42.68861154613726
+            ],
+            [
+              -84.54319193857212,
+              42.68861046285953
+            ],
+            [
+              -84.54319214634147,
+              42.688609300359325
+            ],
+            [
+              -84.54319193857212,
+              42.68860813785912
+            ],
+            [
+              -84.54319132942321,
+              42.68860705458139
+            ],
+            [
+              -84.54319036040721,
+              42.688606124349704
+            ],
+            [
+              -84.54318909756098,
+              42.688605410557834
+            ],
+            [
+              -84.54318762694541,
+              42.68860496184951
+            ],
+            [
+              -84.5431860487805,
+              42.68860480880345
+            ],
+            [
+              -84.54318447061559,
+              42.68860496184951
+            ],
+            [
+              -84.54318300000001,
+              42.688605410557834
+            ],
+            [
+              -84.54318173715379,
+              42.688606124349704
+            ],
+            [
+              -84.54318076813779,
+              42.68860705458139
+            ],
+            [
+              -84.54318015898887,
+              42.68860813785912
+            ],
+            [
+              -84.54317995121953,
+              42.688609300359325
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "radio-ring-black-mesa",
+        "name": "black-mesa radio ~0.5 m",
+        "kind": "lan1-radio-ring",
+        "channel": "radio",
+        "dist_m_est": 0.5,
+        "signal": 79,
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ],
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ],
+          [
+            -84.54320190243904,
+            42.68860121555875
+          ],
+          [
+            -84.5431860487805,
+            42.688609300359325
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "oblique-outer-ridge",
+        "name": "OUTER spine \u00b7 main-floor ridge (ATT\u2192Flint\u2192ears\u2192TVs)",
+        "kind": "lan1-oblique-outer",
+        "channel": "outer",
+        "floor": "main",
+        "z_m": 3.05,
+        "landform": "mountain",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54319824390245,
+            42.6885598932447
+          ],
+          [
+            -84.54323239024392,
+            42.6885634864894
+          ],
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ],
+          [
+            -84.54317751219513,
+            42.68854282533238
+          ],
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "oblique-inner-coil",
+        "name": "INNER coil \u00b7 basement valley (Tik\u2192gates\u2192Xbox\u2192TV)",
+        "kind": "lan1-oblique-inner",
+        "channel": "inner",
+        "floor": "basement",
+        "z_m": 0.0,
+        "landform": "valley",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.5431836097561,
+            42.68861469022637
+          ]
+        ]
+      },
+      "properties": {
+        "id": "elev-crs310__att-modem",
+        "name": "spine\u2192volcano \u0394z",
+        "kind": "lan1-elevation-axis",
+        "channel": "oblique",
+        "from_id": "crs310",
+        "to_id": "att-modem",
+        "z_a_m": 0.0,
+        "z_b_m": 3.05,
+        "delta_z_m": 3.05,
+        "horiz_m": 6.8,
+        "slant_m": 7.45,
+        "landform": "relief-axis",
+        "private": true,
+        "note": "ATT/Flint ABOVE basement \u2014 elevation IS distance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54318970731708,
+            42.68860840204815
+          ]
+        ]
+      },
+      "properties": {
+        "id": "elev-crs310__gl-mt6000",
+        "name": "spine\u2192mountain \u0394z",
+        "kind": "lan1-elevation-axis",
+        "channel": "oblique",
+        "from_id": "crs310",
+        "to_id": "gl-mt6000",
+        "z_a_m": 0.0,
+        "z_b_m": 3.05,
+        "delta_z_m": 3.05,
+        "horiz_m": 5.99,
+        "slant_m": 6.72,
+        "landform": "relief-axis",
+        "private": true,
+        "note": "ATT/Flint ABOVE basement \u2014 elevation IS distance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54322263414635,
+            42.68855091013295
+          ],
+          [
+            -84.54320190243904,
+            42.68860121555875
+          ]
+        ]
+      },
+      "properties": {
+        "id": "elev-eastGate__aperture-near",
+        "name": "brain\u2192near-ear \u0394z",
+        "kind": "lan1-elevation-axis",
+        "channel": "oblique",
+        "from_id": "eastGate",
+        "to_id": "aperture-near",
+        "z_a_m": 0.0,
+        "z_b_m": 3.05,
+        "delta_z_m": 3.05,
+        "horiz_m": 5.85,
+        "slant_m": 6.6,
+        "landform": "relief-axis",
+        "private": true,
+        "note": "ATT/Flint ABOVE basement \u2014 elevation IS distance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54318970731708,
+            42.68853384222063
+          ],
+          [
+            -84.54322019512196,
+            42.688592232447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "elev-xbox__firetv-a",
+        "name": "caldera\u2192fumarole \u0394z",
+        "kind": "lan1-elevation-axis",
+        "channel": "oblique",
+        "from_id": "xbox",
+        "to_id": "firetv-a",
+        "z_a_m": 0.0,
+        "z_b_m": 3.05,
+        "delta_z_m": 3.05,
+        "horiz_m": 6.96,
+        "slant_m": 7.6,
+        "landform": "relief-axis",
+        "private": true,
+        "note": "ATT/Flint ABOVE basement \u2014 elevation IS distance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54321409756098,
+            42.68852935066475
+          ],
+          [
+            -84.54317141463416,
+            42.68859402906935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "elev-vizio-basement__firetv-b",
+        "name": "basement-TV\u2192main-TV \u0394z",
+        "kind": "lan1-elevation-axis",
+        "channel": "oblique",
+        "from_id": "vizio-basement",
+        "to_id": "firetv-b",
+        "z_a_m": 0.0,
+        "z_b_m": 3.05,
+        "delta_z_m": 3.05,
+        "horiz_m": 8.01,
+        "slant_m": 8.57,
+        "landform": "relief-axis",
+        "private": true,
+        "note": "ATT/Flint ABOVE basement \u2014 elevation IS distance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.5431836097561,
+              42.68861469022637
+            ],
+            [
+              -84.54318970731708,
+              42.68860840204815
+            ],
+            [
+              -84.54320190243904,
+              42.68860121555875
+            ],
+            [
+              -84.5431860487805,
+              42.688609300359325
+            ],
+            [
+              -84.54322019512196,
+              42.688592232447
+            ],
+            [
+              -84.54317141463416,
+              42.68859402906935
+            ],
+            [
+              -84.543208,
+              42.68858774089113
+            ],
+            [
+              -84.54319824390245,
+              42.68859043582465
+            ],
+            [
+              -84.5431836097561,
+              42.68861469022637
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "face-mountain-main",
+        "name": "MOUNTAIN face \u00b7 main floor",
+        "kind": "lan1-landform-face",
+        "landform": "mountain",
+        "z_m": 3.05,
+        "colorLock": "gold",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.543208,
+              42.6885563
+            ],
+            [
+              -84.54319824390245,
+              42.6885598932447
+            ],
+            [
+              -84.54322263414635,
+              42.68855091013295
+            ],
+            [
+              -84.54317751219513,
+              42.68854282533238
+            ],
+            [
+              -84.54317507317074,
+              42.688544621954726
+            ],
+            [
+              -84.54323239024392,
+              42.6885634864894
+            ],
+            [
+              -84.5432348292683,
+              42.68856528311175
+            ],
+            [
+              -84.54318970731708,
+              42.68853384222063
+            ],
+            [
+              -84.54321409756098,
+              42.68852935066475
+            ],
+            [
+              -84.54322019512196,
+              42.6885563
+            ],
+            [
+              -84.54322995121952,
+              42.6885670797341
+            ],
+            [
+              -84.543208,
+              42.6885563
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "face-valley-basement",
+        "name": "VALLEY face \u00b7 basement",
+        "kind": "lan1-landform-face",
+        "landform": "valley",
+        "z_m": 0.0,
+        "colorLock": "red",
+        "private": true
+      }
+    }
+  ]
+}

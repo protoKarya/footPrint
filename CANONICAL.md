@@ -34,6 +34,6 @@ See [CROSS_LEARN_UNIFY.md](./CROSS_LEARN_UNIFY.md) — old pins mined, Gaia gut 
 ## Re-evolve (same night)
 
 - Default project load: **southgate-samantha**
-- Single BR truth: `42.6880695, -84.5425689` + meters `83.72×71.78` (Kevin re-anchor)
+- Single BR truth: `42.6886042, -84.5432722` (4422 RED/GREEN cluster) + meters `83.72×71.78`
 - Reality overlays in-app when Southgate opens
 - Gaia `gis-layer.html` + gut consume the same seed; pins carry `REDUNDANT.md` only

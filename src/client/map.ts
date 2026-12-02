@@ -1,7 +1,13 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import * as L from 'leaflet';
 import type { NominatimResult } from '../types/nominatim.js';
-import { GEOCODER_ZOOM, GEOCODER_ERROR_FLASH_MS } from '../constants.js';
+import {
+  GEOCODER_ZOOM,
+  GEOCODER_ERROR_FLASH_MS,
+  MAP_MAX_ZOOM,
+  MAP_MAX_NATIVE_SAT,
+  MAP_MAX_NATIVE_STREET,
+} from '../constants.js';
 import { endpointKey, getEndpoint, getKnownLocations, resolveMapViewDefaults } from '../core/manifest.js';
 import { proxyGet } from './api.js';
 
@@ -10,15 +16,27 @@ let map: L.Map;
 const tileLayers = {
   satellite: L.tileLayer(getEndpoint(endpointKey('basemap-satellite')), {
     attribution: 'Tiles &copy; Esri',
-    maxZoom: 20,
+    maxZoom: MAP_MAX_ZOOM,
+    maxNativeZoom: MAP_MAX_NATIVE_SAT,
+    detectRetina: true,
+  }),
+  /** Higher-detail Esri Clarity where available — zoom all the way in. */
+  satelliteHd: L.tileLayer(getEndpoint(endpointKey('basemap-satellite-hd')), {
+    attribution: 'Clarity &copy; Esri',
+    maxZoom: MAP_MAX_ZOOM,
+    maxNativeZoom: MAP_MAX_NATIVE_SAT,
+    detectRetina: true,
   }),
   street: L.tileLayer(getEndpoint(endpointKey('basemap-street')), {
     attribution: '&copy; OpenStreetMap contributors',
-    maxZoom: 19,
+    maxZoom: MAP_MAX_ZOOM,
+    maxNativeZoom: MAP_MAX_NATIVE_STREET,
+    detectRetina: true,
   }),
   labels: L.tileLayer(getEndpoint(endpointKey('basemap-labels')), {
     attribution: 'Labels &copy; Esri',
-    maxZoom: 20,
+    maxZoom: MAP_MAX_ZOOM,
+    maxNativeZoom: MAP_MAX_NATIVE_SAT,
     opacity: 0.7,
   }),
 } as const;
@@ -29,11 +47,13 @@ export function initMap(): L.Map {
   map = L.map('map', {
     center: [...startLocation.center] as L.LatLngTuple,
     zoom: startLocation.zoom,
+    maxZoom: MAP_MAX_ZOOM,
     zoomControl: true,
-    layers: [tileLayers.satellite],
+    layers: [tileLayers.satelliteHd],
   });
 
   const baseLayers: Record<string, L.TileLayer> = {
+    'Satellite HD': tileLayers.satelliteHd,
     Satellite: tileLayers.satellite,
     Street: tileLayers.street,
   };

@@ -1,0 +1,111 @@
+{
+  "ts": "2026-12-01T14:35:57.781916+00:00",
+  "colorLock": {
+    "red": "House1/LAN1",
+    "green": "Garage\u00b7milkGate\u00b7Flint7",
+    "blue": "House2/LAN2"
+  },
+  "wire": {
+    "eastGate": {
+      "host": "127.0.0.1",
+      "n": 8,
+      "min_ms": 0.017,
+      "avg_ms": 0.02375,
+      "max_ms": 0.037,
+      "alive": true
+    },
+    "mikrotik": {
+      "host": "192.168.4.2",
+      "n": 8,
+      "min_ms": 0.148,
+      "avg_ms": 0.16525,
+      "max_ms": 0.225,
+      "alive": true
+    },
+    "flint2": {
+      "host": "192.168.4.131",
+      "n": 7,
+      "min_ms": 0.375,
+      "avg_ms": 0.4288571428571429,
+      "max_ms": 0.578,
+      "alive": true
+    },
+    "sporeGate": {
+      "host": "192.168.4.3",
+      "n": 8,
+      "min_ms": 0.141,
+      "avg_ms": 0.15475,
+      "max_ms": 0.204,
+      "alive": true
+    },
+    "northGate": {
+      "host": "192.168.4.147",
+      "n": 8,
+      "min_ms": 0.131,
+      "avg_ms": 0.238375,
+      "max_ms": 0.798,
+      "alive": true
+    },
+    "milkGate": {
+      "host": "192.168.4.160",
+      "alive": false,
+      "n": 0
+    },
+    "omada": {
+      "host": "192.168.4.111",
+      "alive": false,
+      "n": 0
+    },
+    "router": {
+      "host": "192.168.4.1",
+      "alive": false,
+      "n": 0
+    }
+  },
+  "radio": [
+    {
+      "ssid": "Aperture Science",
+      "bssid": "52:06:7B:D0:BE:7B",
+      "signal": 99,
+      "chan": 9,
+      "freq_mhz": 2452,
+      "band": "2g"
+    },
+    {
+      "ssid": "Black Mesa",
+      "bssid": "16:8A:93:79:DB:5C",
+      "signal": 92,
+      "chan": 52,
+      "freq_mhz": 5260,
+      "band": "5g"
+    }
+  ],
+  "buildings": {
+    "house1": {
+      "lon": -84.543208,
+      "lat": 42.6885563,
+      "name": "4422 Southgate \u00b7 HOUSE1 \u00b7 FOREBRAIN \u00b7 LAN1",
+      "color": "#e74c3c",
+      "id": "h1-red"
+    },
+    "garage": {
+      "lon": -84.5433364,
+      "lat": 42.6886522,
+      "name": "GARAGE \u00b7 MIDBRAIN \u00b7 milkGate+Flint7",
+      "color": "#2ecc71",
+      "id": "garage-green"
+    },
+    "house2": {
+      "lon": -84.54339419225548,
+      "lat": 42.688559690886436,
+      "name": "641 Samantha \u00b7 HOUSE2 \u00b7 HINDBRAIN \u00b7 LAN2",
+      "color": "#3498db",
+      "id": "h2-blue"
+    }
+  },
+  "status": {
+    "forebrain": "ALIVE",
+    "midbrain": "PLANT-OPEN (milkGate/Omada down)",
+    "hindbrain": "await Omada fiber"
+  }
+}

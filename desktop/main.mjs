@@ -208,18 +208,56 @@ function emitPlatesChanged(path) {
   }, 450);
 }
 
-function watchDir(dir) {
-  if (!existsSync(dir)) return;
+/**
+ * Safe plate/data watchers — never throw on vite rebuild churn.
+ * Node recursive FSWatcher scandir()'s children; vite deletes dist/client/assets
+ * mid-build → ENOENT uncaught in main → Electron error dialog. RustScript ethos:
+ * Result-shaped paths, no panic on expected absence.
+ */
+function watchDir(dir, { recursive = true } = {}) {
+  if (!existsSync(dir)) {
+    try {
+      mkdirSync(dir, { recursive: true });
+    } catch {
+      return;
+    }
+  }
   try {
-    const w = watch(dir, { recursive: true }, (_event, filename) => {
-      if (!filename) {
-        emitPlatesChanged(dir);
-        return;
+    const w = watch(dir, { recursive }, (eventType, filename) => {
+      try {
+        if (!existsSync(dir)) return;
+        if (!filename) {
+          emitPlatesChanged(dir);
+          return;
+        }
+        const name = String(filename);
+        // Ignore vite asset hash churn under assets/ — only nudge on plate-like files
+        if (name.includes(`${join('assets', '')}`) || name.startsWith('assets/') || name.startsWith(`assets\\`)) {
+          if (!(name.endsWith('.json') || name.endsWith('.geojson'))) return;
+        }
+        if (
+          name.endsWith('.geojson') ||
+          name.endsWith('.json') ||
+          name.endsWith('.js') ||
+          name.endsWith('.css') ||
+          name.endsWith('.html')
+        ) {
+          emitPlatesChanged(join(dir, name));
+        }
+      } catch (err) {
+        console.warn('[desktop] watch callback', dir, eventType, err);
       }
-      const name = String(filename);
-      if (name.endsWith('.geojson') || name.endsWith('.json') || name.endsWith('.js') || name.endsWith('.css')) {
-        emitPlatesChanged(join(dir, name));
+    });
+    w.on('error', (err) => {
+      console.warn('[desktop] watch error (re-arm)', dir, err?.code || err?.message || err);
+      try {
+        w.close();
+      } catch {
+        /* ignore */
       }
+      const idx = watchers.indexOf(w);
+      if (idx >= 0) watchers.splice(idx, 1);
+      setTimeout(() => watchDir(dir, { recursive }), 750);
     });
     watchers.push(w);
   } catch (err) {
@@ -231,8 +269,28 @@ function startWatchers() {
   watchDir(join(ROOT, 'public', 'data'));
   watchDir(join(ROOT, 'data'));
   watchDir(projectsDir());
-  watchDir(join(ROOT, 'dist', 'client'));
+  // dist/client: non-recursive — vite nukes assets/ during build; recursive scandir panics
+  watchDir(join(ROOT, 'dist', 'client'), { recursive: false });
 }
+
+// Swallow expected FSWatcher ENOENT during rebuild; rethrow real main-process faults
+process.on('uncaughtException', (err) => {
+  const code = err && /** @type {NodeJS.ErrnoException} */ (err).code;
+  const msg = String(err && err.message ? err.message : err);
+  const stack = String(err && err.stack ? err.stack : '');
+  if (
+    code === 'ENOENT' &&
+    (stack.includes('recursive_watch') ||
+      stack.includes('FSWatcher') ||
+      msg.includes('scandir') ||
+      msg.includes('dist/client'))
+  ) {
+    console.warn('[desktop] ignored watch ENOENT:', msg);
+    return;
+  }
+  console.error('[desktop] uncaughtException', err);
+  throw err;
+});
 
 async function createWindow() {
   const session = readSession();

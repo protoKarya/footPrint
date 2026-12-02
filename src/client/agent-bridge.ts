@@ -61,6 +61,21 @@ export function initAgentBridge(
   panelCallback = onPanelMessage ?? null;
   statusCallback = onStatusChange ?? null;
 
+  // Multi-eye / pane shells: only the designated agent eye keeps the WS.
+  // Standalone CAD (no eye/pane) still bridges. Stops floating-eye thrash.
+  try {
+    const q = new URLSearchParams(location.search);
+    const multiEye =
+      Boolean(q.get('eye')) || q.get('pane') === '1' || q.get('embedded') === '1';
+    const agentEye = q.get('agent') === '1';
+    if (multiEye && !agentEye) {
+      statusCallback?.(false);
+      return;
+    }
+  } catch {
+    /* continue */
+  }
+
   store.on(handleStoreEvent);
   connect();
 }
@@ -92,8 +107,12 @@ function connect(): void {
     }
   });
 
-  ws.addEventListener('close', () => {
+  ws.addEventListener('close', (ev: CloseEvent) => {
     statusCallback?.(false);
+    // Server kicked us for a newer agent eye — stay down (no reconnect storm)
+    if (ev.code === 1000 && String(ev.reason || '').includes('superseded')) {
+      return;
+    }
     scheduleReconnect();
   });
 

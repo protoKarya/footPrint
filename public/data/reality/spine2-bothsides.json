@@ -1,0 +1,57 @@
+{
+  "ts": "2026-12-01T19:09:29Z",
+  "spine2_wired": true,
+  "both_sides": {
+    "eastGate_to_milk": {
+      "ip": "192.168.4.125",
+      "rtt_ms": 0.4
+    },
+    "milk_to_eastGate": {
+      "ip": "192.168.4.248",
+      "rtt_ms": 0.42
+    },
+    "milk_to_tik": {
+      "ip": "192.168.4.2",
+      "rtt_ms": 0.41
+    },
+    "milk_end0_mbps": 100
+  },
+  "radio": {
+    "aperture-ch8": {
+      "bssid": "A2:90:DA:71:99:EC",
+      "chan": 8,
+      "rssi_east": 100,
+      "rssi_milk": 37,
+      "dist_east_m": 0.5,
+      "dist_milk_m": 0.5
+    },
+    "aperture-ch11": {
+      "bssid": "B2:B3:95:26:BE:3E",
+      "chan": 11,
+      "rssi_east": 34,
+      "rssi_milk": 100,
+      "dist_east_m": 0.5,
+      "dist_milk_m": 0.5
+    },
+    "blackmesa-h1": {
+      "bssid": "26:AE:4C:EA:51:AE",
+      "chan": 56,
+      "rssi_east": 87,
+      "rssi_milk": 34,
+      "dist_east_m": 0.5,
+      "dist_milk_m": 0.5
+    },
+    "blackmesa-near-milk": {
+      "bssid": "A2:14:64:EB:A2:72",
+      "chan": 36,
+      "rssi_east": null,
+      "rssi_milk": 100,
+      "note": "only milk hears at 100 \u2014 local AP near midbrain (Flint7 radio?)",
+      "dist_east_m": null,
+      "dist_milk_m": 0.5
+    }
+  },
+  "relative": "milkGate sits on \u03c0-body HIP (garage) toward LAN2; eastGate on FORE; Ch11 ear colocated with milk; Ch8 ear colocated with H1 mountain",
+  "flint7": "not ICMP-alive; MAC 94:83:c4:ed:06:bb glimpsed .122; radio likely Black Mesa A2:14:64 or Ch11 Aperture beside milk",
+  "lan2_past_milk": "still dark"
+}

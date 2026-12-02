@@ -8,11 +8,12 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
 const URLS = [
   '/data/reality/lan-wire-radio-cad.geojson',
   '/footprint/data/reality/lan-wire-radio-cad.geojson',
-];
+] as const;
 
 const CH_COLOR: Readonly<Record<string, string>> = {
   wire: '#3498db',
@@ -20,18 +21,8 @@ const CH_COLOR: Readonly<Record<string, string>> = {
   land: '#e67e22',
 };
 
-async function load(): Promise<GeoJSON.Feature[]> {
-  for (const url of URLS) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      if (d.features?.length) return d.features;
-    } catch {
-      /* next */
-    }
-  }
-  return [];
+function load(): Promise<GeoJSON.Feature[]> {
+  return loadFeaturesFromUrls(URLS);
 }
 
 export function registerLanWireRadioSource(): void {

@@ -24,7 +24,7 @@ const ROLE_COLOR: Record<EyeRole, string> = {
 };
 
 const DEFAULTS: Record<EyeRole, { lat: number; lng: number; zoom: number; label: string }> = {
-  left: { lat: 42.68860425, lng: -84.5432722, zoom: 18, label: 'LEFT · Home BR' },
+  left: { lat: 42.68860425, lng: -84.5432722, zoom: 21, label: 'LEFT · Home BR' },
   center: { lat: 42.731, lng: -84.483, zoom: 15, label: 'CENTER · MSU triad' },
   right: { lat: 42.5, lng: -84.0, zoom: 8, label: 'RIGHT · Michigan body' },
 };

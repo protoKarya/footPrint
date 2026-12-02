@@ -1,0 +1,33 @@
+{
+  "ts": "2026-12-01T16:12:22Z",
+  "after": "extend-mode swap + wire clean",
+  "result": "WORSE for midbrain \u2014 milkGate dropped off .4.125 AND .1.120",
+  "lan1_alive": [
+    "192.168.4.2",
+    "192.168.4.3",
+    "192.168.4.131",
+    "192.168.4.132",
+    "192.168.4.147",
+    "192.168.4.248"
+  ],
+  "still_dark": [
+    "milkGate",
+    "flint7",
+    "omada.111",
+    "H2 gates",
+    "router.1"
+  ],
+  "decision": {
+    "copper_organism_spine_now": true,
+    "att_fiber_as_outer_spine": true,
+    "rebuild_inner_fiber_later": true,
+    "why": "inner fiber/Omada path not up; extend-mode did not pierce H2; milkGate needs copper rejoin to .4 first"
+  },
+  "do_now": [
+    "Re-seat milkGate RJ45 onto unmanaged SW so .4 returns (static .160)",
+    "Point milkGate 10G copper toward JetStream/H2 (or ATT2 when ready) \u2014 not ATT1 LAN",
+    "Flint7: extend/AP on SW as tail \u2014 confirm .4 lease",
+    "Use ATT1\u2194ATT2 utility fiber as OUTER spine for ingress/egress mix",
+    "Inner fiber coil rebuild = later wave"
+  ]
+}

@@ -1,31 +1,32 @@
 {
-  "ts": "2026-11-30T20:04:10Z",
-  "wave": "flint7-garage-relay-eno1",
+  "ts": "2026-12-01T14:30:00Z",
+  "wave": "flint7-midbrain-plant",
   "flint7": {
-    "role": "garage remote relay \u00b7 radio bridge toward Flint2 / ATT LAN2 later",
+    "role": "MIDBRAIN switch/ear \u00b7 Tik fiber/RJ45 in \u00b7 milkGate RJ45 out",
     "mac": "94:83:C4:ED:06:BC",
     "sn": null,
     "model": "Flint 7 (GL)",
-    "admin": "http://192.168.8.1 via eastGate eno1 2.5GbE",
-    "eastgate_nic": "eno1",
-    "mode": "unknown",
-    "lan_ip": "192.168.8.1",
+    "admin_was": "http://192.168.8.1 via eastGate eno1 2.5GbE",
+    "plant_now": "Tik \u2192 fiber/RJ45 \u2192 Flint7 \u2192 RJ45 \u2192 milkGate \u2192 fiber \u2192 Omada",
+    "mode": "midbrain-plant",
     "wifi": [],
-    "login": "denied_with_flint2_pass \u2014 need flint7 sticker/admin pass for AP flip"
+    "login": "need flint7 sticker/admin pass if AP mode still wanted"
   },
   "flint2": {
-    "role": "House1 ear AP on MikroTik",
+    "role": "FOREBRAIN ear \u00b7 LIVE on LAN1 + LAN2 fog",
     "ip": "192.168.4.131",
     "mac": "94:83:C4:E0:63:58",
+    "rtt_ms_sample_2026_12_01": 0.395,
     "ssid": [
       "Aperture Science",
       "Black Mesa"
     ]
   },
   "topology": {
-    "eno1": "eastGate \u2194 Flint7 garage direct RJ45",
-    "enp3s0": "eastGate \u2194 MikroTik 10G \u2194 Flint2",
-    "radio_bridge_plan": "Flint7 garage \u2194 Flint2 LAN1 \u00b7 ATT@LAN2 later",
+    "forebrain": "eastGate \u2194 MikroTik (.2) \u2194 Flint2 (.131)",
+    "midbrain_wire": "Tik \u2192 Flint7 \u2192 milkGate (.160)",
+    "hindbrain_wire": "milkGate \u2192 fiber \u2192 Omada (.111)",
+    "radio_compare": "ATT1 \u2192 flint \u2192 flint \u2192 flint \u2192 ATT2",
     "wan": "ATT = organism WAN"
   },
   "wire": {
@@ -95,5 +96,12 @@
     "flint7_wire_m_est": 35180.8,
     "flint2_wire_m_est": 55363.2,
     "delta_rtt_ms": 0.21
+  },
+  "supersedes": "2026-11-30 flint7-garage-relay-eno1",
+  "brain": "midbrain",
+  "milkGate": {
+    "ip": "192.168.4.160",
+    "role": "MIDBRAIN soma \u00b7 RISC-V \u00b7 SETI@home \u00b7 GPS/sat eventual",
+    "status_2026_12_01": "DOWN from eastGate during plant move"
   }
 }

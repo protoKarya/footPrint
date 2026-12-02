@@ -68,11 +68,13 @@ function ensurePackedTileLayers(): { satellite: L.TileLayer; street: L.TileLayer
   if (packedLayers) return packedLayers;
   packedLayers = {
     satellite: L.tileLayer('/api/offline/tiles/satellite/{z}/{x}/{y}', {
-      maxZoom: 18,
+      maxZoom: 24,
+      maxNativeZoom: 18,
       attribution: 'Offline pack · Esri imagery',
     }),
     street: L.tileLayer('/api/offline/tiles/street/{z}/{x}/{y}', {
-      maxZoom: 18,
+      maxZoom: 24,
+      maxNativeZoom: 18,
       attribution: 'Offline pack · OSM',
     }),
   };

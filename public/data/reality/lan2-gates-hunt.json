@@ -1,0 +1,64 @@
+{
+  "ts": "2026-12-01T20:16:45Z",
+  "omada_path": "OPEN",
+  "lan2_named_gates_on_4": {
+    "southGate": {
+      "ip": "192.168.4.148",
+      "alive": false,
+      "avg_ms": null,
+      "mac": null
+    },
+    "swiftGate": {
+      "ip": "192.168.4.100",
+      "alive": false,
+      "avg_ms": null,
+      "mac": null
+    },
+    "blueGate": {
+      "ip": "192.168.4.210",
+      "alive": false,
+      "avg_ms": null,
+      "mac": null
+    },
+    "westGate": {
+      "ip": "192.168.4.89",
+      "alive": false,
+      "avg_ms": null,
+      "mac": null
+    },
+    "ironGate": {
+      "ip": "192.168.4.237",
+      "alive": false,
+      "avg_ms": null,
+      "mac": null
+    }
+  },
+  "alive_mid": {
+    "omada": {
+      "ip": "192.168.4.121",
+      "alive": true,
+      "avg_ms": 1.18,
+      "mac": "ec:75:0c:4c:98:08"
+    },
+    "milk": {
+      "ip": "192.168.4.120",
+      "alive": true,
+      "avg_ms": 0.353,
+      "mac": "16:54:1f:80:da:3f"
+    },
+    "mystery-119": {
+      "ip": "192.168.4.119",
+      "alive": true,
+      "avg_ms": 0.367,
+      "mac": "1c:86:0b:37:65:1f"
+    }
+  },
+  "southgate_data": {
+    "ip": "192.168.1.124",
+    "alive": true,
+    "avg_ms": 0.588,
+    "mac": "90:09:d0:75:2a:1e"
+  },
+  "verdict": "Omada live on .4 \u00b7 blue/south/swift/west NOT answering at classic .4 IPs \u00b7 check Omada port VLAN=same as milk SFP + gate DHCP on 192.168.4.0/22",
+  "likely_lock": "Omada uplink VLAN vs access ports, or gates still on ATT/.1 / static old IPs, or NIC link only local"
+}

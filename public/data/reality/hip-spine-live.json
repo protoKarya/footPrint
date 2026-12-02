@@ -1,0 +1,21 @@
+{
+  "ts": "2026-12-01T19:54:56Z",
+  "topology": "Tik CRS310 --copper1G--> MokerLink --copper100--> milk end0 | milk enP2p1s0 --fiber10G--> Omada (+ ATT2 SFP)",
+  "only_copper_from_tik": true,
+  "milk": {
+    "ip": "192.168.4.120",
+    "was": ".125",
+    "bridge": "br-gaia",
+    "end0_mbps": 100,
+    "fiber_mbps": 10000
+  },
+  "omada": {
+    "ip": "192.168.4.121",
+    "was": ".111",
+    "mac": "ec:75:0c:4c:98:08",
+    "rtt_ms": 1.15,
+    "http": 200
+  },
+  "lan2_gates": "still dark (south/iron/swift) \u2014 Omada path OPEN, towers likely powered off",
+  "att2": "on Omada SFP \u2014 not separately ICMP-mapped this pulse"
+}

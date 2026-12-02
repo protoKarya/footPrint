@@ -1,0 +1,119 @@
+{
+  "ts": "2026-12-01T14:30:00Z",
+  "wave": "brain-triad-lan",
+  "private": true,
+  "privacy": "house-inner",
+  "principle": "ONE organism · THREE brains on the ground · UPPER triad looks DOWN from hud/VPS/OSINT",
+  "anatomy": {
+    "forebrain": {
+      "name": "FOREBRAIN · LAN 1 · House 1 / Polaris Basecamp",
+      "address": "4422 Southgate Ave",
+      "colorLock": "red",
+      "role": "cortex · eastGate brain · northGate heart · MikroTik L2 · Flint2 ear",
+      "subnet": "192.168.4.0/24 (flat with mid/hind)",
+      "nodes": {
+        "eastGate": { "ip": "192.168.4.248", "also": [".244 legacy", "192.168.1.248 ATT side"], "role": "BRAIN" },
+        "northGate": { "ip": "192.168.4.147", "role": "HEART / Polaris" },
+        "mikrotik": { "ip": "192.168.4.2", "role": "L2 backbone · Tik" },
+        "flint2": { "ip": "192.168.4.131", "role": "ear AP · Aperture / Black Mesa · LIVE on LAN1+LAN2 fog", "mac": "94:83:C4:E0:63:58" },
+        "sporeGate": { "ip": "192.168.4.3", "role": "FORGE · may migrate / dual with midbrain plant" }
+      },
+      "sense_2026_12_01": {
+        "mikrotik_ms": 0.181,
+        "flint2_ms": 0.395,
+        "sporeGate_ms": 0.160,
+        "northGate_ms": 0.853,
+        "router_4_1": "DOWN this sample",
+        "note": "Forebrain copper alive; garage midbrain + Omada hindbrain not answering yet from eastGate"
+      }
+    },
+    "midbrain": {
+      "name": "MIDBRAIN · GARAGE · GREEN",
+      "address": "garage between 4422 and 641",
+      "colorLock": "green",
+      "lat": 42.6886522,
+      "lon": -84.5433364,
+      "role": "relay nucleus · mixed copper+fiber coil · RISC-V sky node · SETI@home · GPS/sat eventual",
+      "nodes": {
+        "flint7": {
+          "role": "garage Flint 7 · RJ45 from Tik fiber/copper plant",
+          "mac": "94:83:C4:ED:06:BC",
+          "was": "192.168.8.1 via eastGate eno1",
+          "now": "Tik → (fiber/RJ45) → Flint7 → milkGate"
+        },
+        "milkGate": {
+          "ip": "192.168.4.160",
+          "hw": "Milk-V Jupiter 2 RISC-V · SpacemiT K3 · 16c · 60 TOPS · 10GbE SFP+",
+          "role": "MIDBRAIN soma · SETI@home start · GPS/NMEA + satellite work later",
+          "status_2026_12_01": "DOWN from eastGate — plant move in progress"
+        }
+      },
+      "plant_kevin": {
+        "spine_mixed": "Tik → fiber/RJ45 → Flint7 → RJ45 → milkGate → fiber → Omada (LAN2)",
+        "compare": "RADIO jumps (ATT1↔flint↔flint↔flint↔ATT2) vs WIRE mixed copper+fiber through midbrain",
+        "media": ["fiber", "copper-RJ45", "radio-fog"]
+      }
+    },
+    "hindbrain": {
+      "name": "HINDBRAIN · LAN 2 · House 2 / South Pole",
+      "address": "641 Samantha Ave",
+      "colorLock": "blue",
+      "role": "extension · Omada/JetStream · Flint2 fog · graphene/frame when present · swiftGate Polaris-asleep",
+      "nodes": {
+        "omada": { "ip": "192.168.4.111", "role": "JetStream/Omada · fiber from milkGate midbrain", "status_2026_12_01": "DOWN — waiting midbrain fiber" },
+        "flint2_fog": { "note": "Flint2 also heard on LAN2 air — same ear organism, two lobes" },
+        "southGate": { "ip": "192.168.4.148", "role": "south pole workstation" },
+        "swiftGate": { "ip": "192.168.4.100?", "role": "House2 Polaris · ASLEEP" }
+      }
+    }
+  },
+  "spine": {
+    "was": "MikroTik (.2) ↔ 10G fiber ~80m ↔ JetStream/Omada (.111) direct",
+    "now": "FOREBRAIN Tik → MIDBRAIN (Flint7 + milkGate mixed copper/fiber) → HINDBRAIN Omada",
+    "law": "WIRE RTT → path length (coil/meander). RADIO RSSI → crow-flies. Diff = body triangulation.",
+    "radio_bridge_compare": {
+      "path": "ATT1 → flint → flint → flint → ATT2",
+      "purpose": "air latency / hop count vs mixed copper+fiber spine through garage midbrain",
+      "flint2_live": "LAN1 + LAN2 fog simultaneously"
+    },
+    "straight_ft_houses": 50,
+    "fiber_meander_m_classic": 80,
+    "meander_ratio_classic": 5.26
+  },
+  "milkGate_mission": {
+    "arch": "riscv64",
+    "seti_at_home": "start node — garage midbrain compute for sky search",
+    "gps_satellite": "eventual roof GNSS + sat/optical plates into organism sense",
+    "why_garage": "clearer sky · away from house RF · sits on GREEN spine coil"
+  },
+  "upper_triad": {
+    "question": "Is hud.primals.eco the UPPER triad anchor to look DOWN and IN from?",
+    "answer": "YES",
+    "anchors": [
+      {
+        "id": "hud",
+        "url": "https://hud.primals.eco/",
+        "role": "UPPER CIS face · look down into litho/geode/senses · LAN DNS→eastGate · WAN→Cloudflare",
+        "wan_ips_sample": ["104.21.65.179", "172.67.165.73"]
+      },
+      {
+        "id": "vps-relay",
+        "role": "northGate/Polaris cloud VPS front (~$200/mo plan) · dromedary + Forgejo mirror + zola · look down / fall back when house IP is sole door",
+        "status": "Polaris building · tunnel_door / gaia-mesh noted · not fully routed yet",
+        "source": "neutron wire + inbox from northGate"
+      },
+      {
+        "id": "osint-mesh",
+        "plate": "osint-tri-beacons.geojson",
+        "role": "public UP beacons · neighborhood → metro → world · no house seed"
+      }
+    ],
+    "depth_stack": [
+      "UPPER: hud.primals.eco + VPS + OSINT air",
+      "AIR: Flint radio hops ATT1↔…↔ATT2 + WiFi fog",
+      "WIRE: copper+fiber mixed spine through midbrain",
+      "GROUND: utilities · land walks · property line",
+      "PRIVATE CAD: house-inner-tri + brain-triad-lan (never publish)"
+    ]
+  }
+}

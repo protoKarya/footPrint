@@ -1,0 +1,234 @@
+{
+  "type": "FeatureCollection",
+  "name": "brain-triad-lan",
+  "meta": {
+    "ts": "2026-12-01T14:30:00Z",
+    "private": true,
+    "privacy": "house-inner",
+    "principle": "FOREBRAIN · MIDBRAIN · HINDBRAIN on the ground — private CAD. Upper triad looks down from hud/VPS/OSINT.",
+    "feature_count": 14
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.543208, 42.6885563] },
+      "properties": {
+        "id": "brain-fore",
+        "name": "FOREBRAIN · LAN1 · 4422",
+        "kind": "brain-lobe",
+        "brain": "forebrain",
+        "lan": "lan1",
+        "colorLock": "red",
+        "zoom_hint": 19,
+        "private": true,
+        "note": "eastGate · northGate · MikroTik · Flint2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5433364, 42.6886522] },
+      "properties": {
+        "id": "brain-mid",
+        "name": "MIDBRAIN · GARAGE · milkGate+Flint7",
+        "kind": "brain-lobe",
+        "brain": "midbrain",
+        "lan": "garage",
+        "colorLock": "green",
+        "zoom_hint": 19,
+        "ip": "192.168.4.160",
+        "hw": "Milk-V Jupiter 2 RISC-V",
+        "mission": "SETI@home · GPS/sat eventual",
+        "private": true,
+        "status": "plant-move"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.54339419225548, 42.688559690886436] },
+      "properties": {
+        "id": "brain-hind",
+        "name": "HINDBRAIN · LAN2 · 641",
+        "kind": "brain-lobe",
+        "brain": "hindbrain",
+        "lan": "lan2",
+        "colorLock": "blue",
+        "zoom_hint": 19,
+        "private": true,
+        "note": "Omada fiber from milkGate · Flint2 fog"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5432722, 42.68860425] },
+      "properties": {
+        "id": "brain-br",
+        "name": "BR · RED/GREEN control",
+        "kind": "brain-lock",
+        "colorLock": "magenta",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.54315, 42.68862],
+          [-84.54328, 42.68863],
+          [-84.5433364, 42.6886522]
+        ]
+      },
+      "properties": {
+        "id": "spine-fore-mid",
+        "name": "Tik → Flint7 → milkGate · mixed copper/fiber",
+        "kind": "spine-wire",
+        "channel": "wire",
+        "media": "fiber+RJ45",
+        "brain_from": "forebrain",
+        "brain_to": "midbrain",
+        "private": true,
+        "compare": "vs radio ATT1↔flint hops"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.5433364, 42.6886522],
+          [-84.54336, 42.68860],
+          [-84.54335109612775, 42.68855799544322]
+        ]
+      },
+      "properties": {
+        "id": "spine-mid-hind",
+        "name": "milkGate → Omada · fiber to hindbrain",
+        "kind": "spine-wire",
+        "channel": "wire",
+        "media": "fiber",
+        "brain_from": "midbrain",
+        "brain_to": "hindbrain",
+        "private": true,
+        "omada_ip": "192.168.4.111"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.543208, 42.6885563],
+          [-84.54327, 42.68860],
+          [-84.5433364, 42.6886522],
+          [-84.54336, 42.68860],
+          [-84.54339419225548, 42.688559690886436]
+        ]
+      },
+      "properties": {
+        "id": "spine-radio-compare",
+        "name": "RADIO compare · ATT1↔flint↔flint↔flint↔ATT2 fog path",
+        "kind": "spine-radio",
+        "channel": "radio",
+        "media": "wifi-fog",
+        "private": true,
+        "note": "Air hops to compare against mixed wire through midbrain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-84.543208, 42.6885563],
+          [-84.5433364, 42.6886522],
+          [-84.54339419225548, 42.688559690886436],
+          [-84.543208, 42.6885563]
+        ]]
+      },
+      "properties": {
+        "id": "face-three-brains",
+        "name": "THREE BRAINS face · fore·mid·hind",
+        "kind": "brain-face",
+        "private": true,
+        "cad": "triangulation-face"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5432, 42.68858] },
+      "properties": {
+        "id": "node-eastgate",
+        "name": "eastGate · forebrain soma",
+        "kind": "gate-node",
+        "brain": "forebrain",
+        "ip": "192.168.4.248",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.54315, 42.68862] },
+      "properties": {
+        "id": "node-mikrotik",
+        "name": "MikroTik Tik · forebrain L2",
+        "kind": "gate-node",
+        "brain": "forebrain",
+        "ip": "192.168.4.2",
+        "rtt_ms_sample": 0.181,
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.543208, 42.6885563] },
+      "properties": {
+        "id": "node-flint2",
+        "name": "Flint2 · ear LAN1+LAN2",
+        "kind": "ear-node",
+        "brain": "forebrain",
+        "ip": "192.168.4.131",
+        "rtt_ms_sample": 0.395,
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5433364, 42.6886522] },
+      "properties": {
+        "id": "node-flint7",
+        "name": "Flint7 · midbrain ear/switch",
+        "kind": "ear-node",
+        "brain": "midbrain",
+        "mac": "94:83:C4:ED:06:BC",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5433364, 42.6886522] },
+      "properties": {
+        "id": "node-milkgate",
+        "name": "milkGate · RISC-V midbrain",
+        "kind": "gate-node",
+        "brain": "midbrain",
+        "ip": "192.168.4.160",
+        "mission": "SETI@home · GPS/sat",
+        "status": "DOWN-plant-move",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.54335109612775, 42.68855799544322] },
+      "properties": {
+        "id": "node-omada",
+        "name": "Omada/JetStream · hindbrain switch",
+        "kind": "gate-node",
+        "brain": "hindbrain",
+        "ip": "192.168.4.111",
+        "status": "DOWN-await-fiber",
+        "private": true
+      }
+    }
+  ]
+}

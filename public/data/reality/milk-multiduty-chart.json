@@ -1,0 +1,104 @@
+{
+  "ts": "2026-12-01T19:58:35Z",
+  "title": "milkGate multi-duty \u00b7 spine sense \u00b7 fore\u2194hind flow",
+  "decision": {
+    "milk_stays_hip": true,
+    "new_switch_later": "swap MokerLink for RJ45+SFP box when ready \u2014 milk then frees for sat/LTE",
+    "multi_duty_now": true,
+    "seti_now": "YES \u2014 8c / 31Gi / load~2.1 \u00b7 install BOINC/SETI alongside br-gaia (don't break bridge)",
+    "lte_sat_later": "add modem on spare NIC/USB \u2014 policy route SETI egress via LTE, keep spine L2 on br-gaia"
+  },
+  "topology_now": {
+    "fore": "LAN1 Tik/north/east/spore/Xbox",
+    "hip": "milk br-gaia \u00b7 end0 100M \u2194 fiber 10G",
+    "hind_path": "Omada .121 OPEN",
+    "hind_gates": "south/iron/swift DARK (power)",
+    "att1_egress": "eastGate wifi \u2192 162.226.225.148",
+    "att2": "on Omada SFP (not ICMP-mapped as .1.254 from milk)"
+  },
+  "spine_sense_either_way": {
+    "east_to_milk_ms": 0.37,
+    "milk_to_east_ms": 0.36,
+    "east_to_omada_ms": 1.16,
+    "milk_to_omada_ms": 0.84,
+    "milk_to_tik_ms": 0.38,
+    "symmetric_l2": true,
+    "bottleneck": "MokerLink 100M hop (fiber 10G clear)"
+  },
+  "flow_balance": {
+    "more_to_forebrain": true,
+    "why": "LAN1 densely alive; HIND path open but towers off \u2014 sensing/traffic skew FORE until south/iron wake",
+    "hind_ready": "Omada answering \u2014 flip towers ON to rebalance"
+  },
+  "egress_map": {
+    "fore_eastGate_wifi_att1": {
+      "ok": true,
+      "public": "162.226.225.148"
+    },
+    "fore_eastGate_copper_enp3s0": {
+      "ok": false,
+      "reason": "no NAT gateway on .4 (GL .1 down) \u2014 copper LAN only"
+    },
+    "hip_milk_default": {
+      "ok": true,
+      "via": "192.168.4.2",
+      "public": "162.226.225.148",
+      "note": "SETI can use this NOW"
+    },
+    "hind_att2": {
+      "ok": "unknown",
+      "note": "SFP seated; milk cannot ping .1.254 \u2014 may be isolated VLAN/NAT on Omada"
+    },
+    "blocked_side": "FORE copper WAN egress blocked; FORE wifi OK; HIP egress OK; HIND ATT2 unproven"
+  },
+  "moving_where": [
+    {
+      "what": "L2 frames LAN1\u2194LAN2",
+      "where": "through milk br-gaia both ways",
+      "status": "LIVE"
+    },
+    {
+      "what": "Omada mgmt",
+      "where": ".111 \u2192 .121 via hip",
+      "status": "LIVE"
+    },
+    {
+      "what": "public egress CRS309/ATT1",
+      "where": "162.226.225.148",
+      "status": "LIVE from wifi+milk"
+    },
+    {
+      "what": "H2 gate workloads",
+      "where": "hind \u2014 not moving (powered off)",
+      "status": "DARK"
+    },
+    {
+      "what": "SETI work units",
+      "where": "milk CPU \u2192 egress via .2 \u2192 public",
+      "status": "READY TO START"
+    },
+    {
+      "what": "future LTE/sat",
+      "where": "milk secondary WAN \u00b7 policy route",
+      "status": "PLANNED"
+    }
+  ],
+  "seti_bootstrap": {
+    "keep": [
+      "br-gaia",
+      "end0 slave",
+      "enP2p1s0 slave",
+      "NM autoconnect"
+    ],
+    "add": [
+      "boinc-client",
+      "setiathome app / science united",
+      "nice/idle scheduling"
+    ],
+    "dont": [
+      "replace default route blindly with LTE until dual-WAN metric policy set",
+      "break bridge for modem"
+    ]
+  },
+  "ascii_chart": "\n FOREBRAIN (LAN1)              HIP (garage)                HINDBRAIN (LAN2)\n east/north/spore/tik          milkGate .120               Omada .121\n        |                         | br-gaia                     |\n        |\u25c4\u2500\u2500\u2500\u2500 copper 100M \u2500\u2500\u2500\u2500\u2500\u2500\u25ba| end0                       |\n        |                         | enP2p1s0 10G fiber \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25ba|\n        |                         |                            + ATT2 SFP\n EGRESS:                          EGRESS:\n  wifi ATT1 OK \u25cf                  via .2 \u2192 public OK \u25cf\n  copper WAN  \u2715                   LTE/sat (future) \u25cb\n                                  SETI@home \u25cb\u2192\u25cf now\n"
+}

@@ -1,0 +1,88 @@
+{
+  "ts": "2026-12-01T17:40:00Z",
+  "title": "Open NAT · bypass ATT NAT · Gaia dual-home mesh IGD",
+  "verdict": "YES — bypass ATT for NAT. Passthrough already hands public IP to Gaia edge. IGD must live on THAT edge, not on ATT.",
+  "now": {
+    "public_ip": "162.226.225.148",
+    "passthrough_holder": "CRS309-SPINE-WAN",
+    "igd_found": false,
+    "upnp_on_lan": "Xbox client only (.4.123) — not an IGD",
+    "gaia_lan_gateway_4_1": "DOWN",
+    "dual_home": {
+      "enp3s0": "192.168.4.248 + 192.168.1.248 copper",
+      "wlp0s20f3": "192.168.1.194 ATT wifi WAN path",
+      "note": "ITS ALL GAIA MESH — ISP mouth is ATT; organism is dual-homed"
+    }
+  },
+  "why_att_gaming_ui_fails": [
+    "ATT NAT/Gaming forwards ≠ Open NAT",
+    "Open NAT needs UPnP IGD on the device that OWNS the public IP",
+    "That owner is CRS309 (passthrough) — ATT is already bypassed for NAT",
+    "CRS309 has UPnP ports CLOSED · no SSDP IGD reply on .4 or .1"
+  ],
+  "bypass_model": {
+    "outer_mouth": "ATT BGW — DHCP + passthrough only (no NAT for CRS309 MAC)",
+    "inner_edge": "CRS309 or GL-MT6000 — MUST run NAT + UPnP IGD for Xbox/Open",
+    "lan": "192.168.4.0/24 valley (CRS310 L2 + gates + Xbox)",
+    "mantra": "just use the LAN = IGD on Gaia edge, not ATT admin panels"
+  },
+  "paths": [
+    {
+      "id": "A-crs309-upnp",
+      "rank": 1,
+      "title": "Enable IGD on CRS309 (keeps current passthrough)",
+      "needs": "MikroTik admin password / Winbox (currently UNKNOWN — auth failed)",
+      "routeros": [
+        "/ip upnp set enabled=yes",
+        "/ip upnp interfaces add interface=WAN type=external",
+        "/ip upnp interfaces add interface=BRIDGE type=internal",
+        "/ip firewall filter add chain=input action=accept protocol=udp dst-port=1900 comment=UPnP-SSDP",
+        "/ip firewall filter add chain=input action=accept protocol=tcp dst-port=2828 comment=UPnP-HTTP"
+      ],
+      "verify": "upnpc -m 192.168.4.248 -l  → ExternalIPAddress=162.226.225.148",
+      "xbox": "gateway must be CRS309 LAN IP (or bridge path); then NAT type → Open"
+    },
+    {
+      "id": "B-gl-edge",
+      "rank": 2,
+      "title": "Move passthrough → GL-MT6000 · restore .4.1 · enable GL UPnP",
+      "needs": "GL admin password (*** denied) + ATT DHCPS-fixed MAC = GL WAN 94:83:c4:e0:63:5a",
+      "steps": [
+        "ATT IP Passthrough → GL-MT6000 WAN MAC",
+        "GL WAN gets 162.226.225.148",
+        "Restore GL br-lan 192.168.4.1 as Gaia gateway",
+        "GL: Network → UPnP enable (or /etc/init.d/miniupnpd)",
+        "Xbox DHCP gateway = 192.168.4.1"
+      ],
+      "note": "Main-floor mountain becomes the NAT volcano — clean Gaia mesh story"
+    },
+    {
+      "id": "C-gaia-eastgate-igd",
+      "rank": 3,
+      "title": "Gaia-sovereign: passthrough → eastGate · miniupnpd + NAT",
+      "needs": "Kevin OK to move passthrough MAC to enp3s0 1c:86:0b:37:63:19",
+      "steps": [
+        "ATT passthrough → eastGate copper MAC",
+        "eastGate holds public IP on ATT-facing addr",
+        "iptables/nft MASQUERADE .4.0/24 → public iface",
+        "miniupnpd IGD on enp3s0 listening for SSDP from valley",
+        "Xbox gateway → eastGate (.248 or promote to .1)"
+      ],
+      "note": "No MikroTik password needed — organism is the IGD"
+    },
+    {
+      "id": "D-xbox-direct",
+      "rank": 4,
+      "title": "Passthrough straight to Xbox MAC (brute Open)",
+      "needs": "Xbox ethernet visible on ATT LAN (not only behind Tik)",
+      "mac": "a8:8c:3e:a0:59:3a",
+      "tradeoff": "Xbox leaves Gaia .4 valley or needs ATT-side cable — breaks dual-home purity"
+    }
+  ],
+  "blocked_now": {
+    "crs309_auth": "REST/SSH 401 — password unknown",
+    "gl_auth": "RPC Access denied for ***",
+    "igd": "zero InternetGatewayDevice replies on SSDP"
+  },
+  "next_human_key": "Winbox 192.168.4.2 OR GL https://192.168.1.192 — drop the live password and I flip UPnP in one breath"
+}

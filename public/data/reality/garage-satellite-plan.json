@@ -1,77 +1,81 @@
 {
-  "ts": "2026-11-30T07:10:00Z",
-  "status": "PLANNED · Kevin wiring in the day",
+  "ts": "2026-12-01T14:30:00Z",
+  "status": "WIRING · Kevin moved milkGate into garage · midbrain plant live path described",
   "site": {
-    "place": "garage · GREEN footprint",
+    "place": "garage · GREEN · MIDBRAIN",
     "lat": 42.6886522,
     "lon": -84.5433364,
     "osm_way": 737634272,
-    "role_now": "spine wire coil chamber between 4422 (red) and 641 (blue)",
-    "role_next": "edge pod · forge + RISC-V + WiFi/LTE beacon",
-    "role_eventually": "satellite / GPS sense relay + geo-orbit telescope eye"
+    "role_now": "MIDBRAIN between FOREBRAIN (LAN1) and HINDBRAIN (LAN2)",
+    "role_next": "SETI@home on milkGate RISC-V · WiFi/LTE beacon",
+    "role_eventually": "GPS / satellite sense + geo-orbit optical eye"
+  },
+  "brain_renumber": {
+    "forebrain": "LAN1 · House 1 · Tik / eastGate / northGate / Flint2",
+    "midbrain": "GARAGE · Flint7 + milkGate",
+    "hindbrain": "LAN2 · Omada / House 2"
+  },
+  "plant_live_path": {
+    "wire": "Tik → fiber/RJ45 → Flint7 → RJ45 → milkGate → fiber → Omada (LAN2)",
+    "radio_compare": "ATT1 → flint → flint → flint → ATT2 (air hops vs mixed copper+fiber spine)",
+    "flint2": "LIVE on LAN1 and LAN2 fog simultaneously"
   },
   "moves": [
-    {
-      "node": "sporeGate",
-      "ip": "192.168.4.3",
-      "hw": "Ryzen 5 6600H · plasmidBin forge · DNS + heart-pull",
-      "from": "House 1 rack / current",
-      "to": "garage",
-      "why": "forge lives in the coil chamber · closer to spine plant"
-    },
     {
       "node": "milkGate",
       "ip": "192.168.4.160",
       "hw": "Milk-V Jupiter 2 RISC-V · SpacemiT K3 · 60 TOPS · 10GbE SFP+",
-      "from": "current",
-      "to": "garage",
-      "why": "universal transponder at the edge · AI sense near sky/antenna"
+      "from": "prior seat",
+      "to": "garage MIDBRAIN",
+      "why": "RISC-V soma on spine coil · SETI@home start · GPS/sat eventual",
+      "status_2026_12_01": "MOVED into garage · ICMP DOWN from eastGate until plant finishes"
+    },
+    {
+      "node": "flint7",
+      "mac": "94:83:C4:ED:06:BC",
+      "to": "garage · between Tik and milkGate",
+      "why": "RJ45 fan-in from Tik fiber plant"
     }
   ],
-  "copper_plant": {
-    "run": "garage ↔ MikroTik cloud router via RJ45 copper",
-    "adapter": "RJ45 → SFP+ on MikroTik (Kevin has connector)",
-    "note": "copper into SFP+ cage · keep run short / quality Cat6+ · watch 10G vs 1G negotiation on adapter",
-    "garage_switch": {
-      "type": "unmanaged RJ45 switch",
-      "brand_note": "mokelink (unmanaged) — dumb L2 fanout in garage",
-      "ports_feed": ["sporeGate", "milkGate", "Slate 7 LAN/WAN", "future GPS/NMEA / telescope PC", "uplink to MikroTik copper"]
-    }
+  "copper_fiber_plant": {
+    "fore_to_mid": "MikroTik ↔ fiber/RJ45 ↔ Flint7 ↔ RJ45 ↔ milkGate",
+    "mid_to_hind": "milkGate ↔ fiber ↔ Omada/JetStream (.111)",
+    "note": "Spine is MIXED media now — compare RTT vs radio fog jumps"
   },
   "slate7_beacon": {
     "model": "GL.iNet Slate 7 (GL-BE3600)",
-    "wiring": "RJ45 into Gaia / garage switch — Kevin working this now",
+    "wiring": "optional into garage switch — repeater / USB modem failover",
     "can": {
-      "wifi": "YES · dual-band Wi-Fi 7 (2.4 + 5) · repeater / travel AP / WAN failover",
-      "ethernet": "YES · dual 2.5GbE WAN+LAN",
-      "lte_5g": "YES via USB — phone tether OR USB cellular modem (NO built-in SIM)",
-      "bluetooth": "NO — Slate 7 has no BT radio"
-    },
-    "relay_recipe": {
-      "wifi_in": "Repeater mode → absorb Aperture Science / Black Mesa → rebroadcast garage cell",
-      "lte_in": "USB modem or phone tether → WAN · failover if copper/WiFi dies",
-      "signal_out": "Wi-Fi 7 AP + 2.5G LAN into unmanaged switch → spore/milk/MikroTik path",
-      "bt": "needs separate BLE dongle on sporeGate/milkGate or a Pi/ESP beacon — not Slate 7"
+      "wifi": "YES · dual-band Wi-Fi 7",
+      "ethernet": "YES · dual 2.5GbE",
+      "lte_5g": "YES via USB",
+      "bluetooth": "NO"
     }
   },
   "eventually": {
+    "seti_at_home": {
+      "node": "milkGate",
+      "idea": "RISC-V midbrain starts SETI@home — sky search compute on garage soma"
+    },
     "gps_satellite_relay": {
-      "idea": "garage roof / clear-sky GNSS antenna → NMEA or PPS into milkGate/sporeGate → LAN time + position sense for Gaia",
-      "why_garage": "away from house RF clutter · better sky view · sits on GREEN spine node",
-      "outputs": ["position fix for triangulation", "PPS / chrony stratum for organism clock", "sky weather / occlusion sense"]
+      "idea": "garage roof GNSS → NMEA/PPS into milkGate → LAN time + position",
+      "why_garage": "clearer sky · less house RF · GREEN midbrain"
     },
     "telescope_geo_orbit": {
-      "idea": "small telescope / optical tube on garage → track LEO/GEO / ISS / bright sats · plates into gut/then-now sky lane",
-      "pair_with": "GPS timing + milkGate AI for plate-solve / orbit ID",
-      "note": "geo-orbit optical is doable with amateur gear + clear southern/eastern sky; garage roof mount later"
+      "idea": "optical tube on garage → LEO/GEO plates · milkGate AI plate-solve"
     }
   },
   "day_checklist": [
-    "Run Cat6(+?) garage → MikroTik · RJ45-to-SFP+ seated",
-    "Power unmanaged switch in garage",
-    "Park sporeGate + milkGate · DHCP or static .3 / .160 still on br-lan",
-    "Slate 7 RJ45 → switch · set repeater and/or USB modem failover",
-    "Ping eastGate ↔ spore ↔ milk through copper path",
-    "Update lan-mycelium-map when live"
-  ]
+    "Confirm Tik → Flint7 link lights",
+    "Confirm Flint7 → milkGate RJ45",
+    "Confirm milkGate → Omada fiber · ping .111 from eastGate",
+    "Static/DHCP milkGate still .160 on flat subnet",
+    "Sample radio ATT1↔flint hops vs wire RTT through midbrain",
+    "FootPrint Places: FORE / MID / HIND bookmarks",
+    "When milkGate answers — seed SETI@home + chrony GPS path"
+  ],
+  "cad": {
+    "private_plates": ["brain-triad-lan.geojson", "house-inner-tri.geojson", "lan-wire-radio-cad.geojson"],
+    "upper_look_down": "upper-triad-cloud.json · hud.primals.eco"
+  }
 }

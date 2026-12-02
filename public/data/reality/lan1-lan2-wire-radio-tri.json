@@ -1,192 +1,122 @@
 {
-  "wave": "lan1-lan2-wire-radio-triangulation",
-  "ts": "2026-11-30T22:30:51.632714+00:00",
+  "wave": "lan1-lan2-wire-radio-cad",
+  "ts": "2026-12-01T01:39:04Z",
   "observer": "eastGate",
+  "geometry_law": {
+    "radio": "straight-line LOS between houses",
+    "wire": "meander wave \u2014 physical path > straight (fiber ~80m for ~50ft houses)",
+    "land": "property / footpath \u2248 radio straight between houses"
+  },
   "houses": {
-    "4422_southgate": {
-      "ears": [
-        "flint2_lan1_basement",
-        "flint7_garage"
-      ],
-      "colorLock": [
-        "red",
-        "green"
-      ]
+    "lan1": {
+      "id": "lan1-h1",
+      "name": "4422 Southgate \u00b7 House 1 (LAN1)",
+      "lon": -84.543208,
+      "lat": 42.6885563
     },
-    "641_samantha": {
-      "ears": [
-        "flint2_lan2_mainfloor"
-      ],
-      "colorLock": [
-        "blue"
-      ]
-    }
+    "lan2": {
+      "id": "lan2-h2",
+      "name": "641 Samantha \u00b7 House 2 (LAN2)",
+      "lon": -84.54339419225548,
+      "lat": 42.688559690886436
+    },
+    "straight_m": 15.22,
+    "straight_ft": 49.9,
+    "fiber_m": 80.0,
+    "fiber_ft": 262.5,
+    "meander_ratio": 5.26
   },
-  "wire": {
-    "flint2_lan1_basement": {
-      "ip": "192.168.4.131",
-      "ok": true,
-      "min_ms": 0.551,
-      "avg_ms": 0.59,
-      "max_ms": 0.635,
-      "mdev_ms": 0.031,
+  "counts": {
+    "total_lines": 24,
+    "wire": 11,
+    "radio": 8,
+    "land": 5,
+    "faces": 3,
+    "nodes": 14,
+    "feature_count": 44
+  },
+  "wire_timings": {
+    "ear-flint2-lan1": {
+      "min_ms": 0.523,
+      "avg_ms": 0.6,
+      "max_ms": 0.645,
+      "mdev_ms": 0.054,
       "loss_pct": 0,
-      "mac": "94:83:c4:e0:63:5a"
+      "n": 3
     },
-    "flint7_garage": {
-      "ip": "192.168.4.129",
-      "ok": true,
-      "min_ms": 0.364,
-      "avg_ms": 0.439,
-      "max_ms": 0.491,
-      "mdev_ms": 0.05,
+    "ear-flint7-garage": {
+      "min_ms": 0.338,
+      "avg_ms": 0.427,
+      "max_ms": 0.476,
+      "mdev_ms": 0.063,
       "loss_pct": 0,
-      "mac": "94:83:c4:ed:06:bc"
+      "n": 3
     },
-    "flint2_lan2_mainfloor": {
-      "ip": "192.168.1.237",
-      "ok": true,
-      "min_ms": 0.48,
-      "avg_ms": 0.584,
-      "max_ms": 0.672,
-      "mdev_ms": 0.079,
+    "ear-flint2-lan2": {
+      "min_ms": 0.486,
+      "avg_ms": 0.535,
+      "max_ms": 0.608,
+      "mdev_ms": 0.048,
       "loss_pct": 0,
-      "mac": "94:83:c4:e0:62:b0"
+      "n": 4
     },
-    "mikrotik": {
-      "ip": "192.168.4.2",
-      "ok": true,
-      "min_ms": 0.232,
-      "avg_ms": 0.246,
-      "max_ms": 0.273,
-      "mdev_ms": 0.016,
+    "wire-mikrotik": {
+      "min_ms": 0.25,
+      "avg_ms": 0.287,
+      "max_ms": 0.32,
+      "mdev_ms": 0.028,
       "loss_pct": 0,
-      "mac": "04:f4:1c:e6:7c:e8"
+      "n": 3
     },
-    "northGate": {
-      "ip": "192.168.4.147",
-      "ok": true,
-      "min_ms": 0.348,
-      "avg_ms": 0.562,
-      "max_ms": 1.038,
-      "mdev_ms": 0.278,
-      "loss_pct": 0,
-      "mac": "bc:fc:e7:ea:d9:34"
-    },
-    "router_gl": {
-      "ip": "192.168.4.1",
+    "wire-jetstream": {
       "ok": false,
       "loss_pct": 100,
-      "mac": null
+      "n": 3,
+      "note": "unreachable this sample"
     },
-    "jetstream_h2": {
-      "ip": "192.168.4.111",
-      "ok": false,
-      "loss_pct": 100,
-      "mac": null
-    },
-    "att_modem": {
-      "ip": "192.168.1.254",
-      "ok": true,
-      "min_ms": 0.181,
-      "avg_ms": 0.48,
-      "max_ms": 0.736,
-      "mdev_ms": 0.2,
+    "wire-eastgate": {
+      "min_ms": 0.028,
+      "avg_ms": 0.063,
+      "max_ms": 0.099,
+      "mdev_ms": 0.032,
       "loss_pct": 0,
-      "mac": "ec:c3:02:e1:11:81"
+      "n": 4
+    },
+    "wire-northgate": {
+      "min_ms": 0.257,
+      "avg_ms": 2.474,
+      "max_ms": 6.828,
+      "mdev_ms": 3.078,
+      "loss_pct": 0,
+      "n": 3
     }
   },
-  "radio": {
-    "from": "eastGate",
-    "aps": [
-      {
-        "ssid": "Aperture Science",
-        "bssid": "52:06:7B:D0:BE:7B",
-        "signal": 92,
-        "chan": 9,
-        "band": "2G",
-        "device": "wlp0s20f3",
-        "prox": "H1_at_ear",
-        "house": "4422"
-      },
-      {
-        "ssid": "Black Mesa",
-        "bssid": "16:8A:93:79:DB:5C",
-        "signal": 90,
-        "chan": 52,
-        "band": "5G",
-        "device": "wlp0s20f3",
-        "prox": "H1_at_ear",
-        "house": "4422"
-      },
-      {
-        "ssid": "Aperture Science",
-        "bssid": "12:A0:34:45:AD:0B",
-        "signal": 25,
-        "chan": 1,
-        "band": "2G",
-        "device": "wlp0s20f3",
-        "prox": "H2_or_far",
-        "house": "641"
-      },
-      {
-        "ssid": "Aperture Science",
-        "bssid": "46:16:B4:E7:3C:88",
-        "signal": 24,
-        "chan": 1,
-        "band": "2G",
-        "device": "wlp0s20f3",
-        "prox": "H2_or_far",
-        "house": "641"
-      },
-      {
-        "ssid": "Aperture Science",
-        "bssid": "D2:5B:96:CA:7C:23",
-        "signal": 22,
-        "chan": 3,
-        "band": "2G",
-        "device": "wlp0s20f3",
-        "prox": "H2_or_far",
-        "house": "641"
-      }
-    ]
-  },
-  "ears": {
-    "flint2_lan1": {
-      "ip": "192.168.4.131",
-      "ok": true,
-      "min_ms": 0.551,
-      "avg_ms": 0.59,
-      "max_ms": 0.635,
-      "mdev_ms": 0.031,
-      "loss_pct": 0,
-      "mac": "94:83:c4:e0:63:5a",
-      "address": "4422 Southgate Ave",
-      "colorLock": "red"
+  "radio_aps": [
+    {
+      "ssid": "Aperture Science",
+      "bssid": "52:06:7B:D0:BE:7B",
+      "signal": 100,
+      "chan": 9,
+      "band": "2G",
+      "lan": "lan1"
     },
-    "flint7": {
-      "ip": "192.168.4.129",
-      "ok": true,
-      "min_ms": 0.364,
-      "avg_ms": 0.439,
-      "max_ms": 0.491,
-      "mdev_ms": 0.05,
-      "loss_pct": 0,
-      "mac": "94:83:c4:ed:06:bc",
-      "address": "4422 Southgate Ave",
-      "colorLock": "green"
+    {
+      "ssid": "Black Mesa",
+      "bssid": "16:8A:93:79:DB:5C",
+      "signal": 92,
+      "chan": 52,
+      "band": "5G",
+      "lan": "lan1"
     },
-    "flint2_lan2": {
-      "ip": "192.168.1.237",
-      "ok": true,
-      "min_ms": 0.48,
-      "avg_ms": 0.584,
-      "max_ms": 0.672,
-      "mdev_ms": 0.079,
-      "loss_pct": 0,
-      "mac": "94:83:c4:e0:62:b0",
-      "address": "641 Samantha Ave",
-      "colorLock": "blue"
+    {
+      "ssid": "Aperture Science",
+      "bssid": "12:A0:34:45:AD:0B",
+      "signal": 30,
+      "chan": 1,
+      "band": "2G",
+      "lan": "lan2"
     }
-  }
+  ],
+  "osint_self_anchored": true,
+  "osint_exit": "Kendon \u00b7 Hawk Island \u00b7 MSU (self-anchored public triad)"
 }

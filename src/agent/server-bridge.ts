@@ -79,17 +79,32 @@ function sendFrame(ws: WebSocket, frame: unknown): void {
 }
 
 export function initAgentBridge(httpServer: HttpServer): void {
-  wss = new WebSocketServer({ noServer: true });
+  // perMessageDeflate OFF — Electron iframe WS was dying with RSV1 must be clear
+  wss = new WebSocketServer({ noServer: true, perMessageDeflate: false });
 
   httpServer.on('upgrade', (req, socket, head) => {
-    const pathname = new URL(req.url ?? '/', `http://${req.headers.host ?? 'localhost'}`).pathname;
-    if (pathname !== AGENT_BRIDGE_PATH) return;
+    const url = new URL(req.url ?? '/', `http://${req.headers.host ?? 'localhost'}`);
+    if (url.pathname !== AGENT_BRIDGE_PATH) return;
+    // Require ?agent=1 so stray floating eyes cannot steal the bridge
+    if (url.searchParams.get('agent') !== '1') {
+      socket.write('HTTP/1.1 403 Forbidden\r\nConnection: close\r\n\r\n');
+      socket.destroy();
+      return;
+    }
     wss?.handleUpgrade(req, socket, head, (ws) => {
       wss?.emit('connection', ws, req);
     });
   });
 
   wss.on('connection', (ws: WebSocket) => {
+    // One agent eye only — kick prior client (stops pane/browser thrash)
+    if (activeClient && activeClient !== ws && activeClient.readyState === WebSocket.OPEN) {
+      try {
+        activeClient.close(1000, 'superseded');
+      } catch {
+        /* ignore */
+      }
+    }
     activeClient = ws;
     browserConnected = true;
     console.log('[agent-bridge] Browser connected');

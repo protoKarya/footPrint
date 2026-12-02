@@ -1,0 +1,27 @@
+{
+  "ts": "2026-12-01T15:23:06Z",
+  "rewire_probe": true,
+  "eno1": "still NO-CARRIER (eastGate not needed if path via Tik)",
+  "new_hosts": [
+    {
+      "ip": "192.168.4.125",
+      "mac": "50:0a:52:0d:1b:63",
+      "rtt_ms": 0.34,
+      "ports": {
+        "22": "open"
+      },
+      "guess": "midbrain new node on flat LAN (milkGate or SW-facing NIC) \u2014 NOT .160 yet"
+    }
+  ],
+  "still_down": [
+    "192.168.4.160",
+    "192.168.8.1",
+    "192.168.4.111",
+    "H2 gates"
+  ],
+  "radio": {
+    "new_weak_aperture": "D2:5B:96:CA:7C:23 signal~19 ch3 \u2014 possible Flint7 far/garage",
+    "strong": "Flint2 / router Aperture+Black Mesa"
+  },
+  "verdict": "Something midbrain-side answered on .125 (SSH). milkGate .160 / Flint7 .8.1 / Omada .111 still dark. LAN2 not through yet."
+}

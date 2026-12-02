@@ -63,10 +63,18 @@ export function registerDefaultManifests(): void {
     endpointKey('basemap-satellite'),
     'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
   );
+  registerEndpointIfAbsent(
+    endpointKey('basemap-satellite-hd'),
+    'https://clarity.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+  );
   registerEndpointIfAbsent(endpointKey('basemap-street'), 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png');
   registerEndpointIfAbsent(
     endpointKey('basemap-labels'),
     'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',
+  );
+  registerEndpointIfAbsent(
+    endpointKey('open-meteo'),
+    'https://api.open-meteo.com/v1/forecast',
   );
   registerEndpointIfAbsent(
     endpointKey('parcels-tiles'),
@@ -76,7 +84,7 @@ export function registerDefaultManifests(): void {
   // ── Map defaults — Southgate×Samantha reality seed (overridable at runtime) ──
   applyMapViewDefaultsIfUnset({
     center: [42.68856, -84.54335],
-    zoom: 18,
+    zoom: 20,
   });
 
   // ── Source capability manifests ──────────────────
@@ -281,6 +289,18 @@ export function registerDefaultManifests(): void {
   });
   registerSourceManifest({
     id: 'brain-triad-lan',
+    capabilities: [...autoEnable],
+    coverage: LANSING_METRO_COVERAGE,
+    endpointKeys: [],
+  });
+  registerSourceManifest({
+    id: 'live-signal-tri',
+    capabilities: [...autoEnable],
+    coverage: LANSING_METRO_COVERAGE,
+    endpointKeys: [],
+  });
+  registerSourceManifest({
+    id: 'lan1-mountains',
     capabilities: [...autoEnable],
     coverage: LANSING_METRO_COVERAGE,
     endpointKeys: [],
@@ -781,31 +801,31 @@ export function registerDefaultManifests(): void {
     id: 'polaris-basecamp',
     name: 'Polaris Basecamp — House 1 (Brain Side)',
     center: [42.6885563, -84.5432080],
-    zoom: 19,
+    zoom: 21,
     description:
       '4422 Southgate Ave (RED) — ~1920s corner · OSM 737634273 · eastGate brain. ' +
       'BR lock Southgate×Samantha · reality seed for all far GIS knowns.',
-    expectedSources: ['osm-buildings', 'parcels', 'osm-power'],
+    expectedSources: ['osm-buildings', 'parcels', 'osm-power', 'street-ground', 'meteorology'],
   });
   registerKnownLocation({
     id: 'south-pole',
     name: 'South Pole — House 2 (Extension Side)',
     center: [42.6885621, -84.5435265],
-    zoom: 19,
+    zoom: 21,
     description:
       '641 Samantha Ave (BLUE) — ~1920s · OSM 737634274 · one lot west of 4422. ' +
       'Garage (GREEN) between · spine coil · soon sporeGate+milkGate+Slate7.',
-    expectedSources: ['osm-buildings', 'parcels', 'osm-power'],
+    expectedSources: ['osm-buildings', 'parcels', 'osm-power', 'street-ground', 'meteorology'],
   });
   registerKnownLocation({
     id: 'southgate-samantha',
     name: 'Southgate × Samantha — Reality Seed Corner',
     center: [42.6886042, -84.5432722],
-    zoom: 19,
+    zoom: 22,
     description:
       '4422 Southgate RED/GREEN cosmos control · BR mid House1+garage (not SE curb artifact). ' +
       'Project: projects/southgate-samantha.json · canonical protoKarya/footPrint.',
-    expectedSources: ['osm-buildings', 'parcels', 'osm-power'],
+    expectedSources: ['osm-buildings', 'parcels', 'osm-power', 'street-ground', 'meteorology'],
   });
 }
 

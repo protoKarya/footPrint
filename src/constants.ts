@@ -79,7 +79,11 @@ export const DISCOVERY_BUFFER_RADIUS_M = 100;
 export const DISCOVERY_MAX_FEATURE_SAMPLE = 50;
 export const DISCOVERY_PROXIMITY_RADIUS_M = 500;
 export const CONFLICT_BUFFER_M = 2;
-export const GEOCODER_ZOOM = 18;
+/** Deep zoom — overzoom past native tiles for curb/garage CAD. */
+export const MAP_MAX_ZOOM = 24;
+export const MAP_MAX_NATIVE_SAT = 23;
+export const MAP_MAX_NATIVE_STREET = 19;
+export const GEOCODER_ZOOM = 20;
 
 // ── Discovery scoring ────────────────────────────────
 
@@ -142,6 +146,10 @@ export const ALLOWED_HOSTS: readonly string[] = [
   ...endpointHosts(),
   'services1.arcgis.com',
   'services2.arcgis.com',
+  'api.open-meteo.com',
+  'clarity.maptiles.arcgis.com',
+  'www.mapillary.com',
+  'graph.mapillary.com',
 ] as const;
 
 // ── Cache TTLs (milliseconds) ────────────────────────
@@ -153,6 +161,7 @@ export const CACHE_TTLS = {
   overpass: 3 * DAY,
   elevation: 30 * DAY,
   soils: 90 * DAY,
+  meteorology: 15 * 60 * 1000,
 } as const;
 
 // ── Timing & limits ──────────────────────────────────

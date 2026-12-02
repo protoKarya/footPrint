@@ -1,0 +1,45 @@
+{
+  "ts": "2026-12-01T18:54:10Z",
+  "event": "fiber DEWIRED \u00b7 copper H1 \u2192 garage \u2192 LAN2",
+  "spine": {
+    "was": "Tik \u2192 fiber \u2192 Omada (10G) / milkGate midbrain fiber tail",
+    "now": "Tik \u2192 copper \u2192 garage \u2192 copper \u2192 LAN2",
+    "media": "copper-copper (no fiber in path)"
+  },
+  "probe_from_eastGate": {
+    "enp3s0": {
+      "link": true,
+      "speed": "10000Mb/s",
+      "note": "local to CRS310"
+    },
+    "lan1_alive": [
+      "192.168.4.2 CRS310",
+      "192.168.4.3 sporeGate",
+      "192.168.4.123 Xbox",
+      "192.168.4.132 spore NIC2",
+      "192.168.4.147/168 northGate",
+      "192.168.4.248 eastGate"
+    ],
+    "garage_lan2_icmp": {
+      "192.168.4.111_omada": "DOWN",
+      "192.168.4.160_milkGate": "DOWN",
+      "192.168.4.148_southGate": "DOWN",
+      "192.168.4.237_ironGate": "DOWN",
+      "192.168.4.100_swiftGate": "DOWN",
+      "192.168.8.1_flint7": "DOWN"
+    },
+    "verdict": "physical copper claimed \u00b7 no L3 answer yet past garage toward LAN2"
+  },
+  "likely_next": [
+    "confirm link lights on garage unmanaged SW + Omada/.111 copper uplink",
+    "wake southGate / ironGate / milkGate if powered off",
+    "re-ARP .111 \u2014 may need DHCP renew after media change",
+    "RTT once up: expect copper meander > old fiber (compare to radio fog)"
+  ],
+  "cad": {
+    "channel": "copper",
+    "outer": "ATT/Flint main-floor ridge (unchanged)",
+    "inner": "basement Tik \u2192 copper coil through garage \u2192 LAN2 valley",
+    "fiber_leg": "dewired / retired from live path"
+  }
+}

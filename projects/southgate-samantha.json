@@ -1,6 +1,6 @@
 {
   "name": "Southgate \u00d7 Samantha \u2014 Gaia Reality Seed",
-  "savedAt": "2026-11-30T07:26:21Z",
+  "savedAt": "2026-11-30T22:44:30Z",
   "canonical": "https://github.com/protoKarya/footPrint",
   "center": [
     42.68856,
@@ -10,9 +10,9 @@
   "notes": "MY POINT = REALITY. 3pt paint lock red=4422 Southgate, blue=641 Samantha, green=garage spine. User re-anchor baked. Neighbors + street corners amalgamated from Gaia GIS. Canonical home: protoKarya/footPrint (NOT ecoPrimals duplicate).",
   "realitySeed": {
     "cornerBR": {
-      "lat": 42.6880695,
-      "lon": -84.5425689,
-      "place": "NW curb Southgate\u00d7Samantha \u00b7 YOUR re-anchor"
+      "lat": 42.68860425,
+      "lon": -84.5432722,
+      "place": "4422 Southgate \u00b7 RED/GREEN cosmos control (House 1 + garage)"
     },
     "meters": {
       "w": 83.72,
@@ -2611,25 +2611,27 @@
       ]
     },
     "br-lock": {
-      "name": "BR lock \u00b7 Southgate \u00d7 Samantha",
+      "name": "BR lock \u00b7 4422 RED/GREEN",
       "color": "#ff4fd8",
       "features": [
         {
           "type": "Feature",
           "properties": {
-            "name": "IMAGE BR LOCK",
+            "name": "BR LOCK \u00b7 4422 RED/GREEN",
             "place": "NW curb Southgate\u00d7Samantha \u00b7 YOUR re-anchor",
             "meters": {
               "w": 83.72,
               "h": 71.78
             },
-            "method": "user re-anchor (sc116 ns-18 ew22) baked \u2192 crop margins"
+            "method": "user re-anchor (sc116 ns-18 ew22) baked \u2192 crop margins",
+            "label": "4422 Southgate \u00b7 RED/GREEN cosmos control",
+            "note": "Moved off SE curb artifact onto House1+garage mid (Kevin aerial 2026-11-30)"
           },
           "geometry": {
             "type": "Point",
             "coordinates": [
-              -84.5425689,
-              42.6880695
+              -84.5432722,
+              42.68860425
             ]
           }
         }

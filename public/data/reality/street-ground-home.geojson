@@ -1,0 +1,147 @@
+{
+  "type": "FeatureCollection",
+  "name": "street-ground-home",
+  "meta": {
+    "ts": "2026-12-01T14:40:00Z",
+    "principle": "GROUND ANGLE — curb / alley / property-line eyes for sun·moon·cloud triangulation. Street View + Mapillary unlock meteorology.",
+    "private": false,
+    "feature_count": 9
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.543208, 42.688532] },
+      "properties": {
+        "id": "sv-h1-south-curb",
+        "name": "4422 Southgate · south curb",
+        "kind": "street-eye",
+        "house": "h1",
+        "colorLock": "red",
+        "heading_deg": 0,
+        "pitch_deg": 10,
+        "fov_deg": 80,
+        "note": "Looking north at House 1 facade — ground angle for sun/moon rise over roof"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.543175, 42.6885563] },
+      "properties": {
+        "id": "sv-h1-east-curb",
+        "name": "4422 Southgate · east curb",
+        "kind": "street-eye",
+        "house": "h1",
+        "colorLock": "red",
+        "heading_deg": 270,
+        "pitch_deg": 8,
+        "fov_deg": 80,
+        "note": "Looking west into House 1 — sun afternoon azimuth lock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5433364, 42.688675] },
+      "properties": {
+        "id": "sv-garage-alley",
+        "name": "Garage alley · GREEN midbrain",
+        "kind": "street-eye",
+        "house": "garage",
+        "colorLock": "green",
+        "heading_deg": 180,
+        "pitch_deg": 15,
+        "fov_deg": 90,
+        "note": "Alley sky wedge between H1/H2 — cloud train + eth fog corridor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5433942, 42.688535] },
+      "properties": {
+        "id": "sv-h2-south-curb",
+        "name": "641 Samantha · south curb",
+        "kind": "street-eye",
+        "house": "h2",
+        "colorLock": "blue",
+        "heading_deg": 0,
+        "pitch_deg": 10,
+        "fov_deg": 80,
+        "note": "Looking north at House 2 — moon / cloud limb from South Pole"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.54342, 42.68856] },
+      "properties": {
+        "id": "sv-h2-west-curb",
+        "name": "641 Samantha · west curb",
+        "kind": "street-eye",
+        "house": "h2",
+        "colorLock": "blue",
+        "heading_deg": 90,
+        "pitch_deg": 8,
+        "fov_deg": 80,
+        "note": "Looking east toward H1 across property line — stereo ground baseline"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5432722, 42.68860425] },
+      "properties": {
+        "id": "sv-br-zenith",
+        "name": "BR lock · zenith eye",
+        "kind": "street-eye",
+        "house": "br",
+        "colorLock": "magenta",
+        "heading_deg": 0,
+        "pitch_deg": 55,
+        "fov_deg": 100,
+        "note": "Control look-up — cloud cover dome + eth cloud over both houses"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5433, 42.68858] },
+      "properties": {
+        "id": "sv-property-line",
+        "name": "Property line · mid fence",
+        "kind": "street-eye",
+        "house": "spine",
+        "colorLock": "orange",
+        "heading_deg": 45,
+        "pitch_deg": 12,
+        "fov_deg": 85,
+        "note": "Fence-line ground stereo — triangulates sun/moon between RED and BLUE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.54324, 42.6885] },
+      "properties": {
+        "id": "sv-southgate-samantha",
+        "name": "Southgate × Samantha corner",
+        "kind": "street-eye",
+        "house": "corner",
+        "colorLock": "gold",
+        "heading_deg": 315,
+        "pitch_deg": 5,
+        "fov_deg": 90,
+        "note": "Street corner panorama — classic Street View ingest angle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.54315, 42.68862] },
+      "properties": {
+        "id": "sv-southgate-north",
+        "name": "Southgate Ave · north approach",
+        "kind": "street-eye",
+        "house": "approach",
+        "colorLock": "cyan",
+        "heading_deg": 200,
+        "pitch_deg": 5,
+        "fov_deg": 80,
+        "note": "Approach along Southgate — long baseline for cloud motion vectors"
+      }
+    }
+  ]
+}

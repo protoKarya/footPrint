@@ -1,0 +1,24 @@
+{
+  "ts": "2026-12-02T06:55:24-0500",
+  "status": "LIVE",
+  "dummy_plug": "eastGate HDMI dummy \u2192 COSMIC Wayland + Xwayland :1",
+  "gates": {
+    "eastGate": {
+      "ip": "192.168.4.248",
+      "id": "19091278",
+      "display": ":1",
+      "service": "rustdesk active"
+    },
+    "sporeGate": {
+      "ip": "192.168.4.132",
+      "id": "1871544996",
+      "display": ":0 dummy xorg",
+      "service": "rustdesk active"
+    }
+  },
+  "relay": {
+    "hbbs": "192.168.4.244:21116",
+    "note": "AMOEBA sovereign"
+  },
+  "next": "LAN1 focus then VPS; LAN2 Omada pinned awaiting copper\u2194copper"
+}

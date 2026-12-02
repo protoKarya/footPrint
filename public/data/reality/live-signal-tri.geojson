@@ -1,0 +1,654 @@
+{
+  "type": "FeatureCollection",
+  "name": "live-signal-tri",
+  "meta": {
+    "ts": "2026-12-01T14:35:57.781916+00:00",
+    "private": true,
+    "privacy": "house-inner",
+    "principle": "LIVE wire RTT + radio RSSI triangulation \u00b7 4422 \u00b7 garage \u00b7 641",
+    "colorLock": {
+      "red": "House1/LAN1",
+      "green": "Garage\u00b7milkGate\u00b7Flint7",
+      "blue": "House2/LAN2"
+    },
+    "wire_sample": {
+      "eastGate": {
+        "host": "127.0.0.1",
+        "n": 8,
+        "min_ms": 0.017,
+        "avg_ms": 0.02375,
+        "max_ms": 0.037,
+        "alive": true
+      },
+      "mikrotik": {
+        "host": "192.168.4.2",
+        "n": 8,
+        "min_ms": 0.148,
+        "avg_ms": 0.16525,
+        "max_ms": 0.225,
+        "alive": true
+      },
+      "flint2": {
+        "host": "192.168.4.131",
+        "n": 7,
+        "min_ms": 0.375,
+        "avg_ms": 0.4288571428571429,
+        "max_ms": 0.578,
+        "alive": true
+      },
+      "sporeGate": {
+        "host": "192.168.4.3",
+        "n": 8,
+        "min_ms": 0.141,
+        "avg_ms": 0.15475,
+        "max_ms": 0.204,
+        "alive": true
+      },
+      "northGate": {
+        "host": "192.168.4.147",
+        "n": 8,
+        "min_ms": 0.131,
+        "avg_ms": 0.238375,
+        "max_ms": 0.798,
+        "alive": true
+      },
+      "milkGate": {
+        "host": "192.168.4.160",
+        "alive": false,
+        "n": 0
+      },
+      "omada": {
+        "host": "192.168.4.111",
+        "alive": false,
+        "n": 0
+      },
+      "router": {
+        "host": "192.168.4.1",
+        "alive": false,
+        "n": 0
+      }
+    },
+    "radio_sample": [
+      {
+        "ssid": "Aperture Science",
+        "bssid": "52:06:7B:D0:BE:7B",
+        "signal": 99,
+        "chan": 9,
+        "freq_mhz": 2452,
+        "band": "2g"
+      },
+      {
+        "ssid": "Black Mesa",
+        "bssid": "16:8A:93:79:DB:5C",
+        "signal": 92,
+        "chan": 52,
+        "freq_mhz": 5260,
+        "band": "5g"
+      }
+    ],
+    "feature_count": 18
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543208,
+          42.6885563
+        ]
+      },
+      "properties": {
+        "id": "h1-red",
+        "name": "4422 Southgate \u00b7 HOUSE1 \u00b7 FOREBRAIN \u00b7 LAN1",
+        "kind": "live-node",
+        "colorLock": "#e74c3c",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "brain": "forebrain",
+        "lan": "lan1",
+        "role": "HOUSE1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5433364,
+          42.6886522
+        ]
+      },
+      "properties": {
+        "id": "garage-green",
+        "name": "GARAGE \u00b7 MIDBRAIN \u00b7 milkGate+Flint7",
+        "kind": "live-node",
+        "colorLock": "#2ecc71",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "brain": "midbrain",
+        "lan": "garage",
+        "role": "GARAGE",
+        "nodes": [
+          "milkGate",
+          "Flint7"
+        ],
+        "milkGate": "192.168.4.160",
+        "flint7_mac": "94:83:C4:ED:06:BC",
+        "milk_alive": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54339419225548,
+          42.688559690886436
+        ]
+      },
+      "properties": {
+        "id": "h2-blue",
+        "name": "641 Samantha \u00b7 HOUSE2 \u00b7 HINDBRAIN \u00b7 LAN2",
+        "kind": "live-node",
+        "colorLock": "#3498db",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "brain": "hindbrain",
+        "lan": "lan2",
+        "role": "HOUSE2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5432722,
+          42.68860425
+        ]
+      },
+      "properties": {
+        "id": "br-lock",
+        "name": "BR \u00b7 RED/GREEN control",
+        "kind": "live-node",
+        "colorLock": "#e91e63",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "role": "control"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54315,
+          42.68862
+        ]
+      },
+      "properties": {
+        "id": "tik",
+        "name": "MikroTik Tik \u00b7 forebrain L2",
+        "kind": "live-node",
+        "colorLock": "#e74c3c",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "role": "switch",
+        "ip": "192.168.4.2",
+        "ping": {
+          "host": "192.168.4.2",
+          "n": 8,
+          "min_ms": 0.148,
+          "avg_ms": 0.16525,
+          "max_ms": 0.225,
+          "alive": true
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54335109612775,
+          42.68855799544322
+        ]
+      },
+      "properties": {
+        "id": "omada",
+        "name": "Omada \u00b7 hindbrain (await fiber)",
+        "kind": "live-node",
+        "colorLock": "#3498db",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "role": "switch",
+        "ip": "192.168.4.111",
+        "ping": {
+          "host": "192.168.4.111",
+          "alive": false,
+          "n": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.5433364,
+            42.6886522
+          ]
+        ]
+      },
+      "properties": {
+        "id": "live-wire-h1-red__garage-green",
+        "name": "H1 \u2194 Garage \u00b7 WIRE (plant toward Flint7/milk)",
+        "kind": "live-wire-line",
+        "channel": "wire",
+        "media": "ethernet+fiber-plant",
+        "from_id": "h1-red",
+        "to_id": "garage-green",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "timed": true,
+        "ping": {
+          "avg_ms": 0.4288571428571429,
+          "note": "proxy via Flint2 ear until Flint7/milk answer",
+          "alive": true
+        },
+        "time_ms_avg": 0.4288571428571429,
+        "alive": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5433364,
+            42.6886522
+          ],
+          [
+            -84.54339419225548,
+            42.688559690886436
+          ]
+        ]
+      },
+      "properties": {
+        "id": "live-wire-garage-green__h2-blue",
+        "name": "Garage \u2194 H2 \u00b7 WIRE milk\u2192Omada fiber",
+        "kind": "live-wire-line",
+        "channel": "wire",
+        "media": "fiber",
+        "from_id": "garage-green",
+        "to_id": "h2-blue",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "timed": true,
+        "ping": {
+          "alive": false,
+          "note": "milkGate+Omada DOWN \u2014 midbrain plant open",
+          "avg_ms": null
+        },
+        "time_ms_avg": null,
+        "alive": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54339419225548,
+            42.688559690886436
+          ]
+        ]
+      },
+      "properties": {
+        "id": "live-wire-h1-red__h2-blue",
+        "name": "H1 \u2194 H2 \u00b7 WIRE spine meander via midbrain",
+        "kind": "live-wire-line",
+        "channel": "wire",
+        "media": "fiber+RJ45",
+        "from_id": "h1-red",
+        "to_id": "h2-blue",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "timed": true,
+        "ping": {
+          "alive": true,
+          "note": "Tik alive \u00b7 Omada down \u00b7 path incomplete",
+          "tik_ms": 0.16525
+        },
+        "time_ms_avg": null,
+        "alive": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54315,
+            42.68862
+          ],
+          [
+            -84.5433364,
+            42.6886522
+          ]
+        ]
+      },
+      "properties": {
+        "id": "live-wire-tik__garage-green",
+        "name": "Tik \u2192 Flint7 \u2192 milkGate \u00b7 mixed copper/fiber",
+        "kind": "live-wire-line",
+        "channel": "wire",
+        "media": "fiber+RJ45",
+        "from_id": "tik",
+        "to_id": "garage-green",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "timed": true,
+        "ping": {
+          "alive": false,
+          "note": "milkGate DOWN",
+          "tik_ms": 0.16525
+        },
+        "time_ms_avg": null,
+        "alive": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5433364,
+            42.6886522
+          ],
+          [
+            -84.54335109612775,
+            42.68855799544322
+          ]
+        ]
+      },
+      "properties": {
+        "id": "live-wire-garage-green__omada",
+        "name": "milkGate \u2192 Omada \u00b7 fiber to hindbrain",
+        "kind": "live-wire-line",
+        "channel": "wire",
+        "media": "fiber",
+        "from_id": "garage-green",
+        "to_id": "omada",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "timed": true,
+        "ping": {
+          "alive": false,
+          "note": "both ends down from eastGate"
+        },
+        "time_ms_avg": null,
+        "alive": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54315,
+            42.68862
+          ]
+        ]
+      },
+      "properties": {
+        "id": "live-wire-h1-red__tik",
+        "name": "eastGate/H1 \u2192 Tik \u00b7 ethernet",
+        "kind": "live-wire-line",
+        "channel": "wire",
+        "media": "ethernet",
+        "from_id": "h1-red",
+        "to_id": "tik",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "timed": true,
+        "ping": {
+          "host": "192.168.4.2",
+          "n": 8,
+          "min_ms": 0.148,
+          "avg_ms": 0.16525,
+          "max_ms": 0.225,
+          "alive": true
+        },
+        "time_ms_avg": 0.16525,
+        "alive": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54339419225548,
+            42.688559690886436
+          ]
+        ]
+      },
+      "properties": {
+        "id": "live-radio-h1-red__h2-blue",
+        "name": "H1 \u2194 H2 \u00b7 RADIO straight ~50ft",
+        "kind": "live-radio-line",
+        "channel": "radio",
+        "media": "wifi-fog",
+        "from_id": "h1-red",
+        "to_id": "h2-blue",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "timed": true,
+        "straight_ft": 49.9,
+        "signal_model": "LOS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.5433364,
+            42.6886522
+          ]
+        ]
+      },
+      "properties": {
+        "id": "live-radio-h1-red__garage-green",
+        "name": "H1 \u2194 Garage \u00b7 RADIO",
+        "kind": "live-radio-line",
+        "channel": "radio",
+        "media": "wifi-2g+5g",
+        "from_id": "h1-red",
+        "to_id": "garage-green",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "timed": true,
+        "live_rssi": [
+          {
+            "ssid": "Aperture Science",
+            "bssid": "52:06:7B:D0:BE:7B",
+            "signal": 99,
+            "chan": 9,
+            "freq_mhz": 2452,
+            "band": "2g"
+          },
+          {
+            "ssid": "Black Mesa",
+            "bssid": "16:8A:93:79:DB:5C",
+            "signal": 92,
+            "chan": 52,
+            "freq_mhz": 5260,
+            "band": "5g"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5433364,
+            42.6886522
+          ],
+          [
+            -84.54339419225548,
+            42.688559690886436
+          ]
+        ]
+      },
+      "properties": {
+        "id": "live-radio-garage-green__h2-blue",
+        "name": "Garage \u2194 H2 \u00b7 RADIO",
+        "kind": "live-radio-line",
+        "channel": "radio",
+        "media": "wifi-fog",
+        "from_id": "garage-green",
+        "to_id": "h2-blue",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "timed": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54339419225548,
+            42.688559690886436
+          ]
+        ]
+      },
+      "properties": {
+        "id": "live-radio-h1-red__h2-blue",
+        "name": "RADIO compare path \u00b7 ATT/flint fog hops",
+        "kind": "live-radio-line",
+        "channel": "radio",
+        "media": "wifi-multi-hop",
+        "from_id": "h1-red",
+        "to_id": "h2-blue",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "timed": true,
+        "compare": "ATT1\u2192flint\u2192flint\u2192flint\u2192ATT2",
+        "dash": "compare"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.543208,
+              42.6885563
+            ],
+            [
+              -84.5433364,
+              42.6886522
+            ],
+            [
+              -84.54339419225548,
+              42.688559690886436
+            ],
+            [
+              -84.543208,
+              42.6885563
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "live-face-three-buildings",
+        "name": "THREE BUILDINGS face \u00b7 live wire\u00d7radio",
+        "kind": "live-face",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "colorLock": {
+          "red": "House1/LAN1",
+          "green": "Garage midbrain milk+Flint7",
+          "blue": "House2/LAN2"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543208,
+          42.6885563
+        ]
+      },
+      "properties": {
+        "id": "radio-ap-live",
+        "name": "Live WiFi heard at eastGate",
+        "kind": "live-radio-ap",
+        "private": true,
+        "live_at": "2026-12-01T14:35:57.781916+00:00",
+        "aps": [
+          {
+            "ssid": "Aperture Science",
+            "bssid": "52:06:7B:D0:BE:7B",
+            "signal": 99,
+            "chan": 9,
+            "freq_mhz": 2452,
+            "band": "2g"
+          },
+          {
+            "ssid": "Black Mesa",
+            "bssid": "16:8A:93:79:DB:5C",
+            "signal": 92,
+            "chan": 52,
+            "freq_mhz": 5260,
+            "band": "5g"
+          }
+        ]
+      }
+    }
+  ]
+}

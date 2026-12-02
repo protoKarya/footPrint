@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-01T18:55:52Z",
+  "device": "MokerLink 8\u00d7100M PoE + 2\u00d71000M uplink (POE-F082G class)",
+  "dip": "EXTEND (current) vs DEFAULT (needed for mesh)",
+  "is_blocker": true,
+  "why": [
+    "EXTEND: ports 1\u20138 isolated from each other \u2014 only talk to the 2 gig uplinks",
+    "EXTEND: PoE ports forced to 10Mbps (CCTV long-run mode, up to 250m)",
+    "If H1 copper AND LAN2 copper are both on PoE ports 1\u20138 \u2192 they CANNOT see each other",
+    "Unmanaged \u2014 no web default IP; only the DIP switch matters"
+  ],
+  "fix": {
+    "dip": "flip to DEFAULT / Normal",
+    "uplinks": "put Tik\u2192garage and garage\u2192LAN2 on the 2\u00d7 gigabit ports (9\u201310)",
+    "poe_1_8": "PoE clients only (cams, AP, milk if PoE) \u2014 optional",
+    "expect_after": "Omada .111 / milk / H2 gates should ARP if powered"
+  },
+  "probe_still": {
+    "lan2_icmp": "dark",
+    "lan1_alive": 7
+  }
+}

@@ -41,6 +41,7 @@ import { createNeuralApiClient, isNeuralApiUnavailable, NeuralApiRpcError } from
 import { cspImgSrcHosts } from './core/manifest.js';
 import { registerOfflinePackRoutes } from './server/offline-pack-routes.js';
 import { initEyesBridge, registerEyesHttp } from './server/eyes-bridge.js';
+import { registerIntelligenceRoutes } from './server/intelligence.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DEFAULT_ROOT = join(__dirname, '..');
@@ -560,6 +561,7 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
 
   registerOfflinePackRoutes(app, cacheDir);
   registerEyesHttp(app);
+  registerIntelligenceRoutes(app, join(root, 'data'));
 
   app.get('{*path}', (_req: Request, res: Response) => {
     res.sendFile(join(root, 'dist', 'client', 'index.html'), (err) => {

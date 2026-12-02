@@ -1,0 +1,403 @@
+{
+  "source": "HARDWARE.md \u00d7 live wire/radio",
+  "houses": {
+    "h1": {
+      "name": "4422 Southgate \u00b7 FOREBRAIN",
+      "colorLock": "red",
+      "alive": [
+        {
+          "id": "att-modem",
+          "ip": "192.168.1.254",
+          "rtt_ms": 1.46,
+          "media": "wan",
+          "hardware": "HARDWARE.md WAN",
+          "note": null
+        },
+        {
+          "id": "mikrotik",
+          "ip": "192.168.4.2",
+          "rtt_ms": 0.229,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md backbone",
+          "note": null
+        },
+        {
+          "id": "gl-mt6000-att",
+          "ip": "192.168.1.192",
+          "rtt_ms": 5.755,
+          "media": "ethernet",
+          "hardware": null,
+          "note": "wired to ATT upstairs"
+        },
+        {
+          "id": "xbox",
+          "ip": "192.168.4.123",
+          "rtt_ms": 0.581,
+          "media": "ethernet",
+          "hardware": null,
+          "note": "Microsoft a8:8c:3e"
+        },
+        {
+          "id": "firetv-a",
+          "ip": "192.168.1.64",
+          "rtt_ms": 4.175,
+          "media": "wifi",
+          "hardware": null,
+          "note": null
+        },
+        {
+          "id": "firetv-b",
+          "ip": "192.168.1.239",
+          "rtt_ms": 21.035,
+          "media": "wifi",
+          "hardware": null,
+          "note": null
+        },
+        {
+          "id": "vizio-basement",
+          "ip": "192.168.1.213",
+          "rtt_ms": 3.685,
+          "media": "wifi",
+          "hardware": null,
+          "note": "mDNS name Basement"
+        },
+        {
+          "id": "eastGate",
+          "ip": "192.168.4.248",
+          "rtt_ms": 0.048,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md Tier1",
+          "note": "MOVED .244/.213 \u2192 .248 (live wire-local)"
+        },
+        {
+          "id": "northGate",
+          "ip": "192.168.4.147",
+          "rtt_ms": 5.256,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md Tier1 H1",
+          "note": null
+        },
+        {
+          "id": "northGate-alt",
+          "ip": "192.168.4.168",
+          "rtt_ms": 0.914,
+          "media": "ethernet",
+          "hardware": "live NIC",
+          "note": null
+        },
+        {
+          "id": "sporeGate",
+          "ip": "192.168.4.3",
+          "rtt_ms": 0.241,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md Tier1 H1",
+          "note": null
+        },
+        {
+          "id": "sporeGate-nic2",
+          "ip": "192.168.4.132",
+          "rtt_ms": 0.171,
+          "media": "ethernet",
+          "hardware": "live NIC",
+          "note": null
+        }
+      ],
+      "down": [
+        {
+          "id": "router",
+          "ip": "192.168.4.1",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md / Flint Voice",
+          "note": null
+        },
+        {
+          "id": "crs309",
+          "ip": "162.226.225.148",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "ATT IP Passthrough",
+          "note": "holds public IP \u00b7 basement valley"
+        },
+        {
+          "id": "flint2",
+          "ip": "192.168.4.131",
+          "rtt_ms": null,
+          "media": "wifi+ethernet",
+          "hardware": "HARDWARE.md WiFi H1",
+          "note": null
+        },
+        {
+          "id": "eastGate-old-244",
+          "ip": "192.168.4.244",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md was .244",
+          "note": "retired IP \u00b7 DOWN"
+        },
+        {
+          "id": "eastGate-old-213",
+          "ip": "192.168.4.213",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md eno1",
+          "note": "retired IP \u00b7 DOWN"
+        },
+        {
+          "id": "graftGate",
+          "ip": "192.168.4.107",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md H1 Darwin",
+          "note": null
+        },
+        {
+          "id": "deckGate",
+          "ip": "192.168.4.176",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md mounted H1",
+          "note": null
+        },
+        {
+          "id": "epson-et2400",
+          "ip": "192.168.4.200",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE inventory",
+          "note": null
+        }
+      ],
+      "inv": [
+        {
+          "id": "nest-thermostat",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "wifi",
+          "hardware": null,
+          "note": "inventory \u00b7 not advertising this pulse"
+        },
+        {
+          "id": "alexa-echo",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "wifi",
+          "hardware": null,
+          "note": "inventory \u00b7 not advertising this pulse"
+        },
+        {
+          "id": "pi500-a",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md Tier3",
+          "note": "bring-up pending"
+        },
+        {
+          "id": "pi500-b",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md Tier3",
+          "note": "bring-up pending"
+        },
+        {
+          "id": "pi500-c",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md Tier3",
+          "note": "bring-up pending"
+        },
+        {
+          "id": "flockGate",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "wan",
+          "hardware": "HARDWARE.md Tier4",
+          "note": "remote \u00b7 not on property"
+        },
+        {
+          "id": "epson-es400",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "usb",
+          "hardware": null,
+          "note": "USB ADF on eastGate"
+        },
+        {
+          "id": "logitech-brio",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "usb",
+          "hardware": null,
+          "note": "USB webcam on eastGate"
+        },
+        {
+          "id": "steam-link",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "wifi",
+          "hardware": "HARDWARE.md Steam Core",
+          "note": null
+        },
+        {
+          "id": "steam-controllers",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "bt",
+          "hardware": "HARDWARE.md",
+          "note": null
+        },
+        {
+          "id": "ssid-aperture",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "wifi-2g",
+          "hardware": null,
+          "note": "roams H1\u2194garage\u2194H2"
+        },
+        {
+          "id": "ssid-blackmesa",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "wifi-5g",
+          "hardware": null,
+          "note": null
+        },
+        {
+          "id": "ssid-gaia",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "wifi-guest",
+          "hardware": "HARDWARE.md Gaia SSID",
+          "note": null
+        }
+      ]
+    },
+    "garage": {
+      "name": "Garage \u00b7 MIDBRAIN",
+      "colorLock": "green",
+      "alive": [],
+      "down": [
+        {
+          "id": "flint7",
+          "ip": "192.168.8.1",
+          "rtt_ms": null,
+          "media": "rj45-tail",
+          "hardware": "garage plant 2026-12",
+          "note": "TAIL on garage unmanaged SW \u00b7 retire .8 island \u00b7 flat .4.x"
+        },
+        {
+          "id": "milkGate",
+          "ip": "192.168.4.160",
+          "rtt_ms": null,
+          "media": "10GbE",
+          "hardware": "HARDWARE.md Jupiter2 \u2192 garage MID",
+          "note": "GO-BETWEEN fiber\u2194RJ45 \u00b7 SFP to Omada \u00b7 RJ45 to unmanaged SW"
+        }
+      ],
+      "inv": []
+    },
+    "h2": {
+      "name": "641 Samantha \u00b7 HINDBRAIN",
+      "colorLock": "blue",
+      "alive": [],
+      "down": [
+        {
+          "id": "jetstream",
+          "ip": "192.168.4.111",
+          "rtt_ms": null,
+          "media": "10G-fiber",
+          "hardware": "HARDWARE.md Omada SX3008F",
+          "note": null
+        },
+        {
+          "id": "ironGate",
+          "ip": "192.168.4.237",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md H2 towers",
+          "note": "i9-14900K+5070 \u00b7 H2 pin (was mislabeled NUC)"
+        },
+        {
+          "id": "southGate",
+          "ip": "192.168.4.148",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md southGate-tower H2",
+          "note": null
+        },
+        {
+          "id": "strandGate",
+          "ip": "192.168.4.169",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md Tier2 H2",
+          "note": "offline power rebalance"
+        },
+        {
+          "id": "blueGate",
+          "ip": "192.168.4.210",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md was .210",
+          "note": "MOVED \u00b7 .100 released to swiftGate"
+        },
+        {
+          "id": "swiftGate",
+          "ip": "192.168.4.100",
+          "rtt_ms": null,
+          "media": "wifi",
+          "hardware": "HARDWARE.md Wave244 H2",
+          "note": "inherited .100 from blueGate \u00b7 ASLEEP WiFi"
+        },
+        {
+          "id": "frameGate",
+          "ip": "192.168.4.181",
+          "rtt_ms": null,
+          "media": "wifi",
+          "hardware": "HARDWARE.md \u00b7 was .9.203 Gaia WiFi",
+          "note": "MOVED guest\u2192LAN pin"
+        },
+        {
+          "id": "grapheneGate",
+          "ip": "192.168.4.202",
+          "rtt_ms": null,
+          "media": "wifi",
+          "hardware": "HARDWARE.md \u00b7 was .9.217",
+          "note": "mobile \u00b7 triangulate by radio RSSI"
+        }
+      ],
+      "inv": [
+        {
+          "id": "biomeGate",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md Tier2 H2",
+          "note": "Threadripper+TitanV+MI50 \u00b7 powered down"
+        },
+        {
+          "id": "westGate",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md Tier2 H2",
+          "note": "50.7TB ZFS \u00b7 cold storage"
+        },
+        {
+          "id": "kinGate",
+          "ip": null,
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md Tier2 H2",
+          "note": null
+        }
+      ]
+    }
+  },
+  "ts": "2026-12-01T17:37:46Z",
+  "alive": 12,
+  "down": 18
+}

@@ -1,0 +1,527 @@
+{
+  "type": "FeatureCollection",
+  "name": "pi-body-radio-tri",
+  "meta": {
+    "ts": "2026-12-01T19:09:29Z",
+    "private": true,
+    "principle": "LAN1\u2194LAN2 as \u03c0-body \u00b7 milk+Flint radios triangulate hip",
+    "verdict": {
+      "spine2_wired": true,
+      "evidence": [
+        "milkGate end0 UP Speed=100 (MokerLink 100M path)",
+        "milkGate\u2192Tik .2 and eastGate .248 RTT ~0.4ms BOTH WAYS",
+        "eastGate\u2192milkGate .125 RTT ~0.4ms",
+        "LAN2 Omada/south/iron still dark past milk hip"
+      ],
+      "radio_triangle": {
+        "ch8_aperture": "east=100 milk=37 \u2192 AP at H1 main floor (near eastGate)",
+        "ch11_aperture": "east=34 milk=100 \u2192 AP at garage/mid (on milkGate hip)",
+        "blackmesa_h1": "east=87 milk=34 \u2192 router voice at H1",
+        "blackmesa_local_milk": "milk=100 only \u2192 Flint7-ish radio beside milkGate"
+      },
+      "relative_position": "milkGate sits on \u03c0-body HIP (garage) toward LAN2; eastGate on FORE; Ch11 ear colocated with milk; Ch8 ear colocated with H1 mountain",
+      "flint7": "not ICMP-alive; MAC 94:83:c4:ed:06:bb glimpsed .122; radio likely Black Mesa A2:14:64 or Ch11 Aperture beside milk"
+    },
+    "ears": {
+      "aperture-ch8": {
+        "bssid": "A2:90:DA:71:99:EC",
+        "chan": 8,
+        "rssi_east": 100,
+        "rssi_milk": 37,
+        "dist_east_m": 0.5,
+        "dist_milk_m": 0.5
+      },
+      "aperture-ch11": {
+        "bssid": "B2:B3:95:26:BE:3E",
+        "chan": 11,
+        "rssi_east": 34,
+        "rssi_milk": 100,
+        "dist_east_m": 0.5,
+        "dist_milk_m": 0.5
+      },
+      "blackmesa-h1": {
+        "bssid": "26:AE:4C:EA:51:AE",
+        "chan": 56,
+        "rssi_east": 87,
+        "rssi_milk": 34,
+        "dist_east_m": 0.5,
+        "dist_milk_m": 0.5
+      },
+      "blackmesa-near-milk": {
+        "bssid": "A2:14:64:EB:A2:72",
+        "chan": 36,
+        "rssi_east": null,
+        "rssi_milk": 100,
+        "note": "only milk hears at 100 \u2014 local AP near midbrain (Flint7 radio?)",
+        "dist_east_m": null,
+        "dist_milk_m": 0.5
+      }
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54339419225548,
+            42.688559690886436
+          ]
+        ]
+      },
+      "properties": {
+        "id": "pi-body-diameter",
+        "name": "\u03c0-body \u00b7 LAN1 \u2194 LAN2",
+        "kind": "pi-body-axis",
+        "channel": "land",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.5433364,
+            42.6886522
+          ],
+          [
+            -84.54339419225548,
+            42.688559690886436
+          ]
+        ]
+      },
+      "properties": {
+        "id": "pi-body-copper-spine",
+        "name": "copper spine H1\u2192garage\u2192LAN2",
+        "kind": "pi-body-spine",
+        "channel": "copper",
+        "media": "copper",
+        "speed_milk_end0_mbps": 100,
+        "private": true,
+        "note": "fiber dewired \u00b7 MokerLink DEFAULT \u00b7 milkGate end0=100M"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543208,
+          42.6885563
+        ]
+      },
+      "properties": {
+        "id": "lan1-h1",
+        "name": "LAN1 \u00b7 FORE \u03c0",
+        "kind": "pi-body-node",
+        "colorLock": "red",
+        "role": "lan1",
+        "ip": null,
+        "wire_rtt_ms": null,
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5433364,
+          42.6886522
+        ]
+      },
+      "properties": {
+        "id": "garage-mid",
+        "name": "GARAGE \u00b7 MID \u03c0 hip",
+        "kind": "pi-body-node",
+        "colorLock": "green",
+        "role": "mid",
+        "ip": null,
+        "wire_rtt_ms": null,
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54339419225548,
+          42.688559690886436
+        ]
+      },
+      "properties": {
+        "id": "lan2-h2",
+        "name": "LAN2 \u00b7 HIND \u03c0",
+        "kind": "pi-body-node",
+        "colorLock": "blue",
+        "role": "lan2",
+        "ip": null,
+        "wire_rtt_ms": null,
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543208,
+          42.6885563
+        ]
+      },
+      "properties": {
+        "id": "eastGate",
+        "name": "eastGate \u00b7 radio observer",
+        "kind": "pi-body-node",
+        "colorLock": "red",
+        "role": "observer",
+        "ip": "192.168.4.248",
+        "wire_rtt_ms": 0.42,
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54330556097561,
+          42.68861469022637
+        ]
+      },
+      "properties": {
+        "id": "milkGate",
+        "name": "milkGate \u00b7 radio observer",
+        "kind": "pi-body-node",
+        "colorLock": "green",
+        "role": "observer",
+        "ip": "192.168.4.125",
+        "wire_rtt_ms": 0.42,
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54323434858466,
+          42.688572069623184
+        ]
+      },
+      "properties": {
+        "id": "aperture-ch8",
+        "name": "AP aperture-ch8",
+        "kind": "pi-radio-ap",
+        "bssid": "A2:90:DA:71:99:EC",
+        "chan": 8,
+        "rssi_east": 100,
+        "rssi_milk": 37,
+        "dist_east_m": 0.5,
+        "dist_milk_m": 0.5,
+        "note": null,
+        "channel": "radio",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54323434858466,
+            42.688572069623184
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ray-eastGate-aperture-ch8",
+        "name": "eastGate \u2192 aperture-ch8",
+        "kind": "pi-radio-ray",
+        "channel": "radio",
+        "signal": 100,
+        "dist_m_est": 0.5,
+        "from_id": "eastGate",
+        "to_id": "aperture-ch8",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54330556097561,
+            42.68861469022637
+          ],
+          [
+            -84.54323434858466,
+            42.688572069623184
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ray-milkGate-aperture-ch8",
+        "name": "milkGate \u2192 aperture-ch8",
+        "kind": "pi-radio-ray",
+        "channel": "radio",
+        "signal": 37,
+        "dist_m_est": 0.5,
+        "from_id": "milkGate",
+        "to_id": "aperture-ch8",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54328080669822,
+          42.688599874795806
+        ]
+      },
+      "properties": {
+        "id": "aperture-ch11",
+        "name": "AP aperture-ch11",
+        "kind": "pi-radio-ap",
+        "bssid": "B2:B3:95:26:BE:3E",
+        "chan": 11,
+        "rssi_east": 34,
+        "rssi_milk": 100,
+        "dist_east_m": 0.5,
+        "dist_milk_m": 0.5,
+        "note": null,
+        "channel": "radio",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54328080669822,
+            42.688599874795806
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ray-eastGate-aperture-ch11",
+        "name": "eastGate \u2192 aperture-ch11",
+        "kind": "pi-radio-ray",
+        "channel": "radio",
+        "signal": 34,
+        "dist_m_est": 0.5,
+        "from_id": "eastGate",
+        "to_id": "aperture-ch11",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54330556097561,
+            42.68861469022637
+          ],
+          [
+            -84.54328080669822,
+            42.688599874795806
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ray-milkGate-aperture-ch11",
+        "name": "milkGate \u2192 aperture-ch11",
+        "kind": "pi-radio-ray",
+        "channel": "radio",
+        "signal": 100,
+        "dist_m_est": 0.5,
+        "from_id": "milkGate",
+        "to_id": "aperture-ch11",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54323541382786,
+          42.68857270717105
+        ]
+      },
+      "properties": {
+        "id": "blackmesa-h1",
+        "name": "AP blackmesa-h1",
+        "kind": "pi-radio-ap",
+        "bssid": "26:AE:4C:EA:51:AE",
+        "chan": 56,
+        "rssi_east": 87,
+        "rssi_milk": 34,
+        "dist_east_m": 0.5,
+        "dist_milk_m": 0.5,
+        "note": null,
+        "channel": "radio",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54323541382786,
+            42.68857270717105
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ray-eastGate-blackmesa-h1",
+        "name": "eastGate \u2192 blackmesa-h1",
+        "kind": "pi-radio-ray",
+        "channel": "radio",
+        "signal": 87,
+        "dist_m_est": 0.5,
+        "from_id": "eastGate",
+        "to_id": "blackmesa-h1",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54330556097561,
+            42.68861469022637
+          ],
+          [
+            -84.54323541382786,
+            42.68857270717105
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ray-milkGate-blackmesa-h1",
+        "name": "milkGate \u2192 blackmesa-h1",
+        "kind": "pi-radio-ray",
+        "channel": "radio",
+        "signal": 34,
+        "dist_m_est": 0.5,
+        "from_id": "milkGate",
+        "to_id": "blackmesa-h1",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54330556097561,
+          42.68861469022637
+        ]
+      },
+      "properties": {
+        "id": "blackmesa-near-milk",
+        "name": "AP blackmesa-near-milk",
+        "kind": "pi-radio-ap",
+        "bssid": "A2:14:64:EB:A2:72",
+        "chan": 36,
+        "rssi_east": null,
+        "rssi_milk": 100,
+        "dist_east_m": null,
+        "dist_milk_m": 0.5,
+        "note": "only milk hears at 100 \u2014 local AP near midbrain (Flint7 radio?)",
+        "channel": "radio",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54330556097561,
+            42.68861469022637
+          ],
+          [
+            -84.54330556097561,
+            42.68861469022637
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ray-milkGate-blackmesa-near-milk",
+        "name": "milkGate \u2192 blackmesa-near-milk",
+        "kind": "pi-radio-ray",
+        "channel": "radio",
+        "signal": 100,
+        "dist_m_est": 0.5,
+        "from_id": "milkGate",
+        "to_id": "blackmesa-near-milk",
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885563
+          ],
+          [
+            -84.54330556097561,
+            42.68861469022637
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wire-east-milk",
+        "name": "copper both-sides \u00b7 eastGate \u2194 milkGate",
+        "kind": "pi-wire-confirm",
+        "channel": "copper",
+        "rtt_ms_avg": 0.41,
+        "milk_link_mbps": 100,
+        "spine2_wired": true,
+        "private": true
+      }
+    }
+  ]
+}

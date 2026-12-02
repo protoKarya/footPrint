@@ -35,7 +35,12 @@ vi.mock('./sources/world-cad.js', () => ({ registerWorldCadSource: vi.fn() }));
 vi.mock('./sources/privacy-triad.js', () => ({ registerPrivacyTriadSources: vi.fn() }));
 vi.mock('./sources/lan-wire-radio.js', () => ({ registerLanWireRadioSource: vi.fn() }));
 vi.mock('./sources/brain-triad.js', () => ({ registerBrainTriadSource: vi.fn() }));
+vi.mock('./sources/live-signal-tri.js', () => ({ registerLiveSignalTriSource: vi.fn() }));
 vi.mock('./sources/mercator-kenshi.js', () => ({ registerMercatorKenshiSources: vi.fn() }));
+vi.mock('./sources/street-ground.js', () => ({ registerStreetGroundSource: vi.fn() }));
+vi.mock('./sources/meteorology.js', () => ({ registerMeteorologySource: vi.fn() }));
+vi.mock('./sources/lan-illuminate.js', () => ({ registerLanIlluminateSource: vi.fn() }));
+vi.mock('./sources/lan1-mountains.js', () => ({ registerLan1MountainsSource: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -59,6 +64,10 @@ import { registerWorldCadSource } from './sources/world-cad.js';
 import { registerPrivacyTriadSources } from './sources/privacy-triad.js';
 import { registerLanWireRadioSource } from './sources/lan-wire-radio.js';
 import { registerMercatorKenshiSources } from './sources/mercator-kenshi.js';
+import { registerStreetGroundSource } from './sources/street-ground.js';
+import { registerMeteorologySource } from './sources/meteorology.js';
+import { registerLanIlluminateSource } from './sources/lan-illuminate.js';
+import { registerLan1MountainsSource } from './sources/lan1-mountains.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -86,6 +95,10 @@ beforeEach(() => {
   vi.mocked(registerPrivacyTriadSources).mockClear();
   vi.mocked(registerLanWireRadioSource).mockClear();
   vi.mocked(registerMercatorKenshiSources).mockClear();
+  vi.mocked(registerStreetGroundSource).mockClear();
+  vi.mocked(registerMeteorologySource).mockClear();
+  vi.mocked(registerLanIlluminateSource).mockClear();
+  vi.mocked(registerLan1MountainsSource).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -114,6 +127,10 @@ describe('registerAllSources', () => {
     expect(registerPrivacyTriadSources).toHaveBeenCalledTimes(1);
     expect(registerLanWireRadioSource).toHaveBeenCalledTimes(1);
     expect(registerMercatorKenshiSources).toHaveBeenCalledTimes(1);
+    expect(registerStreetGroundSource).toHaveBeenCalledTimes(1);
+    expect(registerMeteorologySource).toHaveBeenCalledTimes(1);
+    expect(registerLanIlluminateSource).toHaveBeenCalledTimes(1);
+    expect(registerLan1MountainsSource).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

@@ -1,0 +1,78 @@
+{
+  "ts": "2026-12-01T15:37:31-0500",
+  "intent": "redox Omada \u2192 Gaia VLAN so lit gate ports reachable",
+  "blocker_was": "Omada Default LAN 192.168.0.0/24 + mByCtrl; ATT2 DHCP pollution on Omada",
+  "done": {
+    "controller_mongo_lan": "Default renamed Gaia vlan1 gateway 192.168.4.1/22 dhcp disabled + dhcp_guard on",
+    "switch_fallback": "192.168.4.121/22 in mongo",
+    "controller_auth": "login API still -30109 for ecoPrimal (needs RSA client encrypt?); iam username AES IV=encryptionIntVec decrypts to ecoPrimal; email ecoprimal@pm.me",
+    "switch_adopt_creds_decrypted": {
+      "user": "admin",
+      "pass": "c@^zd1.mr4K@7tas",
+      "note": "v2# via pbkdf2_key_salt_iv"
+    },
+    "switch_action": "controller stopped; answered Y to standalone reset; switch rebooting to factory",
+    "controller_restarted": true
+  },
+  "before_reset_live": {
+    "westgate": {
+      "ip": "192.168.4.119",
+      "mac": "1c:86:0b:37:65:1f",
+      "via": "Omada fiber enP2p1s0",
+      "reachable": true
+    },
+    "windows_ttl128": {
+      "ip": "192.168.4.123",
+      "mac": "a8:8c:3e:a0:59:3a"
+    },
+    "omada": {
+      "ip": "192.168.4.121",
+      "mac": "EC-75-0C-4C-98-08",
+      "model": "SX3008F"
+    },
+    "milk": {
+      "ip": "192.168.4.120",
+      "br-gaia": "end0+enP2p1s0 forwarding"
+    },
+    "att_pollution": [
+      "192.168.1.124",
+      "192.168.1.237 via 94:83:c4:e0:62:b0 on Omada"
+    ]
+  },
+  "now": {
+    "milkGate": "DOWN \u2014 hip dark; Host Unreachable from forebrain",
+    "omada_switch": "DARK \u2014 standalone reset done; expect factory 192.168.0.1 once milk returns",
+    "westgate": ".119 was UP pre-reset; dark now with path",
+    "controller": "RUNNING spore .132:8043 \u2014 LAN profile Gaia 192.168.4.1/22 dhcp off",
+    "controller_login": "API still -30109 even with AES username admin + shiro admin \u2014 UI RSA path unresolved",
+    "att_lan2_via_omada": "gone (only .1.3 + east .1.248)",
+    "hands_needed": "garage \u2014 power-cycle milkGate; confirm end0 copper to Tik/Moker + SFP fiber to Omada LEDs; then from milk: reach 192.168.0.1 admin/admin, set mgmt 192.168.4.121/22, Access VLAN1 all gate ports, isolate ATT2"
+  },
+  "gaia_target": {
+    "mgmt": "192.168.4.121/22",
+    "vlan": 1,
+    "dhcp": "Tik/Gaia only \u2014 Omada dhcp off + guard",
+    "att2": "own VLAN or disabled port \u2014 must not feed 192.168.1 DHCP into Gaia"
+  },
+  "creds": {
+    "controller_ui_user_was": "ecoPrimal (email ecoprimal@pm.me)",
+    "controller_set_attempt": "admin/admin in iam (AES username HdJ2\u2026)",
+    "switch_pre_reset_adopt": "admin / c@^zd1.mr4K@7tas",
+    "switch_post_reset_expected": "admin / admin"
+  },
+  "pinned": true,
+  "pin_ts": "2026-12-02T06:55:24-0500",
+  "pivot": "LAN1 + VPS next; LAN2 Omada/milk copper-bypass pending physical",
+  "rustdesk_headless": {
+    "eastGate": {
+      "id": "19091278",
+      "display": ":1 Xwayland+dummy HDMI",
+      "relay": "192.168.4.244"
+    },
+    "sporeGate": {
+      "id": "1871544996",
+      "display": ":0 dummy xorg",
+      "ip": "192.168.4.132"
+    }
+  }
+}

@@ -2,9 +2,9 @@
 import { describe, it, expect } from 'vitest';
 import { destinationPoint, julianDate, moonAltAz, sunAltAz } from './astro.js';
 
-/** BR lock — Southgate × Samantha */
-const BR_LAT = 42.6880695;
-const BR_LON = -84.5425689;
+/** BR lock — 4422 Southgate RED/GREEN cluster */
+const BR_LAT = 42.6886042;
+const BR_LON = -84.5432722;
 
 describe('astro', () => {
   it('julianDate is near J2000 for 2000-01-01.5', () => {

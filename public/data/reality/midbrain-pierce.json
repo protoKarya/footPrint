@@ -1,0 +1,37 @@
+{
+  "ts": "2026-12-01T15:57:54Z",
+  "milkGate": {
+    "hostname": "milkGate",
+    "arch": "riscv64",
+    "is_router": false,
+    "ip_forward": 0,
+    "nics": {
+      "end0": {
+        "ip": "192.168.4.125/22",
+        "speed": "100Mb/s",
+        "role": "RJ45 to unmanaged SW / LAN1 Tik",
+        "gw": "192.168.4.2"
+      },
+      "enP2p1s0": {
+        "ip": "192.168.1.120/24",
+        "speed": "10000Mb/s",
+        "role": "10G currently on ATT LAN (DHCP .254) \u2014 NOT Omada fiber yet",
+        "gw": "192.168.1.254"
+      },
+      "wlP4p1s0": "DOWN"
+    }
+  },
+  "pierce": {
+    "lan1_ssh": "root@192.168.4.125",
+    "att_wan_ssh": "root@192.168.1.120 (via ATT wifi/modem LAN)",
+    "public_ingress": "primals.eco:8443 \u2192 eastGate OK"
+  },
+  "lan2": "still DARK from milkGate \u2014 Omada .111 unreachable; 10G NIC not on fiber-to-H2 yet",
+  "flint7": "MAC STALE on milkGate end0 \u2014 was on same copper L2, not answering",
+  "next": [
+    "Move milkGate 10G/SFP from ATT LAN onto fiber toward Omada (.111)",
+    "Keep end0 RJ45 on unmanaged SW with Flint7 tail",
+    "Optional: static milkGate end0 \u2192 .160; ATT face can stay .120 for WAN ingress backup",
+    "Flint7: power/link on SW \u2014 should get .4.x DHCP like milkGate did"
+  ]
+}

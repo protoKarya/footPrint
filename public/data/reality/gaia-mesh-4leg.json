@@ -1,0 +1,108 @@
+{
+  "ts": "2026-12-01T18:54:10Z",
+  "title": "Gaia mesh \u00b7 4-leg triangulation",
+  "mantra": "ITS ALL GAIA MESH \u2014 dual-homed \u00b7 open organism \u00b7 discretize by medium",
+  "legs": [
+    {
+      "id": "bt-radio",
+      "medium": "bluetooth",
+      "band": "2.4GHz-LE/classic",
+      "role": "near-field presence \u00b7 human/device pheromone",
+      "controller": {
+        "alias": "GAIA",
+        "name": "eastgate",
+        "mac": "C8:5E:A9:C9:6F:84",
+        "powered": true,
+        "discoverable": false
+      },
+      "heard": [
+        {
+          "name": "ecoPrimal",
+          "mac": "48:35:2B:61:40:7D"
+        },
+        {
+          "name": "POLARIS",
+          "mac": "AC:F2:3C:25:FC:C2"
+        },
+        {
+          "name": "Keychron V6 Max",
+          "mac": "C4:7B:F3:0B:60:DC"
+        },
+        {
+          "name": "CORSAIR HS80 MAX",
+          "mac": "80:7B:1E:08:3D:45"
+        },
+        {
+          "name": "ET-2400 Series",
+          "mac": "D6:80:8B:1B:9F:01",
+          "note": "Epson print mouth on BT"
+        }
+      ],
+      "cad": "short-range arcs \u00b7 pit/valley floor presence when Flints radio down"
+    },
+    {
+      "id": "wifi-radio",
+      "medium": "wifi",
+      "band": "2.4/5GHz",
+      "role": "house-scale radio fog \u00b7 tether ears",
+      "ssids_live": [
+        {
+          "ssid": "Aperture Science",
+          "security": "WPA2",
+          "note": "near Ch8 + far Ch11 \u2014 dual ears"
+        },
+        {
+          "ssid": "Black Mesa",
+          "security": "WPA2",
+          "note": "router 5G voice"
+        }
+      ],
+      "ssids_desired": [
+        {
+          "ssid": "Gaia",
+          "security": "open-enhanced (OWE) or open+other-auth",
+          "note": "Kevin: open + secure \u00b7 no PSK \u00b7 Flints down \u21d2 this mesh leg dims"
+        }
+      ],
+      "cad": "RSSI rings \u00b7 mountain ridge when Flint on main floor"
+    },
+    {
+      "id": "copper-wire",
+      "medium": "ethernet",
+      "role": "valley spine + garage hop + LAN2 copper tail",
+      "alive_core": [
+        "192.168.4.2",
+        "192.168.4.3",
+        "192.168.4.147",
+        "192.168.4.248",
+        "192.168.4.123"
+      ],
+      "cad": "RTT mesh \u00b7 inner coil \u00b7 basement z=0",
+      "lan2": "copper claimed \u00b7 ICMP dark pending power/link"
+    },
+    {
+      "id": "fiber-wire",
+      "medium": "fiber/10G",
+      "role": "outer/long coil \u00b7 midbrain \u2194 hindbrain \u00b7 Omada path",
+      "state": "DEWIRED \u00b7 replaced by copper H1\u2192garage\u2192LAN2",
+      "cad": "meander wave ~80m \u00b7 compare to radio crow-flies",
+      "media": "fiber (retired from live path)",
+      "replaced_by": "copper-wire through garage"
+    }
+  ],
+  "dual_home": {
+    "definition": "every gate may speak ATT mouth AND Gaia LAN \u2014 one organism, two faces",
+    "eastGate": {
+      "copper_lan": "192.168.4.248",
+      "copper_att": "192.168.1.248",
+      "wifi_att": "192.168.1.194"
+    },
+    "when_flints_down": "wifi tether ears weaken \u00b7 BT + copper keep the body \u00b7 fiber mid/hind may stay dark"
+  },
+  "discretization": {
+    "why": "four media = four independent distance estimators",
+    "fusion": "BT\u2248room \u00b7 WiFi\u2248floor/house \u00b7 copper\u2248switch hops \u00b7 fiber\u2248campus coil",
+    "elevation": "main-floor Flint/ATT ridge vs basement valley still from \u0394z=3.05m"
+  },
+  "spine_note": "fiber dewired; copper through garage to LAN2"
+}

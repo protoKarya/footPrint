@@ -25,13 +25,13 @@ export function registerSource(def: DataSourceDef): DataSourceState {
       format: def.wmsFormat ?? 'image/png',
       transparent: true,
       version: def.wmsVersion ?? '1.1.1',
-      maxZoom: 20,
+      maxZoom: 24,
       opacity: def.opacity ?? 0.5,
       attribution: def.attribution ?? '',
     });
   } else if (isTileSource(def)) {
     layer = L.tileLayer(def.tileUrl, {
-      maxZoom: 20,
+      maxZoom: 24,
       opacity: def.opacity ?? 0.6,
       attribution: def.attribution ?? '',
     });

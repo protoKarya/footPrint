@@ -134,12 +134,12 @@ describe('deleteProject', () => {
 
 describe('agentWsUrl', () => {
   it('builds wss URL from https location', () => {
-    expect(agentWsUrl()).toBe('wss://primals.eco/ws/bridge');
+    expect(agentWsUrl()).toBe('wss://primals.eco/ws/bridge?agent=1');
   });
 
   it('builds ws URL from http location', () => {
     vi.stubGlobal('location', { protocol: 'http:', host: 'localhost:5173' });
-    expect(agentWsUrl()).toBe('ws://localhost:5173/ws/bridge');
+    expect(agentWsUrl()).toBe('ws://localhost:5173/ws/bridge?agent=1');
   });
 });
 

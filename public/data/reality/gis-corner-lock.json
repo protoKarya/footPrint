@@ -1,7 +1,7 @@
 {
-  "ts": "2026-11-30T08:10:49Z",
-  "corner": "Southgate \u00d7 Samantha \u2014 NW curb = pink BR (SE of roofs)",
-  "you_are_on": "that corner (not north Emily/Cavanaugh intersections)",
+  "ts": "2026-11-30T22:44:30Z",
+  "corner": "4422 Southgate \u00b7 RED/GREEN mid (House 1 + garage) \u2014 NOT SE curb artifact",
+  "you_are_on": "4422 red/green cluster (Kevin aerial re-superimpose)",
   "ladder_N_to_S": [
     "E. Cavanaugh",
     "Emily",
@@ -19,8 +19,8 @@
     "lon": -84.5435265
   },
   "BR": {
-    "lat": 42.6880695,
-    "lon": -84.5425689
+    "lat": 42.68860425,
+    "lon": -84.5432722
   },
-  "georef": "authoritative BR+houses from footPrint reality seed \u2014 not Nominatim"
+  "georef": "BR = mid(red,green) on 4422 \u00b7 street corner Southgate\u00d7Samantha kept as street pin only"
 }

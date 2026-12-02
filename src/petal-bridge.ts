@@ -84,7 +84,7 @@ function translateAgentMethod(parsed: Record<string, unknown>): string {
 }
 
 export function initPetalBridge(httpServer: HttpServer): void {
-  wss = new WebSocketServer({ noServer: true });
+  wss = new WebSocketServer({ noServer: true, perMessageDeflate: false });
 
   const petalWss = wss;
   httpServer.on('upgrade', (req: IncomingMessage, socket: Duplex, head: Buffer) => {

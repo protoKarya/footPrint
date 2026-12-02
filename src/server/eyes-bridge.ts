@@ -23,7 +23,7 @@ const eyes = new Map<string, EyeState>();
 const sockets = new Map<WebSocket, string>();
 
 const DEFAULT_SPOTS: Record<EyeRole, { lat: number; lng: number; zoom: number; label: string }> = {
-  left: { lat: 42.68860425, lng: -84.5432722, zoom: 18, label: 'LEFT · Home BR' },
+  left: { lat: 42.68860425, lng: -84.5432722, zoom: 21, label: 'LEFT · Home BR' },
   center: { lat: 42.731, lng: -84.483, zoom: 15, label: 'CENTER · MSU triad' },
   right: { lat: 42.5, lng: -84.0, zoom: 8, label: 'RIGHT · Michigan body' },
 };
@@ -55,7 +55,15 @@ export function registerEyesHttp(app: Express): void {
 }
 
 export function initEyesBridge(server: HttpServer): void {
-  const wss = new WebSocketServer({ server, path: '/ws/eyes' });
+  // noServer + manual upgrade — avoid fighting agent/petal upgrade handlers
+  const wss = new WebSocketServer({ noServer: true, perMessageDeflate: false });
+  server.on('upgrade', (req, socket, head) => {
+    const pathname = new URL(req.url ?? '/', `http://${req.headers.host ?? 'localhost'}`).pathname;
+    if (pathname !== '/ws/eyes') return;
+    wss.handleUpgrade(req, socket, head, (ws) => {
+      wss.emit('connection', ws, req);
+    });
+  });
   wss.on('connection', (ws) => {
     ws.on('message', (raw) => {
       try {

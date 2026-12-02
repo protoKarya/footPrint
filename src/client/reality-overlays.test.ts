@@ -45,7 +45,7 @@ beforeEach(() => {
         return {
           ok: true,
           json: async () => ({
-            cornerBR: { lat: 42.6880695, lon: -84.5425689, place: 'BR' },
+            cornerBR: { lat: 42.6886042, lon: -84.5432722, place: 'BR' },
             colorLock: {
               red: { place: '4422', lat: 42.6885563, lon: -84.543208 },
             },

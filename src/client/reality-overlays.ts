@@ -190,7 +190,7 @@ export async function applyRealityOverlays(map: L.Map, project: ProjectFile, fil
       if (typeof pin.lat === 'number' && typeof pin.lon === 'number') pts.push([pin.lat, pin.lon]);
     }
     if (pts.length >= 2) {
-      map.fitBounds(L.latLngBounds(pts), { padding: [48, 48], maxZoom: 19 });
+      map.fitBounds(L.latLngBounds(pts), { padding: [48, 48], maxZoom: 22 });
     } else {
       map.setView([br.lat, br.lon], 18);
     }

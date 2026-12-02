@@ -2,37 +2,24 @@
 /**
  * THREE BRAINS LAN — PRIVATE.
  * FOREBRAIN (LAN1) · MIDBRAIN (garage milkGate) · HINDBRAIN (LAN2).
- * Mixed copper+fiber spine vs radio ATT↔flint hops. Never publish house seed.
+ * RustScript: branded source id + Result-shaped plate load.
  */
 import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
 const URLS = [
   '/data/reality/brain-triad-lan.geojson',
   '/footprint/data/reality/brain-triad-lan.geojson',
-];
+] as const;
 
 const BRAIN_COLOR: Readonly<Record<string, string>> = {
   forebrain: '#e74c3c',
   midbrain: '#2ecc71',
   hindbrain: '#3498db',
 };
-
-async function load(): Promise<GeoJSON.Feature[]> {
-  for (const url of URLS) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      if (d.features?.length) return d.features;
-    } catch {
-      /* next */
-    }
-  }
-  return [];
-}
 
 export function registerBrainTriadSource(): void {
   registerSource({
@@ -41,7 +28,7 @@ export function registerBrainTriadSource(): void {
     category: 'Local',
     color: hexColorUnchecked('#2ecc71'),
     minZoom: 15,
-    fetch: load,
+    fetch: () => loadFeaturesFromUrls(URLS),
     style: (feat) => {
       const p = (feat.properties ?? {}) as Record<string, unknown>;
       const kind = String(p['kind'] ?? '');
@@ -75,7 +62,7 @@ export function registerBrainTriadSource(): void {
         weight: 2,
       });
     },
-    popup: (feat) => {
+    popupContent: (feat) => {
       const p = (feat.properties ?? {}) as Record<string, unknown>;
       const name = escHtml(String(p['name'] ?? p['id'] ?? 'brain'));
       const note = p['note'] ? `<div>${escHtml(String(p['note']))}</div>` : '';

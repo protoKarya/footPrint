@@ -30,6 +30,8 @@ export const DEFAULT_OSINT_SOURCE_IDS: readonly string[] = [
   'mi-cad',
   'website-atlas',
   'lithosphere-plates',
+  'street-ground',
+  'meteorology',
 ];
 
 /** Private — never auto-enable. */
@@ -38,6 +40,9 @@ export const PRIVATE_SOURCE_IDS: readonly string[] = [
   'house-beacon-rays',
   'lan-wire-radio',
   'brain-triad-lan',
+  'live-signal-tri',
+  'lan-illuminate',
+  'lan1-mountains',
   'gate-body',
 ];
 
@@ -81,6 +86,39 @@ const LEGEND: readonly { title: string; rows: readonly LegendRow[] }[] = [
       { color: '#5dade2', label: 'triangulation arcs', kind: 'line' },
     ],
   },
+  {
+    title: 'Ground · sky · met',
+    rows: [
+      { color: '#f0883e', label: 'street ground eyes', kind: 'point' },
+      { color: '#f5c542', label: 'sun ray (from curb)', kind: 'line' },
+      { color: '#c0c8d4', label: 'moon ray (from curb)', kind: 'line' },
+      { color: '#7fdbff', label: 'eth cloud / meteo dome', kind: 'fill' },
+      { color: '#3498db', label: 'wind vector', kind: 'line' },
+    ],
+  },
+  {
+    title: 'LAN illuminate',
+    rows: [
+      { color: '#e74c3c', label: 'FORE H1 gate/IoT alive', kind: 'point' },
+      { color: '#2ecc71', label: 'MID garage alive', kind: 'point' },
+      { color: '#3498db', label: 'HIND H2 alive', kind: 'point' },
+      { color: '#1abc9c', label: 'alive triangulation mesh', kind: 'line' },
+      { color: '#7f8c8d', label: 'DOWN / dark spoke', kind: 'line' },
+      { color: '#f0883e', label: 'IoT printer/scan/cam', kind: 'point' },
+    ],
+  },
+  {
+    title: 'LAN1 mountains',
+    rows: [
+      { color: '#e74c3c', label: 'volcano · ATT WAN mouth', kind: 'point' },
+      { color: '#c0392b', label: 'mountain / outer ridge', kind: 'line' },
+      { color: '#2980b9', label: 'valley / inner coil', kind: 'line' },
+      { color: '#d35400', label: 'elevation Δz axis', kind: 'line' },
+      { color: '#8e44ad', label: 'Xbox caldera', kind: 'point' },
+      { color: '#e67e22', label: 'FireTV / Nest fumarole', kind: 'point' },
+      { color: '#f1c40f', label: 'radio RSSI ray', kind: 'line' },
+    ],
+  },
 ];
 
 const CONTROLS_HTML = `
@@ -101,6 +139,7 @@ const CONTROLS_HTML = `
   <li><b>?</b> or <b>H</b> — this controls guide</li>
   <li><b>L</b> — legend on / off</li>
   <li><b>O</b> — load default OSINT pack</li>
+  <li><b>I</b> — illuminate LAN gates + IoT (private)</li>
   <li><b>B</b> — basemap cycle (satellite ↔ street)</li>
   <li><b>Ctrl/Cmd+S</b> — save project</li>
   <li><b>Ctrl/Cmd+Z</b> — undo · <b>Shift+Ctrl+Z</b> / <b>Ctrl+Y</b> — redo</li>
@@ -183,6 +222,32 @@ export async function enableDefaultOsintPack(): Promise<number> {
     /* ignore */
   }
   return listEnabledSourceIds().filter((id) => want.includes(id)).length;
+}
+
+/** Illuminate private LAN census — gates + IoT triangulation (desk / house work). */
+export async function enableLanIlluminatePack(): Promise<number> {
+  const pack = [
+    'lan-illuminate',
+    'lan1-mountains',
+    'live-signal-tri',
+    'brain-triad-lan',
+    'lan-wire-radio',
+    'house-inner-tri',
+    'gate-body',
+  ] as const;
+  const available = new Set(Object.keys(getAllSources()));
+  let n = 0;
+  for (const id of pack) {
+    if (!available.has(id)) continue;
+    const src = getAllSources()[id];
+    if (src && !src.enabled) {
+      await enableSource(id);
+      n += 1;
+    } else if (src?.enabled) {
+      n += 1;
+    }
+  }
+  return n;
 }
 
 function toast(msg: string): void {
@@ -273,6 +338,9 @@ export function initEarthChrome(map: L.Map): void {
     } else if (e.key === 'o' || e.key === 'O') {
       e.preventDefault();
       void enableDefaultOsintPack().then((n) => toast(`OSINT pack · ${String(n)} layers on`));
+    } else if (e.key === 'i' || e.key === 'I') {
+      e.preventDefault();
+      void enableLanIlluminatePack().then((n) => toast(`LAN illuminate · ${String(n)} layers on`));
     } else if (e.key === 'b' || e.key === 'B') {
       e.preventDefault();
       cycleBasemap(map);
@@ -300,6 +368,12 @@ export function initEarthChrome(map: L.Map): void {
     if (publicOn.length === 0 && (isDesktopShell() || !seen)) {
       void enableDefaultOsintPack().then((n) => {
         if (n > 0) toast(`default OSINT · ${String(n)} layers`);
+      });
+    }
+    // Desk always illuminates gates+IoT private CAD
+    if (isDesktopShell() && !enabled.includes('lan-illuminate')) {
+      void enableLanIlluminatePack().then((n) => {
+        if (n > 0) toast(`LAN illuminate · ${String(n)} layers`);
       });
     }
   }, 750);
