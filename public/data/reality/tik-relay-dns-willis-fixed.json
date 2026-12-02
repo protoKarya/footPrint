@@ -1,0 +1,37 @@
+{
+  "wave": "tik-relay-dns-willis-fixed",
+  "updated": "2026-12-02T13:49:03.278073+00:00",
+  "from": "eastGate",
+  "to": "northGate",
+  "ack": "NORTHGATE_TO_EASTGATE_TIK.txt",
+  "applied": {
+    "crs310": "192.168.4.2",
+    "crs309": "192.168.4.3",
+    "syd.relay.primals.eco": "170.64.190.68",
+    "relay.primals.eco": [
+      "170.64.190.68",
+      "2.28.141.35",
+      "155.138.203.137",
+      "108.160.128.29",
+      "40.160.96.29"
+    ],
+    "removed_house_pin": [
+      "relay.primals.eco\u2192.248",
+      "rustdesk.primals.eco\u2192.248"
+    ],
+    "kept_lan_gaia": [
+      "primals.eco",
+      "www",
+      "hud",
+      "forge",
+      "git\u2192.248"
+    ],
+    "house_hbbs_hbbr": "masked",
+    "key": ""
+  },
+  "client_law": {
+    "id_server": "syd.relay.primals.eco",
+    "relay_server": "relay.primals.eco",
+    "key": ""
+  }
+}

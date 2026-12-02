@@ -1,41 +1,34 @@
 {
-  "wave": "relay-dns-public-mismatch",
-  "updated": "2026-12-02T12:53:37.802959+00:00",
-  "severity": "relay.primals.eco SHOULD already point at house RustDesk relay \u2014 PUBLIC does not",
-  "house_relay_public_ip": "162.226.225.148",
-  "house_hbbs_lan": "192.168.4.248",
-  "lan_dns": {
-    "via": [
-      "192.168.4.2",
-      "192.168.4.3"
-    ],
-    "relay.primals.eco": "192.168.4.248",
-    "status": "FIXED"
+  "wave": "rustdesk-relay-primals-eco-keyless",
+  "updated": "2026-12-02T13:49:03.278073+00:00",
+  "law": {
+    "id_server": "syd.relay.primals.eco",
+    "relay_server": "relay.primals.eco",
+    "key": "",
+    "human": "KEYLESS \u2014 leave Key empty. Speak friend: named mouth.",
+    "password": "typed by hand per gate (alphanumeric). Not committed.",
+    "house_hbbs": "FORBIDDEN \u2014 second signal. Masked on eastGate.",
+    "homestead_wan": "never in public A"
   },
-  "public_dns": {
-    "relay.primals.eco": [
-      "155.138.203.137",
-      "40.160.96.29",
-      "108.160.128.29",
-      "2.28.141.35",
-      "170.64.190.68"
-    ],
-    "rustdesk.primals.eco": [
-      "104.21.65.179",
-      "172.67.165.73"
-    ],
-    "status": "WRONG \u2014 GIS/CF fleet, not house drip"
+  "northGate_made": {
+    "name": "relay.primals.eco",
+    "public_dns": "grey multi-A Willis ring (hbbr). ID pin is syd.relay.primals.eco (one hbbs).",
+    "problem_was": "Tik/inner DNS swallowed relay \u2192 private house hbbs OR multi-A ID split \u2192 Key mismatch",
+    "lan_fix": "forward relay.primals.eco to Willis; never swallow. Or use ID pin syd.relay.primals.eco"
   },
-  "api_blockers": [
-    "Porkbun INVALID_API_KEYS",
-    "Cloudflare invalid access token"
-  ],
-  "ask_northGate": "Set public A relay.primals.eco \u2192 162.226.225.148 only; leave GIS on other names",
-  "remoting_today_lan": {
-    "id_server": "relay.primals.eco",
-    "key": "Ygtk9BwVFaba1eGiwuVOIgj0N+B6uJC3ZYQkq4VpkSo=",
-    "spore": "154703700",
-    "east": "1593682214",
-    "password": "gaia-headless"
-  }
+  "tik_split_dns": {
+    "fix": "static forward / more-specific dnsmasq server=/relay.primals.eco/<Willis> \u2014 NOT house last-octet",
+    "cause": "DNS hairpin \u2014 public multi-A for relay used as ID server = split-brain IDs",
+    "status": "FIXED \u2014 Willis forward on CRS310+CRS309",
+    "house_pin": "REMOVED"
+  },
+  "ask_eastGate": "Do not resurrect membrane-recipe hbbs/hbbr. Keep ubuntu-xorg until Wayland/rustdesk mature.",
+  "ask_northGate": "Do NOT point public A at homestead WAN. Keep grey Willis ring. ID = syd.relay.",
+  "remoting_today": {
+    "id_server": "syd.relay.primals.eco",
+    "relay_server": "relay.primals.eco",
+    "key": "",
+    "lan": "direct-server Y \u00b7 discovery Y \u00b7 connect by ID once"
+  },
+  "eastGate_ack": "applied 2026-12-02"
 }
