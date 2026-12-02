@@ -1,0 +1,12 @@
+{
+  "wave": "gaia-athome-breath-heartbeat",
+  "updated": "2026-12-02T15:05:27.384470+00:00",
+  "upper_hud": "https://hud.primals.eco/senses#sphere",
+  "local": "http://192.168.4.248:8080/?at=home&v=57",
+  "vizio": "DashCast \u2192 upper senses#sphere",
+  "cache": "gaia-hud living_shells ?v=64",
+  "fn": "paintAtHomeOverlay + ensureBreathLoop",
+  "law": "@ on blue home bubble IS breath + heartbeat of living Gaia \u2014 UPPER HUD anchored",
+  "breath_hz": 0.2,
+  "heartbeat_bpm": 72
+}

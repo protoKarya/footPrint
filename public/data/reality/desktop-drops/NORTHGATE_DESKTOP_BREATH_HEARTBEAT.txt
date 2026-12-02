@@ -1,0 +1,6 @@
+EASTGATE → NORTHGATE
+2026-12-02T15:05:27.384470+00:00
+UPPER HUD ANCHORED — @HOME is breath + heartbeat.
+https://hud.primals.eco/senses#sphere  (?v=64)
+Vizio cast there. Local still :8080 GAIA@HOME.
+Pull footPrint reality/gaia-athome-breath-heartbeat.json
