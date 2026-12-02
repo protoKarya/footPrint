@@ -16,7 +16,7 @@
   },
   "gates": {
     "eastGate": {
-      "id": "1248522207",
+      "id": "1428671955",
       "password": "gaia-headless",
       "ip": "192.168.4.248"
     },
@@ -33,7 +33,7 @@
     "key": "Ygtk9BwVFaba1eGiwuVOIgj0N+B6uJC3ZYQkq4VpkSo=",
     "do_not_use_until_tik_dns_fixed": "relay.primals.eco (resolves to public GIS)",
     "connect_spore": "154703700",
-    "connect_east": "1248522207",
+    "connect_east": "1428671955",
     "password": "gaia-headless"
   }
 }
