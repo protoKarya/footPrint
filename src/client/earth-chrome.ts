@@ -99,11 +99,13 @@ const LEGEND: readonly { title: string; rows: readonly LegendRow[] }[] = [
   {
     title: 'LAN illuminate',
     rows: [
-      { color: '#e74c3c', label: 'FORE H1 gate/IoT alive', kind: 'point' },
-      { color: '#2ecc71', label: 'MID garage alive', kind: 'point' },
-      { color: '#3498db', label: 'HIND H2 alive', kind: 'point' },
-      { color: '#1abc9c', label: 'alive triangulation mesh', kind: 'line' },
-      { color: '#7f8c8d', label: 'DOWN / dark spoke', kind: 'line' },
+      { color: '#e74c3c', label: 'FORE H1 · ON', kind: 'point' },
+      { color: '#2ecc71', label: 'MID garage · ON', kind: 'point' },
+      { color: '#3498db', label: 'HIND H2 · ON', kind: 'point' },
+      { color: '#1abc9c', label: 'wire triangulation (ON)', kind: 'line' },
+      { color: '#9b59b6', label: 'RustDesk path · internal self', kind: 'line' },
+      { color: '#f39c12', label: 'OFF spoke · may sleep & return', kind: 'line' },
+      { color: '#2c3e50', label: 'GONE spoke · retired pin', kind: 'line' },
       { color: '#f0883e', label: 'IoT printer/scan/cam', kind: 'point' },
     ],
   },

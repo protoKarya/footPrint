@@ -2,19 +2,66 @@
   "type": "FeatureCollection",
   "name": "lan-illuminate",
   "meta": {
-    "ts": "2026-12-02T11:58:53Z",
+    "ts": "2026-12-02T12:01:46Z",
     "private": true,
     "privacy": "house-inner",
-    "principle": "ENUMERATE \u00b7 ILLUMINATE \u00b7 TRIANGULATE all gates + IoT on LAN",
+    "principle": "ENUMERATE \u00b7 ILLUMINATE \u00b7 TRIANGULATE \u00b7 on|off|gone (+ RustDesk self-tri)",
+    "presence_law": {
+      "on": "answering now",
+      "off": "known \u00b7 silent \u00b7 may sleep and return",
+      "gone": "retired / moved \u00b7 not expected back on this pin",
+      "inv": "inventory \u00b7 no IP to probe"
+    },
+    "on": 11,
+    "off": 19,
+    "gone": 2,
+    "inventory_no_ip": 14,
     "alive": 11,
     "down": 19,
-    "inventory_no_ip": 16,
     "total_roster": 46,
     "colorLock": {
       "red": "FORE H1",
       "green": "MID garage",
       "blue": "HIND H2"
     },
+    "on_ids": [
+      "att-modem",
+      "mikrotik",
+      "gl-mt6000-att",
+      "firetv-a",
+      "firetv-b",
+      "vizio-basement",
+      "eastGate",
+      "northGate",
+      "northGate-alt",
+      "sporeGate",
+      "sporeGate-nic2"
+    ],
+    "off_ids": [
+      "router",
+      "crs309",
+      "flint2",
+      "xbox",
+      "graftGate",
+      "deckGate",
+      "flint7",
+      "milkGate",
+      "jetstream",
+      "ironGate",
+      "southGate",
+      "strandGate",
+      "biomeGate",
+      "westGate",
+      "blueGate",
+      "swiftGate",
+      "frameGate",
+      "grapheneGate",
+      "epson-et2400"
+    ],
+    "gone_ids": [
+      "eastGate-old-244",
+      "eastGate-old-213"
+    ],
     "alive_ids": [
       "att-modem",
       "mikrotik",
@@ -33,8 +80,6 @@
       "crs309",
       "flint2",
       "xbox",
-      "eastGate-old-244",
-      "eastGate-old-213",
       "graftGate",
       "deckGate",
       "flint7",
@@ -43,11 +88,31 @@
       "ironGate",
       "southGate",
       "strandGate",
+      "biomeGate",
+      "westGate",
       "blueGate",
       "swiftGate",
       "frameGate",
       "grapheneGate",
       "epson-et2400"
+    ],
+    "rustdesk_peers_on": [
+      {
+        "id": "eastGate",
+        "ip": "192.168.4.248",
+        "rustdesk_id": "19091278",
+        "lon": -84.543208,
+        "lat": 42.6885473,
+        "rtt_ms": 0.027
+      },
+      {
+        "id": "sporeGate-nic2",
+        "ip": "192.168.4.132",
+        "rustdesk_id": "1871544996",
+        "lon": -84.543186,
+        "lat": 42.6885563,
+        "rtt_ms": 0.2
+      }
     ]
   },
   "features": [
@@ -73,21 +138,24 @@
         "lobe": "fore",
         "colorLock": "grey",
         "media": "wan",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 4.52,
-          "min_ms": 4.44,
-          "max_ms": 4.6,
+          "avg_ms": 1.275,
+          "min_ms": 0.88,
+          "max_ms": 1.67,
           "loss_pct": 0,
           "n": 2
         },
         "note": null,
         "hardware": "HARDWARE.md WAN",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -112,6 +180,8 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -123,10 +193,11 @@
         },
         "note": null,
         "hardware": "HARDWARE.md / Flint Voice",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -151,21 +222,24 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.275,
-          "min_ms": 0.235,
-          "max_ms": 0.315,
+          "avg_ms": 0.299,
+          "min_ms": 0.285,
+          "max_ms": 0.313,
           "loss_pct": 0,
           "n": 2
         },
         "note": null,
         "hardware": "HARDWARE.md backbone",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -190,6 +264,8 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -201,10 +277,11 @@
         },
         "note": "holds public IP \u00b7 basement valley",
         "hardware": "ATT IP Passthrough",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -229,21 +306,24 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 5.03,
-          "min_ms": 4.56,
-          "max_ms": 5.5,
+          "avg_ms": 4.575,
+          "min_ms": 4.19,
+          "max_ms": 4.96,
           "loss_pct": 0,
           "n": 2
         },
         "note": "wired to ATT upstairs",
         "hardware": null,
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -268,6 +348,8 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "wifi+ethernet",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -279,10 +361,11 @@
         },
         "note": null,
         "hardware": "HARDWARE.md WiFi H1",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -307,6 +390,8 @@
         "lobe": "fore",
         "colorLock": "cyan",
         "media": "ethernet",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -318,10 +403,11 @@
         },
         "note": "Microsoft a8:8c:3e",
         "hardware": null,
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -346,21 +432,24 @@
         "lobe": "fore",
         "colorLock": "orange",
         "media": "wifi",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 150.9,
-          "min_ms": 11.8,
-          "max_ms": 290.0,
+          "avg_ms": 6.47,
+          "min_ms": 5.13,
+          "max_ms": 7.81,
           "loss_pct": 0,
           "n": 2
         },
         "note": null,
         "hardware": null,
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -385,21 +474,24 @@
         "lobe": "fore",
         "colorLock": "orange",
         "media": "wifi",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 155.5,
-          "min_ms": 11.0,
-          "max_ms": 300.0,
+          "avg_ms": 29.58,
+          "min_ms": 6.66,
+          "max_ms": 52.5,
           "loss_pct": 0,
           "n": 2
         },
         "note": null,
         "hardware": null,
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -424,21 +516,24 @@
         "lobe": "fore",
         "colorLock": "orange",
         "media": "wifi",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 105.71,
-          "min_ms": 5.42,
-          "max_ms": 206.0,
+          "avg_ms": 4.735,
+          "min_ms": 2.94,
+          "max_ms": 6.53,
           "loss_pct": 0,
           "n": 2
         },
         "note": "mDNS name Basement",
         "hardware": null,
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -463,6 +558,8 @@
         "lobe": "fore",
         "colorLock": "orange",
         "media": "wifi",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -472,10 +569,11 @@
         },
         "note": "inventory \u00b7 not advertising this pulse",
         "hardware": null,
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -500,6 +598,8 @@
         "lobe": "fore",
         "colorLock": "orange",
         "media": "wifi",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -509,10 +609,11 @@
         },
         "note": "inventory \u00b7 not advertising this pulse",
         "hardware": null,
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -537,21 +638,29 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.026,
-          "min_ms": 0.023,
+          "avg_ms": 0.027,
+          "min_ms": 0.024,
           "max_ms": 0.03,
           "loss_pct": 0,
           "n": 2
         },
         "note": "MOVED .244/.213 \u2192 .248 (live wire-local)",
         "hardware": "HARDWARE.md Tier1",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": {
+          "rustdesk_id": "19091278",
+          "display": ":1 Xwayland+dummy HDMI",
+          "relay": "192.168.4.244:21116",
+          "channel": "rustdesk"
+        },
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -576,21 +685,22 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "gone",
+        "presence": "retired / moved \u00b7 not expected back on this pin",
         "alive": false,
         "ping": {
           "alive": false,
           "avg_ms": null,
-          "min_ms": null,
-          "max_ms": null,
-          "loss_pct": 100,
-          "n": 2
+          "n": 0,
+          "note": "gone-skip"
         },
-        "note": "retired IP \u00b7 DOWN",
+        "note": "retired IP",
         "hardware": "HARDWARE.md was .244",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -615,21 +725,22 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "gone",
+        "presence": "retired / moved \u00b7 not expected back on this pin",
         "alive": false,
         "ping": {
           "alive": false,
           "avg_ms": null,
-          "min_ms": null,
-          "max_ms": null,
-          "loss_pct": 100,
-          "n": 2
+          "n": 0,
+          "note": "gone-skip"
         },
-        "note": "retired IP \u00b7 DOWN",
+        "note": "retired IP",
         "hardware": "HARDWARE.md eno1",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -654,21 +765,24 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.295,
-          "min_ms": 0.284,
-          "max_ms": 0.306,
+          "avg_ms": 0.271,
+          "min_ms": 0.254,
+          "max_ms": 0.288,
           "loss_pct": 0,
           "n": 2
         },
         "note": null,
         "hardware": "HARDWARE.md Tier1 H1",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -693,21 +807,24 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.224,
-          "min_ms": 0.191,
-          "max_ms": 0.256,
+          "avg_ms": 0.267,
+          "min_ms": 0.218,
+          "max_ms": 0.315,
           "loss_pct": 0,
           "n": 2
         },
         "note": null,
         "hardware": "live NIC",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -732,21 +849,24 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.266,
-          "min_ms": 0.211,
-          "max_ms": 0.321,
+          "avg_ms": 0.236,
+          "min_ms": 0.185,
+          "max_ms": 0.287,
           "loss_pct": 0,
           "n": 2
         },
         "note": null,
         "hardware": "HARDWARE.md Tier1 H1",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -760,7 +880,7 @@
       },
       "properties": {
         "id": "sporeGate-nic2",
-        "name": "sporeGate NIC2",
+        "name": "sporeGate NIC2 \u00b7 RustDesk",
         "kind": "lan-node",
         "role": "gate-nic",
         "node_kind": "gate",
@@ -771,21 +891,30 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 1.175,
-          "min_ms": 0.25,
-          "max_ms": 2.1,
+          "avg_ms": 0.2,
+          "min_ms": 0.171,
+          "max_ms": 0.228,
           "loss_pct": 0,
           "n": 2
         },
         "note": null,
         "hardware": "live NIC",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": {
+          "rustdesk_id": "1871544996",
+          "display": ":0 dummy xorg",
+          "relay": "192.168.4.244:21116",
+          "channel": "rustdesk",
+          "note": "RustDesk listens on .132 \u00b7 DNS still .3"
+        },
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -810,6 +939,8 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -821,10 +952,11 @@
         },
         "note": null,
         "hardware": "HARDWARE.md H1 Darwin",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -849,6 +981,8 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -860,10 +994,11 @@
         },
         "note": null,
         "hardware": "HARDWARE.md mounted H1",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -888,6 +1023,8 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -897,10 +1034,11 @@
         },
         "note": "bring-up pending",
         "hardware": "HARDWARE.md Tier3",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -925,6 +1063,8 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -934,10 +1074,11 @@
         },
         "note": "bring-up pending",
         "hardware": "HARDWARE.md Tier3",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -962,6 +1103,8 @@
         "lobe": "fore",
         "colorLock": "red",
         "media": "ethernet",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -971,10 +1114,11 @@
         },
         "note": "bring-up pending",
         "hardware": "HARDWARE.md Tier3",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -999,6 +1143,8 @@
         "lobe": "mid",
         "colorLock": "green",
         "media": "rj45-tail",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -1010,10 +1156,11 @@
         },
         "note": "TAIL on garage unmanaged SW \u00b7 retire .8 island \u00b7 flat .4.x",
         "hardware": "garage plant 2026-12",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1038,6 +1185,8 @@
         "lobe": "mid",
         "colorLock": "green",
         "media": "10GbE",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -1049,10 +1198,11 @@
         },
         "note": "GO-BETWEEN fiber\u2194RJ45 \u00b7 SFP to Omada \u00b7 RJ45 to unmanaged SW",
         "hardware": "HARDWARE.md Jupiter2 \u2192 garage MID",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1077,6 +1227,8 @@
         "lobe": "hind",
         "colorLock": "blue",
         "media": "10G-fiber",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -1088,10 +1240,11 @@
         },
         "note": null,
         "hardware": "HARDWARE.md Omada SX3008F",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1116,6 +1269,8 @@
         "lobe": "hind",
         "colorLock": "blue",
         "media": "ethernet",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -1127,10 +1282,11 @@
         },
         "note": "i9-14900K+5070 \u00b7 H2 pin (was mislabeled NUC)",
         "hardware": "HARDWARE.md H2 towers",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1155,6 +1311,8 @@
         "lobe": "hind",
         "colorLock": "blue",
         "media": "ethernet",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -1166,10 +1324,11 @@
         },
         "note": null,
         "hardware": "HARDWARE.md southGate-tower H2",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1194,6 +1353,8 @@
         "lobe": "hind",
         "colorLock": "blue",
         "media": "ethernet",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -1203,12 +1364,13 @@
           "loss_pct": 100,
           "n": 2
         },
-        "note": "offline power rebalance",
+        "note": "offline power rebalance \u00b7 off can return",
         "hardware": "HARDWARE.md Tier2 H2",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1233,19 +1395,22 @@
         "lobe": "hind",
         "colorLock": "blue",
         "media": "ethernet",
-        "alive": null,
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
+        "alive": false,
         "ping": {
           "alive": null,
           "avg_ms": null,
           "n": 0,
           "note": "no-ip"
         },
-        "note": "Threadripper+TitanV+MI50 \u00b7 powered down",
+        "note": "Threadripper+TitanV+MI50 \u00b7 powered down \u00b7 off",
         "hardware": "HARDWARE.md Tier2 H2",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1270,19 +1435,22 @@
         "lobe": "hind",
         "colorLock": "blue",
         "media": "ethernet",
-        "alive": null,
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
+        "alive": false,
         "ping": {
           "alive": null,
           "avg_ms": null,
           "n": 0,
           "note": "no-ip"
         },
-        "note": "50.7TB ZFS \u00b7 cold storage",
+        "note": "50.7TB ZFS \u00b7 cold \u00b7 off",
         "hardware": "HARDWARE.md Tier2 H2",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1307,6 +1475,8 @@
         "lobe": "hind",
         "colorLock": "blue",
         "media": "ethernet",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -1316,10 +1486,11 @@
         },
         "note": null,
         "hardware": "HARDWARE.md Tier2 H2",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1344,6 +1515,8 @@
         "lobe": "hind",
         "colorLock": "blue",
         "media": "ethernet",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -1355,10 +1528,11 @@
         },
         "note": "MOVED \u00b7 .100 released to swiftGate",
         "hardware": "HARDWARE.md was .210",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1383,6 +1557,8 @@
         "lobe": "hind",
         "colorLock": "blue",
         "media": "wifi",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -1392,12 +1568,13 @@
           "loss_pct": 100,
           "n": 2
         },
-        "note": "inherited .100 from blueGate \u00b7 ASLEEP WiFi",
+        "note": "ASLEEP WiFi \u00b7 off can wake",
         "hardware": "HARDWARE.md Wave244 H2",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1422,6 +1599,8 @@
         "lobe": "hind",
         "colorLock": "blue",
         "media": "wifi",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -1433,10 +1612,11 @@
         },
         "note": "MOVED guest\u2192LAN pin",
         "hardware": "HARDWARE.md \u00b7 was .9.203 Gaia WiFi",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1461,6 +1641,8 @@
         "lobe": "hind",
         "colorLock": "blue",
         "media": "wifi",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -1472,10 +1654,11 @@
         },
         "note": "mobile \u00b7 triangulate by radio RSSI",
         "hardware": "HARDWARE.md \u00b7 was .9.217",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1500,6 +1683,8 @@
         "lobe": "fore",
         "colorLock": "grey",
         "media": "wan",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -1507,12 +1692,13 @@
           "n": 0,
           "note": "no-ip"
         },
-        "note": "remote \u00b7 not on property",
+        "note": "remote \u00b7 not on property \u00b7 off locally",
         "hardware": "HARDWARE.md Tier4",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1537,6 +1723,8 @@
         "lobe": "fore",
         "colorLock": "orange",
         "media": "ethernet",
+        "power": "off",
+        "presence": "known \u00b7 silent \u00b7 may sleep and return",
         "alive": false,
         "ping": {
           "alive": false,
@@ -1548,10 +1736,11 @@
         },
         "note": null,
         "hardware": "HARDWARE inventory",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1576,6 +1765,8 @@
         "lobe": "fore",
         "colorLock": "orange",
         "media": "usb",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -1585,10 +1776,11 @@
         },
         "note": "USB ADF on eastGate",
         "hardware": null,
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1613,6 +1805,8 @@
         "lobe": "fore",
         "colorLock": "orange",
         "media": "usb",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -1622,10 +1816,11 @@
         },
         "note": "USB webcam on eastGate",
         "hardware": null,
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1650,6 +1845,8 @@
         "lobe": "fore",
         "colorLock": "cyan",
         "media": "wifi",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -1659,10 +1856,11 @@
         },
         "note": null,
         "hardware": "HARDWARE.md Steam Core",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1687,6 +1885,8 @@
         "lobe": "fore",
         "colorLock": "cyan",
         "media": "bt",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -1696,10 +1896,11 @@
         },
         "note": null,
         "hardware": "HARDWARE.md",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1724,6 +1925,8 @@
         "lobe": "fore",
         "colorLock": "gold",
         "media": "wifi-2g",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -1733,10 +1936,11 @@
         },
         "note": "roams H1\u2194garage\u2194H2",
         "hardware": null,
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1761,6 +1965,8 @@
         "lobe": "fore",
         "colorLock": "gold",
         "media": "wifi-5g",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -1770,10 +1976,11 @@
         },
         "note": null,
         "hardware": null,
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1798,6 +2005,8 @@
         "lobe": "fore",
         "colorLock": "gold",
         "media": "wifi-guest",
+        "power": "inv",
+        "presence": "inventory \u00b7 no IP to probe",
         "alive": null,
         "ping": {
           "alive": null,
@@ -1807,10 +2016,11 @@
         },
         "note": null,
         "hardware": "HARDWARE.md Gaia SSID",
-        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
+        "rustdesk": null,
+        "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog \u00d7 RustDesk",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1831,9 +2041,11 @@
         "house": "br",
         "lobe": "fore",
         "colorLock": "magenta",
+        "power": "on",
+        "presence": "answering now",
         "alive": true,
         "private": true,
-        "illuminated_at": "2026-12-02T11:58:53Z"
+        "illuminated_at": "2026-12-02T12:01:46Z"
       }
     },
     {
@@ -1858,8 +2070,9 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "mikrotik",
-        "rtt_a_ms": 4.52,
-        "rtt_b_ms": 0.275,
+        "rtt_a_ms": 1.275,
+        "rtt_b_ms": 0.299,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -1886,8 +2099,9 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "gl-mt6000-att",
-        "rtt_a_ms": 4.52,
-        "rtt_b_ms": 5.03,
+        "rtt_a_ms": 1.275,
+        "rtt_b_ms": 4.575,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -1914,8 +2128,9 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "firetv-a",
-        "rtt_a_ms": 4.52,
-        "rtt_b_ms": 150.9,
+        "rtt_a_ms": 1.275,
+        "rtt_b_ms": 6.47,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -1942,8 +2157,9 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "firetv-b",
-        "rtt_a_ms": 4.52,
-        "rtt_b_ms": 155.5,
+        "rtt_a_ms": 1.275,
+        "rtt_b_ms": 29.58,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -1970,8 +2186,9 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 4.52,
-        "rtt_b_ms": 105.71,
+        "rtt_a_ms": 1.275,
+        "rtt_b_ms": 4.735,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -1998,8 +2215,9 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "eastGate",
-        "rtt_a_ms": 4.52,
-        "rtt_b_ms": 0.026,
+        "rtt_a_ms": 1.275,
+        "rtt_b_ms": 0.027,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2026,8 +2244,9 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "northGate",
-        "rtt_a_ms": 4.52,
-        "rtt_b_ms": 0.295,
+        "rtt_a_ms": 1.275,
+        "rtt_b_ms": 0.271,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2054,8 +2273,9 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 4.52,
-        "rtt_b_ms": 0.224,
+        "rtt_a_ms": 1.275,
+        "rtt_b_ms": 0.267,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2082,8 +2302,9 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "sporeGate",
-        "rtt_a_ms": 4.52,
-        "rtt_b_ms": 0.266,
+        "rtt_a_ms": 1.275,
+        "rtt_b_ms": 0.236,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2110,8 +2331,9 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 4.52,
-        "rtt_b_ms": 1.175,
+        "rtt_a_ms": 1.275,
+        "rtt_b_ms": 0.2,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2138,8 +2360,9 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "gl-mt6000-att",
-        "rtt_a_ms": 0.275,
-        "rtt_b_ms": 5.03,
+        "rtt_a_ms": 0.299,
+        "rtt_b_ms": 4.575,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2166,8 +2389,9 @@
         "channel": "mixed",
         "from_id": "mikrotik",
         "to_id": "firetv-a",
-        "rtt_a_ms": 0.275,
-        "rtt_b_ms": 150.9,
+        "rtt_a_ms": 0.299,
+        "rtt_b_ms": 6.47,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2194,8 +2418,9 @@
         "channel": "mixed",
         "from_id": "mikrotik",
         "to_id": "firetv-b",
-        "rtt_a_ms": 0.275,
-        "rtt_b_ms": 155.5,
+        "rtt_a_ms": 0.299,
+        "rtt_b_ms": 29.58,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2222,8 +2447,9 @@
         "channel": "mixed",
         "from_id": "mikrotik",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 0.275,
-        "rtt_b_ms": 105.71,
+        "rtt_a_ms": 0.299,
+        "rtt_b_ms": 4.735,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2250,8 +2476,9 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "eastGate",
-        "rtt_a_ms": 0.275,
-        "rtt_b_ms": 0.026,
+        "rtt_a_ms": 0.299,
+        "rtt_b_ms": 0.027,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2278,8 +2505,9 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "northGate",
-        "rtt_a_ms": 0.275,
-        "rtt_b_ms": 0.295,
+        "rtt_a_ms": 0.299,
+        "rtt_b_ms": 0.271,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2306,8 +2534,9 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 0.275,
-        "rtt_b_ms": 0.224,
+        "rtt_a_ms": 0.299,
+        "rtt_b_ms": 0.267,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2334,8 +2563,9 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "sporeGate",
-        "rtt_a_ms": 0.275,
-        "rtt_b_ms": 0.266,
+        "rtt_a_ms": 0.299,
+        "rtt_b_ms": 0.236,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2362,8 +2592,9 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.275,
-        "rtt_b_ms": 1.175,
+        "rtt_a_ms": 0.299,
+        "rtt_b_ms": 0.2,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2390,8 +2621,9 @@
         "channel": "mixed",
         "from_id": "gl-mt6000-att",
         "to_id": "firetv-a",
-        "rtt_a_ms": 5.03,
-        "rtt_b_ms": 150.9,
+        "rtt_a_ms": 4.575,
+        "rtt_b_ms": 6.47,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2418,8 +2650,9 @@
         "channel": "mixed",
         "from_id": "gl-mt6000-att",
         "to_id": "firetv-b",
-        "rtt_a_ms": 5.03,
-        "rtt_b_ms": 155.5,
+        "rtt_a_ms": 4.575,
+        "rtt_b_ms": 29.58,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2446,8 +2679,9 @@
         "channel": "mixed",
         "from_id": "gl-mt6000-att",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 5.03,
-        "rtt_b_ms": 105.71,
+        "rtt_a_ms": 4.575,
+        "rtt_b_ms": 4.735,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2474,8 +2708,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000-att",
         "to_id": "eastGate",
-        "rtt_a_ms": 5.03,
-        "rtt_b_ms": 0.026,
+        "rtt_a_ms": 4.575,
+        "rtt_b_ms": 0.027,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2502,8 +2737,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000-att",
         "to_id": "northGate",
-        "rtt_a_ms": 5.03,
-        "rtt_b_ms": 0.295,
+        "rtt_a_ms": 4.575,
+        "rtt_b_ms": 0.271,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2530,8 +2766,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000-att",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 5.03,
-        "rtt_b_ms": 0.224,
+        "rtt_a_ms": 4.575,
+        "rtt_b_ms": 0.267,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2558,8 +2795,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000-att",
         "to_id": "sporeGate",
-        "rtt_a_ms": 5.03,
-        "rtt_b_ms": 0.266,
+        "rtt_a_ms": 4.575,
+        "rtt_b_ms": 0.236,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2586,8 +2824,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000-att",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 5.03,
-        "rtt_b_ms": 1.175,
+        "rtt_a_ms": 4.575,
+        "rtt_b_ms": 0.2,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2614,8 +2853,9 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "firetv-b",
-        "rtt_a_ms": 150.9,
-        "rtt_b_ms": 155.5,
+        "rtt_a_ms": 6.47,
+        "rtt_b_ms": 29.58,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2642,8 +2882,9 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 150.9,
-        "rtt_b_ms": 105.71,
+        "rtt_a_ms": 6.47,
+        "rtt_b_ms": 4.735,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2670,8 +2911,9 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "eastGate",
-        "rtt_a_ms": 150.9,
-        "rtt_b_ms": 0.026,
+        "rtt_a_ms": 6.47,
+        "rtt_b_ms": 0.027,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2698,8 +2940,9 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "northGate",
-        "rtt_a_ms": 150.9,
-        "rtt_b_ms": 0.295,
+        "rtt_a_ms": 6.47,
+        "rtt_b_ms": 0.271,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2726,8 +2969,9 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 150.9,
-        "rtt_b_ms": 0.224,
+        "rtt_a_ms": 6.47,
+        "rtt_b_ms": 0.267,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2754,8 +2998,9 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "sporeGate",
-        "rtt_a_ms": 150.9,
-        "rtt_b_ms": 0.266,
+        "rtt_a_ms": 6.47,
+        "rtt_b_ms": 0.236,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2782,8 +3027,9 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 150.9,
-        "rtt_b_ms": 1.175,
+        "rtt_a_ms": 6.47,
+        "rtt_b_ms": 0.2,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2810,8 +3056,9 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 155.5,
-        "rtt_b_ms": 105.71,
+        "rtt_a_ms": 29.58,
+        "rtt_b_ms": 4.735,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2838,8 +3085,9 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "eastGate",
-        "rtt_a_ms": 155.5,
-        "rtt_b_ms": 0.026,
+        "rtt_a_ms": 29.58,
+        "rtt_b_ms": 0.027,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2866,8 +3114,9 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "northGate",
-        "rtt_a_ms": 155.5,
-        "rtt_b_ms": 0.295,
+        "rtt_a_ms": 29.58,
+        "rtt_b_ms": 0.271,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2894,8 +3143,9 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 155.5,
-        "rtt_b_ms": 0.224,
+        "rtt_a_ms": 29.58,
+        "rtt_b_ms": 0.267,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2922,8 +3172,9 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "sporeGate",
-        "rtt_a_ms": 155.5,
-        "rtt_b_ms": 0.266,
+        "rtt_a_ms": 29.58,
+        "rtt_b_ms": 0.236,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2950,8 +3201,9 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 155.5,
-        "rtt_b_ms": 1.175,
+        "rtt_a_ms": 29.58,
+        "rtt_b_ms": 0.2,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -2978,8 +3230,9 @@
         "channel": "mixed",
         "from_id": "vizio-basement",
         "to_id": "eastGate",
-        "rtt_a_ms": 105.71,
-        "rtt_b_ms": 0.026,
+        "rtt_a_ms": 4.735,
+        "rtt_b_ms": 0.027,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3006,8 +3259,9 @@
         "channel": "mixed",
         "from_id": "vizio-basement",
         "to_id": "northGate",
-        "rtt_a_ms": 105.71,
-        "rtt_b_ms": 0.295,
+        "rtt_a_ms": 4.735,
+        "rtt_b_ms": 0.271,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3034,8 +3288,9 @@
         "channel": "mixed",
         "from_id": "vizio-basement",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 105.71,
-        "rtt_b_ms": 0.224,
+        "rtt_a_ms": 4.735,
+        "rtt_b_ms": 0.267,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3062,8 +3317,9 @@
         "channel": "mixed",
         "from_id": "vizio-basement",
         "to_id": "sporeGate",
-        "rtt_a_ms": 105.71,
-        "rtt_b_ms": 0.266,
+        "rtt_a_ms": 4.735,
+        "rtt_b_ms": 0.236,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3090,8 +3346,9 @@
         "channel": "mixed",
         "from_id": "vizio-basement",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 105.71,
-        "rtt_b_ms": 1.175,
+        "rtt_a_ms": 4.735,
+        "rtt_b_ms": 0.2,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3118,8 +3375,9 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "northGate",
-        "rtt_a_ms": 0.026,
-        "rtt_b_ms": 0.295,
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.271,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3146,8 +3404,9 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 0.026,
-        "rtt_b_ms": 0.224,
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.267,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3174,8 +3433,9 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "sporeGate",
-        "rtt_a_ms": 0.026,
-        "rtt_b_ms": 0.266,
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.236,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3202,8 +3462,9 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.026,
-        "rtt_b_ms": 1.175,
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.2,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3230,8 +3491,9 @@
         "channel": "wire",
         "from_id": "northGate",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 0.295,
-        "rtt_b_ms": 0.224,
+        "rtt_a_ms": 0.271,
+        "rtt_b_ms": 0.267,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3258,8 +3520,9 @@
         "channel": "wire",
         "from_id": "northGate",
         "to_id": "sporeGate",
-        "rtt_a_ms": 0.295,
-        "rtt_b_ms": 0.266,
+        "rtt_a_ms": 0.271,
+        "rtt_b_ms": 0.236,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3286,8 +3549,9 @@
         "channel": "wire",
         "from_id": "northGate",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.295,
-        "rtt_b_ms": 1.175,
+        "rtt_a_ms": 0.271,
+        "rtt_b_ms": 0.2,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3314,8 +3578,9 @@
         "channel": "wire",
         "from_id": "northGate-alt",
         "to_id": "sporeGate",
-        "rtt_a_ms": 0.224,
-        "rtt_b_ms": 0.266,
+        "rtt_a_ms": 0.267,
+        "rtt_b_ms": 0.236,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3342,8 +3607,9 @@
         "channel": "wire",
         "from_id": "northGate-alt",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.224,
-        "rtt_b_ms": 1.175,
+        "rtt_a_ms": 0.267,
+        "rtt_b_ms": 0.2,
+        "power": "on",
         "alive": true,
         "private": true
       }
@@ -3370,10 +3636,43 @@
         "channel": "wire",
         "from_id": "sporeGate",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.266,
-        "rtt_b_ms": 1.175,
+        "rtt_a_ms": 0.236,
+        "rtt_b_ms": 0.2,
+        "power": "on",
         "alive": true,
         "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.543208,
+            42.6885473
+          ],
+          [
+            -84.543186,
+            42.6885563
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rd-eastGate__sporeGate-nic2",
+        "name": "RustDesk eastGate \u2194 sporeGate-nic2",
+        "kind": "rustdesk-tri-edge",
+        "channel": "rustdesk",
+        "from_id": "eastGate",
+        "to_id": "sporeGate-nic2",
+        "rustdesk_from": "19091278",
+        "rustdesk_to": "1871544996",
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.2,
+        "power": "on",
+        "alive": true,
+        "private": true,
+        "note": "AMOEBA desktop path \u00b7 triangulate internal self with wire RTT"
       }
     },
     {
@@ -3393,10 +3692,11 @@
       },
       "properties": {
         "id": "spoke-br__router",
-        "name": "BR \u2192 router (dark)",
+        "name": "BR \u2192 router (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "router",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3418,10 +3718,11 @@
       },
       "properties": {
         "id": "spoke-br__crs309",
-        "name": "BR \u2192 crs309 (dark)",
+        "name": "BR \u2192 crs309 (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "crs309",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3443,10 +3744,11 @@
       },
       "properties": {
         "id": "spoke-br__flint2",
-        "name": "BR \u2192 flint2 (dark)",
+        "name": "BR \u2192 flint2 (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "flint2",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3468,10 +3770,11 @@
       },
       "properties": {
         "id": "spoke-br__xbox",
-        "name": "BR \u2192 xbox (dark)",
+        "name": "BR \u2192 xbox (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "xbox",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3493,10 +3796,11 @@
       },
       "properties": {
         "id": "spoke-br__nest-thermostat",
-        "name": "BR \u2192 nest-thermostat (dark)",
+        "name": "BR \u2192 nest-thermostat (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "nest-thermostat",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -3518,10 +3822,11 @@
       },
       "properties": {
         "id": "spoke-br__alexa-echo",
-        "name": "BR \u2192 alexa-echo (dark)",
+        "name": "BR \u2192 alexa-echo (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "alexa-echo",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -3543,10 +3848,11 @@
       },
       "properties": {
         "id": "spoke-br__eastGate-old-244",
-        "name": "BR \u2192 eastGate-old-244 (dark)",
-        "kind": "lan-dark-spoke",
+        "name": "BR \u2192 eastGate-old-244 (gone)",
+        "kind": "lan-gone-spoke",
         "from_id": "br",
         "to_id": "eastGate-old-244",
+        "power": "gone",
         "alive": false,
         "private": true
       }
@@ -3568,10 +3874,11 @@
       },
       "properties": {
         "id": "spoke-br__eastGate-old-213",
-        "name": "BR \u2192 eastGate-old-213 (dark)",
-        "kind": "lan-dark-spoke",
+        "name": "BR \u2192 eastGate-old-213 (gone)",
+        "kind": "lan-gone-spoke",
         "from_id": "br",
         "to_id": "eastGate-old-213",
+        "power": "gone",
         "alive": false,
         "private": true
       }
@@ -3593,10 +3900,11 @@
       },
       "properties": {
         "id": "spoke-br__graftGate",
-        "name": "BR \u2192 graftGate (dark)",
+        "name": "BR \u2192 graftGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "graftGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3618,10 +3926,11 @@
       },
       "properties": {
         "id": "spoke-br__deckGate",
-        "name": "BR \u2192 deckGate (dark)",
+        "name": "BR \u2192 deckGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "deckGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3643,10 +3952,11 @@
       },
       "properties": {
         "id": "spoke-br__pi500-a",
-        "name": "BR \u2192 pi500-a (dark)",
+        "name": "BR \u2192 pi500-a (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "pi500-a",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -3668,10 +3978,11 @@
       },
       "properties": {
         "id": "spoke-br__pi500-b",
-        "name": "BR \u2192 pi500-b (dark)",
+        "name": "BR \u2192 pi500-b (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "pi500-b",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -3693,10 +4004,11 @@
       },
       "properties": {
         "id": "spoke-br__pi500-c",
-        "name": "BR \u2192 pi500-c (dark)",
+        "name": "BR \u2192 pi500-c (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "pi500-c",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -3718,10 +4030,11 @@
       },
       "properties": {
         "id": "spoke-br__flint7",
-        "name": "BR \u2192 flint7 (dark)",
+        "name": "BR \u2192 flint7 (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "flint7",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3743,10 +4056,11 @@
       },
       "properties": {
         "id": "spoke-br__milkGate",
-        "name": "BR \u2192 milkGate (dark)",
+        "name": "BR \u2192 milkGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "milkGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3768,10 +4082,11 @@
       },
       "properties": {
         "id": "spoke-br__jetstream",
-        "name": "BR \u2192 jetstream (dark)",
+        "name": "BR \u2192 jetstream (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "jetstream",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3793,10 +4108,11 @@
       },
       "properties": {
         "id": "spoke-br__ironGate",
-        "name": "BR \u2192 ironGate (dark)",
+        "name": "BR \u2192 ironGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "ironGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3818,10 +4134,11 @@
       },
       "properties": {
         "id": "spoke-br__southGate",
-        "name": "BR \u2192 southGate (dark)",
+        "name": "BR \u2192 southGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "southGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3843,10 +4160,11 @@
       },
       "properties": {
         "id": "spoke-br__strandGate",
-        "name": "BR \u2192 strandGate (dark)",
+        "name": "BR \u2192 strandGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "strandGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3868,10 +4186,11 @@
       },
       "properties": {
         "id": "spoke-br__biomeGate",
-        "name": "BR \u2192 biomeGate (dark)",
+        "name": "BR \u2192 biomeGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "biomeGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3893,10 +4212,11 @@
       },
       "properties": {
         "id": "spoke-br__westGate",
-        "name": "BR \u2192 westGate (dark)",
+        "name": "BR \u2192 westGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "westGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3918,10 +4238,11 @@
       },
       "properties": {
         "id": "spoke-br__kinGate",
-        "name": "BR \u2192 kinGate (dark)",
+        "name": "BR \u2192 kinGate (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "kinGate",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -3943,10 +4264,11 @@
       },
       "properties": {
         "id": "spoke-br__blueGate",
-        "name": "BR \u2192 blueGate (dark)",
+        "name": "BR \u2192 blueGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "blueGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3968,10 +4290,11 @@
       },
       "properties": {
         "id": "spoke-br__swiftGate",
-        "name": "BR \u2192 swiftGate (dark)",
+        "name": "BR \u2192 swiftGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "swiftGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -3993,10 +4316,11 @@
       },
       "properties": {
         "id": "spoke-br__frameGate",
-        "name": "BR \u2192 frameGate (dark)",
+        "name": "BR \u2192 frameGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "frameGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -4018,10 +4342,11 @@
       },
       "properties": {
         "id": "spoke-br__grapheneGate",
-        "name": "BR \u2192 grapheneGate (dark)",
+        "name": "BR \u2192 grapheneGate (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "grapheneGate",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -4043,10 +4368,11 @@
       },
       "properties": {
         "id": "spoke-br__flockGate",
-        "name": "BR \u2192 flockGate (dark)",
+        "name": "BR \u2192 flockGate (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "flockGate",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -4068,10 +4394,11 @@
       },
       "properties": {
         "id": "spoke-br__epson-et2400",
-        "name": "BR \u2192 epson-et2400 (dark)",
+        "name": "BR \u2192 epson-et2400 (off)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "epson-et2400",
+        "power": "off",
         "alive": false,
         "private": true
       }
@@ -4093,10 +4420,11 @@
       },
       "properties": {
         "id": "spoke-br__epson-es400",
-        "name": "BR \u2192 epson-es400 (dark)",
+        "name": "BR \u2192 epson-es400 (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "epson-es400",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -4118,10 +4446,11 @@
       },
       "properties": {
         "id": "spoke-br__logitech-brio",
-        "name": "BR \u2192 logitech-brio (dark)",
+        "name": "BR \u2192 logitech-brio (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "logitech-brio",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -4143,10 +4472,11 @@
       },
       "properties": {
         "id": "spoke-br__steam-link",
-        "name": "BR \u2192 steam-link (dark)",
+        "name": "BR \u2192 steam-link (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "steam-link",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -4168,10 +4498,11 @@
       },
       "properties": {
         "id": "spoke-br__steam-controllers",
-        "name": "BR \u2192 steam-controllers (dark)",
+        "name": "BR \u2192 steam-controllers (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "steam-controllers",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -4193,10 +4524,11 @@
       },
       "properties": {
         "id": "spoke-br__ssid-aperture",
-        "name": "BR \u2192 ssid-aperture (dark)",
+        "name": "BR \u2192 ssid-aperture (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "ssid-aperture",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -4218,10 +4550,11 @@
       },
       "properties": {
         "id": "spoke-br__ssid-blackmesa",
-        "name": "BR \u2192 ssid-blackmesa (dark)",
+        "name": "BR \u2192 ssid-blackmesa (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "ssid-blackmesa",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -4243,10 +4576,11 @@
       },
       "properties": {
         "id": "spoke-br__ssid-gaia",
-        "name": "BR \u2192 ssid-gaia (dark)",
+        "name": "BR \u2192 ssid-gaia (inv)",
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "ssid-gaia",
+        "power": "inv",
         "alive": false,
         "private": true
       }
@@ -4314,6 +4648,7 @@
         "kind": "lan-illuminate-face",
         "house": "h1",
         "colorLock": "red",
+        "power": "on",
         "alive": true,
         "private": true
       }

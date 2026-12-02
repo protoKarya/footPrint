@@ -1,24 +1,51 @@
 {
-  "ts": "2026-12-02T06:55:24-0500",
+  "ts": "2026-12-02T12:01:46Z",
   "status": "LIVE",
+  "presence_law": {
+    "on": "answering now",
+    "off": "known \u00b7 silent \u00b7 may sleep and return",
+    "gone": "retired / moved \u00b7 not expected back on this pin",
+    "inv": "inventory \u00b7 no IP to probe"
+  },
   "dummy_plug": "eastGate HDMI dummy \u2192 COSMIC Wayland + Xwayland :1",
   "gates": {
     "eastGate": {
       "ip": "192.168.4.248",
       "id": "19091278",
-      "display": ":1",
-      "service": "rustdesk active"
+      "display": ":1 Xwayland+dummy HDMI",
+      "power": "on",
+      "lon": -84.543208,
+      "lat": 42.6885473,
+      "rtt_ms": 0.027,
+      "gis": "lan-illuminate"
     },
-    "sporeGate": {
+    "sporeGate-nic2": {
       "ip": "192.168.4.132",
       "id": "1871544996",
       "display": ":0 dummy xorg",
-      "service": "rustdesk active"
+      "power": "on",
+      "lon": -84.543186,
+      "lat": 42.6885563,
+      "rtt_ms": 0.2,
+      "gis": "lan-illuminate"
     }
   },
   "relay": {
     "hbbs": "192.168.4.244:21116",
     "note": "AMOEBA sovereign"
   },
-  "next": "LAN1 focus then VPS; LAN2 Omada pinned awaiting copper\u2194copper"
+  "tri_edges": [
+    {
+      "from": "eastGate",
+      "to": "sporeGate-nic2",
+      "rustdesk_from": "19091278",
+      "rustdesk_to": "1871544996",
+      "wire_rtt_ms": [
+        0.027,
+        0.2
+      ],
+      "channel": "rustdesk+wire"
+    }
+  ],
+  "next": "use RustDesk connect RTT + wire RTT on GIS edges for internal self tri"
 }
