@@ -1,0 +1,21 @@
+{
+  "wave": "dns-unclog",
+  "updated": "2026-12-02T12:58:32.127356+00:00",
+  "why_flush_was_asked": "DHCP used to hand 1.1.1.1 as secondary \u2014 clients bypassed Tik split-DNS and cached public GIS As for relay.primals.eco",
+  "fix_from_inside": {
+    "crs310_dhcp_dns": [
+      "192.168.4.2",
+      "192.168.4.3"
+    ],
+    "crs309_dhcp_dns": [
+      "192.168.4.3",
+      "192.168.4.2"
+    ],
+    "removed": "1.1.1.1 from client DHCP (Tik still uses it as upstream recursively)",
+    "static_ttl": "5m",
+    "caches": "flushed on both Tiks"
+  },
+  "northGate": "no SSH \u2014 if still sticky, renew DHCP or flush once; new leases get clean DNS only",
+  "relay_lan": "192.168.4.248",
+  "keyless": true
+}
