@@ -1,22 +1,33 @@
 {
   "wave": "northgate-rustdesk-invite",
-  "updated": "2026-12-02T13:44:10.529701+00:00",
+  "updated": "2026-12-02T14:06:44.219867+00:00",
   "from": "eastGate",
-  "status": "east RustDesk network connect FIXED \u2014 was stuck on dead .244 + old key after reboot",
+  "status": "NO house server \u00b7 Willis KEYLESS only \u00b7 east user toml was poisoned .244+6oVQ \u2014 cleared",
   "northGate_do": {
-    "id_server": "192.168.4.248",
-    "relay_server": "192.168.4.248",
-    "or_name": "relay.primals.eco (LAN DNS \u2192 .248)",
-    "key": "(BLANK \u2014 keyless)",
+    "id_server": "syd.relay.primals.eco",
+    "relay_server": "relay.primals.eco",
+    "key": "",
     "connect_east_id": "1053801921",
-    "password": "gaia-headless",
-    "alt_zk_if_ui_requires_key": "NDTwhOVeKbsXYyvqnmZk9jOwBXXz6KXEJLe4IJ2EjE0="
+    "password": "typed by hand alphanumeric",
+    "clear_keys": [
+      "6oVQ\u2026",
+      "Ygtk9\u2026",
+      "NDTwh\u2026",
+      "any non-empty Key"
+    ],
+    "never": [
+      "192.168.4.248",
+      "192.168.4.244",
+      "homestead WAN as public A"
+    ]
   },
-  "north_seen": {
-    "ip": "192.168.4.147",
-    "rustdesk_21118": true,
-    "ollama_11434": true,
-    "api_31415": true
+  "east": {
+    "id": "1053801921",
+    "hbbs_hbbr": "masked",
+    "id_server": "syd.relay.primals.eco",
+    "relay_server": "relay.primals.eco",
+    "key": "",
+    "rustdesk_service": "active"
   },
-  "east_id_live": "1053801921"
+  "why_key_mismatch": "north still had a Key while Willis is keyless, OR east was on dead .244 with old key \u2014 both sides must blank Key and use syd.relay + relay"
 }
