@@ -1,0 +1,34 @@
+{
+  "wave": "crs309-spine-wan-redox",
+  "updated": "2026-12-02T12:50:49.260464+00:00",
+  "crs309": {
+    "ip": "192.168.4.3",
+    "name": "CRS309-SPINE-WAN",
+    "model": "CRS309-1G-8S+",
+    "public": "162.226.225.148",
+    "role": "spine+WAN heart \u00b7 ATT1 drip on ether1 \u00b7 fiber to CRS310 sfp7",
+    "split_dns": "relay/rustdesk/primals* \u2192 192.168.4.248",
+    "rustdesk_dnat": "ether1 :21115-21119/tcp + :21116/udp \u2192 192.168.4.248",
+    "factory_88": "disabled",
+    "auth": "~/.config/gaia/crs309.pass"
+  },
+  "crs310": {
+    "ip": "192.168.4.2",
+    "temp_88": "disabled",
+    "split_dns": "same"
+  },
+  "hbbs_advertise": "162.226.225.148",
+  "northGate_client": {
+    "lan": {
+      "id_server": "relay.primals.eco",
+      "key": "Ygtk9BwVFaba1eGiwuVOIgj0N+B6uJC3ZYQkq4VpkSo="
+    },
+    "wan_optional": {
+      "id_server": "162.226.225.148",
+      "note": "public DNS relay.primals.eco still GIS multi-A \u2014 use IP from WAN until Porkbun fixed"
+    },
+    "spore": "154703700",
+    "east": "1593682214",
+    "password": "gaia-headless"
+  }
+}
