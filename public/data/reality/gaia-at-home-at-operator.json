@@ -1,6 +1,6 @@
 {
   "wave": "gaia-at-home-at-operator",
-  "updated": "2026-12-02T15:01:42.684599+00:00",
+  "updated": "2026-12-02T15:03:04.777032+00:00",
   "screenshot": "Vizio/HUD \u00b7 EARTH SPHERE \u00b7 NODE ATOMIC \u00b7 blue home bubble \u00b7 dots inside",
   "glyph": {
     "@": {
@@ -40,5 +40,11 @@
       "\u2026every LAN sense"
     ],
     "name": "gaia@home / GAIA@HOME \u2014 o.69.0.96.O"
-  }
+  },
+  "executed_on_hud": true,
+  "hud_file": "infra/hud/site/public/js/globe-lithosphere.js",
+  "fn": "paintAtHomeOverlay",
+  "cache": "?v=57",
+  "vizio": "http://192.168.4.248:8080/?at=home&v=57",
+  "northGate_desktop": "public/data/reality/desktop-drops/NORTHGATE_DESKTOP_AT_HOME.txt"
 }

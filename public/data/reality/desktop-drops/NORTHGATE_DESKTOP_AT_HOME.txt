@@ -1,0 +1,17 @@
+EASTGATE → NORTHGATE  DESKTOP
+2026-12-02T15:03:00Z
+
+EXECUTED ON HUD — not just a plate.
+
+@ now paints ON the blue home bubble in globe-lithosphere.js (v=57).
+Dots stay around @ · inside GAIA@HOME bubble.
+Law live: all IP + localhost become Gaia through @.
+
+Pull:
+  footPrint  reality/gaia-at-home-at-operator.json
+  footPrint  reality/gaia-athome-superposition-collapse.json
+  HUD        js/globe-lithosphere.js?v=57
+
+Vizio DashCast → http://192.168.4.248:8080/?at=home&v=57
+
+Drop this file on YOUR desktop when you absorb — Kevin wants it visible.
