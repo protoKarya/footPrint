@@ -1,0 +1,102 @@
+{
+  "wave": "lan1-iot-copper-enter",
+  "updated": "2026-12-02T14:41:31.758153+00:00",
+  "thesis": "IoT enters LAN1 on copper: Tik ether7 \u2192 Flint2 \u2192 Xbox + Vizio Basement (+ Switch2 landing). Nest thermostat moving ATT radio \u2192 Aperture Science on Flint2.",
+  "path": {
+    "copper": "CRS310 ether7 \u2190 RJ45 \u2192 Flint2 .131 \u2190 copper fanout \u2192 Xbox / Vizio / Switch2",
+    "radio": "Flint2 Aperture Science (2.4) + Black Mesa (5) \u2014 Nest migrating here from ATT"
+  },
+  "gates_felt": {
+    "CRS310": {
+      "ip": "192.168.4.2",
+      "up": true
+    },
+    "CRS309": {
+      "ip": "192.168.4.3",
+      "up": true
+    },
+    "eastGate": {
+      "ip": "192.168.4.248",
+      "up": true
+    },
+    "northGate": {
+      "ip": "192.168.4.147",
+      "up": true
+    },
+    "sporeGate": {
+      "ip": "192.168.4.132",
+      "up": true
+    },
+    "Flint2": {
+      "ip": "192.168.4.131",
+      "up": true,
+      "role": "LAN1 ear + IoT copper hub"
+    },
+    "graftGate": {
+      "ip": "192.168.4.107",
+      "up": false
+    },
+    "ironGate": {
+      "ip": "192.168.4.237",
+      "up": false
+    },
+    "blueGate": {
+      "ip": "192.168.4.100",
+      "up": false
+    }
+  },
+  "iot_alive": {
+    "xbox": {
+      "ip": "192.168.4.123",
+      "mac": "A8:8C:3E:A0:59:3A",
+      "host": "XBOX",
+      "alt_mac_lease": {
+        "ip": "192.168.4.118",
+        "mac": "A8:8C:3E:A0:59:37",
+        "icmp": "down"
+      },
+      "tik_port": "ether7",
+      "up": true
+    },
+    "vizio_basement": {
+      "ip": "192.168.4.117",
+      "mac": "E8:38:A0:5F:B4:64",
+      "model": "V555-J01",
+      "mdns": "Basement \u00b7 _viziocast + _googlecast :8009",
+      "tik_port": "ether7",
+      "up": true
+    },
+    "switch2": {
+      "status": "WIRED_PATH_READY \u00b7 not DHCP-visible yet",
+      "note": "waiting for Switch 2 to wake/join gaia-lan1"
+    },
+    "nest_thermostat": {
+      "status": "MIGRATING",
+      "from": "ATT radio",
+      "to": "Aperture Science on Flint2",
+      "on_aperture_yet": false,
+      "flint2_wifi_now": [
+        "Epson ET-2400",
+        "Epson ES wifi"
+      ]
+    },
+    "epson_et2400": {
+      "ip": "192.168.4.126",
+      "mac": "D4:80:8B:1B:9F:01",
+      "up": true
+    },
+    "epson_other": {
+      "ip": "192.168.4.127",
+      "mac": "E0:BB:9E:D5:30:5A",
+      "up": true
+    }
+  },
+  "tik": {
+    "ether7_comment": "IoT copper \u00b7 Flint2 + Xbox + Vizio + Switch2 (Kevin 2026-12-02)"
+  },
+  "next": [
+    "feel Switch2 when it leases",
+    "catch Nest MAC on Aperture assoclist",
+    "illuminate IoT layer on FootPrint CAD"
+  ]
+}
