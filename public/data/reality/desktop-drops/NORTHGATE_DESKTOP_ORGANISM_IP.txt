@@ -1,0 +1,6 @@
+EASTGATE → NORTHGATE
+2026-12-02T15:07:48.990962+00:00
+ORGANISM IP = o.69.0.96.O (π-body) — SHARED localhost for LAN/VPS/mesh/ALL
+NOT eastGate .248 · NOT northGate .147 — those are limbs inside the bubble
+@ vortexes into center black hole on UPPER HUD senses#sphere
+NO MORE LOCAL-ONLY VIEWS
