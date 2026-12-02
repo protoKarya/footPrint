@@ -1,0 +1,43 @@
+{
+  "wave": "midbrain-garage-flint7-milk-align",
+  "updated": "2026-12-02T14:50:10.373557+00:00",
+  "garage": {
+    "flint7": {
+      "ip": "192.168.4.122",
+      "mac": "94:83:C4:ED:06:BB",
+      "tik_port": "ether6",
+      "l2": "REACHABLE",
+      "icmp": "DARK",
+      "tcp": "ALL FILTERED",
+      "role": "NIGHTY temp-beacon \u00b7 mobile AP \u00b7 future Pixel tether",
+      "ssid_planned": [
+        "Aperture Science",
+        "Black Mesa"
+      ],
+      "status": "ON WIRE \u00b7 admin night (firewall) \u00b7 beacon presence YES"
+    },
+    "milkGate": {
+      "ip": "192.168.4.160",
+      "l2": "FAILED",
+      "icmp": "DOWN",
+      "role": "RISC-V MIDBRAIN \u00b7 SETI/sky \u00b7 plant-move",
+      "status": "NOT ON COPPER YET"
+    }
+  },
+  "spine_coccyx": {
+    "when": "milkGate + Flint7 stable in garage",
+    "wire": "Tik ether6 \u2194 Flint7 \u2194 milkGate \u2194 fiber/Omada (HINDBRAIN)",
+    "radio": "MikroTik WP-series outdoor WiFi \u00b7 midbrain coccyx radio lobe",
+    "law": "spine = wire AND radio at midbrain \u2014 not copper alone",
+    "flint7_mobile": "temp beacon now \u00b7 later untether as Pixel radio bridge"
+  },
+  "tik_labels": {
+    "ether6": "MIDBRAIN garage \u00b7 Flint7 temp-beacon / Pixel tether \u00b7 milkGate plant path",
+    "ether7": "IoT copper \u00b7 Flint2 + Xbox + Vizio + Switch2"
+  },
+  "vizio_cast": {
+    "landing": "https://hud.primals.eco/",
+    "was_waiting": "DashCast on empty/LAN-blocked /senses \u2014 switched to HUD landing",
+    "lan_fallback": "http://192.168.4.248:8080/ (62KB GAIA@HOME)"
+  }
+}
