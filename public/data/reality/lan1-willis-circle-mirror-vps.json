@@ -1,0 +1,120 @@
+{
+  "wave": "lan1-willis-circle-mirror-vps",
+  "updated": "2026-12-02T13:51:14.092977+00:00",
+  "principle": "If ANY path blocks, flow reroutes through the circle \u2014 same law northGate applied to VPS remoting, now on LAN1 copper+radio.",
+  "northGate_VPS_willis": {
+    "what": "grey multi-A remoting ring \u2014 no single hbbs/hbbr host is the mouth",
+    "id_pin": {
+      "name": "syd.relay.primals.eco",
+      "ip": "170.64.190.68",
+      "role": "one hbbs ID server"
+    },
+    "relay_ring": [
+      {
+        "ip": "170.64.190.68",
+        "rtt_ms": 210,
+        "role": "SYD"
+      },
+      {
+        "ip": "2.28.141.35",
+        "rtt_ms": 130
+      },
+      {
+        "ip": "155.138.203.137",
+        "rtt_ms": 29.2
+      },
+      {
+        "ip": "108.160.128.29",
+        "rtt_ms": 198
+      },
+      {
+        "ip": "40.160.96.29",
+        "rtt_ms": 32.8
+      }
+    ],
+    "law": {
+      "key": "",
+      "house_hbbs": "FORBIDDEN second signal",
+      "homestead_wan": "never in public A"
+    },
+    "analogy": "communicating arteries of remoting \u2014 pick any live node, session survives another dying"
+  },
+  "lan1_willis": {
+    "what": "dual CRS + dual ear + dual mouth \u2014 house nervous system circle",
+    "arteries": {
+      "carotid_L_wire": {
+        "path": "eastGate \u21c4 CRS310 .2 \u21c4 gates",
+        "status": "UP",
+        "rtt_ms": 0.22,
+        "carries": "LAN1 primary copper"
+      },
+      "carotid_R_spine": {
+        "path": "CRS310 sfp1 \u21c4 CRS309 .3 (WAN/spine heart)",
+        "status": "UP",
+        "rtt_ms": 0.22,
+        "carries": "default route via .3 \u00b7 fiber to H2 beyond"
+      },
+      "anterior_cerebral": {
+        "path": "eastGate \u2192 Tik \u2192 northGate .147",
+        "status": "UP",
+        "rtt_ms": 0.28,
+        "carries": "git absorb \u00b7 Polaris heart"
+      },
+      "middle_cerebral": {
+        "path": "eastGate \u2192 Tik \u2192 sporeGate .132",
+        "status": "UP",
+        "rtt_ms": 0.16,
+        "carries": "forge face \u00b7 Omada ctrl"
+      },
+      "communicating_radio": {
+        "path": "Flint2 .131 ear (Aperture/Black Mesa)",
+        "status": "UP",
+        "rtt_ms": 0.55,
+        "carries": "basement radio donut \u00b7 fog compare"
+      },
+      "vertebral_midbrain": {
+        "path": "Flint7 .122 \u2192 milkGate .160 \u2192 Omada .111",
+        "status": "PARTIAL",
+        "note": "Flint7/milk/Omada ICMP dark \u2014 circle incomplete through garage"
+      },
+      "basilar_wan": {
+        "path": "CRS309 ether1 ATT drip \u2192 public pore",
+        "status": "WATCH",
+        "note": "162.226.225.148 dark from LAN1 probe; CF outer still works"
+      },
+      "communicating_posterior_remoting": {
+        "path": "RustDesk via Willis VPS ring (NOT house hbbs)",
+        "status": "WIRED",
+        "id": "syd.relay.primals.eco",
+        "relay": "relay.primals.eco",
+        "key": ""
+      }
+    },
+    "tik_dns": "CRS310+CRS309 forward relay\u2192Willis ring \u00b7 syd pin \u00b7 Gaia names stay .248",
+    "default_route": "CRS310 0.0.0.0/0 \u2192 192.168.4.3 (inner\u2192CRS309 then outer)"
+  },
+  "isomorphism": [
+    {
+      "VPS": "syd.relay single ID pin",
+      "LAN1": "CRS310 .2 LAN1 identity/DHCP heart"
+    },
+    {
+      "VPS": "grey multi-A hbbr ring",
+      "LAN1": "CRS309 + Flint2 + fiber + (future) ATT2 \u2014 redundant mouths"
+    },
+    {
+      "VPS": "KEYLESS \u00b7 no second signal",
+      "LAN1": "house hbbs masked \u00b7 one remoting mouth = Willis"
+    },
+    {
+      "VPS": "if one VPS dies session reroutes",
+      "LAN1": "if one CRS/ear/WAN dies traffic should reroute"
+    }
+  ],
+  "gaps_to_close_circle": [
+    "light midbrain: Flint7 admin + milkGate plant + Omada .111 ICMP",
+    "ATT1 public pore reach from inside (or confirm passthrough only outward)",
+    "GL .1 ghost \u2014 already replaced by dual CRS; keep documented as retired carotid"
+  ],
+  "next": "Keep FootPrint CAD as the circle map \u00b7 wire RTT \u00d7 radio RSSI \u00d7 VPS ring RTT as three radii"
+}
