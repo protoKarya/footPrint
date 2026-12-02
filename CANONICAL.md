@@ -1,6 +1,6 @@
 # footPrint — Canonical Home
 
-**Canonical repo:** [protoKarya/footPrint](https://github.com/protoKarya/footPrint)  
+**Canonical repo:** [sporeGarden/footPrint](https://github.com/sporeGarden/footPrint)  
 **Live:** https://footprint.primals.eco  
 **License:** AGPL-3.0-or-later
 
@@ -8,7 +8,7 @@
 
 | Copy | Status |
 |------|--------|
-| **protoKarya/footPrint** | **SHARED · CANONICAL** — amalgamate here |
+| **sporeGarden/footPrint** | **SHARED · CANONICAL** — amalgamate here |
 | ecoPrimals/footPrint (Forgejo) | **REDUNDANT** — mirror/stub only; do not diverge |
 | ecoPrimals/footPrint (GitHub) | **GONE / 404** — do not recreate |
 | Gaia `data/gis-layer.html` | **Sense organ** on eastGate — feeds reality seed *into* this repo |

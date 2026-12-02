@@ -2,7 +2,7 @@
 
 GIS home improvement planner — satellite map overlays, CAD-like drawing tools, and parametric constraint solving for property planning.
 
-**Canonical:** [protoKarya/footPrint](https://github.com/protoKarya/footPrint) · **Live:** https://footprint.primals.eco  
+**Canonical:** [sporeGarden/footPrint](https://github.com/sporeGarden/footPrint) · **Live:** https://footprint.primals.eco  
 See [CANONICAL.md](./CANONICAL.md) — ecoPrimals copies are **redundant**; amalgamate here.
 
 **Maturity:** `reality-seeded` — Southgate paint-lock locked 2026-11-30 (product still research for Express→primal absorption)  
