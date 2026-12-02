@@ -1,0 +1,21 @@
+{
+  "wave": "northgate-rustdesk-invite",
+  "updated": "2026-12-02T13:43:59.374572+00:00",
+  "from": "eastGate",
+  "status": "east RustDesk network connect FIXED \u2014 was stuck on dead .244 + old key after reboot",
+  "northGate_do": {
+    "id_server": "192.168.4.248",
+    "relay_server": "192.168.4.248",
+    "or_name": "relay.primals.eco (LAN DNS \u2192 .248)",
+    "key": "(BLANK \u2014 keyless)",
+    "connect_east_id": "19091278",
+    "password": "gaia-headless",
+    "alt_zk_if_ui_requires_key": "NDTwhOVeKbsXYyvqnmZk9jOwBXXz6KXEJLe4IJ2EjE0="
+  },
+  "north_seen": {
+    "ip": "192.168.4.147",
+    "rustdesk_21118": true,
+    "ollama_11434": true,
+    "api_31415": true
+  }
+}
