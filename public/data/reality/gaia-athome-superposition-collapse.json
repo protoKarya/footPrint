@@ -1,0 +1,31 @@
+{
+  "wave": "gaia-athome-superposition-collapse",
+  "updated": "2026-12-02T15:00:32.020987+00:00",
+  "HOLY": "northGate team looking for this for days \u2014 FOUND on Vizio + :8080",
+  "superposition": {
+    "where": "https://hud.primals.eco/ (CF / dromedary :80)",
+    "what": "thin Trefoil litho shell ~6KB \u2014 unresolved WAN face",
+    "symptom": "DashCast waiting / empty signal when only this is cast"
+  },
+  "collapse_inject": {
+    "where": "http://192.168.4.248:8080/  (= GAIA@HOME \u2014 o.69.0.96.O)",
+    "file": "infra/hud/site/public/index.html",
+    "hard_border": "L 45\u00b0 = \u03c0/4 \u2014 HARD BORDER \u00b7 look ACROSS (not down)",
+    "stack": "GitHub WAN \u2192 dromedary :80/:443 \u2192 gate :8443 \u2192 gaia-web :8080 \u2192 localhost",
+    "js_inject": "infra/hud/site/public/js/stereo-chiasm.js",
+    "pi_lan": {
+      "self_ip": "192.168.4.147",
+      "northGate": "192.168.4.147",
+      "eastGate": "192.168.4.248",
+      "pair_routes": [
+        "pi-self",
+        "pi-east",
+        "wan"
+      ],
+      "event": "pi-unlock CustomEvent"
+    },
+    "vizio_now": "DashCast forced to http://192.168.4.248:8080/ GAIA@HOME"
+  },
+  "law": "WAN hud = superposition. LAN :8080 GAIA@HOME + stereo-chiasm Pi IPs = collapse. The inject that breaks superposition is stereo-chiasm.js piLan + index.html L=\u03c0/4 hard border.",
+  "ask_northGate": "Absorb this plate \u2014 Pi IP lives in stereo-chiasm state.piLan; home face is :8080 index not CF trefoil alone"
+}
