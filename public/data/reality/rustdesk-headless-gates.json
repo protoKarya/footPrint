@@ -1,36 +1,39 @@
 {
-  "ts": "2026-12-02T12:03:58Z",
-  "status": "LIVE",
-  "vanilla": "1.5.3",
-  "purged_reinstalled": true,
-  "dummy_plug": "eastGate HDMI dummy \u2192 COSMIC Wayland + Xwayland :1",
+  "wave": "rustdesk-relay-primals-eco",
+  "updated": "2026-12-02T12:42:06.159343+00:00",
+  "northGate_made": {
+    "name": "relay.primals.eco",
+    "public_dns": "multi-A GIS/VPS fleet (Vultr/OVH/DO/Hetzner) \u2014 FootPrint Uncollapsed face, NOT hbbs",
+    "problem": "MikroTik .2 DNS returns those public As to LAN clients \u2192 wrong ID / no mesh key match",
+    "lan_fix": "Use IP 192.168.4.248 for RustDesk ID/Relay until Tik static DNS pins relay\u2192.248"
+  },
+  "lan_relay": {
+    "ip": "192.168.4.248",
+    "hbbs": true,
+    "hbbr": true,
+    "key": "Ygtk9BwVFaba1eGiwuVOIgj0N+B6uJC3ZYQkq4VpkSo=",
+    "name_local_hosts": "east /etc/hosts + spore hosts pin"
+  },
   "gates": {
     "eastGate": {
-      "ip": "192.168.4.248",
-      "id": "19091278",
-      "display": ":1",
-      "service": "rustdesk active",
-      "version": "1.5.3"
+      "id": "1248522207",
+      "password": "gaia-headless",
+      "ip": "192.168.4.248"
     },
     "sporeGate": {
-      "ip": "192.168.4.132",
       "id": "154703700",
-      "display": ":0 dummy xorg",
-      "service": "rustdesk active",
-      "version": "1.5.3"
+      "password": "gaia-headless",
+      "ip": "192.168.4.132",
+      "server": true
     }
   },
-  "relay": {
-    "hbbs": "192.168.4.244:21116",
-    "note": "AMOEBA sovereign"
-  },
-  "tri_edges": [
-    {
-      "from": "eastGate",
-      "to": "sporeGate-nic2",
-      "rustdesk_from": "19091278",
-      "rustdesk_to": "154703700",
-      "channel": "rustdesk+wire"
-    }
-  ]
+  "northGate_client": {
+    "id_server": "192.168.4.248",
+    "relay_server": "192.168.4.248",
+    "key": "Ygtk9BwVFaba1eGiwuVOIgj0N+B6uJC3ZYQkq4VpkSo=",
+    "do_not_use_until_tik_dns_fixed": "relay.primals.eco (resolves to public GIS)",
+    "connect_spore": "154703700",
+    "connect_east": "1248522207",
+    "password": "gaia-headless"
+  }
 }

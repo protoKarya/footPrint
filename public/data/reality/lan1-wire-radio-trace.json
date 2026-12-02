@@ -1,0 +1,110 @@
+{
+  "wave": "lan1-wire-radio-trace",
+  "updated": "2026-12-02T12:37:04.368945+00:00",
+  "thesis": "Flint2 = LAN1 basement ear (radio hop). Flint7 = midbrain garage L2 ghost (wire MAC, ICMP/admin dark). milkGate midbrain still dark.",
+  "wire": {
+    "path": "eastGate enp3s0 \u2194 MikroTik .2 \u2194 Flint2 .131 (basement) \u00b7 Flint7 .122 L2 only",
+    "alive": {
+      "mikrotik": {
+        "ip": "192.168.4.2",
+        "mac": "04:f4:1c:e6:7c:e8",
+        "rtt_ms": 0.3,
+        "role": "L2+DHCP/GW"
+      },
+      "flint2": {
+        "ip": "192.168.4.131",
+        "mac": "94:83:c4:e0:63:5a",
+        "rtt_ms": 0.58,
+        "role": "LAN1 basement AP ear \u00b7 Aperture+Black Mesa"
+      },
+      "flint7": {
+        "ip": "192.168.4.122",
+        "mac": "94:83:c4:ed:06:bb",
+        "rtt_ms": null,
+        "role": "midbrain garage \u00b7 L2 ARP/nmap only \u00b7 ports filtered",
+        "icmp": "dark",
+        "admin": "filtered"
+      },
+      "sporeGate": {
+        "ip": "192.168.4.132",
+        "rtt_ms": 0.23
+      },
+      "northGate": {
+        "ip": "192.168.4.147",
+        "rtt_ms": 0.33
+      },
+      "eastGate": {
+        "ip": "192.168.4.248",
+        "rtt_ms": 0.1
+      }
+    },
+    "dark": [
+      "192.168.4.1 GL-router",
+      "192.168.4.160 milkGate",
+      "192.168.4.111 omada"
+    ]
+  },
+  "radio": {
+    "flint2_aps": {
+      "Aperture Science": {
+        "band": "2.4",
+        "bssid": "02:76:0F:44:76:E1",
+        "chan": 8,
+        "east_rssi": 97,
+        "zk": "exoticpanda714"
+      },
+      "Black Mesa": {
+        "band": "5",
+        "bssid": "B6:E5:5B:4D:67:10",
+        "chan": 52,
+        "east_rssi": 63,
+        "zk": "exoticpanda714"
+      }
+    },
+    "flint2_stations": [
+      {
+        "mac": "C8:5E:A9:C9:6F:80",
+        "band": "5g",
+        "rssi_dbm": -42,
+        "who": "eastGate wlp"
+      },
+      {
+        "mac": "E0:BB:9E:D5:30:5A",
+        "band": "2g",
+        "rssi_dbm": -40,
+        "who": "IoT?"
+      },
+      {
+        "mac": "D4:80:8B:1B:9F:01",
+        "band": "2g",
+        "rssi_dbm": -29,
+        "who": "Epson ET-2400"
+      }
+    ],
+    "east_hears": [
+      {
+        "ssid": "Aperture Science",
+        "bssid": "02:76:0F:44:76:E1",
+        "signal": 97,
+        "note": "Flint2 basement \u2014 LOUD"
+      },
+      {
+        "ssid": "Black Mesa",
+        "bssid": "B6:E5:5B:4D:67:10",
+        "signal": 63,
+        "note": "Flint2 5G"
+      },
+      {
+        "ssid": "ATTypcbDbY",
+        "signal": 94,
+        "note": "ATT fog compare \u2014 not Gaia mesh"
+      }
+    ],
+    "flint7_radio": "not admin-reachable \u2014 cannot read its scan; L2 on Tik suggests wire presence in midbrain path"
+  },
+  "verdict": {
+    "lan1_full": "YES \u2014 Tik + Flint2 ear + gates (east/north/spore) on wire; mesh SSIDs live",
+    "midbrain_hop": "PARTIAL \u2014 Flint7 MAC on LAN (garage prior) but no ICMP/SSH; milkGate dark",
+    "compare": "wire RTT Flint2 ~0.5ms \u00b7 radio RSSI Aperture 97 from basement ear \u00b7 ATT still loud fog parallel"
+  }
+}

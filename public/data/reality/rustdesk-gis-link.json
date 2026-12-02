@@ -1,39 +1,15 @@
 {
-  "ts": "2026-12-02T12:03:58Z",
-  "wave": "rustdesk-gis-link",
-  "principle": "RustDesk desktop path \u00d7 FootPrint GIS pins \u00b7 further triangulate internal self",
-  "vanilla": "1.5.3",
-  "relay": {
-    "hbbs": "192.168.4.244:21116",
-    "note": "AMOEBA sovereign"
-  },
+  "updated": "2026-12-02T12:42:06.159343+00:00",
+  "relay": "192.168.4.248",
+  "key": "Ygtk9BwVFaba1eGiwuVOIgj0N+B6uJC3ZYQkq4VpkSo=",
   "peers": [
     {
       "gate": "eastGate",
-      "ip": "192.168.4.248",
-      "power": "on",
-      "rustdesk_id": "19091278",
-      "display": ":1 Xwayland+dummy HDMI",
-      "channel": "rustdesk"
+      "rustdesk_id": "1248522207"
     },
     {
-      "gate": "sporeGate-nic2",
-      "ip": "192.168.4.132",
-      "power": "on",
-      "rustdesk_id": "154703700",
-      "display": ":0 dummy xorg",
-      "channel": "rustdesk"
+      "gate": "sporeGate",
+      "rustdesk_id": "154703700"
     }
-  ],
-  "tri_edges": [
-    {
-      "from": "eastGate",
-      "to": "sporeGate-nic2",
-      "rustdesk_from": "19091278",
-      "rustdesk_to": "154703700",
-      "channel": "rustdesk+wire"
-    }
-  ],
-  "geojson": "/data/reality/lan-illuminate.geojson",
-  "password_hint": "permanent password set on reinstall (ask Gaia/Kevin)"
+  ]
 }
