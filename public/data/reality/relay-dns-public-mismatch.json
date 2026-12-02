@@ -1,0 +1,41 @@
+{
+  "wave": "relay-dns-public-mismatch",
+  "updated": "2026-12-02T12:53:37.802959+00:00",
+  "severity": "relay.primals.eco SHOULD already point at house RustDesk relay \u2014 PUBLIC does not",
+  "house_relay_public_ip": "162.226.225.148",
+  "house_hbbs_lan": "192.168.4.248",
+  "lan_dns": {
+    "via": [
+      "192.168.4.2",
+      "192.168.4.3"
+    ],
+    "relay.primals.eco": "192.168.4.248",
+    "status": "FIXED"
+  },
+  "public_dns": {
+    "relay.primals.eco": [
+      "155.138.203.137",
+      "40.160.96.29",
+      "108.160.128.29",
+      "2.28.141.35",
+      "170.64.190.68"
+    ],
+    "rustdesk.primals.eco": [
+      "104.21.65.179",
+      "172.67.165.73"
+    ],
+    "status": "WRONG \u2014 GIS/CF fleet, not house drip"
+  },
+  "api_blockers": [
+    "Porkbun INVALID_API_KEYS",
+    "Cloudflare invalid access token"
+  ],
+  "ask_northGate": "Set public A relay.primals.eco \u2192 162.226.225.148 only; leave GIS on other names",
+  "remoting_today_lan": {
+    "id_server": "relay.primals.eco",
+    "key": "Ygtk9BwVFaba1eGiwuVOIgj0N+B6uJC3ZYQkq4VpkSo=",
+    "spore": "154703700",
+    "east": "1593682214",
+    "password": "gaia-headless"
+  }
+}
