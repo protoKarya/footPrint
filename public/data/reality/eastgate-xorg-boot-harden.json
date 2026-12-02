@@ -1,0 +1,13 @@
+{
+  "wave": "eastgate-xorg-boot-harden",
+  "updated": "2026-12-02T14:08:11.175905+00:00",
+  "default": "Ubuntu on Xorg via gdm3 \u00b7 WaylandEnable=false \u00b7 autologin eastgate",
+  "cut": [
+    "cosmic-greeter DM",
+    "wayland-sessions Hidden",
+    "Cosmic not default"
+  ],
+  "restore": "/usr/local/sbin/gaia-session-restore-cosmic.sh then reboot",
+  "rustdesk": "Willis KEYLESS \u00b7 binds gdm Xorg seat",
+  "house_hbbs": "masked"
+}
