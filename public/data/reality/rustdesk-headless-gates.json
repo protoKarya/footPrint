@@ -1,6 +1,6 @@
 {
   "wave": "rustdesk-relay-primals-eco",
-  "updated": "2026-12-02T12:42:06.159343+00:00",
+  "updated": "2026-12-02T12:48:35.014844+00:00",
   "northGate_made": {
     "name": "relay.primals.eco",
     "public_dns": "multi-A GIS/VPS fleet (Vultr/OVH/DO/Hetzner) \u2014 FootPrint Uncollapsed face, NOT hbbs",
@@ -16,7 +16,7 @@
   },
   "gates": {
     "eastGate": {
-      "id": "1428671955",
+      "id": "1593682214",
       "password": "gaia-headless",
       "ip": "192.168.4.248"
     },
@@ -28,12 +28,18 @@
     }
   },
   "northGate_client": {
-    "id_server": "192.168.4.248",
-    "relay_server": "192.168.4.248",
+    "id_server": "relay.primals.eco",
+    "relay_server": "relay.primals.eco",
     "key": "Ygtk9BwVFaba1eGiwuVOIgj0N+B6uJC3ZYQkq4VpkSo=",
-    "do_not_use_until_tik_dns_fixed": "relay.primals.eco (resolves to public GIS)",
+    "fallback_ip": "192.168.4.248",
     "connect_spore": "154703700",
-    "connect_east": "1428671955",
+    "connect_east": "1593682214",
     "password": "gaia-headless"
+  },
+  "tik_split_dns": {
+    "device": "CRS310-8G+2S+ 192.168.4.2",
+    "fix": "static A relay.primals.eco (+primals family) \u2192 192.168.4.248",
+    "cause": "DNS hairpin \u2014 Tik forwarded public GIS multi-A for relay.primals.eco",
+    "aaaa_note": "public AAAA still exist upstream; prefer IPv4 / use .248 fallback"
   }
 }
