@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "name": "lan1-mountains",
   "meta": {
-    "ts": "2026-12-01T17:36:57Z",
+    "ts": "2026-12-02T11:59:26Z",
     "private": true,
     "privacy": "house-inner",
     "principle": "ENUMERATE \u00b7 TRIANGULATE 2D wire/radio \u00b7 OBLIQUE outer/inner \u00b7 ELEVATION = house relief",
@@ -13,8 +13,8 @@
       "attic": 5.5
     },
     "delta_z_main_minus_basement_m": 3.05,
-    "alive": 17,
-    "down": 9,
+    "alive": 16,
+    "down": 10,
     "inventory": 4,
     "alive_ids": [
       "att-modem",
@@ -28,7 +28,6 @@
       "northGate-alt",
       "sporeGate",
       "sporeGate-nic2",
-      "xbox",
       "firetv-a",
       "firetv-b",
       "vizio-basement",
@@ -37,6 +36,7 @@
     ],
     "down_ids": [
       "gl-lan-face",
+      "xbox",
       "xbox-att-stale",
       "epson-et2400",
       "graftGate",
@@ -98,13 +98,13 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 1.165,
-          "min_ms": 0.801,
-          "max_ms": 1.53,
+          "avg_ms": 2.96,
+          "min_ms": 1.31,
+          "max_ms": 4.61,
           "loss_pct": 0
         },
         "radio": null,
-        "rtt_path_m_est": 4.0,
+        "rtt_path_m_est": 9.38,
         "xy_m": [
           2.0,
           6.5
@@ -112,7 +112,7 @@
         "note": "main floor ABOVE basement \u00b7 public IP erupts here",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -141,13 +141,13 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 3.23,
-          "min_ms": 2.77,
-          "max_ms": 3.69,
+          "avg_ms": 4.26,
+          "min_ms": 3.27,
+          "max_ms": 5.25,
           "loss_pct": 0
         },
         "radio": null,
-        "rtt_path_m_est": 10.19,
+        "rtt_path_m_est": 13.28,
         "xy_m": [
           1.5,
           5.8
@@ -155,7 +155,7 @@
         "note": "wired to ATT on main floor \u00b7 Gaia .4.1 face currently dark",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -196,7 +196,7 @@
         "note": "expected Gaia gateway \u00b7 DOWN after ATT reboot",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -242,7 +242,7 @@
         "note": "main-floor Flint radio \u00b7 tether end A",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -288,7 +288,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -328,7 +328,7 @@
         "note": "weaker ear \u00b7 may be basement/other end",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -357,13 +357,13 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.217,
-          "min_ms": 0.196,
-          "max_ms": 0.239,
+          "avg_ms": 0.315,
+          "min_ms": 0.282,
+          "max_ms": 0.348,
           "loss_pct": 0
         },
         "radio": null,
-        "rtt_path_m_est": 1.15,
+        "rtt_path_m_est": 1.45,
         "xy_m": [
           0.0,
           0.0
@@ -371,7 +371,7 @@
         "note": "LAN1 backbone \u00b7 basement floor",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -412,7 +412,7 @@
         "note": "holds public IP via ATT IP Passthrough \u00b7 basement",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -441,9 +441,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.03,
-          "min_ms": 0.023,
-          "max_ms": 0.037,
+          "avg_ms": 0.051,
+          "min_ms": 0.041,
+          "max_ms": 0.06,
           "loss_pct": 0
         },
         "radio": null,
@@ -455,7 +455,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -484,13 +484,13 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.324,
-          "min_ms": 0.304,
-          "max_ms": 0.343,
+          "avg_ms": 0.255,
+          "min_ms": 0.232,
+          "max_ms": 0.277,
           "loss_pct": 0
         },
         "radio": null,
-        "rtt_path_m_est": 1.47,
+        "rtt_path_m_est": 1.27,
         "xy_m": [
           2.5,
           -1.5
@@ -498,7 +498,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -527,13 +527,13 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 2.02,
-          "min_ms": 1.62,
-          "max_ms": 2.42,
+          "avg_ms": 0.391,
+          "min_ms": 0.356,
+          "max_ms": 0.426,
           "loss_pct": 0
         },
         "radio": null,
-        "rtt_path_m_est": 6.56,
+        "rtt_path_m_est": 1.67,
         "xy_m": [
           2.7,
           -1.3
@@ -541,7 +541,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -570,13 +570,13 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.292,
-          "min_ms": 0.268,
-          "max_ms": 0.317,
+          "avg_ms": 0.24,
+          "min_ms": 0.22,
+          "max_ms": 0.26,
           "loss_pct": 0
         },
         "radio": null,
-        "rtt_path_m_est": 1.38,
+        "rtt_path_m_est": 1.22,
         "xy_m": [
           -2.0,
           0.8
@@ -584,7 +584,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -613,13 +613,13 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.303,
-          "min_ms": 0.179,
-          "max_ms": 0.428,
+          "avg_ms": 0.188,
+          "min_ms": 0.162,
+          "max_ms": 0.214,
           "loss_pct": 0
         },
         "radio": null,
-        "rtt_path_m_est": 1.41,
+        "rtt_path_m_est": 1.06,
         "xy_m": [
           -2.2,
           1.0
@@ -627,7 +627,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -646,23 +646,21 @@
         "role": "iot-console",
         "node_kind": "iot",
         "ip": "192.168.4.123",
-        "mac": "a8:8c:3e:a0:59:3a",
+        "mac": null,
         "house": "h1",
         "floor": "basement",
         "z_m": 0.0,
         "landform": "caldera",
         "colorLock": "cyan",
         "media": "ethernet",
-        "alive": true,
+        "alive": false,
         "ping": {
-          "alive": true,
-          "avg_ms": 0.613,
-          "min_ms": 0.488,
-          "max_ms": 0.739,
-          "loss_pct": 0
+          "alive": false,
+          "avg_ms": null,
+          "loss_pct": 100
         },
         "radio": null,
-        "rtt_path_m_est": 2.34,
+        "rtt_path_m_est": null,
         "xy_m": [
           1.5,
           -2.5
@@ -670,7 +668,7 @@
         "note": "Microsoft OUI a8:8c:3e \u00b7 UPnP client \u00b7 Open NAT needs CRS309 IGD",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -711,7 +709,7 @@
         "note": "ATT remembers \u00b7 currently off on ATT LAN",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -740,13 +738,13 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 6.03,
-          "min_ms": 5.13,
-          "max_ms": 6.93,
+          "avg_ms": 7.52,
+          "min_ms": 4.24,
+          "max_ms": 10.8,
           "loss_pct": 0
         },
         "radio": null,
-        "rtt_path_m_est": 18.59,
+        "rtt_path_m_est": 23.06,
         "xy_m": [
           -1.0,
           4.0
@@ -754,7 +752,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -783,9 +781,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 50.395,
-          "min_ms": 4.49,
-          "max_ms": 96.3,
+          "avg_ms": 51.46,
+          "min_ms": 3.52,
+          "max_ms": 99.4,
           "loss_pct": 0
         },
         "radio": null,
@@ -797,7 +795,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -826,13 +824,13 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 5.47,
-          "min_ms": 4.02,
-          "max_ms": 6.92,
+          "avg_ms": 3.93,
+          "min_ms": 3.71,
+          "max_ms": 4.15,
           "loss_pct": 0
         },
         "radio": null,
-        "rtt_path_m_est": 16.91,
+        "rtt_path_m_est": 12.29,
         "xy_m": [
           -0.5,
           -3.0
@@ -840,7 +838,7 @@
         "note": "mDNS name literally 'Basement' \u00b7 CastTV.local / Sony BDP share",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -880,7 +878,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -920,7 +918,7 @@
         "note": "not advertising on mDNS/ATT ON this pulse \u00b7 known house IoT",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -960,7 +958,7 @@
         "note": "not advertising this pulse \u00b7 known house IoT",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -1001,7 +999,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -1042,7 +1040,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -1083,7 +1081,7 @@
         "note": "mounted display \u00b7 currently dark",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -1124,7 +1122,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -1165,7 +1163,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -1206,7 +1204,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -1235,9 +1233,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.031,
-          "min_ms": 0.031,
-          "max_ms": 0.031,
+          "avg_ms": 0.036,
+          "min_ms": 0.033,
+          "max_ms": 0.039,
           "loss_pct": 0
         },
         "radio": null,
@@ -1249,7 +1247,7 @@
         "note": "radio climb toward main-floor ATT",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -1290,7 +1288,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -1319,9 +1317,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 58.055,
-          "min_ms": 8.11,
-          "max_ms": 108.0,
+          "avg_ms": 24.655,
+          "min_ms": 7.41,
+          "max_ms": 41.9,
           "loss_pct": 0
         },
         "radio": null,
@@ -1333,7 +1331,7 @@
         "note": null,
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:36:57Z"
+        "illuminated_at": "2026-12-02T11:59:26Z"
       }
     },
     {
@@ -1358,9 +1356,9 @@
         "channel": "radio",
         "from_id": "att-modem",
         "to_id": "gl-mt6000",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 3.23,
-        "path_m_est": 7.09,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 4.26,
+        "path_m_est": 11.33,
         "floor_a": "main",
         "floor_b": "main",
         "private": true
@@ -1388,9 +1386,9 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "crs310",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 0.217,
-        "path_m_est": 2.57,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 0.315,
+        "path_m_est": 5.41,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1418,9 +1416,9 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "crs309",
-        "rtt_a_ms": 1.165,
+        "rtt_a_ms": 2.96,
         "rtt_b_ms": null,
-        "path_m_est": 2.25,
+        "path_m_est": 4.94,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1448,9 +1446,9 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "eastGate",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 0.03,
-        "path_m_est": 2.29,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 0.051,
+        "path_m_est": 5.02,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1478,9 +1476,9 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "northGate",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 0.324,
-        "path_m_est": 2.73,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 0.255,
+        "path_m_est": 5.32,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1508,9 +1506,9 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 2.02,
-        "path_m_est": 5.28,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 0.391,
+        "path_m_est": 5.53,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1538,9 +1536,9 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "sporeGate",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 0.292,
-        "path_m_est": 2.69,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 0.24,
+        "path_m_est": 5.3,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1568,39 +1566,9 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 0.303,
-        "path_m_est": 2.7,
-        "floor_a": "main",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.5431836097561,
-            42.68861469022637
-          ],
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-att-modem__xbox",
-        "name": "att-modem \u2194 xbox",
-        "kind": "lan1-wire-2d",
-        "channel": "mixed",
-        "from_id": "att-modem",
-        "to_id": "xbox",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 0.613,
-        "path_m_est": 3.17,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 0.188,
+        "path_m_est": 5.22,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1628,9 +1596,9 @@
         "channel": "radio",
         "from_id": "att-modem",
         "to_id": "firetv-a",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 6.03,
-        "path_m_est": 11.29,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 7.52,
+        "path_m_est": 16.22,
         "floor_a": "main",
         "floor_b": "main",
         "private": true
@@ -1658,8 +1626,8 @@
         "channel": "radio",
         "from_id": "att-modem",
         "to_id": "firetv-b",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 50.395,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 51.46,
         "path_m_est": 24.5,
         "floor_a": "main",
         "floor_b": "main",
@@ -1688,9 +1656,9 @@
         "channel": "radio",
         "from_id": "att-modem",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 5.47,
-        "path_m_est": 10.45,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 3.93,
+        "path_m_est": 10.84,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1718,9 +1686,9 @@
         "channel": "radio",
         "from_id": "att-modem",
         "to_id": "eastgate-wifi",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 0.031,
-        "path_m_est": 2.29,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 0.036,
+        "path_m_est": 4.99,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1748,8 +1716,8 @@
         "channel": "radio",
         "from_id": "att-modem",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 1.165,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 2.96,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "main",
         "floor_b": "basement",
@@ -1778,9 +1746,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000",
         "to_id": "crs310",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 0.217,
-        "path_m_est": 5.67,
+        "rtt_a_ms": 4.26,
+        "rtt_b_ms": 0.315,
+        "path_m_est": 7.36,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1808,9 +1776,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000",
         "to_id": "crs309",
-        "rtt_a_ms": 3.23,
+        "rtt_a_ms": 4.26,
         "rtt_b_ms": null,
-        "path_m_est": 5.34,
+        "path_m_est": 6.89,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1838,9 +1806,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000",
         "to_id": "eastGate",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 0.03,
-        "path_m_est": 5.39,
+        "rtt_a_ms": 4.26,
+        "rtt_b_ms": 0.051,
+        "path_m_est": 6.97,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1868,9 +1836,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000",
         "to_id": "northGate",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 0.324,
-        "path_m_est": 5.83,
+        "rtt_a_ms": 4.26,
+        "rtt_b_ms": 0.255,
+        "path_m_est": 7.27,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1898,9 +1866,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 2.02,
-        "path_m_est": 8.38,
+        "rtt_a_ms": 4.26,
+        "rtt_b_ms": 0.391,
+        "path_m_est": 7.48,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1928,9 +1896,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000",
         "to_id": "sporeGate",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 0.292,
-        "path_m_est": 5.78,
+        "rtt_a_ms": 4.26,
+        "rtt_b_ms": 0.24,
+        "path_m_est": 7.25,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -1958,39 +1926,9 @@
         "channel": "wire",
         "from_id": "gl-mt6000",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 0.303,
-        "path_m_est": 5.8,
-        "floor_a": "main",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54318970731708,
-            42.68860840204815
-          ],
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-gl-mt6000__xbox",
-        "name": "gl-mt6000 \u2194 xbox",
-        "kind": "lan1-wire-2d",
-        "channel": "wire",
-        "from_id": "gl-mt6000",
-        "to_id": "xbox",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 0.613,
-        "path_m_est": 6.26,
+        "rtt_a_ms": 4.26,
+        "rtt_b_ms": 0.188,
+        "path_m_est": 7.17,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -2018,9 +1956,9 @@
         "channel": "radio",
         "from_id": "gl-mt6000",
         "to_id": "firetv-a",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 6.03,
-        "path_m_est": 14.39,
+        "rtt_a_ms": 4.26,
+        "rtt_b_ms": 7.52,
+        "path_m_est": 18.17,
         "floor_a": "main",
         "floor_b": "main",
         "private": true
@@ -2048,8 +1986,8 @@
         "channel": "radio",
         "from_id": "gl-mt6000",
         "to_id": "firetv-b",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 50.395,
+        "rtt_a_ms": 4.26,
+        "rtt_b_ms": 51.46,
         "path_m_est": 24.5,
         "floor_a": "main",
         "floor_b": "main",
@@ -2078,9 +2016,9 @@
         "channel": "radio",
         "from_id": "gl-mt6000",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 5.47,
-        "path_m_est": 13.55,
+        "rtt_a_ms": 4.26,
+        "rtt_b_ms": 3.93,
+        "path_m_est": 12.79,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -2108,9 +2046,9 @@
         "channel": "radio",
         "from_id": "gl-mt6000",
         "to_id": "eastgate-wifi",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 0.031,
-        "path_m_est": 5.39,
+        "rtt_a_ms": 4.26,
+        "rtt_b_ms": 0.036,
+        "path_m_est": 6.94,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -2138,8 +2076,8 @@
         "channel": "radio",
         "from_id": "gl-mt6000",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 3.23,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 4.26,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "main",
         "floor_b": "basement",
@@ -2168,9 +2106,9 @@
         "channel": "wire",
         "from_id": "crs310",
         "to_id": "crs309",
-        "rtt_a_ms": 0.217,
+        "rtt_a_ms": 0.315,
         "rtt_b_ms": null,
-        "path_m_est": 0.83,
+        "path_m_est": 0.97,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2198,9 +2136,9 @@
         "channel": "wire",
         "from_id": "crs310",
         "to_id": "eastGate",
-        "rtt_a_ms": 0.217,
-        "rtt_b_ms": 0.03,
-        "path_m_est": 0.87,
+        "rtt_a_ms": 0.315,
+        "rtt_b_ms": 0.051,
+        "path_m_est": 1.05,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2228,9 +2166,9 @@
         "channel": "wire",
         "from_id": "crs310",
         "to_id": "northGate",
-        "rtt_a_ms": 0.217,
-        "rtt_b_ms": 0.324,
-        "path_m_est": 1.31,
+        "rtt_a_ms": 0.315,
+        "rtt_b_ms": 0.255,
+        "path_m_est": 1.35,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2258,9 +2196,9 @@
         "channel": "wire",
         "from_id": "crs310",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 0.217,
-        "rtt_b_ms": 2.02,
-        "path_m_est": 3.86,
+        "rtt_a_ms": 0.315,
+        "rtt_b_ms": 0.391,
+        "path_m_est": 1.56,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2288,9 +2226,9 @@
         "channel": "wire",
         "from_id": "crs310",
         "to_id": "sporeGate",
-        "rtt_a_ms": 0.217,
-        "rtt_b_ms": 0.292,
-        "path_m_est": 1.26,
+        "rtt_a_ms": 0.315,
+        "rtt_b_ms": 0.24,
+        "path_m_est": 1.33,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2318,39 +2256,9 @@
         "channel": "wire",
         "from_id": "crs310",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.217,
-        "rtt_b_ms": 0.303,
-        "path_m_est": 1.28,
-        "floor_a": "basement",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.543208,
-            42.6885563
-          ],
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-crs310__xbox",
-        "name": "crs310 \u2194 xbox",
-        "kind": "lan1-wire-2d",
-        "channel": "wire",
-        "from_id": "crs310",
-        "to_id": "xbox",
-        "rtt_a_ms": 0.217,
-        "rtt_b_ms": 0.613,
-        "path_m_est": 1.74,
+        "rtt_a_ms": 0.315,
+        "rtt_b_ms": 0.188,
+        "path_m_est": 1.25,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2378,9 +2286,9 @@
         "channel": "mixed",
         "from_id": "crs310",
         "to_id": "firetv-a",
-        "rtt_a_ms": 0.217,
-        "rtt_b_ms": 6.03,
-        "path_m_est": 9.87,
+        "rtt_a_ms": 0.315,
+        "rtt_b_ms": 7.52,
+        "path_m_est": 12.25,
         "floor_a": "basement",
         "floor_b": "main",
         "private": true
@@ -2408,8 +2316,8 @@
         "channel": "mixed",
         "from_id": "crs310",
         "to_id": "firetv-b",
-        "rtt_a_ms": 0.217,
-        "rtt_b_ms": 50.395,
+        "rtt_a_ms": 0.315,
+        "rtt_b_ms": 51.46,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "main",
@@ -2438,9 +2346,9 @@
         "channel": "mixed",
         "from_id": "crs310",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 0.217,
-        "rtt_b_ms": 5.47,
-        "path_m_est": 9.03,
+        "rtt_a_ms": 0.315,
+        "rtt_b_ms": 3.93,
+        "path_m_est": 6.87,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2468,9 +2376,9 @@
         "channel": "mixed",
         "from_id": "crs310",
         "to_id": "eastgate-wifi",
-        "rtt_a_ms": 0.217,
-        "rtt_b_ms": 0.031,
-        "path_m_est": 0.87,
+        "rtt_a_ms": 0.315,
+        "rtt_b_ms": 0.036,
+        "path_m_est": 1.03,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2498,8 +2406,8 @@
         "channel": "mixed",
         "from_id": "crs310",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 0.217,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 0.315,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "basement",
@@ -2529,7 +2437,7 @@
         "from_id": "crs309",
         "to_id": "eastGate",
         "rtt_a_ms": null,
-        "rtt_b_ms": 0.03,
+        "rtt_b_ms": 0.051,
         "path_m_est": 0.65,
         "floor_a": "basement",
         "floor_b": "basement",
@@ -2559,8 +2467,8 @@
         "from_id": "crs309",
         "to_id": "northGate",
         "rtt_a_ms": null,
-        "rtt_b_ms": 0.324,
-        "path_m_est": 0.99,
+        "rtt_b_ms": 0.255,
+        "path_m_est": 0.88,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2589,8 +2497,8 @@
         "from_id": "crs309",
         "to_id": "northGate-alt",
         "rtt_a_ms": null,
-        "rtt_b_ms": 2.02,
-        "path_m_est": 3.53,
+        "rtt_b_ms": 0.391,
+        "path_m_est": 1.09,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2619,8 +2527,8 @@
         "from_id": "crs309",
         "to_id": "sporeGate",
         "rtt_a_ms": null,
-        "rtt_b_ms": 0.292,
-        "path_m_est": 0.94,
+        "rtt_b_ms": 0.24,
+        "path_m_est": 0.86,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2649,38 +2557,8 @@
         "from_id": "crs309",
         "to_id": "sporeGate-nic2",
         "rtt_a_ms": null,
-        "rtt_b_ms": 0.303,
-        "path_m_est": 0.95,
-        "floor_a": "basement",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54319824390245,
-            42.6885598932447
-          ],
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-crs309__xbox",
-        "name": "crs309 \u2194 xbox",
-        "kind": "lan1-wire-2d",
-        "channel": "wire",
-        "from_id": "crs309",
-        "to_id": "xbox",
-        "rtt_a_ms": null,
-        "rtt_b_ms": 0.613,
-        "path_m_est": 1.42,
+        "rtt_b_ms": 0.188,
+        "path_m_est": 0.78,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2709,8 +2587,8 @@
         "from_id": "crs309",
         "to_id": "firetv-a",
         "rtt_a_ms": null,
-        "rtt_b_ms": 6.03,
-        "path_m_est": 9.54,
+        "rtt_b_ms": 7.52,
+        "path_m_est": 11.78,
         "floor_a": "basement",
         "floor_b": "main",
         "private": true
@@ -2739,7 +2617,7 @@
         "from_id": "crs309",
         "to_id": "firetv-b",
         "rtt_a_ms": null,
-        "rtt_b_ms": 50.395,
+        "rtt_b_ms": 51.46,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "main",
@@ -2769,8 +2647,8 @@
         "from_id": "crs309",
         "to_id": "vizio-basement",
         "rtt_a_ms": null,
-        "rtt_b_ms": 5.47,
-        "path_m_est": 8.71,
+        "rtt_b_ms": 3.93,
+        "path_m_est": 6.4,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2799,7 +2677,7 @@
         "from_id": "crs309",
         "to_id": "eastgate-wifi",
         "rtt_a_ms": null,
-        "rtt_b_ms": 0.031,
+        "rtt_b_ms": 0.036,
         "path_m_est": 0.65,
         "floor_a": "basement",
         "floor_b": "basement",
@@ -2829,7 +2707,7 @@
         "from_id": "crs309",
         "to_id": "spore-wifi",
         "rtt_a_ms": null,
-        "rtt_b_ms": 58.055,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "basement",
@@ -2858,9 +2736,9 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "northGate",
-        "rtt_a_ms": 0.03,
-        "rtt_b_ms": 0.324,
-        "path_m_est": 1.03,
+        "rtt_a_ms": 0.051,
+        "rtt_b_ms": 0.255,
+        "path_m_est": 0.96,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2888,9 +2766,9 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 0.03,
-        "rtt_b_ms": 2.02,
-        "path_m_est": 3.57,
+        "rtt_a_ms": 0.051,
+        "rtt_b_ms": 0.391,
+        "path_m_est": 1.16,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2918,9 +2796,9 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "sporeGate",
-        "rtt_a_ms": 0.03,
-        "rtt_b_ms": 0.292,
-        "path_m_est": 0.98,
+        "rtt_a_ms": 0.051,
+        "rtt_b_ms": 0.24,
+        "path_m_est": 0.94,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -2948,39 +2826,9 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.03,
-        "rtt_b_ms": 0.303,
-        "path_m_est": 1.0,
-        "floor_a": "basement",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54322263414635,
-            42.68855091013295
-          ],
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-eastGate__xbox",
-        "name": "eastGate \u2194 xbox",
-        "kind": "lan1-wire-2d",
-        "channel": "wire",
-        "from_id": "eastGate",
-        "to_id": "xbox",
-        "rtt_a_ms": 0.03,
-        "rtt_b_ms": 0.613,
-        "path_m_est": 1.46,
+        "rtt_a_ms": 0.051,
+        "rtt_b_ms": 0.188,
+        "path_m_est": 0.86,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3008,9 +2856,9 @@
         "channel": "mixed",
         "from_id": "eastGate",
         "to_id": "firetv-a",
-        "rtt_a_ms": 0.03,
-        "rtt_b_ms": 6.03,
-        "path_m_est": 9.59,
+        "rtt_a_ms": 0.051,
+        "rtt_b_ms": 7.52,
+        "path_m_est": 11.86,
         "floor_a": "basement",
         "floor_b": "main",
         "private": true
@@ -3038,8 +2886,8 @@
         "channel": "mixed",
         "from_id": "eastGate",
         "to_id": "firetv-b",
-        "rtt_a_ms": 0.03,
-        "rtt_b_ms": 50.395,
+        "rtt_a_ms": 0.051,
+        "rtt_b_ms": 51.46,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "main",
@@ -3068,9 +2916,9 @@
         "channel": "mixed",
         "from_id": "eastGate",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 0.03,
-        "rtt_b_ms": 5.47,
-        "path_m_est": 8.75,
+        "rtt_a_ms": 0.051,
+        "rtt_b_ms": 3.93,
+        "path_m_est": 6.47,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3098,8 +2946,8 @@
         "channel": "mixed",
         "from_id": "eastGate",
         "to_id": "eastgate-wifi",
-        "rtt_a_ms": 0.03,
-        "rtt_b_ms": 0.031,
+        "rtt_a_ms": 0.051,
+        "rtt_b_ms": 0.036,
         "path_m_est": 0.65,
         "floor_a": "basement",
         "floor_b": "basement",
@@ -3128,8 +2976,8 @@
         "channel": "mixed",
         "from_id": "eastGate",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 0.03,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 0.051,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "basement",
@@ -3158,9 +3006,9 @@
         "channel": "wire",
         "from_id": "northGate",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 0.324,
-        "rtt_b_ms": 2.02,
-        "path_m_est": 4.02,
+        "rtt_a_ms": 0.255,
+        "rtt_b_ms": 0.391,
+        "path_m_est": 1.47,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3188,9 +3036,9 @@
         "channel": "wire",
         "from_id": "northGate",
         "to_id": "sporeGate",
-        "rtt_a_ms": 0.324,
-        "rtt_b_ms": 0.292,
-        "path_m_est": 1.42,
+        "rtt_a_ms": 0.255,
+        "rtt_b_ms": 0.24,
+        "path_m_est": 1.24,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3218,39 +3066,9 @@
         "channel": "wire",
         "from_id": "northGate",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.324,
-        "rtt_b_ms": 0.303,
-        "path_m_est": 1.44,
-        "floor_a": "basement",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54317751219513,
-            42.68854282533238
-          ],
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-northGate__xbox",
-        "name": "northGate \u2194 xbox",
-        "kind": "lan1-wire-2d",
-        "channel": "wire",
-        "from_id": "northGate",
-        "to_id": "xbox",
-        "rtt_a_ms": 0.324,
-        "rtt_b_ms": 0.613,
-        "path_m_est": 1.91,
+        "rtt_a_ms": 0.255,
+        "rtt_b_ms": 0.188,
+        "path_m_est": 1.16,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3278,9 +3096,9 @@
         "channel": "mixed",
         "from_id": "northGate",
         "to_id": "firetv-a",
-        "rtt_a_ms": 0.324,
-        "rtt_b_ms": 6.03,
-        "path_m_est": 10.03,
+        "rtt_a_ms": 0.255,
+        "rtt_b_ms": 7.52,
+        "path_m_est": 12.16,
         "floor_a": "basement",
         "floor_b": "main",
         "private": true
@@ -3308,8 +3126,8 @@
         "channel": "mixed",
         "from_id": "northGate",
         "to_id": "firetv-b",
-        "rtt_a_ms": 0.324,
-        "rtt_b_ms": 50.395,
+        "rtt_a_ms": 0.255,
+        "rtt_b_ms": 51.46,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "main",
@@ -3338,9 +3156,9 @@
         "channel": "mixed",
         "from_id": "northGate",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 0.324,
-        "rtt_b_ms": 5.47,
-        "path_m_est": 9.19,
+        "rtt_a_ms": 0.255,
+        "rtt_b_ms": 3.93,
+        "path_m_est": 6.78,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3368,9 +3186,9 @@
         "channel": "mixed",
         "from_id": "northGate",
         "to_id": "eastgate-wifi",
-        "rtt_a_ms": 0.324,
-        "rtt_b_ms": 0.031,
-        "path_m_est": 1.03,
+        "rtt_a_ms": 0.255,
+        "rtt_b_ms": 0.036,
+        "path_m_est": 0.94,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3398,8 +3216,8 @@
         "channel": "mixed",
         "from_id": "northGate",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 0.324,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 0.255,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "basement",
@@ -3428,9 +3246,9 @@
         "channel": "wire",
         "from_id": "northGate-alt",
         "to_id": "sporeGate",
-        "rtt_a_ms": 2.02,
-        "rtt_b_ms": 0.292,
-        "path_m_est": 3.97,
+        "rtt_a_ms": 0.391,
+        "rtt_b_ms": 0.24,
+        "path_m_est": 1.45,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3458,39 +3276,9 @@
         "channel": "wire",
         "from_id": "northGate-alt",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 2.02,
-        "rtt_b_ms": 0.303,
-        "path_m_est": 3.98,
-        "floor_a": "basement",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54317507317074,
-            42.688544621954726
-          ],
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-northGate-alt__xbox",
-        "name": "northGate-alt \u2194 xbox",
-        "kind": "lan1-wire-2d",
-        "channel": "wire",
-        "from_id": "northGate-alt",
-        "to_id": "xbox",
-        "rtt_a_ms": 2.02,
-        "rtt_b_ms": 0.613,
-        "path_m_est": 4.45,
+        "rtt_a_ms": 0.391,
+        "rtt_b_ms": 0.188,
+        "path_m_est": 1.37,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3518,9 +3306,9 @@
         "channel": "mixed",
         "from_id": "northGate-alt",
         "to_id": "firetv-a",
-        "rtt_a_ms": 2.02,
-        "rtt_b_ms": 6.03,
-        "path_m_est": 12.58,
+        "rtt_a_ms": 0.391,
+        "rtt_b_ms": 7.52,
+        "path_m_est": 12.37,
         "floor_a": "basement",
         "floor_b": "main",
         "private": true
@@ -3548,8 +3336,8 @@
         "channel": "mixed",
         "from_id": "northGate-alt",
         "to_id": "firetv-b",
-        "rtt_a_ms": 2.02,
-        "rtt_b_ms": 50.395,
+        "rtt_a_ms": 0.391,
+        "rtt_b_ms": 51.46,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "main",
@@ -3578,9 +3366,9 @@
         "channel": "mixed",
         "from_id": "northGate-alt",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 2.02,
-        "rtt_b_ms": 5.47,
-        "path_m_est": 11.73,
+        "rtt_a_ms": 0.391,
+        "rtt_b_ms": 3.93,
+        "path_m_est": 6.98,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3608,9 +3396,9 @@
         "channel": "mixed",
         "from_id": "northGate-alt",
         "to_id": "eastgate-wifi",
-        "rtt_a_ms": 2.02,
-        "rtt_b_ms": 0.031,
-        "path_m_est": 3.58,
+        "rtt_a_ms": 0.391,
+        "rtt_b_ms": 0.036,
+        "path_m_est": 1.14,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3638,8 +3426,8 @@
         "channel": "mixed",
         "from_id": "northGate-alt",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 2.02,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 0.391,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "basement",
@@ -3668,39 +3456,9 @@
         "channel": "wire",
         "from_id": "sporeGate",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.292,
-        "rtt_b_ms": 0.303,
-        "path_m_est": 1.39,
-        "floor_a": "basement",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54323239024392,
-            42.6885634864894
-          ],
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-sporeGate__xbox",
-        "name": "sporeGate \u2194 xbox",
-        "kind": "lan1-wire-2d",
-        "channel": "wire",
-        "from_id": "sporeGate",
-        "to_id": "xbox",
-        "rtt_a_ms": 0.292,
-        "rtt_b_ms": 0.613,
-        "path_m_est": 1.86,
+        "rtt_a_ms": 0.24,
+        "rtt_b_ms": 0.188,
+        "path_m_est": 1.14,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3728,9 +3486,9 @@
         "channel": "mixed",
         "from_id": "sporeGate",
         "to_id": "firetv-a",
-        "rtt_a_ms": 0.292,
-        "rtt_b_ms": 6.03,
-        "path_m_est": 9.98,
+        "rtt_a_ms": 0.24,
+        "rtt_b_ms": 7.52,
+        "path_m_est": 12.14,
         "floor_a": "basement",
         "floor_b": "main",
         "private": true
@@ -3758,8 +3516,8 @@
         "channel": "mixed",
         "from_id": "sporeGate",
         "to_id": "firetv-b",
-        "rtt_a_ms": 0.292,
-        "rtt_b_ms": 50.395,
+        "rtt_a_ms": 0.24,
+        "rtt_b_ms": 51.46,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "main",
@@ -3788,9 +3546,9 @@
         "channel": "mixed",
         "from_id": "sporeGate",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 0.292,
-        "rtt_b_ms": 5.47,
-        "path_m_est": 9.14,
+        "rtt_a_ms": 0.24,
+        "rtt_b_ms": 3.93,
+        "path_m_est": 6.75,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3818,9 +3576,9 @@
         "channel": "mixed",
         "from_id": "sporeGate",
         "to_id": "eastgate-wifi",
-        "rtt_a_ms": 0.292,
-        "rtt_b_ms": 0.031,
-        "path_m_est": 0.98,
+        "rtt_a_ms": 0.24,
+        "rtt_b_ms": 0.036,
+        "path_m_est": 0.91,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3848,39 +3606,9 @@
         "channel": "mixed",
         "from_id": "sporeGate",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 0.292,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 0.24,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
-        "floor_a": "basement",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.5432348292683,
-            42.68856528311175
-          ],
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-sporeGate-nic2__xbox",
-        "name": "sporeGate-nic2 \u2194 xbox",
-        "kind": "lan1-wire-2d",
-        "channel": "wire",
-        "from_id": "sporeGate-nic2",
-        "to_id": "xbox",
-        "rtt_a_ms": 0.303,
-        "rtt_b_ms": 0.613,
-        "path_m_est": 1.87,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3908,9 +3636,9 @@
         "channel": "mixed",
         "from_id": "sporeGate-nic2",
         "to_id": "firetv-a",
-        "rtt_a_ms": 0.303,
-        "rtt_b_ms": 6.03,
-        "path_m_est": 10.0,
+        "rtt_a_ms": 0.188,
+        "rtt_b_ms": 7.52,
+        "path_m_est": 12.06,
         "floor_a": "basement",
         "floor_b": "main",
         "private": true
@@ -3938,8 +3666,8 @@
         "channel": "mixed",
         "from_id": "sporeGate-nic2",
         "to_id": "firetv-b",
-        "rtt_a_ms": 0.303,
-        "rtt_b_ms": 50.395,
+        "rtt_a_ms": 0.188,
+        "rtt_b_ms": 51.46,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "main",
@@ -3968,9 +3696,9 @@
         "channel": "mixed",
         "from_id": "sporeGate-nic2",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 0.303,
-        "rtt_b_ms": 5.47,
-        "path_m_est": 9.16,
+        "rtt_a_ms": 0.188,
+        "rtt_b_ms": 3.93,
+        "path_m_est": 6.68,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -3998,9 +3726,9 @@
         "channel": "mixed",
         "from_id": "sporeGate-nic2",
         "to_id": "eastgate-wifi",
-        "rtt_a_ms": 0.303,
-        "rtt_b_ms": 0.031,
-        "path_m_est": 1.0,
+        "rtt_a_ms": 0.188,
+        "rtt_b_ms": 0.036,
+        "path_m_est": 0.84,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -4028,158 +3756,8 @@
         "channel": "mixed",
         "from_id": "sporeGate-nic2",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 0.303,
-        "rtt_b_ms": 58.055,
-        "path_m_est": 24.5,
-        "floor_a": "basement",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ],
-          [
-            -84.54322019512196,
-            42.688592232447
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-xbox__firetv-a",
-        "name": "xbox \u2194 firetv-a",
-        "kind": "lan1-wire-2d",
-        "channel": "mixed",
-        "from_id": "xbox",
-        "to_id": "firetv-a",
-        "rtt_a_ms": 0.613,
-        "rtt_b_ms": 6.03,
-        "path_m_est": 10.46,
-        "floor_a": "basement",
-        "floor_b": "main",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ],
-          [
-            -84.54317141463416,
-            42.68859402906935
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-xbox__firetv-b",
-        "name": "xbox \u2194 firetv-b",
-        "kind": "lan1-wire-2d",
-        "channel": "mixed",
-        "from_id": "xbox",
-        "to_id": "firetv-b",
-        "rtt_a_ms": 0.613,
-        "rtt_b_ms": 50.395,
-        "path_m_est": 24.5,
-        "floor_a": "basement",
-        "floor_b": "main",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ],
-          [
-            -84.54321409756098,
-            42.68852935066475
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-xbox__vizio-basement",
-        "name": "xbox \u2194 vizio-basement",
-        "kind": "lan1-wire-2d",
-        "channel": "mixed",
-        "from_id": "xbox",
-        "to_id": "vizio-basement",
-        "rtt_a_ms": 0.613,
-        "rtt_b_ms": 5.47,
-        "path_m_est": 9.62,
-        "floor_a": "basement",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ],
-          [
-            -84.54322019512196,
-            42.6885563
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-xbox__eastgate-wifi",
-        "name": "xbox \u2194 eastgate-wifi",
-        "kind": "lan1-wire-2d",
-        "channel": "mixed",
-        "from_id": "xbox",
-        "to_id": "eastgate-wifi",
-        "rtt_a_ms": 0.613,
-        "rtt_b_ms": 0.031,
-        "path_m_est": 1.47,
-        "floor_a": "basement",
-        "floor_b": "basement",
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54318970731708,
-            42.68853384222063
-          ],
-          [
-            -84.54322995121952,
-            42.6885670797341
-          ]
-        ]
-      },
-      "properties": {
-        "id": "wire2d-xbox__spore-wifi",
-        "name": "xbox \u2194 spore-wifi",
-        "kind": "lan1-wire-2d",
-        "channel": "mixed",
-        "from_id": "xbox",
-        "to_id": "spore-wifi",
-        "rtt_a_ms": 0.613,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 0.188,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "basement",
@@ -4208,8 +3786,8 @@
         "channel": "radio",
         "from_id": "firetv-a",
         "to_id": "firetv-b",
-        "rtt_a_ms": 6.03,
-        "rtt_b_ms": 50.395,
+        "rtt_a_ms": 7.52,
+        "rtt_b_ms": 51.46,
         "path_m_est": 24.5,
         "floor_a": "main",
         "floor_b": "main",
@@ -4238,9 +3816,9 @@
         "channel": "radio",
         "from_id": "firetv-a",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 6.03,
-        "rtt_b_ms": 5.47,
-        "path_m_est": 17.75,
+        "rtt_a_ms": 7.52,
+        "rtt_b_ms": 3.93,
+        "path_m_est": 17.67,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -4268,9 +3846,9 @@
         "channel": "radio",
         "from_id": "firetv-a",
         "to_id": "eastgate-wifi",
-        "rtt_a_ms": 6.03,
-        "rtt_b_ms": 0.031,
-        "path_m_est": 9.59,
+        "rtt_a_ms": 7.52,
+        "rtt_b_ms": 0.036,
+        "path_m_est": 11.83,
         "floor_a": "main",
         "floor_b": "basement",
         "private": true
@@ -4298,8 +3876,8 @@
         "channel": "radio",
         "from_id": "firetv-a",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 6.03,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 7.52,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "main",
         "floor_b": "basement",
@@ -4328,8 +3906,8 @@
         "channel": "radio",
         "from_id": "firetv-b",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 50.395,
-        "rtt_b_ms": 5.47,
+        "rtt_a_ms": 51.46,
+        "rtt_b_ms": 3.93,
         "path_m_est": 24.5,
         "floor_a": "main",
         "floor_b": "basement",
@@ -4358,8 +3936,8 @@
         "channel": "radio",
         "from_id": "firetv-b",
         "to_id": "eastgate-wifi",
-        "rtt_a_ms": 50.395,
-        "rtt_b_ms": 0.031,
+        "rtt_a_ms": 51.46,
+        "rtt_b_ms": 0.036,
         "path_m_est": 24.5,
         "floor_a": "main",
         "floor_b": "basement",
@@ -4388,8 +3966,8 @@
         "channel": "radio",
         "from_id": "firetv-b",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 50.395,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 51.46,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "main",
         "floor_b": "basement",
@@ -4418,9 +3996,9 @@
         "channel": "radio",
         "from_id": "vizio-basement",
         "to_id": "eastgate-wifi",
-        "rtt_a_ms": 5.47,
-        "rtt_b_ms": 0.031,
-        "path_m_est": 8.75,
+        "rtt_a_ms": 3.93,
+        "rtt_b_ms": 0.036,
+        "path_m_est": 6.45,
         "floor_a": "basement",
         "floor_b": "basement",
         "private": true
@@ -4448,8 +4026,8 @@
         "channel": "radio",
         "from_id": "vizio-basement",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 5.47,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 3.93,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "basement",
@@ -4478,8 +4056,8 @@
         "channel": "radio",
         "from_id": "eastgate-wifi",
         "to_id": "spore-wifi",
-        "rtt_a_ms": 0.031,
-        "rtt_b_ms": 58.055,
+        "rtt_a_ms": 0.036,
+        "rtt_b_ms": 24.655,
         "path_m_est": 24.5,
         "floor_a": "basement",
         "floor_b": "basement",
@@ -5118,10 +4696,6 @@
             [
               -84.5432348292683,
               42.68856528311175
-            ],
-            [
-              -84.54318970731708,
-              42.68853384222063
             ],
             [
               -84.54321409756098,
