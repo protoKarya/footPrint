@@ -8,7 +8,7 @@
         {
           "id": "att-modem",
           "ip": "192.168.1.254",
-          "rtt_ms": 1.46,
+          "rtt_ms": 4.52,
           "media": "wan",
           "hardware": "HARDWARE.md WAN",
           "note": null
@@ -16,7 +16,7 @@
         {
           "id": "mikrotik",
           "ip": "192.168.4.2",
-          "rtt_ms": 0.229,
+          "rtt_ms": 0.275,
           "media": "ethernet",
           "hardware": "HARDWARE.md backbone",
           "note": null
@@ -24,23 +24,15 @@
         {
           "id": "gl-mt6000-att",
           "ip": "192.168.1.192",
-          "rtt_ms": 5.755,
+          "rtt_ms": 5.03,
           "media": "ethernet",
           "hardware": null,
           "note": "wired to ATT upstairs"
         },
         {
-          "id": "xbox",
-          "ip": "192.168.4.123",
-          "rtt_ms": 0.581,
-          "media": "ethernet",
-          "hardware": null,
-          "note": "Microsoft a8:8c:3e"
-        },
-        {
           "id": "firetv-a",
           "ip": "192.168.1.64",
-          "rtt_ms": 4.175,
+          "rtt_ms": 150.9,
           "media": "wifi",
           "hardware": null,
           "note": null
@@ -48,7 +40,7 @@
         {
           "id": "firetv-b",
           "ip": "192.168.1.239",
-          "rtt_ms": 21.035,
+          "rtt_ms": 155.5,
           "media": "wifi",
           "hardware": null,
           "note": null
@@ -56,7 +48,7 @@
         {
           "id": "vizio-basement",
           "ip": "192.168.1.213",
-          "rtt_ms": 3.685,
+          "rtt_ms": 105.71,
           "media": "wifi",
           "hardware": null,
           "note": "mDNS name Basement"
@@ -64,7 +56,7 @@
         {
           "id": "eastGate",
           "ip": "192.168.4.248",
-          "rtt_ms": 0.048,
+          "rtt_ms": 0.026,
           "media": "ethernet",
           "hardware": "HARDWARE.md Tier1",
           "note": "MOVED .244/.213 \u2192 .248 (live wire-local)"
@@ -72,7 +64,7 @@
         {
           "id": "northGate",
           "ip": "192.168.4.147",
-          "rtt_ms": 5.256,
+          "rtt_ms": 0.295,
           "media": "ethernet",
           "hardware": "HARDWARE.md Tier1 H1",
           "note": null
@@ -80,7 +72,7 @@
         {
           "id": "northGate-alt",
           "ip": "192.168.4.168",
-          "rtt_ms": 0.914,
+          "rtt_ms": 0.224,
           "media": "ethernet",
           "hardware": "live NIC",
           "note": null
@@ -88,7 +80,7 @@
         {
           "id": "sporeGate",
           "ip": "192.168.4.3",
-          "rtt_ms": 0.241,
+          "rtt_ms": 0.266,
           "media": "ethernet",
           "hardware": "HARDWARE.md Tier1 H1",
           "note": null
@@ -96,7 +88,7 @@
         {
           "id": "sporeGate-nic2",
           "ip": "192.168.4.132",
-          "rtt_ms": 0.171,
+          "rtt_ms": 1.175,
           "media": "ethernet",
           "hardware": "live NIC",
           "note": null
@@ -126,6 +118,14 @@
           "media": "wifi+ethernet",
           "hardware": "HARDWARE.md WiFi H1",
           "note": null
+        },
+        {
+          "id": "xbox",
+          "ip": "192.168.4.123",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": null,
+          "note": "Microsoft a8:8c:3e"
         },
         {
           "id": "eastGate-old-244",
@@ -397,7 +397,7 @@
       ]
     }
   },
-  "ts": "2026-12-01T17:37:46Z",
-  "alive": 12,
-  "down": 18
+  "ts": "2026-12-02T11:58:53Z",
+  "alive": 11,
+  "down": 19
 }

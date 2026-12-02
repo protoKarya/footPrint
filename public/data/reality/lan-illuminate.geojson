@@ -2,12 +2,12 @@
   "type": "FeatureCollection",
   "name": "lan-illuminate",
   "meta": {
-    "ts": "2026-12-01T17:37:46Z",
+    "ts": "2026-12-02T11:58:53Z",
     "private": true,
     "privacy": "house-inner",
     "principle": "ENUMERATE \u00b7 ILLUMINATE \u00b7 TRIANGULATE all gates + IoT on LAN",
-    "alive": 12,
-    "down": 18,
+    "alive": 11,
+    "down": 19,
     "inventory_no_ip": 16,
     "total_roster": 46,
     "colorLock": {
@@ -19,7 +19,6 @@
       "att-modem",
       "mikrotik",
       "gl-mt6000-att",
-      "xbox",
       "firetv-a",
       "firetv-b",
       "vizio-basement",
@@ -33,6 +32,7 @@
       "router",
       "crs309",
       "flint2",
+      "xbox",
       "eastGate-old-244",
       "eastGate-old-213",
       "graftGate",
@@ -76,9 +76,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 1.46,
-          "min_ms": 1.19,
-          "max_ms": 1.73,
+          "avg_ms": 4.52,
+          "min_ms": 4.44,
+          "max_ms": 4.6,
           "loss_pct": 0,
           "n": 2
         },
@@ -87,7 +87,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -126,7 +126,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -154,9 +154,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.229,
-          "min_ms": 0.224,
-          "max_ms": 0.233,
+          "avg_ms": 0.275,
+          "min_ms": 0.235,
+          "max_ms": 0.315,
           "loss_pct": 0,
           "n": 2
         },
@@ -165,7 +165,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -204,7 +204,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -232,9 +232,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 5.755,
-          "min_ms": 5.16,
-          "max_ms": 6.35,
+          "avg_ms": 5.03,
+          "min_ms": 4.56,
+          "max_ms": 5.5,
           "loss_pct": 0,
           "n": 2
         },
@@ -243,7 +243,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -282,7 +282,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -301,19 +301,19 @@
         "role": "iot-console",
         "node_kind": "iot",
         "ip": "192.168.4.123",
-        "mac": "a8:8c:3e:a0:59:3a",
-        "vendor": "unknown",
+        "mac": null,
+        "vendor": null,
         "house": "h1",
         "lobe": "fore",
         "colorLock": "cyan",
         "media": "ethernet",
-        "alive": true,
+        "alive": false,
         "ping": {
-          "alive": true,
-          "avg_ms": 0.581,
-          "min_ms": 0.543,
-          "max_ms": 0.619,
-          "loss_pct": 0,
+          "alive": false,
+          "avg_ms": null,
+          "min_ms": null,
+          "max_ms": null,
+          "loss_pct": 100,
           "n": 2
         },
         "note": "Microsoft a8:8c:3e",
@@ -321,7 +321,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -349,9 +349,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 4.175,
-          "min_ms": 1.9,
-          "max_ms": 6.45,
+          "avg_ms": 150.9,
+          "min_ms": 11.8,
+          "max_ms": 290.0,
           "loss_pct": 0,
           "n": 2
         },
@@ -360,7 +360,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -388,9 +388,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 21.035,
-          "min_ms": 9.87,
-          "max_ms": 32.2,
+          "avg_ms": 155.5,
+          "min_ms": 11.0,
+          "max_ms": 300.0,
           "loss_pct": 0,
           "n": 2
         },
@@ -399,7 +399,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -427,9 +427,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 3.685,
-          "min_ms": 3.49,
-          "max_ms": 3.88,
+          "avg_ms": 105.71,
+          "min_ms": 5.42,
+          "max_ms": 206.0,
           "loss_pct": 0,
           "n": 2
         },
@@ -438,7 +438,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -475,7 +475,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -512,7 +512,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -540,9 +540,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.048,
-          "min_ms": 0.029,
-          "max_ms": 0.066,
+          "avg_ms": 0.026,
+          "min_ms": 0.023,
+          "max_ms": 0.03,
           "loss_pct": 0,
           "n": 2
         },
@@ -551,7 +551,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -590,7 +590,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -629,7 +629,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -657,9 +657,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 5.256,
-          "min_ms": 0.312,
-          "max_ms": 10.2,
+          "avg_ms": 0.295,
+          "min_ms": 0.284,
+          "max_ms": 0.306,
           "loss_pct": 0,
           "n": 2
         },
@@ -668,7 +668,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -696,9 +696,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.914,
-          "min_ms": 0.409,
-          "max_ms": 1.42,
+          "avg_ms": 0.224,
+          "min_ms": 0.191,
+          "max_ms": 0.256,
           "loss_pct": 0,
           "n": 2
         },
@@ -707,7 +707,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -735,9 +735,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.241,
-          "min_ms": 0.188,
-          "max_ms": 0.295,
+          "avg_ms": 0.266,
+          "min_ms": 0.211,
+          "max_ms": 0.321,
           "loss_pct": 0,
           "n": 2
         },
@@ -746,7 +746,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -774,9 +774,9 @@
         "alive": true,
         "ping": {
           "alive": true,
-          "avg_ms": 0.171,
-          "min_ms": 0.158,
-          "max_ms": 0.184,
+          "avg_ms": 1.175,
+          "min_ms": 0.25,
+          "max_ms": 2.1,
           "loss_pct": 0,
           "n": 2
         },
@@ -785,7 +785,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -824,7 +824,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -863,7 +863,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -900,7 +900,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -937,7 +937,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -974,7 +974,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1013,7 +1013,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1052,7 +1052,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1091,7 +1091,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1130,7 +1130,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1169,7 +1169,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1208,7 +1208,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1245,7 +1245,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1282,7 +1282,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1319,7 +1319,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1358,7 +1358,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1397,7 +1397,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1436,7 +1436,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1475,7 +1475,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1512,7 +1512,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1551,7 +1551,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1588,7 +1588,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1625,7 +1625,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1662,7 +1662,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1699,7 +1699,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1736,7 +1736,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1773,7 +1773,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1810,7 +1810,7 @@
         "pin_basis": "HARDWARE.md topology \u00d7 wire RTT \u00d7 radio fog",
         "private": true,
         "privacy": "house-inner",
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1833,7 +1833,7 @@
         "colorLock": "magenta",
         "alive": true,
         "private": true,
-        "illuminated_at": "2026-12-01T17:37:46Z"
+        "illuminated_at": "2026-12-02T11:58:53Z"
       }
     },
     {
@@ -1858,8 +1858,8 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "mikrotik",
-        "rtt_a_ms": 1.46,
-        "rtt_b_ms": 0.229,
+        "rtt_a_ms": 4.52,
+        "rtt_b_ms": 0.275,
         "alive": true,
         "private": true
       }
@@ -1886,36 +1886,8 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "gl-mt6000-att",
-        "rtt_a_ms": 1.46,
-        "rtt_b_ms": 5.755,
-        "alive": true,
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.543208,
-            42.688538300000005
-          ],
-          [
-            -84.543164,
-            42.688538300000005
-          ]
-        ]
-      },
-      "properties": {
-        "id": "tri-att-modem__xbox",
-        "name": "att-modem \u2194 xbox",
-        "kind": "lan-tri-edge",
-        "channel": "wire",
-        "from_id": "att-modem",
-        "to_id": "xbox",
-        "rtt_a_ms": 1.46,
-        "rtt_b_ms": 0.581,
+        "rtt_a_ms": 4.52,
+        "rtt_b_ms": 5.03,
         "alive": true,
         "private": true
       }
@@ -1942,8 +1914,8 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "firetv-a",
-        "rtt_a_ms": 1.46,
-        "rtt_b_ms": 4.175,
+        "rtt_a_ms": 4.52,
+        "rtt_b_ms": 150.9,
         "alive": true,
         "private": true
       }
@@ -1970,8 +1942,8 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "firetv-b",
-        "rtt_a_ms": 1.46,
-        "rtt_b_ms": 21.035,
+        "rtt_a_ms": 4.52,
+        "rtt_b_ms": 155.5,
         "alive": true,
         "private": true
       }
@@ -1998,8 +1970,8 @@
         "channel": "mixed",
         "from_id": "att-modem",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 1.46,
-        "rtt_b_ms": 3.685,
+        "rtt_a_ms": 4.52,
+        "rtt_b_ms": 105.71,
         "alive": true,
         "private": true
       }
@@ -2026,8 +1998,8 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "eastGate",
-        "rtt_a_ms": 1.46,
-        "rtt_b_ms": 0.048,
+        "rtt_a_ms": 4.52,
+        "rtt_b_ms": 0.026,
         "alive": true,
         "private": true
       }
@@ -2054,8 +2026,8 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "northGate",
-        "rtt_a_ms": 1.46,
-        "rtt_b_ms": 5.256,
+        "rtt_a_ms": 4.52,
+        "rtt_b_ms": 0.295,
         "alive": true,
         "private": true
       }
@@ -2082,8 +2054,8 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 1.46,
-        "rtt_b_ms": 0.914,
+        "rtt_a_ms": 4.52,
+        "rtt_b_ms": 0.224,
         "alive": true,
         "private": true
       }
@@ -2110,8 +2082,8 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "sporeGate",
-        "rtt_a_ms": 1.46,
-        "rtt_b_ms": 0.241,
+        "rtt_a_ms": 4.52,
+        "rtt_b_ms": 0.266,
         "alive": true,
         "private": true
       }
@@ -2138,8 +2110,8 @@
         "channel": "wire",
         "from_id": "att-modem",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 1.46,
-        "rtt_b_ms": 0.171,
+        "rtt_a_ms": 4.52,
+        "rtt_b_ms": 1.175,
         "alive": true,
         "private": true
       }
@@ -2166,36 +2138,8 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "gl-mt6000-att",
-        "rtt_a_ms": 0.229,
-        "rtt_b_ms": 5.755,
-        "alive": true,
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54324100000001,
-            42.688583300000005
-          ],
-          [
-            -84.543164,
-            42.688538300000005
-          ]
-        ]
-      },
-      "properties": {
-        "id": "tri-mikrotik__xbox",
-        "name": "mikrotik \u2194 xbox",
-        "kind": "lan-tri-edge",
-        "channel": "wire",
-        "from_id": "mikrotik",
-        "to_id": "xbox",
-        "rtt_a_ms": 0.229,
-        "rtt_b_ms": 0.581,
+        "rtt_a_ms": 0.275,
+        "rtt_b_ms": 5.03,
         "alive": true,
         "private": true
       }
@@ -2222,8 +2166,8 @@
         "channel": "mixed",
         "from_id": "mikrotik",
         "to_id": "firetv-a",
-        "rtt_a_ms": 0.229,
-        "rtt_b_ms": 4.175,
+        "rtt_a_ms": 0.275,
+        "rtt_b_ms": 150.9,
         "alive": true,
         "private": true
       }
@@ -2250,8 +2194,8 @@
         "channel": "mixed",
         "from_id": "mikrotik",
         "to_id": "firetv-b",
-        "rtt_a_ms": 0.229,
-        "rtt_b_ms": 21.035,
+        "rtt_a_ms": 0.275,
+        "rtt_b_ms": 155.5,
         "alive": true,
         "private": true
       }
@@ -2278,8 +2222,8 @@
         "channel": "mixed",
         "from_id": "mikrotik",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 0.229,
-        "rtt_b_ms": 3.685,
+        "rtt_a_ms": 0.275,
+        "rtt_b_ms": 105.71,
         "alive": true,
         "private": true
       }
@@ -2306,8 +2250,8 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "eastGate",
-        "rtt_a_ms": 0.229,
-        "rtt_b_ms": 0.048,
+        "rtt_a_ms": 0.275,
+        "rtt_b_ms": 0.026,
         "alive": true,
         "private": true
       }
@@ -2334,8 +2278,8 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "northGate",
-        "rtt_a_ms": 0.229,
-        "rtt_b_ms": 5.256,
+        "rtt_a_ms": 0.275,
+        "rtt_b_ms": 0.295,
         "alive": true,
         "private": true
       }
@@ -2362,8 +2306,8 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 0.229,
-        "rtt_b_ms": 0.914,
+        "rtt_a_ms": 0.275,
+        "rtt_b_ms": 0.224,
         "alive": true,
         "private": true
       }
@@ -2390,8 +2334,8 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "sporeGate",
-        "rtt_a_ms": 0.229,
-        "rtt_b_ms": 0.241,
+        "rtt_a_ms": 0.275,
+        "rtt_b_ms": 0.266,
         "alive": true,
         "private": true
       }
@@ -2418,36 +2362,8 @@
         "channel": "wire",
         "from_id": "mikrotik",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.229,
-        "rtt_b_ms": 0.171,
-        "alive": true,
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.54325200000001,
-            42.6885563
-          ],
-          [
-            -84.543164,
-            42.688538300000005
-          ]
-        ]
-      },
-      "properties": {
-        "id": "tri-gl-mt6000-att__xbox",
-        "name": "gl-mt6000-att \u2194 xbox",
-        "kind": "lan-tri-edge",
-        "channel": "wire",
-        "from_id": "gl-mt6000-att",
-        "to_id": "xbox",
-        "rtt_a_ms": 5.755,
-        "rtt_b_ms": 0.581,
+        "rtt_a_ms": 0.275,
+        "rtt_b_ms": 1.175,
         "alive": true,
         "private": true
       }
@@ -2474,8 +2390,8 @@
         "channel": "mixed",
         "from_id": "gl-mt6000-att",
         "to_id": "firetv-a",
-        "rtt_a_ms": 5.755,
-        "rtt_b_ms": 4.175,
+        "rtt_a_ms": 5.03,
+        "rtt_b_ms": 150.9,
         "alive": true,
         "private": true
       }
@@ -2502,8 +2418,8 @@
         "channel": "mixed",
         "from_id": "gl-mt6000-att",
         "to_id": "firetv-b",
-        "rtt_a_ms": 5.755,
-        "rtt_b_ms": 21.035,
+        "rtt_a_ms": 5.03,
+        "rtt_b_ms": 155.5,
         "alive": true,
         "private": true
       }
@@ -2530,8 +2446,8 @@
         "channel": "mixed",
         "from_id": "gl-mt6000-att",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 5.755,
-        "rtt_b_ms": 3.685,
+        "rtt_a_ms": 5.03,
+        "rtt_b_ms": 105.71,
         "alive": true,
         "private": true
       }
@@ -2558,8 +2474,8 @@
         "channel": "wire",
         "from_id": "gl-mt6000-att",
         "to_id": "eastGate",
-        "rtt_a_ms": 5.755,
-        "rtt_b_ms": 0.048,
+        "rtt_a_ms": 5.03,
+        "rtt_b_ms": 0.026,
         "alive": true,
         "private": true
       }
@@ -2586,8 +2502,8 @@
         "channel": "wire",
         "from_id": "gl-mt6000-att",
         "to_id": "northGate",
-        "rtt_a_ms": 5.755,
-        "rtt_b_ms": 5.256,
+        "rtt_a_ms": 5.03,
+        "rtt_b_ms": 0.295,
         "alive": true,
         "private": true
       }
@@ -2614,8 +2530,8 @@
         "channel": "wire",
         "from_id": "gl-mt6000-att",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 5.755,
-        "rtt_b_ms": 0.914,
+        "rtt_a_ms": 5.03,
+        "rtt_b_ms": 0.224,
         "alive": true,
         "private": true
       }
@@ -2642,8 +2558,8 @@
         "channel": "wire",
         "from_id": "gl-mt6000-att",
         "to_id": "sporeGate",
-        "rtt_a_ms": 5.755,
-        "rtt_b_ms": 0.241,
+        "rtt_a_ms": 5.03,
+        "rtt_b_ms": 0.266,
         "alive": true,
         "private": true
       }
@@ -2670,232 +2586,8 @@
         "channel": "wire",
         "from_id": "gl-mt6000-att",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 5.755,
-        "rtt_b_ms": 0.171,
-        "alive": true,
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.543164,
-            42.688538300000005
-          ],
-          [
-            -84.543186,
-            42.6885293
-          ]
-        ]
-      },
-      "properties": {
-        "id": "tri-xbox__firetv-a",
-        "name": "xbox \u2194 firetv-a",
-        "kind": "lan-tri-edge",
-        "channel": "mixed",
-        "from_id": "xbox",
-        "to_id": "firetv-a",
-        "rtt_a_ms": 0.581,
-        "rtt_b_ms": 4.175,
-        "alive": true,
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.543164,
-            42.688538300000005
-          ],
-          [
-            -84.543175,
-            42.688538300000005
-          ]
-        ]
-      },
-      "properties": {
-        "id": "tri-xbox__firetv-b",
-        "name": "xbox \u2194 firetv-b",
-        "kind": "lan-tri-edge",
-        "channel": "mixed",
-        "from_id": "xbox",
-        "to_id": "firetv-b",
-        "rtt_a_ms": 0.581,
-        "rtt_b_ms": 21.035,
-        "alive": true,
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.543164,
-            42.688538300000005
-          ],
-          [
-            -84.543208,
-            42.6885653
-          ]
-        ]
-      },
-      "properties": {
-        "id": "tri-xbox__vizio-basement",
-        "name": "xbox \u2194 vizio-basement",
-        "kind": "lan-tri-edge",
-        "channel": "mixed",
-        "from_id": "xbox",
-        "to_id": "vizio-basement",
-        "rtt_a_ms": 0.581,
-        "rtt_b_ms": 3.685,
-        "alive": true,
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.543164,
-            42.688538300000005
-          ],
-          [
-            -84.543208,
-            42.6885473
-          ]
-        ]
-      },
-      "properties": {
-        "id": "tri-xbox__eastGate",
-        "name": "xbox \u2194 eastGate",
-        "kind": "lan-tri-edge",
-        "channel": "wire",
-        "from_id": "xbox",
-        "to_id": "eastGate",
-        "rtt_a_ms": 0.581,
-        "rtt_b_ms": 0.048,
-        "alive": true,
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.543164,
-            42.688538300000005
-          ],
-          [
-            -84.543208,
-            42.6885473
-          ]
-        ]
-      },
-      "properties": {
-        "id": "tri-xbox__northGate",
-        "name": "xbox \u2194 northGate",
-        "kind": "lan-tri-edge",
-        "channel": "wire",
-        "from_id": "xbox",
-        "to_id": "northGate",
-        "rtt_a_ms": 0.581,
-        "rtt_b_ms": 5.256,
-        "alive": true,
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.543164,
-            42.688538300000005
-          ],
-          [
-            -84.54324100000001,
-            42.6885653
-          ]
-        ]
-      },
-      "properties": {
-        "id": "tri-xbox__northGate-alt",
-        "name": "xbox \u2194 northGate-alt",
-        "kind": "lan-tri-edge",
-        "channel": "wire",
-        "from_id": "xbox",
-        "to_id": "northGate-alt",
-        "rtt_a_ms": 0.581,
-        "rtt_b_ms": 0.914,
-        "alive": true,
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.543164,
-            42.688538300000005
-          ],
-          [
-            -84.54323000000001,
-            42.6885293
-          ]
-        ]
-      },
-      "properties": {
-        "id": "tri-xbox__sporeGate",
-        "name": "xbox \u2194 sporeGate",
-        "kind": "lan-tri-edge",
-        "channel": "wire",
-        "from_id": "xbox",
-        "to_id": "sporeGate",
-        "rtt_a_ms": 0.581,
-        "rtt_b_ms": 0.241,
-        "alive": true,
-        "private": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -84.543164,
-            42.688538300000005
-          ],
-          [
-            -84.543186,
-            42.6885563
-          ]
-        ]
-      },
-      "properties": {
-        "id": "tri-xbox__sporeGate-nic2",
-        "name": "xbox \u2194 sporeGate-nic2",
-        "kind": "lan-tri-edge",
-        "channel": "wire",
-        "from_id": "xbox",
-        "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.581,
-        "rtt_b_ms": 0.171,
+        "rtt_a_ms": 5.03,
+        "rtt_b_ms": 1.175,
         "alive": true,
         "private": true
       }
@@ -2922,8 +2614,8 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "firetv-b",
-        "rtt_a_ms": 4.175,
-        "rtt_b_ms": 21.035,
+        "rtt_a_ms": 150.9,
+        "rtt_b_ms": 155.5,
         "alive": true,
         "private": true
       }
@@ -2950,8 +2642,8 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 4.175,
-        "rtt_b_ms": 3.685,
+        "rtt_a_ms": 150.9,
+        "rtt_b_ms": 105.71,
         "alive": true,
         "private": true
       }
@@ -2978,8 +2670,8 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "eastGate",
-        "rtt_a_ms": 4.175,
-        "rtt_b_ms": 0.048,
+        "rtt_a_ms": 150.9,
+        "rtt_b_ms": 0.026,
         "alive": true,
         "private": true
       }
@@ -3006,8 +2698,8 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "northGate",
-        "rtt_a_ms": 4.175,
-        "rtt_b_ms": 5.256,
+        "rtt_a_ms": 150.9,
+        "rtt_b_ms": 0.295,
         "alive": true,
         "private": true
       }
@@ -3034,8 +2726,8 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 4.175,
-        "rtt_b_ms": 0.914,
+        "rtt_a_ms": 150.9,
+        "rtt_b_ms": 0.224,
         "alive": true,
         "private": true
       }
@@ -3062,8 +2754,8 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "sporeGate",
-        "rtt_a_ms": 4.175,
-        "rtt_b_ms": 0.241,
+        "rtt_a_ms": 150.9,
+        "rtt_b_ms": 0.266,
         "alive": true,
         "private": true
       }
@@ -3090,8 +2782,8 @@
         "channel": "mixed",
         "from_id": "firetv-a",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 4.175,
-        "rtt_b_ms": 0.171,
+        "rtt_a_ms": 150.9,
+        "rtt_b_ms": 1.175,
         "alive": true,
         "private": true
       }
@@ -3118,8 +2810,8 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "vizio-basement",
-        "rtt_a_ms": 21.035,
-        "rtt_b_ms": 3.685,
+        "rtt_a_ms": 155.5,
+        "rtt_b_ms": 105.71,
         "alive": true,
         "private": true
       }
@@ -3146,8 +2838,8 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "eastGate",
-        "rtt_a_ms": 21.035,
-        "rtt_b_ms": 0.048,
+        "rtt_a_ms": 155.5,
+        "rtt_b_ms": 0.026,
         "alive": true,
         "private": true
       }
@@ -3174,8 +2866,8 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "northGate",
-        "rtt_a_ms": 21.035,
-        "rtt_b_ms": 5.256,
+        "rtt_a_ms": 155.5,
+        "rtt_b_ms": 0.295,
         "alive": true,
         "private": true
       }
@@ -3202,8 +2894,8 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 21.035,
-        "rtt_b_ms": 0.914,
+        "rtt_a_ms": 155.5,
+        "rtt_b_ms": 0.224,
         "alive": true,
         "private": true
       }
@@ -3230,8 +2922,8 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "sporeGate",
-        "rtt_a_ms": 21.035,
-        "rtt_b_ms": 0.241,
+        "rtt_a_ms": 155.5,
+        "rtt_b_ms": 0.266,
         "alive": true,
         "private": true
       }
@@ -3258,8 +2950,8 @@
         "channel": "mixed",
         "from_id": "firetv-b",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 21.035,
-        "rtt_b_ms": 0.171,
+        "rtt_a_ms": 155.5,
+        "rtt_b_ms": 1.175,
         "alive": true,
         "private": true
       }
@@ -3286,8 +2978,8 @@
         "channel": "mixed",
         "from_id": "vizio-basement",
         "to_id": "eastGate",
-        "rtt_a_ms": 3.685,
-        "rtt_b_ms": 0.048,
+        "rtt_a_ms": 105.71,
+        "rtt_b_ms": 0.026,
         "alive": true,
         "private": true
       }
@@ -3314,8 +3006,8 @@
         "channel": "mixed",
         "from_id": "vizio-basement",
         "to_id": "northGate",
-        "rtt_a_ms": 3.685,
-        "rtt_b_ms": 5.256,
+        "rtt_a_ms": 105.71,
+        "rtt_b_ms": 0.295,
         "alive": true,
         "private": true
       }
@@ -3342,8 +3034,8 @@
         "channel": "mixed",
         "from_id": "vizio-basement",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 3.685,
-        "rtt_b_ms": 0.914,
+        "rtt_a_ms": 105.71,
+        "rtt_b_ms": 0.224,
         "alive": true,
         "private": true
       }
@@ -3370,8 +3062,8 @@
         "channel": "mixed",
         "from_id": "vizio-basement",
         "to_id": "sporeGate",
-        "rtt_a_ms": 3.685,
-        "rtt_b_ms": 0.241,
+        "rtt_a_ms": 105.71,
+        "rtt_b_ms": 0.266,
         "alive": true,
         "private": true
       }
@@ -3398,8 +3090,8 @@
         "channel": "mixed",
         "from_id": "vizio-basement",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 3.685,
-        "rtt_b_ms": 0.171,
+        "rtt_a_ms": 105.71,
+        "rtt_b_ms": 1.175,
         "alive": true,
         "private": true
       }
@@ -3426,8 +3118,8 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "northGate",
-        "rtt_a_ms": 0.048,
-        "rtt_b_ms": 5.256,
+        "rtt_a_ms": 0.026,
+        "rtt_b_ms": 0.295,
         "alive": true,
         "private": true
       }
@@ -3454,8 +3146,8 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 0.048,
-        "rtt_b_ms": 0.914,
+        "rtt_a_ms": 0.026,
+        "rtt_b_ms": 0.224,
         "alive": true,
         "private": true
       }
@@ -3482,8 +3174,8 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "sporeGate",
-        "rtt_a_ms": 0.048,
-        "rtt_b_ms": 0.241,
+        "rtt_a_ms": 0.026,
+        "rtt_b_ms": 0.266,
         "alive": true,
         "private": true
       }
@@ -3510,8 +3202,8 @@
         "channel": "wire",
         "from_id": "eastGate",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.048,
-        "rtt_b_ms": 0.171,
+        "rtt_a_ms": 0.026,
+        "rtt_b_ms": 1.175,
         "alive": true,
         "private": true
       }
@@ -3538,8 +3230,8 @@
         "channel": "wire",
         "from_id": "northGate",
         "to_id": "northGate-alt",
-        "rtt_a_ms": 5.256,
-        "rtt_b_ms": 0.914,
+        "rtt_a_ms": 0.295,
+        "rtt_b_ms": 0.224,
         "alive": true,
         "private": true
       }
@@ -3566,8 +3258,8 @@
         "channel": "wire",
         "from_id": "northGate",
         "to_id": "sporeGate",
-        "rtt_a_ms": 5.256,
-        "rtt_b_ms": 0.241,
+        "rtt_a_ms": 0.295,
+        "rtt_b_ms": 0.266,
         "alive": true,
         "private": true
       }
@@ -3594,8 +3286,8 @@
         "channel": "wire",
         "from_id": "northGate",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 5.256,
-        "rtt_b_ms": 0.171,
+        "rtt_a_ms": 0.295,
+        "rtt_b_ms": 1.175,
         "alive": true,
         "private": true
       }
@@ -3622,8 +3314,8 @@
         "channel": "wire",
         "from_id": "northGate-alt",
         "to_id": "sporeGate",
-        "rtt_a_ms": 0.914,
-        "rtt_b_ms": 0.241,
+        "rtt_a_ms": 0.224,
+        "rtt_b_ms": 0.266,
         "alive": true,
         "private": true
       }
@@ -3650,8 +3342,8 @@
         "channel": "wire",
         "from_id": "northGate-alt",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.914,
-        "rtt_b_ms": 0.171,
+        "rtt_a_ms": 0.224,
+        "rtt_b_ms": 1.175,
         "alive": true,
         "private": true
       }
@@ -3678,8 +3370,8 @@
         "channel": "wire",
         "from_id": "sporeGate",
         "to_id": "sporeGate-nic2",
-        "rtt_a_ms": 0.241,
-        "rtt_b_ms": 0.171,
+        "rtt_a_ms": 0.266,
+        "rtt_b_ms": 1.175,
         "alive": true,
         "private": true
       }
@@ -3755,6 +3447,31 @@
         "kind": "lan-dark-spoke",
         "from_id": "br",
         "to_id": "flint2",
+        "alive": false,
+        "private": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68860425
+          ],
+          [
+            -84.543164,
+            42.688538300000005
+          ]
+        ]
+      },
+      "properties": {
+        "id": "spoke-br__xbox",
+        "name": "BR \u2192 xbox (dark)",
+        "kind": "lan-dark-spoke",
+        "from_id": "br",
+        "to_id": "xbox",
         "alive": false,
         "private": true
       }
@@ -4551,10 +4268,6 @@
             [
               -84.54325200000001,
               42.6885563
-            ],
-            [
-              -84.543164,
-              42.688538300000005
             ],
             [
               -84.543186,

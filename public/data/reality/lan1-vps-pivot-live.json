@@ -1,0 +1,98 @@
+{
+  "ts": "2026-12-02T11:59:11Z",
+  "wave": "lan1-vps-pivot",
+  "pivot": "LAN2 Omada pinned \u00b7 execute LAN1 then UPPER/VPS",
+  "alive": {
+    "mikrotik": {
+      "ip": "192.168.4.2",
+      "role": "L2 backbone",
+      "up": true
+    },
+    "sporeGate_dns": {
+      "ip": "192.168.4.3",
+      "role": "DNS / forge face",
+      "up": true
+    },
+    "sporeGate_ctrl": {
+      "ip": "192.168.4.132",
+      "role": "Omada controller + RustDesk",
+      "up": true
+    },
+    "northGate": {
+      "ip": "192.168.4.147",
+      "role": "HEART Polaris",
+      "up": true
+    },
+    "northGate_alt": {
+      "ip": "192.168.4.168",
+      "role": "Polaris secondary",
+      "up": true
+    },
+    "eastGate": {
+      "ip": "192.168.4.248",
+      "role": "BRAIN / HUD LAN",
+      "up": true
+    },
+    "router_gl": {
+      "ip": "192.168.4.1",
+      "role": "GL-MT6000",
+      "up": false
+    },
+    "att_modem": {
+      "ip": "192.168.1.254",
+      "role": "ATT BGW",
+      "up": false
+    },
+    "graftGate": {
+      "ip": "192.168.4.107",
+      "role": "Mac Mini",
+      "up": false
+    },
+    "ironGate": {
+      "ip": "192.168.4.237",
+      "role": "FORGE 2",
+      "up": false
+    },
+    "blueGate": {
+      "ip": "192.168.4.100",
+      "role": "Windows",
+      "up": false
+    },
+    "epson": {
+      "ip": "192.168.4.200",
+      "role": "printer",
+      "up": false
+    }
+  },
+  "up_ips": [
+    "192.168.4.2",
+    "192.168.4.3",
+    "192.168.4.132",
+    "192.168.4.147",
+    "192.168.4.168",
+    "192.168.4.248"
+  ],
+  "services": {
+    "hud_lan": "200",
+    "gate_8443": "200",
+    "forgejo": "200",
+    "hud_wan": "200",
+    "primals_wan": "404"
+  },
+  "gaps": {
+    "router_gl_mt6000": "DOWN from eastGate copper \u2014 DHCP/WAN door risk",
+    "att_modem": "DOWN on .1.254 from this host",
+    "graft_iron_blue_epson": "dark on classic IPs",
+    "midbrain_lan2": "pinned \u00b7 copper\u2194copper pending"
+  },
+  "rustdesk": {
+    "eastGate": "19091278",
+    "sporeGate": "1871544996"
+  },
+  "next": [
+    "Stabilize LAN1: restore GL .1 reach or document Flint/ATT path",
+    "Wake/verify graftGate ironGate if needed for compute",
+    "Land Polaris VPS hostname OR formalize Cloudflare-only UPPER until VPS exists",
+    "Keep LAN2 Omada pinned until copper path"
+  ]
+}
