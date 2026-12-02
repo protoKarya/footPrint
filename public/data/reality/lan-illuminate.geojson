@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "name": "lan-illuminate",
   "meta": {
-    "ts": "2026-12-02T12:01:46Z",
+    "ts": "2026-12-02T12:03:58Z",
     "private": true,
     "privacy": "house-inner",
     "principle": "ENUMERATE \u00b7 ILLUMINATE \u00b7 TRIANGULATE \u00b7 on|off|gone (+ RustDesk self-tri)",
@@ -108,12 +108,13 @@
       {
         "id": "sporeGate-nic2",
         "ip": "192.168.4.132",
-        "rustdesk_id": "1871544996",
+        "rustdesk_id": "154703700",
         "lon": -84.543186,
         "lat": 42.6885563,
         "rtt_ms": 0.2
       }
-    ]
+    ],
+    "rustdesk_vanilla": "1.5.3"
   },
   "features": [
     {
@@ -905,7 +906,7 @@
         "note": null,
         "hardware": "live NIC",
         "rustdesk": {
-          "rustdesk_id": "1871544996",
+          "rustdesk_id": "154703700",
           "display": ":0 dummy xorg",
           "relay": "192.168.4.244:21116",
           "channel": "rustdesk",
@@ -3666,7 +3667,7 @@
         "from_id": "eastGate",
         "to_id": "sporeGate-nic2",
         "rustdesk_from": "19091278",
-        "rustdesk_to": "1871544996",
+        "rustdesk_to": "154703700",
         "rtt_a_ms": 0.027,
         "rtt_b_ms": 0.2,
         "power": "on",

@@ -1,13 +1,8 @@
 {
-  "ts": "2026-12-02T12:01:46Z",
+  "ts": "2026-12-02T12:03:58Z",
   "wave": "rustdesk-gis-link",
   "principle": "RustDesk desktop path \u00d7 FootPrint GIS pins \u00b7 further triangulate internal self",
-  "presence_law": {
-    "on": "answering now",
-    "off": "known \u00b7 silent \u00b7 may sleep and return",
-    "gone": "retired / moved \u00b7 not expected back on this pin",
-    "inv": "inventory \u00b7 no IP to probe"
-  },
+  "vanilla": "1.5.3",
   "relay": {
     "hbbs": "192.168.4.244:21116",
     "note": "AMOEBA sovereign"
@@ -17,30 +12,17 @@
       "gate": "eastGate",
       "ip": "192.168.4.248",
       "power": "on",
-      "lon": -84.543208,
-      "lat": 42.6885473,
-      "house": "h1",
-      "lobe": "fore",
-      "rtt_ms": 0.027,
       "rustdesk_id": "19091278",
       "display": ":1 Xwayland+dummy HDMI",
-      "relay": "192.168.4.244:21116",
       "channel": "rustdesk"
     },
     {
       "gate": "sporeGate-nic2",
       "ip": "192.168.4.132",
       "power": "on",
-      "lon": -84.543186,
-      "lat": 42.6885563,
-      "house": "h1",
-      "lobe": "fore",
-      "rtt_ms": 0.2,
-      "rustdesk_id": "1871544996",
+      "rustdesk_id": "154703700",
       "display": ":0 dummy xorg",
-      "relay": "192.168.4.244:21116",
-      "channel": "rustdesk",
-      "note": "RustDesk listens on .132 \u00b7 DNS still .3"
+      "channel": "rustdesk"
     }
   ],
   "tri_edges": [
@@ -48,14 +30,10 @@
       "from": "eastGate",
       "to": "sporeGate-nic2",
       "rustdesk_from": "19091278",
-      "rustdesk_to": "1871544996",
-      "wire_rtt_ms": [
-        0.027,
-        0.2
-      ],
+      "rustdesk_to": "154703700",
       "channel": "rustdesk+wire"
     }
   ],
   "geojson": "/data/reality/lan-illuminate.geojson",
-  "note": "off gates may sleep and reappear; gone pins stay retired"
+  "password_hint": "permanent password set on reinstall (ask Gaia/Kevin)"
 }

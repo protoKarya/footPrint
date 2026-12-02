@@ -60,7 +60,7 @@ RUSTDESK: dict[str, dict] = {
         "channel": "rustdesk",
     },
     "sporeGate-nic2": {
-        "rustdesk_id": "1871544996",
+        "rustdesk_id": "154703700",
         "display": ":0 dummy xorg",
         "relay": "192.168.4.244:21116",
         "channel": "rustdesk",
