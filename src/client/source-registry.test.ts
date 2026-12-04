@@ -28,6 +28,7 @@ vi.mock('./sources/parks.js', () => ({ registerParksSources: vi.fn() }));
 vi.mock('./sources/depth-height.js', () => ({ registerDepthHeightSource: vi.fn() }));
 vi.mock('./sources/water-flow.js', () => ({ registerWaterFlowSource: vi.fn() }));
 vi.mock('./sources/body-knn.js', () => ({ registerBodyKnnSource: vi.fn() }));
+vi.mock('./sources/au-golden.js', () => ({ registerAuGoldenSource: vi.fn() }));
 vi.mock('./sources/admin-boundaries.js', () => ({ registerAdminBoundarySources: vi.fn() }));
 vi.mock('./sources/osint-tri.js', () => ({ registerOsintTriSources: vi.fn() }));
 vi.mock('./sources/unesco-heritage.js', () => ({ registerUnescoHeritageSource: vi.fn() }));
@@ -41,6 +42,10 @@ vi.mock('./sources/street-ground.js', () => ({ registerStreetGroundSource: vi.fn
 vi.mock('./sources/meteorology.js', () => ({ registerMeteorologySource: vi.fn() }));
 vi.mock('./sources/lan-illuminate.js', () => ({ registerLanIlluminateSource: vi.fn() }));
 vi.mock('./sources/lan1-mountains.js', () => ({ registerLan1MountainsSource: vi.fn() }));
+vi.mock('./sources/lan1-inner-outer.js', () => ({ registerLan1InnerOuterSources: vi.fn() }));
+vi.mock('./sources/shared-compass.js', () => ({ registerSharedCompassSource: vi.fn() }));
+vi.mock('./sources/north-polaris.js', () => ({ registerNorthPolarisSource: vi.fn() }));
+vi.mock('./sources/eurasia-deeptime.js', () => ({ registerEurasiaDeeptimeSource: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -57,6 +62,7 @@ import { registerParksSources } from './sources/parks.js';
 import { registerDepthHeightSource } from './sources/depth-height.js';
 import { registerWaterFlowSource } from './sources/water-flow.js';
 import { registerBodyKnnSource } from './sources/body-knn.js';
+import { registerAuGoldenSource } from './sources/au-golden.js';
 import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerOsintTriSources } from './sources/osint-tri.js';
 import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
@@ -68,6 +74,10 @@ import { registerStreetGroundSource } from './sources/street-ground.js';
 import { registerMeteorologySource } from './sources/meteorology.js';
 import { registerLanIlluminateSource } from './sources/lan-illuminate.js';
 import { registerLan1MountainsSource } from './sources/lan1-mountains.js';
+import { registerLan1InnerOuterSources } from './sources/lan1-inner-outer.js';
+import { registerSharedCompassSource } from './sources/shared-compass.js';
+import { registerNorthPolarisSource } from './sources/north-polaris.js';
+import { registerEurasiaDeeptimeSource } from './sources/eurasia-deeptime.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -88,6 +98,7 @@ beforeEach(() => {
   vi.mocked(registerDepthHeightSource).mockClear();
   vi.mocked(registerWaterFlowSource).mockClear();
   vi.mocked(registerBodyKnnSource).mockClear();
+  vi.mocked(registerAuGoldenSource).mockClear();
   vi.mocked(registerAdminBoundarySources).mockClear();
   vi.mocked(registerOsintTriSources).mockClear();
   vi.mocked(registerUnescoHeritageSource).mockClear();
@@ -99,6 +110,10 @@ beforeEach(() => {
   vi.mocked(registerMeteorologySource).mockClear();
   vi.mocked(registerLanIlluminateSource).mockClear();
   vi.mocked(registerLan1MountainsSource).mockClear();
+  vi.mocked(registerLan1InnerOuterSources).mockClear();
+  vi.mocked(registerSharedCompassSource).mockClear();
+  vi.mocked(registerNorthPolarisSource).mockClear();
+  vi.mocked(registerEurasiaDeeptimeSource).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -120,6 +135,7 @@ describe('registerAllSources', () => {
     expect(registerDepthHeightSource).toHaveBeenCalledTimes(1);
     expect(registerWaterFlowSource).toHaveBeenCalledTimes(1);
     expect(registerBodyKnnSource).toHaveBeenCalledTimes(1);
+    expect(registerAuGoldenSource).toHaveBeenCalledTimes(1);
     expect(registerAdminBoundarySources).toHaveBeenCalledTimes(1);
     expect(registerOsintTriSources).toHaveBeenCalledTimes(1);
     expect(registerUnescoHeritageSource).toHaveBeenCalledTimes(1);
@@ -131,6 +147,10 @@ describe('registerAllSources', () => {
     expect(registerMeteorologySource).toHaveBeenCalledTimes(1);
     expect(registerLanIlluminateSource).toHaveBeenCalledTimes(1);
     expect(registerLan1MountainsSource).toHaveBeenCalledTimes(1);
+    expect(registerLan1InnerOuterSources).toHaveBeenCalledTimes(1);
+    expect(registerSharedCompassSource).toHaveBeenCalledTimes(1);
+    expect(registerNorthPolarisSource).toHaveBeenCalledTimes(1);
+    expect(registerEurasiaDeeptimeSource).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

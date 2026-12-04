@@ -1,0 +1,123 @@
+{
+  "type": "FeatureCollection",
+  "name": "north-polaris-unlock",
+  "properties": {
+    "law": "N pole is JUST a pole · equator SPLITS · mirror N→S patterns Antarctica · Polaris on outer sky · TIME slider = human-history GIS",
+    "sky": "outer",
+    "pole_n": { "lat": 90, "lon": 0 },
+    "pole_s": { "lat": -90, "lon": 0 },
+    "equator_split": true,
+    "mirror": "lat → −lat across equator",
+    "polaris_j2000": { "raDeg": 37.9546, "decDeg": 89.2642 },
+    "time": "slider · calendar year −4000…2100 · precession ~1°/72 yr"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "north-pole",
+        "name": "North Pole · JUST a pole",
+        "cardinal": "N",
+        "colorLock": "#f2c85a",
+        "role": "pole"
+      },
+      "geometry": { "type": "Point", "coordinates": [0, 90] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "south-pole",
+        "name": "South Pole · JUST a pole",
+        "cardinal": "S",
+        "colorLock": "#a8d4ff",
+        "role": "pole"
+      },
+      "geometry": { "type": "Point", "coordinates": [0, -90] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "equator-split",
+        "name": "Equator · mirror hinge",
+        "colorLock": "#f2c85a",
+        "law": "split Earth · mirror N land → S to pattern Antarctica"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-180, 0], [-135, 0], [-90, 0], [-45, 0], [0, 0],
+          [45, 0], [90, 0], [135, 0], [180, 0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "axis",
+        "name": "Spin axis · N pole ↔ S pole",
+        "colorLock": "#f2c85a",
+        "role": "axis"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[0, 90], [0, 0], [0, -90]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "polaris-aim",
+        "name": "Polaris · north star aim",
+        "cardinal": "N",
+        "colorLock": "#f2c85a",
+        "raDeg": 37.9546,
+        "decDeg": 89.2642,
+        "role": "star"
+      },
+      "geometry": { "type": "Point", "coordinates": [0, 89.2642] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "north-stem",
+        "name": "HOME → N pole",
+        "cardinal": "N",
+        "colorLock": "#ffffff",
+        "stem": true,
+        "law": "points to the pole · Polaris hangs on outer sky"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.5432722, 42.68860425],
+          [-84.5432722, 60],
+          [-84.5432722, 75],
+          [0, 89.5],
+          [0, 90]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "antarctica-pattern",
+        "name": "Antarctica · patterned from N mirror",
+        "cardinal": "S",
+        "colorLock": "#a8d4ff",
+        "role": "ice"
+      },
+      "geometry": { "type": "Point", "coordinates": [0, -80] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "home-north",
+        "name": "Lansing BR · look NORTH",
+        "cardinal": "N",
+        "colorLock": "#e74c3c",
+        "role": "home"
+      },
+      "geometry": { "type": "Point", "coordinates": [-84.5432722, 42.68860425] }
+    }
+  ]
+}

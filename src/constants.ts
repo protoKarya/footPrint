@@ -114,7 +114,7 @@ export const METERS_PER_FOOT = 0.3048;
 // ── UI timing ────────────────────────────────────────
 
 export const GEOCODER_ERROR_FLASH_MS = 1500;
-export const SERVER_PORT = 3000;
+export const SERVER_PORT = 3002; // Forgejo owns :3000 on eastGate
 
 // ── Application defaults (registry-backed) ───────────
 

@@ -1,0 +1,13 @@
+{
+  "as_of": "2026-12-03T16:39:14.007081+00:00",
+  "plate": "eurasia-deeptime.geojson",
+  "law": "Three rotated Mercators wrap onto one globe; pins use great-circle (= spherical L\u00b2).",
+  "pins": [
+    "great-wall",
+    "sumer-cuneiform",
+    "fertile-crescent",
+    "desert-father-sun-dance"
+  ],
+  "hotkey": "O = OSINT pack includes eurasia-deeptime",
+  "globe": "desk trackball loads arcs+pins from eurasia-deeptime first"
+}

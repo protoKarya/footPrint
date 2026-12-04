@@ -1,0 +1,490 @@
+{
+  "type": "FeatureCollection",
+  "name": "shared-compass-peace-birdfoot",
+  "properties": {
+    "shape": "peace-birdfoot",
+    "law": "Overlay 3 eyes as-is · BACK vectors = peace/birdfoot · rotate until R-back stem = MAP NORTH · that is the shared compass",
+    "rays": [
+      {
+        "role": "left",
+        "rgb": "R",
+        "color": "#e74c3c",
+        "face": "S",
+        "back": "N",
+        "faceBearingDeg": 180,
+        "backBearingDeg": 0,
+        "viewRotationDeg": 180,
+        "gate": "northGate/POLARIS"
+      },
+      {
+        "role": "center",
+        "rgb": "G",
+        "color": "#2ecc71",
+        "face": "E",
+        "back": "W",
+        "faceBearingDeg": 90,
+        "backBearingDeg": 270,
+        "viewRotationDeg": -90,
+        "gate": "eastGate"
+      },
+      {
+        "role": "right",
+        "rgb": "B",
+        "color": "#3498db",
+        "face": "W",
+        "back": "E",
+        "faceBearingDeg": 270,
+        "backBearingDeg": 90,
+        "viewRotationDeg": 90,
+        "gate": "biomeGate"
+      }
+    ],
+    "faceAnglesDeg": {
+      "rg": 90,
+      "gb": 180,
+      "br": 90
+    },
+    "backAnglesDeg": {
+      "rg": 90,
+      "gb": 180,
+      "br": 90
+    },
+    "rotateToNorthDeg": 0,
+    "northStem": {
+      "rgb": "R",
+      "back": "N",
+      "bearingDeg": 0
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5432722,
+          42.68860425
+        ]
+      },
+      "properties": {
+        "kind": "shared-compass-hub",
+        "name": "SHARED COMPASS · peace/birdfoot",
+        "shape": "peace-birdfoot",
+        "law": "Overlay 3 eyes as-is · BACK vectors = peace/birdfoot · rotate until R-back stem = MAP NORTH · that is the shared compass",
+        "rays": [
+          {
+            "role": "left",
+            "rgb": "R",
+            "color": "#e74c3c",
+            "face": "S",
+            "back": "N",
+            "faceBearingDeg": 180,
+            "backBearingDeg": 0,
+            "viewRotationDeg": 180,
+            "gate": "northGate/POLARIS"
+          },
+          {
+            "role": "center",
+            "rgb": "G",
+            "color": "#2ecc71",
+            "face": "E",
+            "back": "W",
+            "faceBearingDeg": 90,
+            "backBearingDeg": 270,
+            "viewRotationDeg": -90,
+            "gate": "eastGate"
+          },
+          {
+            "role": "right",
+            "rgb": "B",
+            "color": "#3498db",
+            "face": "W",
+            "back": "E",
+            "faceBearingDeg": 270,
+            "backBearingDeg": 90,
+            "viewRotationDeg": 90,
+            "gate": "biomeGate"
+          }
+        ],
+        "faceAnglesDeg": {
+          "rg": 90,
+          "gb": 180,
+          "br": 90
+        },
+        "backAnglesDeg": {
+          "rg": 90,
+          "gb": 180,
+          "br": 90
+        },
+        "rotateToNorthDeg": 0,
+        "northStem": {
+          "rgb": "R",
+          "back": "N",
+          "bearingDeg": 0
+        },
+        "id": "shared-compass-hub"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68860425
+          ],
+          [
+            -84.54327219999999,
+            42.68851431796363
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "eye-face-vector",
+        "rgb": "R",
+        "cardinal": "S",
+        "bearing": 180,
+        "gate": "northGate/POLARIS",
+        "colorLock": "#e74c3c",
+        "dash": "face"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68860425
+          ],
+          [
+            -84.54327219999999,
+            42.688694182036365
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "eye-back-vector",
+        "rgb": "R",
+        "cardinal": "N",
+        "bearing": 0,
+        "gate": "northGate/POLARIS",
+        "colorLock": "#e74c3c",
+        "peace": "birdfoot",
+        "stem": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54327219999999,
+          42.688694182036365
+        ]
+      },
+      "properties": {
+        "kind": "back-tip",
+        "rgb": "R",
+        "cardinal": "N",
+        "label": "N STEM · peace"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68860425
+          ],
+          [
+            -84.54314985172141,
+            42.68860424993489
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "eye-face-vector",
+        "rgb": "G",
+        "cardinal": "E",
+        "bearing": 90,
+        "gate": "eastGate",
+        "colorLock": "#2ecc71",
+        "dash": "face"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68860425
+          ],
+          [
+            -84.54339454827857,
+            42.68860424993489
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "eye-back-vector",
+        "rgb": "G",
+        "cardinal": "W",
+        "bearing": 270,
+        "gate": "eastGate",
+        "colorLock": "#2ecc71",
+        "peace": "birdfoot",
+        "stem": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54339454827857,
+          42.68860424993489
+        ]
+      },
+      "properties": {
+        "kind": "back-tip",
+        "rgb": "G",
+        "cardinal": "W",
+        "label": "W"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68860425
+          ],
+          [
+            -84.54339454827857,
+            42.68860424993489
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "eye-face-vector",
+        "rgb": "B",
+        "cardinal": "W",
+        "bearing": 270,
+        "gate": "biomeGate",
+        "colorLock": "#3498db",
+        "dash": "face"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68860425
+          ],
+          [
+            -84.54314985172141,
+            42.68860424993489
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "eye-back-vector",
+        "rgb": "B",
+        "cardinal": "E",
+        "bearing": 90,
+        "gate": "biomeGate",
+        "colorLock": "#3498db",
+        "peace": "birdfoot",
+        "stem": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54314985172141,
+          42.68860424993489
+        ]
+      },
+      "properties": {
+        "kind": "back-tip",
+        "rgb": "B",
+        "cardinal": "E",
+        "label": "E"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54327219999999,
+            42.688694182036365
+          ],
+          [
+            -84.54325095441408,
+            42.688692815764696
+          ],
+          [
+            -84.54323035436727,
+            42.68868875846333
+          ],
+          [
+            -84.54321102578399,
+            42.68868213341184
+          ],
+          [
+            -84.54319355595521,
+            42.68867314190982
+          ],
+          [
+            -84.54317847569382,
+            42.68866205716049
+          ],
+          [
+            -84.54316624320592,
+            42.688649215969356
+          ],
+          [
+            -84.5431572301685,
+            42.68863500851048
+          ],
+          [
+            -84.5431517104364,
+            42.688619866471086
+          ],
+          [
+            -84.54314985172141,
+            42.68860424993489
+          ],
+          [
+            -84.54315171049694,
+            42.68858863340263
+          ],
+          [
+            -84.54315723028236,
+            42.68857349137454
+          ],
+          [
+            -84.54316624335934,
+            42.68855928393299
+          ],
+          [
+            -84.54317847586827,
+            42.6885464427631
+          ],
+          [
+            -84.54319355612967,
+            42.68853535803638
+          ],
+          [
+            -84.54321102593741,
+            42.688526366555614
+          ],
+          [
+            -84.54323035448112,
+            42.68851974152143
+          ],
+          [
+            -84.54325095447467,
+            42.688515684231376
+          ],
+          [
+            -84.54327219999999,
+            42.68851431796363
+          ],
+          [
+            -84.54329344552536,
+            42.688515684231376
+          ],
+          [
+            -84.54331404551885,
+            42.68851974152143
+          ],
+          [
+            -84.54333337406263,
+            42.688526366555614
+          ],
+          [
+            -84.54335084387037,
+            42.68853535803638
+          ],
+          [
+            -84.54336592413176,
+            42.6885464427631
+          ],
+          [
+            -84.5433781566407,
+            42.68855928393299
+          ],
+          [
+            -84.54338716971768,
+            42.68857349137454
+          ],
+          [
+            -84.54339268950304,
+            42.68858863340263
+          ],
+          [
+            -84.54339454827857,
+            42.68860424993489
+          ],
+          [
+            -84.54339268956363,
+            42.688619866471086
+          ],
+          [
+            -84.54338716983148,
+            42.68863500851048
+          ],
+          [
+            -84.54337815679412,
+            42.688649215969356
+          ],
+          [
+            -84.54336592430616,
+            42.68866205716049
+          ],
+          [
+            -84.54335084404477,
+            42.68867314190982
+          ],
+          [
+            -84.54333337421599,
+            42.68868213341184
+          ],
+          [
+            -84.54331404563271,
+            42.68868875846333
+          ],
+          [
+            -84.5432934455859,
+            42.688692815764696
+          ],
+          [
+            -84.54327219999999,
+            42.688694182036365
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "peace-circle",
+        "name": "shared compass ring"
+      }
+    }
+  ]
+}

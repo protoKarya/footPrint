@@ -1,0 +1,27 @@
+{
+  "kind": "larvae-er-neutron",
+  "updated": "2026-12-04T17:25:00Z",
+  "metaphor": "endoplasmic_reticulum",
+  "role": "LARVAE threads neutron through the chrysalis — soft ER of the cell culture",
+  "law": "Primals are the butterfly. dromedary is the skin. cellMembrane is the crystal. LARVAE is the melt.",
+  "thread": {
+    "in": ["neutron notes", "neutron chat", "inbox", "reminders", "enroll", "crash lessons"],
+    "through": "LARVAE (/larvae · plates · fail-closed)",
+    "out": ["cellMembrane capsule", "NUCLEUS Neural API", "HUD WAN via dromedary"]
+  },
+  "never_blocks": ["spore NAT", "hbbs/hbbr", "Willis", "BTSP", "songBird"],
+  "surfaces": {
+    "larvae": "http://192.168.4.248:8443/larvae",
+    "neutron_api": "http://192.168.4.248:8443/api/neutron",
+    "notes": "/opt/Gaia/data/neutron/notes.jsonl",
+    "chat": "/opt/Gaia/data/neutron/chat.jsonl"
+  },
+  "published": {
+    "neutron_notes": true,
+    "neutron_chat": true,
+    "forgejo_ecoPrimals": true,
+    "forgejo_Gaia": true,
+    "github_Gaia": true,
+    "github_wateringHole_branch": "larvae-er-github"
+  }
+}

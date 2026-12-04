@@ -1,0 +1,44 @@
+{
+  "kind": "au-golden-rule",
+  "updated": "2026-12-04T15:39:30.820841+00:00",
+  "rule": "AU for ALL distance \u2014 Earth surface, celestial, KNN",
+  "time": {
+    "null": 0,
+    "unit": "days from epoch",
+    "role": "4th dimension"
+  },
+  "AU_M": 149597870700,
+  "epoch": "2026-12-04T15:38:36.601900Z",
+  "counts": {
+    "point_beacons": 1331,
+    "nodes": 4752,
+    "knn_pool": 1200,
+    "edges": 6000,
+    "k": 5,
+    "line_midpoints": 3421
+  },
+  "celestial_now_au": {
+    "earth_helio": [
+      -0.30069972643360376,
+      -0.9537188655587955,
+      0.0
+    ],
+    "mars_helio": [
+      -1.1654176812933865,
+      0.981529074031812,
+      0.0
+    ],
+    "moon_geocentric": [
+      -0.0023878169005383944,
+      -0.0010572800483914689,
+      0.0
+    ],
+    "earth_mars_sep_au": 2.1196513225402374,
+    "moon_range_au": 0.0026114192790939283
+  },
+  "sample_br": {
+    "d_sun_au": 1.0000289031982648,
+    "d_moon_au": 0.00260182729739275,
+    "d_mars_au": 2.119681068479185
+  }
+}

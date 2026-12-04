@@ -43,7 +43,8 @@ function gmstDeg(jd: number): number {
   return (280.46061837 + 360.98564736629 * (jd - 2451545.0) + 0.000387933 * t * t) % 360;
 }
 
-function altAzFromRaDec(
+/** RA/Dec (degrees) → local alt/az at observer. */
+export function altAzFromRaDec(
   latDeg: number,
   lonDeg: number,
   raDeg: number,
@@ -123,6 +124,90 @@ export function moonAltAz(latDeg: number, lonDeg: number, dt: Date = new Date())
   );
   return altAzFromRaDec(latDeg, lonDeg, alpha, delta, jd);
 }
+
+/** Synodic month (days). */
+const SYNODIC = 29.530588853;
+/** Known new moon near J2000 (UTC). */
+const NEW_MOON_JD = 2451550.09765;
+
+export type MoonPhase = {
+  readonly ageDays: number;
+  readonly fraction: number; // 0=new … 1=full … (illuminated fraction)
+  readonly name: string;
+  readonly emoji: string;
+};
+
+/** Moon phase from Date — illumination + named phase (Meeus-ish age). */
+export function moonPhase(dt: Date = new Date()): MoonPhase {
+  const jd = julianDate(dt);
+  let age = (jd - NEW_MOON_JD) % SYNODIC;
+  if (age < 0) age += SYNODIC;
+  const fraction = (1 - Math.cos((2 * Math.PI * age) / SYNODIC)) / 2;
+  const t = age / SYNODIC;
+  let name: string;
+  let emoji: string;
+  if (t < 0.03 || t >= 0.97) {
+    name = 'new';
+    emoji = '🌑';
+  } else if (t < 0.22) {
+    name = 'waxing crescent';
+    emoji = '🌒';
+  } else if (t < 0.28) {
+    name = 'first quarter';
+    emoji = '🌓';
+  } else if (t < 0.47) {
+    name = 'waxing gibbous';
+    emoji = '🌔';
+  } else if (t < 0.53) {
+    name = 'full';
+    emoji = '🌕';
+  } else if (t < 0.72) {
+    name = 'waning gibbous';
+    emoji = '🌖';
+  } else if (t < 0.78) {
+    name = 'last quarter';
+    emoji = '🌗';
+  } else {
+    name = 'waning crescent';
+    emoji = '🌘';
+  }
+  return { ageDays: age, fraction, name, emoji };
+}
+
+/**
+ * Approximate equatorial precession from J2000 for a calendar year (deg).
+ * Enough for zodiac / Polaris GIS through human history (~1° / 72 yr).
+ */
+export function precessionDegFromJ2000(year: number): number {
+  return (year - 2000) / 71.6;
+}
+
+/** Apply RA precession (simple) for catalog coords at epoch year. */
+export function precessRaDec(
+  raDeg: number,
+  decDeg: number,
+  year: number,
+): { ra: number; dec: number } {
+  const p = precessionDegFromJ2000(year);
+  // first-order: Δα ≈ p · (cos ε + sin ε · sin α · tan δ) — use Δα ≈ p for GIS label work
+  return { ra: ((raDeg + p) % 360 + 360) % 360, dec: decDeg };
+}
+
+/** Western tropical zodiac signs — ecliptic longitude centers at J2000 (deg). */
+export const ZODIAC_SIGNS: readonly { name: string; glyph: string; lon0: number }[] = [
+  { name: 'Aries', glyph: '♈', lon0: 15 },
+  { name: 'Taurus', glyph: '♉', lon0: 45 },
+  { name: 'Gemini', glyph: '♊', lon0: 75 },
+  { name: 'Cancer', glyph: '♋', lon0: 105 },
+  { name: 'Leo', glyph: '♌', lon0: 135 },
+  { name: 'Virgo', glyph: '♍', lon0: 165 },
+  { name: 'Libra', glyph: '♎', lon0: 195 },
+  { name: 'Scorpio', glyph: '♏', lon0: 225 },
+  { name: 'Sagittarius', glyph: '♐', lon0: 255 },
+  { name: 'Capricorn', glyph: '♑', lon0: 285 },
+  { name: 'Aquarius', glyph: '♒', lon0: 315 },
+  { name: 'Pisces', glyph: '♓', lon0: 345 },
+];
 
 /** Destination point given start, bearing (deg), distance (km). WGS84 sphere. */
 export function destinationPoint(

@@ -1,0 +1,853 @@
+{
+  "type": "FeatureCollection",
+  "name": "lan1-desk-cluster-tri",
+  "properties": {
+    "as_of": "2026-12-03T13:00:02.135854+00:00",
+    "law": "LAN1 desk cluster ~1-2m physical \u2014 wire RTT \u2248 crow-flies; midbrain farther on copper spine",
+    "null": {
+      "lon": -84.5431238,
+      "lat": 42.6890292,
+      "name": "4422 Southgate curb"
+    },
+    "world_tie": "exit via lansing-privacy-triad only"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431238,
+          42.6890292
+        ]
+      },
+      "properties": {
+        "id": "eastGate",
+        "name": "eastGate",
+        "ip": "192.168.4.248",
+        "organ": "BRAIN",
+        "colorLock": "red",
+        "node_kind": "gate",
+        "role": "control",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.027,
+        "reach_method": "icmp",
+        "desk_cluster_m": "1-2",
+        "kind": "lan-desk-node",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431118,
+          42.6890332
+        ]
+      },
+      "properties": {
+        "id": "CRS310",
+        "name": "CRS310",
+        "ip": "192.168.4.2",
+        "organ": "SPINE-DHCP",
+        "colorLock": "cyan",
+        "node_kind": "infra",
+        "role": "switch",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.244,
+        "reach_method": "icmp",
+        "desk_cluster_m": "1-2",
+        "kind": "lan-desk-node",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431338,
+          42.6890372
+        ]
+      },
+      "properties": {
+        "id": "sporeGate",
+        "name": "sporeGate",
+        "ip": "192.168.4.3",
+        "organ": "GOLGI",
+        "colorLock": "green",
+        "node_kind": "gate",
+        "role": "golgi",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.168,
+        "reach_method": "icmp",
+        "desk_cluster_m": "1-2",
+        "kind": "lan-desk-node",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54311580000001,
+          42.6890172
+        ]
+      },
+      "properties": {
+        "id": "biomeGate",
+        "name": "biomeGate",
+        "ip": "192.168.4.114",
+        "organ": "HEART",
+        "colorLock": "magenta",
+        "node_kind": "gate",
+        "role": "heart",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.47,
+        "reach_method": "icmp",
+        "desk_cluster_m": "1-2",
+        "kind": "lan-desk-node",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431378,
+          42.6890232
+        ]
+      },
+      "properties": {
+        "id": "northGate/POLARIS",
+        "name": "northGate/POLARIS",
+        "ip": "192.168.4.147",
+        "organ": "HEART",
+        "colorLock": "gold",
+        "node_kind": "gate",
+        "role": "heart",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 1.4834670000709593,
+        "reach_method": "tcp/22",
+        "desk_cluster_m": "1-2",
+        "kind": "lan-desk-node",
+        "ts": "2026-12-03T13:00:02.135854+00:00",
+        "note": "ICMP dark \u00b7 SSH polaris OPEN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431078,
+          42.6890252
+        ]
+      },
+      "properties": {
+        "id": "Flint2",
+        "name": "Flint2",
+        "ip": "192.168.4.131",
+        "organ": "EAR",
+        "colorLock": "orange",
+        "node_kind": "radio",
+        "role": "ap",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.491,
+        "reach_method": "icmp",
+        "desk_cluster_m": "1-2",
+        "kind": "lan-desk-node",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5430838,
+          42.6890492
+        ]
+      },
+      "properties": {
+        "id": "flint7",
+        "name": "flint7",
+        "ip": "192.168.4.108",
+        "organ": "MID-EAR",
+        "colorLock": "orange",
+        "node_kind": "radio",
+        "role": "ap",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.337,
+        "reach_method": "icmp",
+        "desk_cluster_m": "garage/midbrain",
+        "kind": "lan-desk-node",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5430788,
+          42.6890542
+        ]
+      },
+      "properties": {
+        "id": "outdoorTik",
+        "name": "outdoorTik",
+        "ip": "192.168.4.109",
+        "organ": "GARAGE-BEACON",
+        "colorLock": "blue",
+        "node_kind": "radio",
+        "role": "ap",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.314,
+        "reach_method": "icmp",
+        "desk_cluster_m": "garage/midbrain",
+        "kind": "lan-desk-node",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5430738,
+          42.6890592
+        ]
+      },
+      "properties": {
+        "id": "milkGate",
+        "name": "milkGate",
+        "ip": "192.168.4.160",
+        "organ": "MIDBRAIN",
+        "colorLock": "green",
+        "node_kind": "gate",
+        "role": "midbrain",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.329,
+        "reach_method": "icmp",
+        "desk_cluster_m": "garage/midbrain",
+        "kind": "lan-desk-node",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431178,
+          42.6890432
+        ]
+      },
+      "properties": {
+        "id": "graftGate",
+        "name": "graftGate",
+        "ip": "192.168.4.107",
+        "organ": "EYE",
+        "colorLock": "grey",
+        "node_kind": "gate",
+        "role": "mac",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "reach_method": "none",
+        "desk_cluster_m": "1-2",
+        "kind": "lan-desk-node",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431318,
+          42.6890452
+        ]
+      },
+      "properties": {
+        "id": "ironGate",
+        "name": "ironGate",
+        "ip": "192.168.4.237",
+        "organ": "FORGE",
+        "colorLock": "grey",
+        "node_kind": "gate",
+        "role": "forge",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "reach_method": "none",
+        "desk_cluster_m": "1-2",
+        "kind": "lan-desk-node",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431238,
+            42.6890292
+          ],
+          [
+            -84.5431118,
+            42.6890332
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "eastGate",
+        "to": "CRS310",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.2",
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.244,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431238,
+            42.6890292
+          ],
+          [
+            -84.5431338,
+            42.6890372
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "eastGate",
+        "to": "sporeGate",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.3",
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.168,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431238,
+            42.6890292
+          ],
+          [
+            -84.54311580000001,
+            42.6890172
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "eastGate",
+        "to": "biomeGate",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.114",
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.47,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431238,
+            42.6890292
+          ],
+          [
+            -84.5431378,
+            42.6890232
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "eastGate",
+        "to": "northGate/POLARIS",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.147",
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 1.4834670000709593,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431238,
+            42.6890292
+          ],
+          [
+            -84.5431078,
+            42.6890252
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "eastGate",
+        "to": "Flint2",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.131",
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.491,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431118,
+            42.6890332
+          ],
+          [
+            -84.5431338,
+            42.6890372
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "CRS310",
+        "to": "sporeGate",
+        "from_ip": "192.168.4.2",
+        "to_ip": "192.168.4.3",
+        "rtt_a_ms": 0.244,
+        "rtt_b_ms": 0.168,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431118,
+            42.6890332
+          ],
+          [
+            -84.54311580000001,
+            42.6890172
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "CRS310",
+        "to": "biomeGate",
+        "from_ip": "192.168.4.2",
+        "to_ip": "192.168.4.114",
+        "rtt_a_ms": 0.244,
+        "rtt_b_ms": 0.47,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431118,
+            42.6890332
+          ],
+          [
+            -84.5431378,
+            42.6890232
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "CRS310",
+        "to": "northGate/POLARIS",
+        "from_ip": "192.168.4.2",
+        "to_ip": "192.168.4.147",
+        "rtt_a_ms": 0.244,
+        "rtt_b_ms": 1.4834670000709593,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431118,
+            42.6890332
+          ],
+          [
+            -84.5431078,
+            42.6890252
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "CRS310",
+        "to": "Flint2",
+        "from_ip": "192.168.4.2",
+        "to_ip": "192.168.4.131",
+        "rtt_a_ms": 0.244,
+        "rtt_b_ms": 0.491,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431338,
+            42.6890372
+          ],
+          [
+            -84.54311580000001,
+            42.6890172
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "sporeGate",
+        "to": "biomeGate",
+        "from_ip": "192.168.4.3",
+        "to_ip": "192.168.4.114",
+        "rtt_a_ms": 0.168,
+        "rtt_b_ms": 0.47,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431338,
+            42.6890372
+          ],
+          [
+            -84.5431378,
+            42.6890232
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "sporeGate",
+        "to": "northGate/POLARIS",
+        "from_ip": "192.168.4.3",
+        "to_ip": "192.168.4.147",
+        "rtt_a_ms": 0.168,
+        "rtt_b_ms": 1.4834670000709593,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431338,
+            42.6890372
+          ],
+          [
+            -84.5431078,
+            42.6890252
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "sporeGate",
+        "to": "Flint2",
+        "from_ip": "192.168.4.3",
+        "to_ip": "192.168.4.131",
+        "rtt_a_ms": 0.168,
+        "rtt_b_ms": 0.491,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54311580000001,
+            42.6890172
+          ],
+          [
+            -84.5431378,
+            42.6890232
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "biomeGate",
+        "to": "northGate/POLARIS",
+        "from_ip": "192.168.4.114",
+        "to_ip": "192.168.4.147",
+        "rtt_a_ms": 0.47,
+        "rtt_b_ms": 1.4834670000709593,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54311580000001,
+            42.6890172
+          ],
+          [
+            -84.5431078,
+            42.6890252
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "biomeGate",
+        "to": "Flint2",
+        "from_ip": "192.168.4.114",
+        "to_ip": "192.168.4.131",
+        "rtt_a_ms": 0.47,
+        "rtt_b_ms": 0.491,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431378,
+            42.6890232
+          ],
+          [
+            -84.5431078,
+            42.6890252
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "northGate/POLARIS",
+        "to": "Flint2",
+        "from_ip": "192.168.4.147",
+        "to_ip": "192.168.4.131",
+        "rtt_a_ms": 1.4834670000709593,
+        "rtt_b_ms": 0.491,
+        "physical_m_est": 1.5,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431238,
+            42.6890292
+          ],
+          [
+            -84.5430838,
+            42.6890492
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "eastGate",
+        "to": "flint7",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.108",
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.337,
+        "physical_m_est": 25,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431238,
+            42.6890292
+          ],
+          [
+            -84.5430788,
+            42.6890542
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "eastGate",
+        "to": "outdoorTik",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.109",
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.314,
+        "physical_m_est": 25,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431238,
+            42.6890292
+          ],
+          [
+            -84.5430738,
+            42.6890592
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-tri-edge",
+        "from": "eastGate",
+        "to": "milkGate",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.160",
+        "rtt_a_ms": 0.027,
+        "rtt_b_ms": 0.329,
+        "physical_m_est": 40,
+        "wire_vs_crow": "wire\u2248crow on desk cluster (1-2m)",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431238,
+            42.6890292
+          ],
+          [
+            -84.5431178,
+            42.6890432
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-dark-spoke",
+        "from": "eastGate",
+        "to": "graftGate",
+        "power": "off",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5431238,
+            42.6890292
+          ],
+          [
+            -84.5431318,
+            42.6890452
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan-dark-spoke",
+        "from": "eastGate",
+        "to": "ironGate",
+        "power": "off",
+        "ts": "2026-12-03T13:00:02.135854+00:00"
+      }
+    }
+  ]
+}

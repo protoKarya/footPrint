@@ -1,268 +1,50 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * Desk-corner Earth globe — voxel localizer + trackball + triangulation web + sky look-up.
- *
- * Main Leaflet map = huge FOV on the surface (street tiles = living ground).
- * This globe = planet as trackball: drag rolls Earth, Alt-drag / SKY looks UP at stars,
- * FOV footprint + triangulation arcs stay locked to the map view.
+ * Desk-corner Earth globe — trackball orchestration (≤1000 lines).
+ * Paint/math/land/celestial/compass → ./globe/* · NUCLEUS dogfood via petalTongue.
  */
 import type * as L from 'leaflet';
-import { moonAltAz, sunAltAz } from './astro.js';
+import { moonAltAz, moonPhase, sunAltAz } from './astro.js';
+import { formatSkyYear, makeStarfield } from './globe/celestial.js';
+import { HOME, MERCATOR_FLOOR, baseCornerSize, type Member, type Mode } from './globe/constants.js';
+import { loadGlobeLand, loadTriWeb, type Arc, type GlobeLandPlate, type GlobePin } from './globe/land.js';
+import {
+  clampLat,
+  fovHalfDeg,
+  lonLatToVec,
+  project,
+  toView,
+  wrapLon,
+  deg,
+  rad,
+  slerpArc,
+  skyProject,
+} from './globe/math.js';
+import { createGlobePainters, type GlobePaintBag } from './globe/paint.js';
+import { mirrorRingAcrossEquator, ringMeanLat } from './globe/land.js';
 import './globe-trackball.css';
-
-const SIZE = 148;
-const HOME = { lat: 42.68860425, lon: -84.5432722 }; // BR lock
-const MAX_ARCS = 420;
-
-/** Coarse continent outlines (lon, lat) — enough to read as Earth. */
-const LAND: readonly (readonly (readonly [number, number])[])[] = [
-  [
-    [-168, 65], [-140, 70], [-90, 72], [-60, 60], [-55, 45], [-80, 25], [-105, 20],
-    [-110, 30], [-125, 35], [-130, 50], [-168, 65],
-  ],
-  [[-80, 10], [-35, 0], [-35, -30], [-70, -55], [-75, -20], [-80, 10]],
-  [
-    [-10, 60], [40, 70], [40, 40], [50, 15], [40, -35], [20, -35], [-15, 15],
-    [-10, 35], [-10, 60],
-  ],
-  [[40, 70], [140, 70], [180, 65], [145, 40], [100, 5], [70, 20], [40, 40], [40, 70]],
-  [[115, -15], [150, -10], [155, -35], [115, -35], [115, -15]],
-  [[-180, -70], [0, -70], [180, -70], [180, -85], [-180, -85], [-180, -70]],
-];
-
-/** Bright-ish catalog stars as RA/Dec (deg) for local sky dome. */
-const STARS: readonly { ra: number; dec: number; mag: number }[] = [
-  { ra: 101.287, dec: -16.716, mag: 0.0 }, // Sirius
-  { ra: 219.902, dec: -60.833, mag: 0.0 }, // Canopus
-  { ra: 279.235, dec: 38.784, mag: 0.0 }, // Vega
-  { ra: 78.634, dec: 45.998, mag: 0.1 }, // Capella
-  { ra: 79.172, dec: 46.0, mag: 0.1 },
-  { ra: 88.793, dec: 7.407, mag: 0.1 }, // Rigel
-  { ra: 213.915, dec: 19.182, mag: 0.0 }, // Arcturus
-  { ra: 297.696, dec: 8.868, mag: 0.8 }, // Altair
-  { ra: 116.329, dec: 28.026, mag: 0.3 }, // Pollux
-  { ra: 310.358, dec: 45.28, mag: 1.3 }, // Deneb
-  { ra: 68.98, dec: 16.509, mag: 0.9 }, // Aldebaran
-  { ra: 24.429, dec: 89.264, mag: 2.0 }, // Polaris
-  { ra: 14.177, dec: -57.237, mag: 0.5 }, // Achernar
-  { ra: 201.298, dec: -63.099, mag: 0.6 }, // Acrux
-  { ra: 247.352, dec: -26.432, mag: 1.1 }, // Antares
-  { ra: 152.093, dec: 11.967, mag: 1.4 }, // Regulus
-  { ra: 186.65, dec: -63.1, mag: 1.3 },
-  { ra: 95.988, dec: -52.696, mag: 0.5 }, // β Cen
-  { ra: 37.955, dec: 89.264, mag: 2.0 },
-  { ra: 344.413, dec: -29.622, mag: 1.2 }, // Fomalhaut
-];
-
-type Arc = { a: [number, number]; b: [number, number]; color: string; weight: number };
-type Mode = 'earth' | 'sky';
-
-interface Vec3 {
-  x: number;
-  y: number;
-  z: number;
-}
-
-function deg(r: number): number {
-  return (r * 180) / Math.PI;
-}
-function rad(d: number): number {
-  return (d * Math.PI) / 180;
-}
-
-function lonLatToVec(lon: number, lat: number): Vec3 {
-  const φ = rad(lat);
-  const λ = rad(lon);
-  return {
-    x: Math.cos(φ) * Math.cos(λ),
-    y: Math.cos(φ) * Math.sin(λ),
-    z: Math.sin(φ),
-  };
-}
-
-/** Rotate world so (lon0,lat0) faces +X (toward camera in ortho). */
-function toView(v: Vec3, lon0: number, lat0: number): Vec3 {
-  const λ = rad(-lon0);
-  const φ = rad(-lat0);
-  let x = v.x * Math.cos(λ) - v.y * Math.sin(λ);
-  let y = v.x * Math.sin(λ) + v.y * Math.cos(λ);
-  let z = v.z;
-  const x2 = x * Math.cos(φ) - z * Math.sin(φ);
-  const z2 = x * Math.sin(φ) + z * Math.cos(φ);
-  return { x: x2, y, z: z2 };
-}
-
-function project(v: Vec3, cx: number, cy: number, r: number): { sx: number; sy: number; front: boolean } {
-  return {
-    sx: cx + v.y * r,
-    sy: cy - v.z * r,
-    front: v.x > -0.02,
-  };
-}
-
-function clampLat(lat: number): number {
-  return Math.max(-85, Math.min(85, lat));
-}
-
-function wrapLon(lon: number): number {
-  let x = lon;
-  while (x > 180) x -= 360;
-  while (x < -180) x += 360;
-  return x;
-}
-
-function fovHalfDeg(zoom: number): number {
-  return Math.max(0.15, 180 / Math.pow(2, zoom));
-}
-
-function slerpArc(a: [number, number], b: [number, number], steps = 18): [number, number][] {
-  const va = lonLatToVec(a[0], a[1]);
-  const vb = lonLatToVec(b[0], b[1]);
-  let dot = va.x * vb.x + va.y * vb.y + va.z * vb.z;
-  dot = Math.max(-1, Math.min(1, dot));
-  const omega = Math.acos(dot);
-  if (omega < 1e-4) return [a, b];
-  const out: [number, number][] = [];
-  for (let i = 0; i <= steps; i++) {
-    const t = i / steps;
-    const s0 = Math.sin((1 - t) * omega) / Math.sin(omega);
-    const s1 = Math.sin(t * omega) / Math.sin(omega);
-    const x = va.x * s0 + vb.x * s1;
-    const y = va.y * s0 + vb.y * s1;
-    const z = va.z * s0 + vb.z * s1;
-    const lat = deg(Math.asin(Math.max(-1, Math.min(1, z))));
-    const lon = deg(Math.atan2(y, x));
-    out.push([lon, lat]);
-  }
-  return out;
-}
-
-function ringColor(ring: string): string {
-  const m: Record<string, string> = {
-    metro: '#1abc9c',
-    near: '#2ecc71',
-    campus: '#16a085',
-    city: '#f1c40f',
-    hydro: '#3498db',
-    ocean: '#5dade2',
-    divide: '#9b59b6',
-    park: '#27ae60',
-    relief: '#e67e22',
-    far: '#e74c3c',
-    ancient: '#f39c12',
-    heritage: '#c0392b',
-    mercator: '#f2c85a',
-    fiber: '#2ecc71',
-    bearing: '#e8b450',
-  };
-  return m[ring] ?? 'rgba(120,200,255,0.55)';
-}
-
-async function loadTriWeb(): Promise<Arc[]> {
-  const urls = [
-    '/data/reality/mercator-cad.geojson',
-    '/footprint/data/reality/mercator-cad.geojson',
-    '/data/reality/osint-tri-beacons.geojson',
-    '/footprint/data/reality/osint-tri-beacons.geojson',
-    '/data/reality/local-cosmos-tri.geojson',
-    '/footprint/data/reality/local-cosmos-tri.geojson',
-  ];
-  const arcs: Arc[] = [];
-  const seen = new Set<string>();
-
-  for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      for (const f of d.features ?? []) {
-        if (arcs.length >= MAX_ARCS) break;
-        const g = f.geometry;
-        if (!g || (g.type !== 'LineString' && g.type !== 'MultiLineString')) continue;
-        const p = (f.properties ?? {}) as Record<string, unknown>;
-        const mode = String(p['tri_mode'] ?? p['kind'] ?? '');
-        // Prefer cross-ring / mercator / cosmos rays; thin knn sample
-        const prefer =
-          mode.includes('cross') ||
-          mode.includes('mercator') ||
-          mode.includes('bearing') ||
-          mode.includes('fiber') ||
-          mode.includes('conn') ||
-          String(p['ring_from'] ?? '') === 'far' ||
-          String(p['ring_from'] ?? '') === 'ancient' ||
-          String(p['ring_from'] ?? '') === 'ocean';
-        if (!prefer && mode === 'knn' && Math.random() > 0.04) continue;
-        const parts: number[][][] =
-          g.type === 'LineString' ? [g.coordinates as number[][]] : (g.coordinates as number[][][]);
-        for (const part of parts) {
-          if (part.length < 2) continue;
-          const a = part[0]!;
-          const b = part[part.length - 1]!;
-          const key = `${a[0]!.toFixed(3)},${a[1]!.toFixed(3)}→${b[0]!.toFixed(3)},${b[1]!.toFixed(3)}`;
-          if (seen.has(key)) continue;
-          seen.add(key);
-          const ring = String(p['ring_from'] ?? p['ring'] ?? (mode.includes('mercator') ? 'mercator' : 'hydro'));
-          arcs.push({
-            a: [a[0]!, a[1]!],
-            b: [b[0]!, b[1]!],
-            color: ringColor(ring),
-            weight: prefer ? 1.8 : 1.0,
-          });
-          if (arcs.length >= MAX_ARCS) break;
-        }
-      }
-    } catch {
-      /* next plate */
-    }
-  }
-  return arcs;
-}
-
-/** Project RA/Dec to screen for local sky (az/alt → disk). */
-function skyProject(
-  altDeg: number,
-  azDeg: number,
-  lookAlt: number,
-  lookAz: number,
-  cx: number,
-  cy: number,
-  r: number,
-): { sx: number; sy: number; front: boolean } | null {
-  // Simple horizon disc: alt 0 = rim, alt 90 = center; rotate by lookAz, tilt by lookAlt
-  if (altDeg < -5) return null;
-  const alt = Math.max(0, altDeg);
-  const azRel = rad(azDeg - lookAz);
-  const rho = ((90 - alt) / 90) * r * (1 - lookAlt / 180);
-  const sx = cx + Math.sin(azRel) * rho;
-  const sy = cy - Math.cos(azRel) * rho * Math.cos(rad(lookAlt));
-  return { sx, sy, front: altDeg > -2 };
-}
-
-function makeStarfield(n: number, seed = 42): { x: number; y: number; s: number }[] {
-  let s = seed;
-  const rnd = (): number => {
-    s = (s * 1103515245 + 12345) & 0x7fffffff;
-    return s / 0x7fffffff;
-  };
-  const out: { x: number; y: number; s: number }[] = [];
-  for (let i = 0; i < n; i++) {
-    out.push({ x: rnd(), y: rnd(), s: 0.6 + rnd() * 2.2 });
-  }
-  return out;
-}
+import './member-boundary.css';
 
 export function initGlobeTrackball(map: L.Map): void {
   const host = document.getElementById('globe-trackball');
   if (!(host instanceof HTMLElement)) return;
 
+  let member: Member = 'mercator';
+  let displaySize = baseCornerSize();
+  let solarOutTicks = 0; // wheel-out accumulator while on globe → solar
+
   const canvas = document.createElement('canvas');
-  canvas.width = SIZE * 2;
-  canvas.height = SIZE * 2;
-  canvas.style.width = `${SIZE}px`;
-  canvas.style.height = `${SIZE}px`;
+  function resizeCanvas(px: number): void {
+    displaySize = px;
+    canvas.width = px * 2;
+    canvas.height = px * 2;
+    canvas.style.width = `${px}px`;
+    canvas.style.height = `${px}px`;
+  }
+  resizeCanvas(displaySize);
   canvas.setAttribute(
     'aria-label',
-    'Earth globe trackball — drag to roll; Alt-drag or SKY to look up at stars; FOV follows the map',
+    'Member trackball — Mercator↔globe↔solar; Alt-drag / SKY for stars; FOV follows map',
   );
   canvas.tabIndex = 0;
   host.appendChild(canvas);
@@ -271,13 +53,42 @@ export function initGlobeTrackball(map: L.Map): void {
   badge.type = 'button';
   badge.className = 'globe-trackball-badge';
   badge.textContent = 'GLOBE · web';
-  badge.title = 'Click to toggle EARTH ↔ SKY (look UP at stars)';
+  badge.title =
+    'Click: EARTH ↔ SKY · TIME slider: zodiac epoch · Shift+wheel: Pangaea · Ctrl+wheel: TIME · outer sky around Earth';
   host.appendChild(badge);
 
   const hint = document.createElement('div');
   hint.className = 'globe-trackball-hint';
-  hint.textContent = 'alt-drag ↑ stars';
+  hint.textContent = 'TIME = sky year · shift-wheel = Pangaea WHEN';
   host.appendChild(hint);
+
+  const timeRow = document.createElement('div');
+  timeRow.className = 'globe-trackball-time';
+  const timeLabel = document.createElement('label');
+  timeLabel.htmlFor = 'globe-sky-time';
+  timeLabel.textContent = 'TIME';
+  const timeSlider = document.createElement('input');
+  timeSlider.type = 'range';
+  timeSlider.id = 'globe-sky-time';
+  timeSlider.min = '-4000';
+  timeSlider.max = '2100';
+  timeSlider.step = '10';
+  timeSlider.value = String(new Date().getFullYear());
+  timeSlider.title = 'Sky / zodiac epoch (human history) · ctrl-wheel also';
+  const timeVal = document.createElement('span');
+  timeVal.className = 'globe-trackball-time-val';
+  timeVal.textContent = formatSkyYear(Number(timeSlider.value));
+  timeRow.appendChild(timeLabel);
+  timeRow.appendChild(timeSlider);
+  timeRow.appendChild(timeVal);
+  host.appendChild(timeRow);
+
+  let reality = document.getElementById('fp-reality-lock');
+  if (!reality) {
+    reality = document.createElement('div');
+    reality.id = 'fp-reality-lock';
+    document.body.appendChild(reality);
+  }
 
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
@@ -290,287 +101,207 @@ export function initGlobeTrackball(map: L.Map): void {
   let lookAlt = 0; // 0 = horizon/earth, 90 = zenith
   let lookAz = 0;
   let arcs: Arc[] = [];
+  let pins: GlobePin[] = [];
   const dust = makeStarfield(180);
+  let landPlate: GlobeLandPlate | null = null;
+  /** WHEN in Ma — 0 = now (t null for maps), 250 = Pangaea */
+  let whenMa = 0;
+  /** Sky / zodiac epoch (calendar year) — TIME slider across human history */
+  let skyYear = Number(timeSlider.value) || new Date().getFullYear();
 
-  void loadTriWeb().then((a) => {
-    arcs = a;
+  const paintBag: GlobePaintBag = {
+    ctx,
+    canvas,
+    dust,
+    skyYear,
+    lookAlt,
+    lookAz,
+    whenMa,
+    landPlate,
+    arcs,
+    pins,
+  };
+  const syncPaintBag = (): void => {
+    paintBag.ctx = ctx;
+    paintBag.skyYear = skyYear;
+    paintBag.lookAlt = lookAlt;
+    paintBag.lookAz = lookAz;
+    paintBag.whenMa = whenMa;
+    paintBag.landPlate = landPlate;
+    paintBag.arcs = arcs;
+    paintBag.pins = pins;
+  };
+  const { drawSolar, drawEarth, drawSky } = createGlobePainters(paintBag);
+
+
+  function syncTimeUi(): void {
+    timeSlider.value = String(skyYear);
+    timeVal.textContent = formatSkyYear(skyYear);
+  }
+
+  timeSlider.addEventListener('input', () => {
+    skyYear = Number(timeSlider.value);
+    syncTimeUi();
     draw();
   });
 
+  void loadTriWeb().then((web) => {
+    arcs = web.arcs;
+    pins = web.pins;
+    draw();
+  });
+  void loadGlobeLand().then((plate) => {
+    landPlate = plate;
+    draw();
+  });
+
+  let weatherLine = '';
+  async function refreshWeather(): Promise<void> {
+    const urls = [
+      '/data/reality/lansing-br-weather.json',
+      '/footprint/data/reality/lansing-br-weather.json',
+      '/data/lansing-br-weather.json',
+      '/footprint/data/lansing-br-weather.json',
+    ];
+    for (const u of urls) {
+      try {
+        const r = await fetch(u, { cache: 'no-store' });
+        if (!r.ok) continue;
+        const j = (await r.json()) as {
+          hud?: { line?: string };
+          open_meteo?: {
+            weather?: string;
+            temp_c?: number;
+            cloud_pct?: number;
+            wind_kmh?: number;
+            precip_mm?: number;
+          };
+        };
+        if (j.hud?.line) {
+          weatherLine = j.hud.line;
+          updateRealityLock();
+          return;
+        }
+        const m = j.open_meteo;
+        if (m) {
+          weatherLine =
+            `wx ${m.weather ?? '?'} · ${m.temp_c ?? '?'}°C · cloud ${m.cloud_pct ?? '?'}%` +
+            ` · wind ${m.wind_kmh ?? '?'} km/h · rain ${m.precip_mm ?? 0} mm`;
+          updateRealityLock();
+          return;
+        }
+      } catch {
+        /* try next */
+      }
+    }
+  }
+
+  function updateRealityLock(): void {
+    if (!(reality instanceof HTMLElement)) return;
+    const now = new Date();
+    const sun = sunAltAz(HOME.lat, HOME.lon, now);
+    const moon = moonAltAz(HOME.lat, HOME.lon, now);
+    const phase = moonPhase(now);
+    reality.innerHTML =
+      `<span class="member">${member}</span> · BR Lansing lock<br>` +
+      `<span class="sun">☉ sun</span> alt ${sun.altDeg.toFixed(1)}° az ${sun.azDeg.toFixed(0)}° · ` +
+      `<span class="moon">☾ moon</span> alt ${moon.altDeg.toFixed(1)}° az ${moon.azDeg.toFixed(0)}°<br>` +
+      `<span class="phase">${phase.emoji} ${phase.name}</span> · illum ${(phase.fraction * 100).toFixed(0)}% · age ${phase.ageDays.toFixed(1)}d` +
+      (weatherLine ? `<br><span class="wx">${weatherLine}</span>` : '') +
+      `<br><span class="au">GOLDEN · AU · t=0 · ☉☾♂</span>`;
+  }
+
+  function stageSize(): number {
+    if (member === 'mercator') return baseCornerSize();
+    return Math.round(Math.min(window.innerWidth, window.innerHeight) * 0.62);
+  }
+
+  function applyMember(next: Member): void {
+    if (member === next) {
+      updateRealityLock();
+      return;
+    }
+    member = next;
+    document.body.classList.remove('fp-member-mercator', 'fp-member-globe', 'fp-member-solar');
+    document.body.classList.add(`fp-member-${member}`);
+    solarOutTicks = 0;
+    resizeCanvas(stageSize());
+    if (member === 'mercator') {
+      mode = 'earth';
+      lookAlt = 0;
+      host.classList.remove('globe-sky');
+      if (map.getZoom() < MERCATOR_FLOOR) {
+        syncingFromGlobe = true;
+        map.setZoom(MERCATOR_FLOOR, { animate: false });
+        syncingFromGlobe = false;
+      }
+      badge.textContent = `GLOBE · corner`;
+      hint.textContent = 'scroll-out → globe becomes FootPrint';
+    } else if (member === 'globe') {
+      mode = 'earth';
+      lookAlt = 0;
+      host.classList.remove('globe-sky');
+      badge.textContent =
+        whenMa < 1
+          ? `GLOBE · NOW · TIME ${formatSkyYear(skyYear)}`
+          : `GLOBE · WHEN ${whenMa.toFixed(0)} Ma · TIME ${formatSkyYear(skyYear)}`;
+      hint.textContent = 'TIME slider = sky/zodiac · shift-wheel = Pangaea · outer sky';
+      window.setTimeout(() => map.invalidateSize({ animate: false }), 80);
+    } else {
+      mode = 'earth';
+      badge.textContent = 'SOLAR · AU · ☉ Earth ☾ Mars';
+      hint.textContent = 'orbits true AU · bodies exaggerated · Lansing BR lock · in → Earth globe';
+      window.setTimeout(() => map.invalidateSize({ animate: false }), 80);
+    }
+    updateRealityLock();
+    draw();
+  }
+
   function setMode(next: Mode): void {
+    if (member === 'solar') return; // solar owns the stage
     mode = next;
     host.classList.toggle('globe-sky', mode === 'sky');
-    badge.textContent = mode === 'sky' ? 'SKY · look↑' : `GLOBE · web${arcs.length ? ` · ${arcs.length}` : ''}`;
-    hint.textContent = mode === 'sky' ? 'drag = spin sky · click badge = earth' : 'alt-drag ↑ stars';
+    badge.textContent =
+      mode === 'sky'
+        ? `SKY · TIME ${formatSkyYear(skyYear)} · N→Polaris`
+        : member === 'globe'
+          ? `GLOBE · outer sky · TIME ${formatSkyYear(skyYear)}`
+          : `GLOBE · corner${arcs.length || pins.length ? ` · ${arcs.length}a/${pins.length}p` : ''}`;
+    hint.textContent =
+      mode === 'sky'
+        ? 'TIME = zodiac history · drag = spin · N = Polaris'
+        : member === 'globe'
+          ? 'TIME slider · shift=Pangaea · out→solar · in→Mercator'
+          : 'scroll-out → globe becomes FootPrint';
     if (mode === 'sky') {
       lookAlt = Math.max(lookAlt, 55);
     } else {
       lookAlt = 0;
     }
+    updateRealityLock();
     draw();
   }
 
-  function drawEarth(lon0: number, lat0: number, zoom: number): void {
-    if (!ctx) return;
-    const W = canvas.width;
-    const H = canvas.height;
-    const cx = W / 2;
-    const cy = H / 2;
-    const r = W * 0.42;
-
-    ctx.clearRect(0, 0, W, H);
-
-    ctx.beginPath();
-    ctx.arc(cx, cy, r + 10, 0, Math.PI * 2);
-    ctx.fillStyle = 'rgba(8,10,14,0.85)';
-    ctx.fill();
-
-    // space dust behind limb
-    for (const d of dust) {
-      const ang = d.x * Math.PI * 2;
-      const rr = r + 6 + d.y * 18;
-      ctx.fillStyle = `rgba(220,230,255,${0.15 + d.s * 0.1})`;
-      ctx.fillRect(cx + Math.cos(ang) * rr, cy + Math.sin(ang) * rr, d.s, d.s);
-    }
-
-    const grad = ctx.createRadialGradient(cx - r * 0.35, cy - r * 0.4, r * 0.1, cx, cy, r);
-    grad.addColorStop(0, '#3a6ea5');
-    grad.addColorStop(0.55, '#1a3a5c');
-    grad.addColorStop(1, '#0a1520');
-    ctx.beginPath();
-    ctx.arc(cx, cy, r, 0, Math.PI * 2);
-    ctx.fillStyle = grad;
-    ctx.fill();
-
-    ctx.strokeStyle = 'rgba(180,210,255,0.18)';
-    ctx.lineWidth = 1.2;
-    for (let lat = -60; lat <= 60; lat += 30) {
-      ctx.beginPath();
-      let started = false;
-      for (let lon = -180; lon <= 180; lon += 6) {
-        const p = project(toView(lonLatToVec(lon, lat), lon0, lat0), cx, cy, r);
-        if (!p.front) {
-          started = false;
-          continue;
-        }
-        if (!started) {
-          ctx.moveTo(p.sx, p.sy);
-          started = true;
-        } else ctx.lineTo(p.sx, p.sy);
-      }
-      ctx.stroke();
-    }
-    for (let lon = -180; lon < 180; lon += 30) {
-      ctx.beginPath();
-      let started = false;
-      for (let lat = -90; lat <= 90; lat += 4) {
-        const p = project(toView(lonLatToVec(lon, lat), lon0, lat0), cx, cy, r);
-        if (!p.front) {
-          started = false;
-          continue;
-        }
-        if (!started) {
-          ctx.moveTo(p.sx, p.sy);
-          started = true;
-        } else ctx.lineTo(p.sx, p.sy);
-      }
-      ctx.stroke();
-    }
-
-    ctx.fillStyle = 'rgba(90,140,90,0.55)';
-    ctx.strokeStyle = 'rgba(160,200,140,0.35)';
-    ctx.lineWidth = 1;
-    for (const ring of LAND) {
-      let started = false;
-      ctx.beginPath();
-      for (const [lon, lat] of ring) {
-        const p = project(toView(lonLatToVec(lon, lat), lon0, lat0), cx, cy, r);
-        if (!p.front) {
-          started = false;
-          continue;
-        }
-        if (!started) {
-          ctx.moveTo(p.sx, p.sy);
-          started = true;
-        } else ctx.lineTo(p.sx, p.sy);
-      }
-      if (started) {
-        ctx.closePath();
-        ctx.fill();
-        ctx.stroke();
-      }
-    }
-
-    // triangulation web
-    for (const arc of arcs) {
-      const pts = slerpArc(arc.a, arc.b, 14);
-      ctx.beginPath();
-      let started = false;
-      for (const [lon, lat] of pts) {
-        const p = project(toView(lonLatToVec(lon, lat), lon0, lat0), cx, cy, r);
-        if (!p.front) {
-          started = false;
-          continue;
-        }
-        if (!started) {
-          ctx.moveTo(p.sx, p.sy);
-          started = true;
-        } else ctx.lineTo(p.sx, p.sy);
-      }
-      if (started) {
-        ctx.strokeStyle = arc.color;
-        ctx.globalAlpha = 0.72;
-        ctx.lineWidth = arc.weight;
-        ctx.stroke();
-        ctx.globalAlpha = 1;
-      }
-    }
-
-    ctx.beginPath();
-    ctx.arc(cx, cy, r, 0, Math.PI * 2);
-    ctx.strokeStyle = 'rgba(220,230,255,0.55)';
-    ctx.lineWidth = 2;
-    ctx.stroke();
-
-    const half = fovHalfDeg(zoom);
-    const fovRing: { sx: number; sy: number }[] = [];
-    for (let i = 0; i <= 48; i++) {
-      const a = (i / 48) * Math.PI * 2;
-      const dlat = half * Math.sin(a) * 0.55;
-      const dlon = (half * Math.cos(a)) / Math.max(0.2, Math.cos(rad(lat0)));
-      const p = project(toView(lonLatToVec(lon0 + dlon, clampLat(lat0 + dlat)), lon0, lat0), cx, cy, r);
-      if (p.front) fovRing.push({ sx: p.sx, sy: p.sy });
-    }
-    if (fovRing.length > 2) {
-      ctx.beginPath();
-      ctx.moveTo(fovRing[0]!.sx, fovRing[0]!.sy);
-      for (let i = 1; i < fovRing.length; i++) ctx.lineTo(fovRing[i]!.sx, fovRing[i]!.sy);
-      ctx.closePath();
-      ctx.fillStyle = 'rgba(232, 180, 80, 0.28)';
-      ctx.fill();
-      ctx.strokeStyle = 'rgba(242, 200, 90, 0.95)';
-      ctx.lineWidth = 2.5;
-      ctx.stroke();
-    }
-
-    ctx.strokeStyle = '#f2c85a';
-    ctx.lineWidth = 1.5;
-    ctx.beginPath();
-    ctx.moveTo(cx - 8, cy);
-    ctx.lineTo(cx + 8, cy);
-    ctx.moveTo(cx, cy - 8);
-    ctx.lineTo(cx, cy + 8);
-    ctx.stroke();
-    ctx.beginPath();
-    ctx.arc(cx, cy, 4, 0, Math.PI * 2);
-    ctx.fillStyle = '#f2c85a';
-    ctx.fill();
-
-    const home = project(toView(lonLatToVec(HOME.lon, HOME.lat), lon0, lat0), cx, cy, r);
-    if (home.front) {
-      ctx.beginPath();
-      ctx.arc(home.sx, home.sy, 5, 0, Math.PI * 2);
-      ctx.fillStyle = '#e74c3c';
-      ctx.fill();
-      ctx.strokeStyle = '#2ecc71';
-      ctx.lineWidth = 1.5;
-      ctx.stroke();
-    }
-
-    ctx.fillStyle = 'rgba(230,225,215,0.85)';
-    ctx.font = '18px ui-monospace, monospace';
-    ctx.textAlign = 'center';
-    ctx.fillText(`z${zoom.toFixed(0)} · Δ${half.toFixed(1)}° · ${arcs.length} arcs`, cx, cy + r + 28);
-  }
-
-  function drawSky(lat0: number, lon0: number): void {
-    if (!ctx) return;
-    const W = canvas.width;
-    const H = canvas.height;
-    const cx = W / 2;
-    const cy = H / 2;
-    const r = W * 0.42;
-    const now = new Date();
-
-    ctx.clearRect(0, 0, W, H);
-    const night = ctx.createRadialGradient(cx, cy, r * 0.1, cx, cy, r + 12);
-    night.addColorStop(0, '#1a2744');
-    night.addColorStop(0.7, '#080c18');
-    night.addColorStop(1, '#02040a');
-    ctx.beginPath();
-    ctx.arc(cx, cy, r + 10, 0, Math.PI * 2);
-    ctx.fillStyle = night;
-    ctx.fill();
-
-    // milky dust
-    for (const d of dust) {
-      const p = skyProject(d.y * 88, d.x * 360, lookAlt, lookAz, cx, cy, r);
-      if (!p || !p.front) continue;
-      ctx.fillStyle = `rgba(230,235,255,${0.25 + d.s * 0.2})`;
-      ctx.beginPath();
-      ctx.arc(p.sx, p.sy, d.s * 0.7, 0, Math.PI * 2);
-      ctx.fill();
-    }
-
-    // catalog stars via sunAltAz-like RA/Dec → use local sidereal approx through sun helper? use moon/sun only + fixed offsets
-    // Project stars: treat RA/Dec as lon/lat on celestial, convert with toView facing look direction ≈ zenith
-    for (const star of STARS) {
-      // Approximate: celestial sphere as lon=RA, lat=Dec, rotate so zenith (observer) faces camera
-      // Zenith at (lon0, lat0) in geographic ≈ local sky; use RA as lon offset by LST≈lon0 for rough night feel
-      const p = project(toView(lonLatToVec(star.ra - lon0 * 0.0, star.dec), lookAz, 90 - lookAlt), cx, cy, r * 0.92);
-      // Better local alt/az from RA/Dec would need full astro — use geographic trick: project as if stars fixed on sphere
-      const q = project(toView(lonLatToVec(wrapLon(star.ra - 180), star.dec), lon0, lat0), cx, cy, r);
-      // Blend: when looking up, prefer dome projection via fake alt = dec relative
-      const altGuess = star.dec; // crude
-      const azGuess = star.ra;
-      const dome = skyProject(Math.max(5, 50 + altGuess * 0.4), azGuess, lookAlt, lookAz, cx, cy, r);
-      const use = dome ?? (q.front ? q : p.front ? p : null);
-      if (!use) continue;
-      const size = Math.max(1.2, 4.2 - star.mag);
-      ctx.beginPath();
-      ctx.arc(use.sx, use.sy, size, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(255,248,220,0.95)';
-      ctx.fill();
-    }
-
-    const sun = sunAltAz(lat0, lon0, now);
-    const moon = moonAltAz(lat0, lon0, now);
-    for (const body of [
-      { name: '☉', alt: sun.altDeg, az: sun.azDeg, color: '#f5c542', r: 7 },
-      { name: '☾', alt: moon.altDeg, az: moon.azDeg, color: '#c0c8d4', r: 5 },
-    ]) {
-      const p = skyProject(body.alt, body.az, lookAlt, lookAz, cx, cy, r);
-      if (!p) continue;
-      ctx.beginPath();
-      ctx.arc(p.sx, p.sy, body.r, 0, Math.PI * 2);
-      ctx.fillStyle = body.color;
-      ctx.fill();
-      ctx.fillStyle = 'rgba(255,255,255,0.85)';
-      ctx.font = '16px ui-monospace, monospace';
-      ctx.fillText(body.name, p.sx + 10, p.sy - 6);
-    }
-
-    // horizon ring
-    ctx.beginPath();
-    ctx.arc(cx, cy, r, 0, Math.PI * 2);
-    ctx.strokeStyle = 'rgba(120,160,220,0.45)';
-    ctx.lineWidth = 2;
-    ctx.stroke();
-
-    ctx.fillStyle = 'rgba(230,225,215,0.9)';
-    ctx.font = '18px ui-monospace, monospace';
-    ctx.textAlign = 'center';
-    ctx.fillText(`SKY alt ${lookAlt.toFixed(0)}° · az ${((lookAz % 360) + 360) % 360 | 0}°`, cx, cy + r + 28);
-  }
-
   function draw(): void {
+    syncPaintBag();
+    if (member === 'solar') {
+      drawSolar();
+      updateRealityLock();
+      return;
+    }
     const c = map.getCenter();
     if (mode === 'sky') drawSky(c.lat, c.lng);
     else drawEarth(c.lng, c.lat, map.getZoom());
+    updateRealityLock();
   }
 
   function onMapChange(): void {
     if (syncingFromGlobe) return;
+    // Mercator floor → globe becomes FootPrint (member invert)
+    if (member === 'mercator' && map.getZoom() < MERCATOR_FLOOR) {
+      applyMember('globe');
+      return;
+    }
     draw();
   }
 
@@ -579,8 +310,30 @@ export function initGlobeTrackball(map: L.Map): void {
   map.on('zoomend', onMapChange);
   map.on('moveend', onMapChange);
 
+  // Map wheel at floor also crosses out even if zoom clamps
+  map.getContainer().addEventListener(
+    'wheel',
+    (e) => {
+      if (member !== 'mercator') return;
+      if (e.deltaY > 0 && map.getZoom() <= MERCATOR_FLOOR) {
+        e.preventDefault();
+        applyMember('globe');
+      }
+    },
+    { passive: false, capture: true },
+  );
+
   badge.addEventListener('click', (e) => {
     e.preventDefault();
+    if (member === 'solar') {
+      applyMember('globe');
+      return;
+    }
+    if (member === 'globe') {
+      // click cycles sky ↔ earth while globe owns stage
+      setMode(mode === 'sky' ? 'earth' : 'sky');
+      return;
+    }
     setMode(mode === 'sky' ? 'earth' : 'sky');
   });
 
@@ -598,6 +351,14 @@ export function initGlobeTrackball(map: L.Map): void {
     const dy = e.clientY - lastY;
     lastX = e.clientX;
     lastY = e.clientY;
+
+    if (member === 'solar') {
+      // spin the solar stage by nudging "day" via lookAz reuse
+      lookAz = wrapLon(lookAz + dx * 0.6);
+      drawSolar();
+      return;
+    }
+
     const altLook = e.altKey || mode === 'sky';
 
     if (altLook) {
@@ -609,7 +370,7 @@ export function initGlobeTrackball(map: L.Map): void {
       return;
     }
 
-    const sens = 0.35;
+    const sens = member === 'globe' ? 0.55 : 0.35;
     const c = map.getCenter();
     const lon = wrapLon(c.lng - dx * sens);
     const lat = clampLat(c.lat + dy * sens);
@@ -637,11 +398,84 @@ export function initGlobeTrackball(map: L.Map): void {
     (e) => {
       e.preventDefault();
       e.stopPropagation();
+
+      // ── solar member ──
+      if (member === 'solar') {
+        if (e.deltaY < 0) applyMember('globe'); // scroll in → globe
+        else drawSolar();
+        return;
+      }
+
+      // ── globe member: Ctrl+wheel = TIME · Shift+wheel = WHEN (Pangaea) · out → solar ──
+      if (member === 'globe') {
+        if (e.ctrlKey || e.metaKey) {
+          skyYear = Math.max(-4000, Math.min(2100, skyYear + (e.deltaY > 0 ? -50 : 50)));
+          syncTimeUi();
+          badge.textContent = `GLOBE · TIME ${formatSkyYear(skyYear)} · outer sky`;
+          hint.textContent = 'TIME = zodiac / Polaris epoch · ctrl-wheel or slider';
+          draw();
+          return;
+        }
+        if (e.shiftKey) {
+          const pangeaMa = landPlate?.when_ma_pangea ?? 250;
+          whenMa = Math.max(0, Math.min(pangeaMa, whenMa + (e.deltaY > 0 ? 10 : -10)));
+          badge.textContent =
+            whenMa < 1
+              ? `GLOBE · NOW · TIME ${formatSkyYear(skyYear)}`
+              : `GLOBE · WHEN ${whenMa.toFixed(0)} Ma · TIME ${formatSkyYear(skyYear)}`;
+          hint.textContent =
+            whenMa >= pangeaMa - 1
+              ? 'Pangaea · shift-wheel back → now'
+              : 'shift-wheel → any WHEN · TIME slider = sky';
+          draw();
+          return;
+        }
+        if (mode === 'sky' || e.altKey) {
+          lookAlt = Math.max(0, Math.min(90, lookAlt + (e.deltaY > 0 ? -6 : 6)));
+          if (lookAlt > 40) setMode('sky');
+          else if (lookAlt < 10) setMode('earth');
+          else draw();
+          return;
+        }
+        if (e.deltaY > 0) {
+          solarOutTicks += 1;
+          if (solarOutTicks >= 2) applyMember('solar');
+          else {
+            hint.textContent = 'one more scroll-out → solar';
+          }
+          return;
+        }
+        // scroll in → Mercator becomes FootPrint again
+        applyMember('mercator');
+        syncingFromGlobe = true;
+        map.setView([map.getCenter().lat, map.getCenter().lng], MERCATOR_FLOOR, { animate: false });
+        syncingFromGlobe = false;
+        window.setTimeout(() => map.invalidateSize({ animate: false }), 80);
+        return;
+      }
+
+      // ── mercator member (corner globe) ──
+      if (e.ctrlKey || e.metaKey) {
+        skyYear = Math.max(-4000, Math.min(2100, skyYear + (e.deltaY > 0 ? -50 : 50)));
+        syncTimeUi();
+        draw();
+        return;
+      }
+      if (e.shiftKey) {
+        const pangeaMa = landPlate?.when_ma_pangea ?? 250;
+        whenMa = Math.max(0, Math.min(pangeaMa, whenMa + (e.deltaY > 0 ? 10 : -10)));
+        draw();
+        return;
+      }
       if (mode === 'sky' || e.altKey) {
         lookAlt = Math.max(0, Math.min(90, lookAlt + (e.deltaY > 0 ? -6 : 6)));
         if (lookAlt > 40) setMode('sky');
         else if (lookAlt < 10) setMode('earth');
         else draw();
+        return;
+      }
+      if (e.deltaY > 0 && map.getZoom() <= MERCATOR_FLOOR) {
+        applyMember('globe');
         return;
       }
       const z = map.getZoom() + (e.deltaY > 0 ? -1 : 1);
@@ -653,15 +487,48 @@ export function initGlobeTrackball(map: L.Map): void {
 
   canvas.addEventListener('dblclick', (e) => {
     e.preventDefault();
+    if (member === 'solar') {
+      applyMember('globe');
+      return;
+    }
     if (mode === 'sky') {
       setMode('earth');
       return;
     }
+    // home = Lansing BR reality
+    applyMember('mercator');
     map.setView([HOME.lat, HOME.lon], Math.max(map.getZoom(), 14));
   });
 
+  window.addEventListener('resize', () => {
+    if (member === 'mercator') return;
+    resizeCanvas(stageSize());
+    draw();
+  });
+
+  // tick reality lock (~30s) so sun/moon/phase/weather stay live
+  void refreshWeather();
+  window.setInterval(() => {
+    updateRealityLock();
+    if (member === 'solar') drawSolar();
+  }, 30_000);
+  window.setInterval(() => {
+    void refreshWeather();
+  }, 15 * 60_000);
+
+  document.body.classList.add('fp-member-mercator');
+  applyMember(
+    new URLSearchParams(location.search).get('earth') === '1' ||
+      new URLSearchParams(location.search).get('view') === 'global'
+      ? 'globe'
+      : 'mercator',
+  );
   setMode('earth');
 }
+
+/** Pure helpers exported for tests */
+
+/** Pure helpers exported for tests */
 
 /** Pure helpers exported for tests */
 export const _globeMath = {
@@ -675,4 +542,6 @@ export const _globeMath = {
   rad,
   slerpArc,
   skyProject,
+  mirrorRingAcrossEquator,
+  ringMeanLat,
 };

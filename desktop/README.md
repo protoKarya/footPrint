@@ -26,7 +26,8 @@ Or click **FootPrint** in the app menu. Relaunch focuses the same window.
 
 ## Layout
 
-One window · shared Guide overlay · three map panes under it (Left Home · Center MSU · Right Michigan).
+One window · **EARTH · rgb→1** — triad ingested into one Google-Earth-style global satellite stage (`#seven-seas`). TRI button → invert panes (`shell-tri.html`, `1·rgb−χ`). fp-lang delocal.
+INNER desk tri (~1–2 m) + CROSS rays from House1/LAN1 → find LAN2 (641 Samantha).
 
 ## Persist
 

@@ -1,0 +1,1449 @@
+{
+  "type": "FeatureCollection",
+  "name": "lan1-inner-full-tri",
+  "properties": {
+    "as_of": "2026-12-03T16:03:27.495776+00:00",
+    "law": "ALL LAN1 devices \u00b7 IoT+gates+radio INNER mesh \u00b7 star to eastGate + ring mesh",
+    "alive": 14,
+    "total": 24
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54325386835252,
+          42.68860425
+        ]
+      },
+      "properties": {
+        "id": "eastGate",
+        "name": "eastGate",
+        "ip": "192.168.4.248",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "BRAIN",
+        "ring": "inner",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.035,
+        "colorLock": "#2ecc71",
+        "rgb": "G",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5432722,
+          42.68859077533237
+        ]
+      },
+      "properties": {
+        "id": "POLARIS",
+        "name": "POLARIS",
+        "ip": "192.168.4.112",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "HEART-WIN",
+        "ring": "inner",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 4.453891000594012,
+        "colorLock": "#e74c3c",
+        "rgb": "R",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54327060229166,
+          42.68859082660755
+        ]
+      },
+      "properties": {
+        "id": "northGate",
+        "name": "northGate",
+        "ip": "192.168.4.147",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "HEART",
+        "ring": "inner",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.7482079963665456,
+        "colorLock": "#e74c3c",
+        "rgb": "R",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54329053164749,
+          42.68860425
+        ]
+      },
+      "properties": {
+        "id": "biomeGate",
+        "name": "biomeGate",
+        "ip": "192.168.4.114",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "HEART",
+        "ring": "inner",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.353,
+        "colorLock": "#3498db",
+        "rgb": "B",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54329025314857,
+          42.68860191014852
+        ]
+      },
+      "properties": {
+        "id": "biomeGate-wifi",
+        "name": "biomeGate-wifi",
+        "ip": "192.168.4.113",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "HEART-WIFI",
+        "ring": "inner",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "colorLock": "#3498db",
+        "rgb": "B",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54325923756775,
+          42.68861377802885
+        ]
+      },
+      "properties": {
+        "id": "sporeGate",
+        "name": "sporeGate",
+        "ip": "192.168.4.3",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "GOLGI",
+        "ring": "inner",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.343,
+        "colorLock": "#e74c3c",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5432659302073,
+          42.68861691204573
+        ]
+      },
+      "properties": {
+        "id": "CRS310",
+        "name": "CRS310",
+        "ip": "192.168.4.2",
+        "kind": "lan1-inner-node",
+        "node_kind": "infra",
+        "role": "DHCP",
+        "ring": "inner",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.355,
+        "colorLock": "#1abc9c",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54323774777227,
+          42.68859503278449
+        ]
+      },
+      "properties": {
+        "id": "Flint2",
+        "name": "Flint2",
+        "ip": "192.168.4.131",
+        "kind": "lan1-inner-node",
+        "node_kind": "radio",
+        "role": "EAR",
+        "ring": "inner",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 1.1,
+        "colorLock": "#f39c12",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54339920537934,
+          42.6886581486705
+        ]
+      },
+      "properties": {
+        "id": "flint7",
+        "name": "flint7",
+        "ip": "192.168.4.108",
+        "kind": "lan1-inner-node",
+        "node_kind": "radio",
+        "role": "MID-EAR",
+        "ring": "mid",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.477,
+        "colorLock": "#f39c12",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54338454285353,
+          42.68867354079515
+        ]
+      },
+      "properties": {
+        "id": "outdoorTik",
+        "name": "outdoorTik",
+        "ip": "192.168.4.109",
+        "kind": "lan1-inner-node",
+        "node_kind": "radio",
+        "role": "BEACON",
+        "ring": "mid",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.452,
+        "colorLock": "#f39c12",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54336646684696,
+          42.68868682755405
+        ]
+      },
+      "properties": {
+        "id": "milkGate",
+        "name": "milkGate",
+        "ip": "192.168.4.160",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "MIDBRAIN",
+        "ring": "mid",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 0.448,
+        "colorLock": "#e74c3c",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54339233125212,
+          42.6886660800147
+        ]
+      },
+      "properties": {
+        "id": "flint7-alt",
+        "name": "flint7-alt",
+        "ip": "192.168.4.111",
+        "kind": "lan1-inner-node",
+        "node_kind": "radio",
+        "role": "MID-ALT",
+        "ring": "mid",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "colorLock": "#f39c12",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54325815714331,
+          42.68859558865061
+        ]
+      },
+      "properties": {
+        "id": "EPSON-ET2400",
+        "name": "EPSON-ET2400",
+        "ip": "192.168.4.126",
+        "kind": "lan1-inner-node",
+        "node_kind": "iot",
+        "role": "PRINTER",
+        "ring": "inner",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 2.78,
+        "colorLock": "#9b59b6",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54326041664413,
+          42.68859392780574
+        ]
+      },
+      "properties": {
+        "id": "EPSON-scan",
+        "name": "EPSON-scan",
+        "ip": "192.168.4.127",
+        "kind": "lan1-inner-node",
+        "node_kind": "iot",
+        "role": "SCANNER",
+        "ring": "inner",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 46.2,
+        "colorLock": "#9b59b6",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54326303417626,
+          42.688592580595525
+        ]
+      },
+      "properties": {
+        "id": "XBOX",
+        "name": "XBOX",
+        "ip": "192.168.4.102",
+        "kind": "lan1-inner-node",
+        "node_kind": "iot",
+        "role": "CONSOLE",
+        "ring": "inner",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 3.68,
+        "colorLock": "#9b59b6",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5432659302073,
+          42.688591587954264
+        ]
+      },
+      "properties": {
+        "id": "iot-115",
+        "name": "iot-115",
+        "ip": "192.168.4.115",
+        "kind": "lan1-inner-node",
+        "node_kind": "iot",
+        "role": "UNKNOWN",
+        "ring": "inner",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "colorLock": "#9b59b6",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54325497388614,
+          42.68860885860775
+        ]
+      },
+      "properties": {
+        "id": "iot-117",
+        "name": "iot-117",
+        "ip": "192.168.4.117",
+        "kind": "lan1-inner-node",
+        "node_kind": "iot",
+        "role": "UNKNOWN",
+        "ring": "inner",
+        "power": "on",
+        "alive": true,
+        "rtt_ms": 4.16,
+        "colorLock": "#9b59b6",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54326303417626,
+          42.68861591940447
+        ]
+      },
+      "properties": {
+        "id": "graftGate",
+        "name": "graftGate",
+        "ip": "192.168.4.107",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "MAC",
+        "ring": "inner",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "colorLock": "#e74c3c",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54324211141905,
+          42.68860814975246
+        ]
+      },
+      "properties": {
+        "id": "ironGate",
+        "name": "ironGate",
+        "ip": "192.168.4.237",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "FORGE",
+        "ring": "outer-lan",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "colorLock": "#e74c3c",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54329183892645,
+          42.6885870463429
+        ]
+      },
+      "properties": {
+        "id": "southGate",
+        "name": "southGate",
+        "ip": "192.168.4.148",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "SOUTH",
+        "ring": "outer-lan",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "colorLock": "#e74c3c",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54327846979271,
+          42.688591587954264
+        ]
+      },
+      "properties": {
+        "id": "deckGate",
+        "name": "deckGate",
+        "ip": "192.168.4.176",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "DISPLAY",
+        "ring": "inner",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "colorLock": "#e74c3c",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54329865945404,
+          42.68859302111031
+        ]
+      },
+      "properties": {
+        "id": "frameGate",
+        "name": "frameGate",
+        "ip": "192.168.4.181",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "FACE",
+        "ring": "outer-lan",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "colorLock": "#e74c3c",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54330091018979,
+          42.68859656898708
+        ]
+      },
+      "properties": {
+        "id": "grapheneGate",
+        "name": "grapheneGate",
+        "ip": "192.168.4.202",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "EYE",
+        "ring": "outer-lan",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "colorLock": "#e74c3c",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54324211141905,
+          42.68860035024753
+        ]
+      },
+      "properties": {
+        "id": "blueGate",
+        "name": "blueGate",
+        "ip": "192.168.4.100",
+        "kind": "lan1-inner-node",
+        "node_kind": "gate",
+        "role": "WINDOWS",
+        "ring": "outer-lan",
+        "power": "off",
+        "alive": false,
+        "rtt_ms": null,
+        "colorLock": "#e74c3c",
+        "rgb": null,
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.5432722,
+            42.68859077533237
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-edge",
+        "from": "eastGate",
+        "to": "POLARIS",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.112",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 4.453891000594012,
+        "colorLock": "#1abc9c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-edge",
+        "from": "eastGate",
+        "to": "northGate",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.147",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 0.7482079963665456,
+        "colorLock": "#1abc9c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-edge",
+        "from": "eastGate",
+        "to": "biomeGate",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.114",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 0.353,
+        "colorLock": "#1abc9c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.54325923756775,
+            42.68861377802885
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-edge",
+        "from": "eastGate",
+        "to": "sporeGate",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.3",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 0.343,
+        "colorLock": "#1abc9c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.5432659302073,
+            42.68861691204573
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-edge",
+        "from": "eastGate",
+        "to": "CRS310",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.2",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 0.355,
+        "colorLock": "#1abc9c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.54323774777227,
+            42.68859503278449
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-edge",
+        "from": "eastGate",
+        "to": "Flint2",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.131",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 1.1,
+        "colorLock": "#1abc9c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.54339920537934,
+            42.6886581486705
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-edge",
+        "from": "eastGate",
+        "to": "flint7",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.108",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 0.477,
+        "colorLock": "#1abc9c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.54338454285353,
+            42.68867354079515
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-edge",
+        "from": "eastGate",
+        "to": "outdoorTik",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.109",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 0.452,
+        "colorLock": "#1abc9c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.54336646684696,
+            42.68868682755405
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-edge",
+        "from": "eastGate",
+        "to": "milkGate",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.160",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 0.448,
+        "colorLock": "#1abc9c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.54325815714331,
+            42.68859558865061
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-iot",
+        "from": "eastGate",
+        "to": "EPSON-ET2400",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.126",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 2.78,
+        "colorLock": "#9b59b6",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.54326041664413,
+            42.68859392780574
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-iot",
+        "from": "eastGate",
+        "to": "EPSON-scan",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.127",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 46.2,
+        "colorLock": "#9b59b6",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.54326303417626,
+            42.688592580595525
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-iot",
+        "from": "eastGate",
+        "to": "XBOX",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.102",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 3.68,
+        "colorLock": "#9b59b6",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325386835252,
+            42.68860425
+          ],
+          [
+            -84.54325497388614,
+            42.68860885860775
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-iot",
+        "from": "eastGate",
+        "to": "iot-117",
+        "from_ip": "192.168.4.248",
+        "to_ip": "192.168.4.117",
+        "rtt_a_ms": 0.035,
+        "rtt_b_ms": 4.16,
+        "colorLock": "#9b59b6",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68859077533237
+          ],
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "POLARIS",
+        "to": "northGate",
+        "from_ip": "192.168.4.112",
+        "to_ip": "192.168.4.147",
+        "rtt_a_ms": 4.453891000594012,
+        "rtt_b_ms": 0.7482079963665456,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68859077533237
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "POLARIS",
+        "to": "biomeGate",
+        "from_ip": "192.168.4.112",
+        "to_ip": "192.168.4.114",
+        "rtt_a_ms": 4.453891000594012,
+        "rtt_b_ms": 0.353,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68859077533237
+          ],
+          [
+            -84.54325923756775,
+            42.68861377802885
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "POLARIS",
+        "to": "sporeGate",
+        "from_ip": "192.168.4.112",
+        "to_ip": "192.168.4.3",
+        "rtt_a_ms": 4.453891000594012,
+        "rtt_b_ms": 0.343,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68859077533237
+          ],
+          [
+            -84.5432659302073,
+            42.68861691204573
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "POLARIS",
+        "to": "CRS310",
+        "from_ip": "192.168.4.112",
+        "to_ip": "192.168.4.2",
+        "rtt_a_ms": 4.453891000594012,
+        "rtt_b_ms": 0.355,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68859077533237
+          ],
+          [
+            -84.54323774777227,
+            42.68859503278449
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "POLARIS",
+        "to": "Flint2",
+        "from_ip": "192.168.4.112",
+        "to_ip": "192.168.4.131",
+        "rtt_a_ms": 4.453891000594012,
+        "rtt_b_ms": 1.1,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "northGate",
+        "to": "biomeGate",
+        "from_ip": "192.168.4.147",
+        "to_ip": "192.168.4.114",
+        "rtt_a_ms": 0.7482079963665456,
+        "rtt_b_ms": 0.353,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ],
+          [
+            -84.54325923756775,
+            42.68861377802885
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "northGate",
+        "to": "sporeGate",
+        "from_ip": "192.168.4.147",
+        "to_ip": "192.168.4.3",
+        "rtt_a_ms": 0.7482079963665456,
+        "rtt_b_ms": 0.343,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ],
+          [
+            -84.5432659302073,
+            42.68861691204573
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "northGate",
+        "to": "CRS310",
+        "from_ip": "192.168.4.147",
+        "to_ip": "192.168.4.2",
+        "rtt_a_ms": 0.7482079963665456,
+        "rtt_b_ms": 0.355,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ],
+          [
+            -84.54323774777227,
+            42.68859503278449
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "northGate",
+        "to": "Flint2",
+        "from_ip": "192.168.4.147",
+        "to_ip": "192.168.4.131",
+        "rtt_a_ms": 0.7482079963665456,
+        "rtt_b_ms": 1.1,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54329053164749,
+            42.68860425
+          ],
+          [
+            -84.54325923756775,
+            42.68861377802885
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "biomeGate",
+        "to": "sporeGate",
+        "from_ip": "192.168.4.114",
+        "to_ip": "192.168.4.3",
+        "rtt_a_ms": 0.353,
+        "rtt_b_ms": 0.343,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54329053164749,
+            42.68860425
+          ],
+          [
+            -84.5432659302073,
+            42.68861691204573
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "biomeGate",
+        "to": "CRS310",
+        "from_ip": "192.168.4.114",
+        "to_ip": "192.168.4.2",
+        "rtt_a_ms": 0.353,
+        "rtt_b_ms": 0.355,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54329053164749,
+            42.68860425
+          ],
+          [
+            -84.54323774777227,
+            42.68859503278449
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "biomeGate",
+        "to": "Flint2",
+        "from_ip": "192.168.4.114",
+        "to_ip": "192.168.4.131",
+        "rtt_a_ms": 0.353,
+        "rtt_b_ms": 1.1,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325923756775,
+            42.68861377802885
+          ],
+          [
+            -84.5432659302073,
+            42.68861691204573
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "sporeGate",
+        "to": "CRS310",
+        "from_ip": "192.168.4.3",
+        "to_ip": "192.168.4.2",
+        "rtt_a_ms": 0.343,
+        "rtt_b_ms": 0.355,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54325923756775,
+            42.68861377802885
+          ],
+          [
+            -84.54323774777227,
+            42.68859503278449
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "sporeGate",
+        "to": "Flint2",
+        "from_ip": "192.168.4.3",
+        "to_ip": "192.168.4.131",
+        "rtt_a_ms": 0.343,
+        "rtt_b_ms": 1.1,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432659302073,
+            42.68861691204573
+          ],
+          [
+            -84.54323774777227,
+            42.68859503278449
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "CRS310",
+        "to": "Flint2",
+        "from_ip": "192.168.4.2",
+        "to_ip": "192.168.4.131",
+        "rtt_a_ms": 0.355,
+        "rtt_b_ms": 1.1,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54339920537934,
+            42.6886581486705
+          ],
+          [
+            -84.54338454285353,
+            42.68867354079515
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "flint7",
+        "to": "outdoorTik",
+        "from_ip": "192.168.4.108",
+        "to_ip": "192.168.4.109",
+        "rtt_a_ms": 0.477,
+        "rtt_b_ms": 0.452,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54339920537934,
+            42.6886581486705
+          ],
+          [
+            -84.54336646684696,
+            42.68868682755405
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "flint7",
+        "to": "milkGate",
+        "from_ip": "192.168.4.108",
+        "to_ip": "192.168.4.160",
+        "rtt_a_ms": 0.477,
+        "rtt_b_ms": 0.448,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.54338454285353,
+            42.68867354079515
+          ],
+          [
+            -84.54336646684696,
+            42.68868682755405
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "lan1-inner-mesh",
+        "from": "outdoorTik",
+        "to": "milkGate",
+        "from_ip": "192.168.4.109",
+        "to_ip": "192.168.4.160",
+        "rtt_a_ms": 0.452,
+        "rtt_b_ms": 0.448,
+        "colorLock": "#f5f6fa",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    }
+  ]
+}

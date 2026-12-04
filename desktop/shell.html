@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="und">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FootPrint — One Earth · Three Pi-eyes</title>
+  <title>FootPrint · EARTH · rgb→1</title>
   <style>
     :root {
-      --bg: #0a0e14;
-      --bar: #121820;
-      --left: #e74c3c;
-      --center: #f2c85a;
-      --right: #3498db;
+      --bg: #05080e;
+      --bar: #0c121a;
+      --r: #e74c3c;
+      --g: #2ecc71;
+      --b: #3498db;
       --text: #e8e0d4;
+      --accent: #f2c85a;
       --card: #152033;
-      --accent: #e91e63;
     }
     * { box-sizing: border-box; }
     html, body {
@@ -23,49 +23,70 @@
       overflow: hidden;
     }
     #chrome {
-      height: 36px; display: flex; align-items: center; gap: 14px;
+      height: 36px; display: flex; align-items: center; gap: 12px;
       padding: 0 12px; background: var(--bar);
-      border-bottom: 1px solid #2a3340; font-size: 11px; letter-spacing: 0.05em;
-      z-index: 20; position: relative;
+      border-bottom: 1px solid #1e2836; font-size: 11px; letter-spacing: 0.06em;
+      z-index: 30; position: relative;
     }
-    #chrome .mark { color: var(--center); font-weight: 700; }
-    #chrome .hint { opacity: 0.55; margin-left: auto; }
+    #chrome .mark { color: var(--g); font-weight: 700; }
+    #chrome .mode { color: var(--accent); }
+    #chrome .hint { opacity: 0.55; margin-left: auto; font-size: 10px; }
     #chrome button {
       background: transparent; border: 1px solid #3a4555; color: var(--text);
       font: inherit; font-size: 10px; letter-spacing: 0.06em; padding: 3px 8px;
       cursor: pointer; text-transform: uppercase;
     }
-    #chrome button:hover { border-color: var(--center); color: var(--center); }
-    #eyes {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      height: calc(100% - 36px);
+    #chrome button:hover { border-color: var(--accent); color: var(--accent); }
+    #chrome button.on { border-color: var(--g); color: var(--g); }
+
+    /* ONE Earth stage — triad ingested as fused layers */
+    #earth {
       position: relative;
-      z-index: 1;
+      height: calc(100% - 36px);
+      background: radial-gradient(ellipse at center, #0a1520 0%, #03050a 70%);
     }
-    .eye {
-      display: flex; flex-direction: column;
-      border-right: 1px solid #1c2430;
-      min-width: 0;
+    #earth iframe {
+      position: absolute; inset: 0;
+      border: 0; width: 100%; height: 100%;
+      background: #000;
     }
-    .eye:last-child { border-right: 0; }
-    .eye-bar {
-      height: 26px; display: flex; align-items: center; gap: 8px;
-      padding: 0 10px; font-size: 10px; letter-spacing: 0.08em;
-      background: #0e141c; text-transform: uppercase;
+    #earth iframe.base { z-index: 1; }
+    #earth iframe.veil-g {
+      z-index: 2; opacity: 0.28; mix-blend-mode: screen; pointer-events: none;
     }
-    .eye.left .eye-bar { border-bottom: 2px solid var(--left); color: var(--left); }
-    .eye.center .eye-bar { border-bottom: 2px solid var(--center); color: var(--center); }
-    .eye.right .eye-bar { border-bottom: 2px solid var(--right); color: var(--right); }
-    .eye iframe {
-      border: 0; width: 100%; flex: 1; background: #000;
+    #earth iframe.veil-b {
+      z-index: 3; opacity: 0.22; mix-blend-mode: screen; pointer-events: none;
+    }
+    #ingest {
+      position: absolute; z-index: 10; left: 14px; bottom: 16px;
+      display: flex; gap: 8px; align-items: center;
+      padding: 8px 12px;
+      background: rgba(6, 10, 16, 0.82);
+      border: 1px solid #2a3340;
+      font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase;
+      pointer-events: none;
+    }
+    #ingest .dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      box-shadow: 0 0 8px currentColor;
+    }
+    #ingest .dot.r { background: var(--r); color: var(--r); }
+    #ingest .dot.g { background: var(--g); color: var(--g); }
+    #ingest .dot.b { background: var(--b); color: var(--b); }
+    #ingest .lab { opacity: 0.85; }
+    #ingest .fuse { color: var(--accent); margin-left: 4px; }
+
+    /* orbital vignette — Google-Earth atmosphere */
+    #earth::after {
+      content: '';
+      position: absolute; inset: 0; z-index: 5; pointer-events: none;
+      background:
+        radial-gradient(ellipse at center, transparent 42%, rgba(0,0,0,0.35) 78%, rgba(0,0,0,0.72) 100%);
     }
 
-    /* ONE shared over-window — above all three panes */
     #over {
-      position: fixed; inset: 36px 0 0 0;
-      z-index: 100;
-      background: rgba(6, 10, 16, 0.72);
+      position: fixed; inset: 36px 0 0 0; z-index: 100;
+      background: rgba(4, 8, 14, 0.78);
       display: flex; align-items: center; justify-content: center;
       backdrop-filter: blur(2px);
     }
@@ -77,92 +98,64 @@
       box-shadow: 0 20px 60px rgba(0,0,0,0.55);
       padding: 22px 24px 20px;
     }
-    .over-card h2 {
-      margin: 0 0 6px; font-size: 18px; color: #fff; letter-spacing: 0.04em;
-    }
-    .over-card .sub { opacity: 0.7; font-size: 12px; margin-bottom: 16px; }
+    .over-card h2 { margin: 0 0 6px; font-size: 18px; color: #fff; }
+    .over-card .sub { opacity: 0.7; font-size: 12px; margin-bottom: 14px; }
     .over-steps { margin: 0 0 16px; padding: 0; list-style: none; }
     .over-steps li {
-      display: flex; gap: 10px; align-items: flex-start;
-      margin: 8px 0; font-size: 12px; line-height: 1.35;
+      display: flex; gap: 10px; margin: 8px 0; font-size: 12px; line-height: 1.35;
     }
     .over-steps .n {
       flex: 0 0 22px; height: 22px; border-radius: 50%;
-      background: var(--accent); color: #fff;
+      background: var(--accent); color: #111;
       display: flex; align-items: center; justify-content: center;
       font-size: 11px; font-weight: 700;
     }
-    .eyes-row {
-      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px;
-      margin: 14px 0 18px; font-size: 10px; letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-    .eyes-row span {
-      padding: 8px; text-align: center; background: #0e141c;
-      border-bottom: 2px solid;
-    }
-    .eyes-row .l { border-color: var(--left); color: var(--left); }
-    .eyes-row .c { border-color: var(--center); color: var(--center); }
-    .eyes-row .r { border-color: var(--right); color: var(--right); }
     .over-actions { display: flex; gap: 10px; justify-content: flex-end; }
     .over-actions button {
       font: inherit; font-size: 12px; padding: 8px 14px; cursor: pointer;
       border: 1px solid #4a5568; background: transparent; color: var(--text);
     }
     .over-actions .go {
-      background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700;
-    }
-
-    @media (max-width: 1100px) {
-      #eyes { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr 1fr; }
-      .eye { border-right: 0; border-bottom: 1px solid #1c2430; }
-      .eyes-row { grid-template-columns: 1fr; }
+      background: var(--accent); border-color: var(--accent); color: #111; font-weight: 700;
     }
   </style>
 </head>
 <body>
   <header id="chrome">
     <span class="mark">FOOTPRINT</span>
-    <span>ONE APP · THREE PI-EYES · SAME EARTH</span>
-    <button type="button" id="btn-over-help" title="Show shared guide">Guide</button>
-    <button type="button" id="btn-see" title="Local tissue sees what you see (water lock)">See</button>
-    <span class="hint" id="hub">hub…</span>
+    <span class="mode" id="u-mode">EARTH · rgb→1</span>
+    <button type="button" id="btn-tri" title="Show tri invert panes">TRI</button>
+    <button type="button" id="btn-earth" class="on" title="Unified global Earth">EARTH</button>
+    <button type="button" id="btn-over-help">?</button>
+    <button type="button" id="btn-see">SEE</button>
+    <span class="hint" id="hub">ingest…</span>
   </header>
 
-  <!-- THREE map panes beneath -->
-  <main id="eyes">
-    <section class="eye left">
-      <div class="eye-bar">Left · Home BR</div>
-      <iframe id="frame-left" title="LEFT eye" allow="fullscreen"></iframe>
-    </section>
-    <section class="eye center">
-      <div class="eye-bar">Center · MSU triad</div>
-      <iframe id="frame-center" title="CENTER eye" allow="fullscreen"></iframe>
-    </section>
-    <section class="eye right">
-      <div class="eye-bar">Right · Michigan body</div>
-      <iframe id="frame-right" title="RIGHT eye" allow="fullscreen"></iframe>
-    </section>
-  </main>
+  <div id="earth">
+    <iframe id="earth-base" class="base" title="Earth base · R" allow="fullscreen"></iframe>
+    <iframe id="earth-veil-g" class="veil-g" title="Earth veil · G" allow="fullscreen"></iframe>
+    <iframe id="earth-veil-b" class="veil-b" title="Earth veil · B" allow="fullscreen"></iframe>
+    <div id="ingest">
+      <span class="dot r" id="dot-r"></span>
+      <span class="dot g" id="dot-g"></span>
+      <span class="dot b" id="dot-b"></span>
+      <span class="lab">ingest rgb</span>
+      <span class="fuse" id="fuse-lab">→ 1 EARTH</span>
+    </div>
+  </div>
 
-  <!-- ONE melded over-window (shared) -->
-  <div id="over" role="dialog" aria-modal="true" aria-labelledby="over-title">
+  <div id="over" role="dialog" aria-modal="true">
     <div class="over-card">
-      <h2 id="over-title">Three Pi-eyes · one Earth</h2>
-      <p class="sub">Maps live in the panes under this guide. Tutorial is shared — not three copies.</p>
-      <div class="eyes-row">
-        <span class="l">Left · Home BR</span>
-        <span class="c">Center · MSU</span>
-        <span class="r">Right · Michigan</span>
-      </div>
+      <h2>EARTH · rgb→1</h2>
+      <p class="sub">Tri view ingested + inverted into one global planet. Satellite north-up. Drag the globe. Scroll to dive.</p>
       <ul class="over-steps">
-        <li><span class="n">1</span><span>Each pane is the same world at a different spot — pan one, peers show as eye markers.</span></li>
-        <li><span class="n">2</span><span>Use OSINT / Pack / Places / Tours in any pane — data is one organism.</span></li>
-        <li><span class="n">3</span><span>Relaunch focuses this window. Browser/HUD floaters stay optional for the HUD team.</span></li>
+        <li><span class="n">1</span><span>R+G+B fuse as one stage — delocal fp-lang, no gate nicknames.</span></li>
+        <li><span class="n">2</span><span>Start at world ocean · Esri satellite · big trackball.</span></li>
+        <li><span class="n">3</span><span>TRI button returns the invert panes. EARTH is the unify.</span></li>
       </ul>
       <div class="over-actions">
-        <button type="button" id="over-skip">Skip</button>
-        <button type="button" class="go" id="over-go">Enter Earth</button>
+        <button type="button" id="over-skip">SKIP</button>
+        <button type="button" class="go" id="over-go">ENTER EARTH</button>
       </div>
     </div>
   </div>
@@ -170,65 +163,108 @@
   <script>
     const params = new URLSearchParams(location.search);
     const port = params.get('port') || '3002';
-    const hub = `http://127.0.0.1:${port}`;
-    document.getElementById('hub').textContent = `hub ${hub} · relaunch = this window`;
+    const local = `http://127.0.0.1:${port}`;
+    const WORLD = '#seven-seas'; // zoom 2 · world ocean — Google-Earth open
 
-    // pane=1 → suppress per-iframe welcome/tutorial (shell owns over-window)
-    const roles = [
-      ['frame-left', 'left'],
-      ['frame-center', 'center'],
-      ['frame-right', 'right'],
-    ];
-    for (const [id, eye] of roles) {
-      const el = document.getElementById(id);
-      // Only CENTER holds the agent bridge — human+agent share one sight channel
-      const agent = eye === 'center' ? '&agent=1' : '';
-      el.src = `${hub}/footprint/?eye=${eye}&pane=1${agent}&eyesHub=${encodeURIComponent(hub)}`;
+    const HUB = {
+      R: params.get('leftHub')   || `http://192.168.4.248:${port}`,
+      G: params.get('centerHub') || `http://primals.eco:${port}`,
+      B: params.get('rightHub')  || `http://192.168.4.123:${port}`,
+    };
+    const WAN_FALLBACK = params.get('wanHub') || 'https://hud.primals.eco';
+
+    async function probe(base) {
+      try {
+        const r = await fetch(`${base}/api/health`, { mode: 'cors', cache: 'no-store' });
+        return r.ok;
+      } catch (_) { return false; }
+    }
+    async function resolve(color) {
+      const primary = HUB[color];
+      if (await probe(primary)) return primary;
+      if (color === 'R') return (await probe(local)) ? local : primary;
+      if (color === 'G') {
+        try {
+          const r = await fetch(`${WAN_FALLBACK}/footprint/`, { mode: 'cors', cache: 'no-store' });
+          if (r.ok) return WAN_FALLBACK;
+        } catch (_) {}
+        return primary;
+      }
+      if (await probe(HUB.R)) return HUB.R;
+      if (await probe(local)) return local;
+      return primary;
     }
 
-    const OVER_KEY = 'footprint_shell_over_seen_v1';
+    function earthUrl(hub, agent) {
+      const a = agent ? '&agent=1' : '';
+      // earth=1 · keepView · world hash · lang=fp · pane suppresses welcome
+      return `${hub}/footprint/?earth=1&view=global&keepView=1&pane=1&lang=fp${a}&eyesHub=${encodeURIComponent(hub)}${WORLD}`;
+    }
+
+    (async () => {
+      const resolved = {
+        R: await resolve('R'),
+        G: await resolve('G'),
+        B: await resolve('B'),
+      };
+      const live = {
+        R: await probe(resolved.R),
+        G: await probe(resolved.G) || resolved.G.includes('hud.primals'),
+        B: await probe(resolved.B),
+      };
+      document.getElementById('dot-r').style.opacity = live.R ? '1' : '0.25';
+      document.getElementById('dot-g').style.opacity = live.G ? '1' : '0.25';
+      document.getElementById('dot-b').style.opacity = live.B ? '1' : '0.25';
+      document.getElementById('fuse-lab').textContent =
+        `→ 1 EARTH · ${[live.R && 'R', live.G && 'G', live.B && 'B'].filter(Boolean).join('+') || '…'}`;
+      document.getElementById('hub').textContent =
+        `Σ ${resolved.R.replace(/^https?:\/\//,'')} · fuse G/B veils`;
+
+      document.getElementById('earth-base').src = earthUrl(resolved.R, true);
+      document.getElementById('earth-veil-g').src = earthUrl(resolved.G, false);
+      document.getElementById('earth-veil-b').src = earthUrl(resolved.B, false);
+    })();
+
+    // TRI = reopen invert shell (tri.html sibling or reload with ?mode=tri)
+    document.getElementById('btn-tri').onclick = () => {
+      location.href = new URL('shell-tri.html', location.href).href + location.search;
+    };
+    document.getElementById('btn-earth').onclick = () => {
+      location.reload();
+    };
+
+    const OVER_KEY = 'fp_earth_global_v1';
     const over = document.getElementById('over');
     function hideOver() {
       over.classList.add('hidden');
       try { localStorage.setItem(OVER_KEY, '1'); } catch (_) {}
     }
-    function showOver() {
-      over.classList.remove('hidden');
-    }
     document.getElementById('over-go').onclick = hideOver;
     document.getElementById('over-skip').onclick = hideOver;
-    document.getElementById('btn-over-help').onclick = showOver;
+    document.getElementById('btn-over-help').onclick = () => over.classList.remove('hidden');
+    try { if (localStorage.getItem(OVER_KEY) === '1') hideOver(); } catch (_) {}
 
-    // HUMAN+AGENT: local tissue looks through the same three eyes
-    const seeBtn = document.getElementById('btn-see');
     const seeBox = document.createElement('div');
-    seeBox.id = 'see-insight';
     seeBox.style.cssText =
-      'display:none;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);' +
+      'display:none;position:fixed;left:50%;bottom:56px;transform:translateX(-50%);' +
       'z-index:120;max-width:min(720px,92vw);background:rgba(12,18,28,0.95);' +
       'border:1px solid #f2c85a;color:#f2e8d5;padding:10px 14px;font-size:12px;line-height:1.4;';
     document.body.appendChild(seeBox);
-    seeBtn?.addEventListener('click', async () => {
+    document.getElementById('btn-see').onclick = async () => {
       seeBox.style.display = 'block';
-      seeBox.textContent = 'seeing through your three eyes (water lock)…';
+      seeBox.textContent = 'EARTH · rgb→1 …';
       try {
-        const r = await fetch(`${hub}/api/intelligence/see`, {
+        const r = await fetch(`${local}/api/intelligence/see`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: '{}',
+          body: JSON.stringify({ mode: 'earth', formula: 'rgb→1', lang: 'fp-lang' }),
         });
         const j = await r.json();
         seeBox.textContent = j.insight || j.error || JSON.stringify(j);
-      } catch (e) {
-        seeBox.textContent = 'see failed — is local tissue up?';
+      } catch (_) {
+        seeBox.textContent = 'SEE · tissue quiet';
       }
-    });
-    over.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') hideOver();
-    });
-    try {
-      if (localStorage.getItem(OVER_KEY) === '1') hideOver();
-    } catch (_) {}
+    };
   </script>
 </body>
 </html>

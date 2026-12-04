@@ -302,7 +302,7 @@ async function createWindow() {
     y: bounds.y,
     minWidth: 1100,
     minHeight: 700,
-    title: 'FootPrint — One Earth · Three Pi-eyes',
+    title: 'FootPrint — EARTH · rgb→1',
     backgroundColor: '#0a0e14',
     webPreferences: {
       preload: PRELOAD,

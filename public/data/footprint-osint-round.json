@@ -1,0 +1,82 @@
+{
+  "kind": "footprint-osint-round",
+  "updated": "2026-12-04T17:21:11Z",
+  "round": "larvae-er-inject",
+  "focus": "LARVAE amalgam ER \u2014 LAN/WAN/OSINT absorb + wateringHole GitHub grab",
+  "ingested": [
+    {
+      "id": "open-meteo-br",
+      "ok": true,
+      "note": "rain slight"
+    },
+    {
+      "id": "nws-grr-forecast",
+      "ok": true,
+      "note": "Rain Showers"
+    },
+    {
+      "id": "detroit-metro-osint",
+      "ok": true,
+      "features": 40
+    },
+    {
+      "id": "au-golden-tri",
+      "ok": true,
+      "nodes": 1331,
+      "edges": 6000
+    },
+    {
+      "id": "body-knn-ingest",
+      "ok": true,
+      "summary": {
+        "ts": "2026-12-01T01:29:42Z",
+        "node_count": 3411,
+        "k_distance": 4,
+        "k_type": 2,
+        "nodes_by_type": {
+          "canyon": 31,
+          "mountain": 701,
+          "lake": 410,
+          "river": 27,
+          "divide": 10,
+          "ocean": 11,
+          "park": 518,
+          "city": 456,
+          "heritage": 1247
+        }
+      }
+    },
+    {
+      "id": "larvae-er",
+      "ok": true,
+      "note": "amalgam ER pins + fleet plates",
+      "wateringHole": "https://raw.githubusercontent.com/ecoPrimals/wateringHole/main/specs/LARVAE_AMALGAM.md",
+      "features": 2
+    }
+  ],
+  "enabled_sources_hint": [
+    "larvae-er",
+    "au-golden",
+    "meteorology",
+    "osint-tri",
+    "lansing-privacy-triad",
+    "street-ground",
+    "water-flow",
+    "body-knn",
+    "detroit-metro"
+  ],
+  "golden_rule": {
+    "unit": "AU",
+    "time_null": 0,
+    "bodies": [
+      "sun",
+      "moon",
+      "mars"
+    ]
+  },
+  "next": [
+    "periodic weather refresh (direct, no new cron)",
+    "expand LineString beacons to AU midpoints",
+    "solar member uses same AU feature space"
+  ]
+}

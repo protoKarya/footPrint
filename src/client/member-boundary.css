@@ -1,0 +1,114 @@
+/* Member boundaries — in/out swap: Mercator ↔ Globe ↔ Solar */
+
+/* ── mercator (default): map = FootPrint, globe = corner ─ */
+body.fp-member-mercator #globe-trackball {
+  /* corner — existing .globe-trackball rules */
+}
+
+/* ── globe: sphere = FootPrint (center), Mercator = lower-LEFT circle ─ */
+body.fp-member-globe #map,
+body.fp-member-solar #map {
+  position: fixed !important;
+  left: 16px;
+  right: auto;
+  bottom: 48px;
+  width: 132px !important;
+  height: 132px !important;
+  max-width: 132px;
+  max-height: 132px;
+  border-radius: 50%;
+  overflow: hidden;
+  z-index: 960;
+  border: 2px solid #f2c85a;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
+  margin: 0 !important;
+}
+body.fp-member-globe #map .leaflet-control-container,
+body.fp-member-solar #map .leaflet-control-container {
+  display: none;
+}
+
+body.fp-member-globe #globe-trackball,
+body.fp-member-solar #globe-trackball {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -52%);
+  right: auto;
+  bottom: auto;
+  width: min(72vmin, 560px);
+  height: min(78vmin, 620px);
+  z-index: 940;
+  filter: drop-shadow(0 16px 48px rgba(0, 0, 0, 0.7));
+}
+body.fp-member-globe #globe-trackball canvas,
+body.fp-member-solar #globe-trackball canvas {
+  width: min(68vmin, 520px) !important;
+  height: min(68vmin, 520px) !important;
+  border-radius: 50%;
+}
+body.fp-member-globe .globe-trackball-badge,
+body.fp-member-solar .globe-trackball-badge {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: #f2c85a;
+}
+body.fp-member-solar #globe-trackball {
+  box-shadow: 0 0 0 1px rgba(242, 200, 90, 0.25);
+}
+
+/* Reality lock HUD — Lansing BR sun / moon / phase */
+#fp-reality-lock {
+  position: fixed;
+  left: 14px;
+  bottom: 16px;
+  z-index: 970;
+  font-family: ui-monospace, 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: #e8e0d4;
+  background: rgba(6, 10, 16, 0.86);
+  border: 1px solid #2a3340;
+  padding: 8px 12px;
+  line-height: 1.45;
+  pointer-events: none;
+  max-width: min(420px, 70vw);
+}
+#fp-reality-lock .sun { color: #f5c542; }
+#fp-reality-lock .moon { color: #c0c8d4; }
+#fp-reality-lock .phase { color: #7fdbff; }
+#fp-reality-lock .wx { color: #5dade2; }
+#fp-reality-lock .au { color: #f2c85a; letter-spacing: 0.08em; }
+#fp-reality-lock .member { color: #2ecc71; text-transform: uppercase; }
+
+/* Reality HUD sits above the lower-LEFT Mercator circle */
+body.fp-member-globe #fp-reality-lock,
+body.fp-member-solar #fp-reality-lock {
+  bottom: 196px;
+  left: 16px;
+  max-width: min(360px, 42vw);
+}
+
+/* Dim chrome side panels when past mercator — focus planet/solar */
+body.fp-member-globe #layer-panel,
+body.fp-member-globe #props-panel,
+body.fp-member-solar #layer-panel,
+body.fp-member-solar #props-panel {
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+@media (max-width: 720px) {
+  body.fp-member-globe #map,
+  body.fp-member-solar #map {
+    width: 96px !important;
+    height: 96px !important;
+    left: 10px;
+    right: auto;
+    bottom: 36px;
+  }
+  body.fp-member-globe #fp-reality-lock,
+  body.fp-member-solar #fp-reality-lock {
+    bottom: 148px;
+  }
+}

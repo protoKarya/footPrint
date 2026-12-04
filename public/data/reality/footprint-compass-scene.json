@@ -1,0 +1,22 @@
+{
+  "id": "footprint-compass",
+  "kind": "compass",
+  "title": "FootPrint · N/S poles · ☉ finds E/W",
+  "updated": "2026-12-04",
+  "observer": { "lat": 42.68860425, "lon": -84.5432722, "name": "Lansing BR" },
+  "nodes": [
+    { "id": "pole-n", "role": "pole", "cardinal": "N", "lat": 90, "lon": 0 },
+    { "id": "pole-s", "role": "pole", "cardinal": "S", "lat": -90, "lon": 0 },
+    { "id": "polaris", "role": "star", "name": "Polaris", "raDeg": 37.9546, "decDeg": 89.2642 },
+    { "id": "sun", "role": "sun", "symbol": "☉" },
+    { "id": "home", "role": "observer", "lat": 42.68860425, "lon": -84.5432722 },
+    { "id": "equator", "role": "split", "name": "equator mirror hinge" }
+  ],
+  "edges": [
+    { "from": "pole-n", "to": "pole-s", "kind": "axis" },
+    { "from": "home", "to": "pole-n", "kind": "bearing", "label": "NORTH" },
+    { "from": "sun", "to": "home", "kind": "azimuth", "label": "find E/W" }
+  ],
+  "law": "N/S are JUST poles · equator splits · compass rides globe rotation · ☉ → E/W",
+  "serve": "petaltongue web --bind 127.0.0.1:8096 --docroot protists/footPrint/dist/client --spa"
+}

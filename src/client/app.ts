@@ -190,6 +190,17 @@ initPetalTongue(onPetalTongueNotification, onPetalTongueStatusChange);
 
 void casHealthCheck().then(updateCasStatus);
 
+// NUCLEUS dogfood — FootPrint is a protist; petalTongue is the render primal
+void import('./nucleus-dogfood.js').then(({ probeNucleusRender }) =>
+  probeNucleusRender().then((r) => {
+    console.info('[NUCLEUS dogfood]', r.note, {
+      petalConnected: r.petalConnected,
+      petalAlive: r.petalAlive,
+      caps: r.capabilities?.length ?? 0,
+    });
+  }),
+);
+
 setOnProjectLoaded((project, fileName) => {
   void applyRealityOverlays(map, project, fileName);
 });

@@ -1,0 +1,19 @@
+{
+  "kind": "globe-land",
+  "golden_rule": "AU",
+  "time_null": 0,
+  "when": {
+    "unit": "Ma",
+    "now": 0,
+    "pangea": 250,
+    "note": "t=0 null epoch (now). Any WHEN slides 0\u2192250 Ma toward Pangaea."
+  },
+  "updated": "2026-12-04T15:41:42.155789+00:00",
+  "source": "admin-nations.geojson eaten + simplified",
+  "counts": {
+    "nations": 177,
+    "rings_now": 254,
+    "verts_now": 7780,
+    "pangea_lobes": 4
+  }
+}

@@ -152,7 +152,7 @@ export function registerMeteorologySource(): void {
     name: 'Meteorology · Eth Cloud',
     category: 'Local',
     color: hexColorUnchecked('#7fdbff'),
-    minZoom: 12,
+    minZoom: 3, // show eth-cloud from globe floor up through house
     fetch: async () => {
       try {
         const base = getEndpoint(endpointKey('open-meteo'));

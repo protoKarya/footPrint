@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "name": "larvae-er",
+  "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "larvae-er-eastgate",
+        "kind": "larvae-er",
+        "name": "LARVAE · ER (eastGate)",
+        "role": "amalgam metamorphosis · endoplasmic reticulum",
+        "law": "Primals are the butterfly. dromedary is the skin. cellMembrane is the crystal. LARVAE is the melt.",
+        "paths": {
+          "lan": "http://192.168.4.248:8443/larvae",
+          "wan_hud": "https://hud.primals.eco/",
+          "wateringHole": "https://raw.githubusercontent.com/ecoPrimals/wateringHole/main/specs/LARVAE_AMALGAM.md",
+          "plate": "http://192.168.4.248:8080/data/fleet/larvae-er-neutron.json"
+        },
+        "osint": true,
+        "lan": true,
+        "wan": true
+      },
+      "geometry": { "type": "Point", "coordinates": [-84.5432722, 42.68860425] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "larvae-er-spore-golgi",
+        "kind": "larvae-er",
+        "name": "LARVAE absorb · sporeGate GOLGI",
+        "role": "plate absorb + inner relay neighbor",
+        "paths": {
+          "inner_relay": "192.168.4.3:21116",
+          "plate": "http://192.168.4.248:8080/data/fleet/larvae-amalgam.json"
+        },
+        "osint": true,
+        "lan": true
+      },
+      "geometry": { "type": "Point", "coordinates": [-84.5433, 42.689] }
+    }
+  ]
+}

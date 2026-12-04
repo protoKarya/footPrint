@@ -27,6 +27,7 @@ import { registerWaterFlowSource } from './sources/water-flow.js';
 import { registerBodyKnnSource } from './sources/body-knn.js';
 import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerOsintTriSources } from './sources/osint-tri.js';
+import { registerAuGoldenSource } from './sources/au-golden.js';
 import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
 import { registerWorldCadSource } from './sources/world-cad.js';
 import { registerPrivacyTriadSources } from './sources/privacy-triad.js';
@@ -38,6 +39,11 @@ import { registerStreetGroundSource } from './sources/street-ground.js';
 import { registerMeteorologySource } from './sources/meteorology.js';
 import { registerLanIlluminateSource } from './sources/lan-illuminate.js';
 import { registerLan1MountainsSource } from './sources/lan1-mountains.js';
+import { registerLan1InnerOuterSources } from './sources/lan1-inner-outer.js';
+import { registerSharedCompassSource } from './sources/shared-compass.js';
+import { registerNorthPolarisSource } from './sources/north-polaris.js';
+import { registerEurasiaDeeptimeSource } from './sources/eurasia-deeptime.js';
+import { registerLarvaeErSources } from './sources/larvae-er.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -67,6 +73,7 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerDepthHeightSource, endpointKeys: [], always: true },
   { register: registerWaterFlowSource, endpointKeys: [], always: true },
   { register: registerBodyKnnSource, endpointKeys: [], always: true },
+  { register: registerAuGoldenSource, endpointKeys: [], always: true },
   { register: registerAdminBoundarySources, endpointKeys: [], always: true },
   { register: registerOsintTriSources, endpointKeys: [], always: true },
   { register: registerUnescoHeritageSource, endpointKeys: [], always: true },
@@ -80,6 +87,11 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerMeteorologySource, endpointKeys: [endpointKey('open-meteo')], always: true },
   { register: registerLanIlluminateSource, endpointKeys: [], always: true },
   { register: registerLan1MountainsSource, endpointKeys: [], always: true },
+  { register: registerLan1InnerOuterSources, endpointKeys: [], always: true },
+  { register: registerSharedCompassSource, endpointKeys: [], always: true },
+  { register: registerNorthPolarisSource, endpointKeys: [], always: true },
+  { register: registerEurasiaDeeptimeSource, endpointKeys: [], always: true },
+  { register: registerLarvaeErSources, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;

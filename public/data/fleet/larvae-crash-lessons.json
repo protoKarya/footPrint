@@ -1,0 +1,47 @@
+{
+  "kind": "larvae-crash-lessons",
+  "updated": "2026-12-04T17:17:59Z",
+  "note": "Future-crash fruition \u2014 soft larva absorbs; hard layer untouched",
+  "lessons": [
+    {
+      "id": "wifi-iot-gw",
+      "crash_class": "Phone/IoT cannot browse (Google dead)",
+      "melt": "CRS DHCP gw was .2; CRS IPv6 RA with no v6 default \u2192 Happy Eyeballs hang",
+      "reform": "DHCP gw/dns/ntp \u2192 sporeGate .3; IPv6 ND disabled on CRS",
+      "soft_larva": "Status + edge checklist on /larvae",
+      "hard_untouched": [
+        "spore NAT",
+        "CRS L2",
+        "primals"
+      ],
+      "aar": "runtime/wifi-routing-FIX-20261204.txt"
+    },
+    {
+      "id": "inner-relay",
+      "crash_class": "No LAN RustDesk mesh; only WAN Willis",
+      "melt": "hbbs/hbbr masked on spore; clients pointed at dead .244:21116",
+      "reform": "Inner hbbs/hbbr on 192.168.4.3; DNS relay.lan.primals.eco; fleet inner-RustDesk2.toml",
+      "soft_larva": "Serve inner/outer relay plates",
+      "hard_untouched": [
+        "hbbs",
+        "hbbr",
+        "Willis outer"
+      ],
+      "aar": "data/fleet/sporegate-inner-relay.json"
+    },
+    {
+      "id": "northgate-ufw-routed",
+      "crash_class": "Cursor reconnect loop; HTTPS timeout while ICMP OK",
+      "melt": "spore UFW deny routed blackholed LAN\u2192wifi-WAN TCP; BT default + IPv6 DNS fought copper; RustDesk\u2192.244",
+      "reform": "ufw default allow routed + eno1\u2194wlp3s0; north eth \u2192 .3 DNS v4-only; RustDesk \u2192 inner .3",
+      "soft_larva": "Edge redox checklist",
+      "hard_untouched": [
+        "spore membrane-nat",
+        "CRS DHCP",
+        "primals"
+      ],
+      "aar": "runtime/northgate-reconnect-REDOX-20261204.txt"
+    }
+  ],
+  "redox": "2026-12-04T17:17:59Z"
+}

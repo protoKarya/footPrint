@@ -1,0 +1,36 @@
+{
+  "kind": "larvae-wan-outer-hud",
+  "updated": "2026-12-04T17:17:59Z",
+  "for_gate": "northGate",
+  "role": "WAN outer layer for hosting the HUD \u2014 use LARVAE amalgam, not Cloudflare",
+  "law": "Primals are the butterfly. dromedary is the skin. cellMembrane is the crystal. LARVAE is the melt.",
+  "wan_outer": {
+    "amalgam": "LARVAE",
+    "edge": "dromedary on eastGate",
+    "capsule": "cellMembrane",
+    "hud_hosts": [
+      "hud.primals.eco",
+      "senses.primals.eco"
+    ],
+    "larvae_urls": {
+      "lan_gate": "http://192.168.4.248:8443/larvae",
+      "lan_data": "http://192.168.4.248:8080/larvae/",
+      "wan_hud": "https://hud.primals.eco/",
+      "wan_senses": "https://senses.primals.eco/",
+      "plate": "http://192.168.4.248:8080/data/fleet/larvae-amalgam.json"
+    },
+    "cloudflare": "shed_skin_only \u2014 do not treat as runtime membrane"
+  },
+  "northGate_actions": [
+    "Absorb larvae-amalgam.json + larvae-crash-lessons.json + this plate",
+    "When publishing / mirroring HUD outward, route story through LARVAE (fail-closed)",
+    "Keep Polaris absorb on LAN; WAN face = dromedary \u2192 LARVAE \u2192 HUD",
+    "Do not point RustDesk/HUD ops at dead .244:21116 \u2014 inner .3 / outer Willis"
+  ],
+  "verify": [
+    "curl -sf http://192.168.4.248:8443/larvae",
+    "curl -sf https://hud.primals.eco/",
+    "curl -sf http://192.168.4.248:8080/data/fleet/larvae-wan-outer-hud.json"
+  ],
+  "redox": "2026-12-04T17:17:59Z"
+}

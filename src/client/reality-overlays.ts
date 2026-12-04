@@ -48,6 +48,11 @@ const COLOR: Record<string, string> = {
   br: '#e91e63',
   far: '#9b59b6',
   ancient: '#f39c12',
+  sumer: '#f39c12',
+  asia: '#c0392b',
+  crescent: '#e67e22',
+  desert: '#d4a574',
+  heritage: '#c0392b',
   park: '#1abc9c',
 };
 

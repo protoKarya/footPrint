@@ -1,0 +1,1252 @@
+{
+  "type": "FeatureCollection",
+  "name": "outer-bounce-tri",
+  "properties": {
+    "as_of": "2026-12-03T16:03:27.495776+00:00",
+    "law": "OUTER anchors bounce IN to House1 BR + RGB seats \u2014 triangulate from world/privacy/metro"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5403797,
+          42.6885234
+        ]
+      },
+      "properties": {
+        "id": "kendon",
+        "name": "kendon",
+        "kind": "outer-bounce-anchor",
+        "ring": "privacy",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5403797,
+            42.6885234
+          ],
+          [
+            -84.5432722,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-in",
+        "from": "kendon",
+        "to": "HOUSE1_BR",
+        "ring": "privacy",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5403797,
+            42.6885234
+          ],
+          [
+            -84.54325386835252,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "kendon",
+        "to": "eastGate",
+        "rgb": "G",
+        "colorLock": "#2ecc71",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5403797,
+            42.6885234
+          ],
+          [
+            -84.5432722,
+            42.68859077533237
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "kendon",
+        "to": "POLARIS",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5403797,
+            42.6885234
+          ],
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "kendon",
+        "to": "northGate",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5403797,
+            42.6885234
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "kendon",
+        "to": "biomeGate",
+        "rgb": "B",
+        "colorLock": "#3498db",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5311322,
+          42.6943807
+        ]
+      },
+      "properties": {
+        "id": "hawk",
+        "name": "hawk",
+        "kind": "outer-bounce-anchor",
+        "ring": "privacy",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5311322,
+            42.6943807
+          ],
+          [
+            -84.5432722,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-in",
+        "from": "hawk",
+        "to": "HOUSE1_BR",
+        "ring": "privacy",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5311322,
+            42.6943807
+          ],
+          [
+            -84.54325386835252,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "hawk",
+        "to": "eastGate",
+        "rgb": "G",
+        "colorLock": "#2ecc71",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5311322,
+            42.6943807
+          ],
+          [
+            -84.5432722,
+            42.68859077533237
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "hawk",
+        "to": "POLARIS",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5311322,
+            42.6943807
+          ],
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "hawk",
+        "to": "northGate",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5311322,
+            42.6943807
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "hawk",
+        "to": "biomeGate",
+        "rgb": "B",
+        "colorLock": "#3498db",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.480387,
+          42.702379
+        ]
+      },
+      "properties": {
+        "id": "msu",
+        "name": "msu",
+        "kind": "outer-bounce-anchor",
+        "ring": "privacy",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.480387,
+            42.702379
+          ],
+          [
+            -84.5432722,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-in",
+        "from": "msu",
+        "to": "HOUSE1_BR",
+        "ring": "privacy",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.480387,
+            42.702379
+          ],
+          [
+            -84.54325386835252,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "msu",
+        "to": "eastGate",
+        "rgb": "G",
+        "colorLock": "#2ecc71",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.480387,
+            42.702379
+          ],
+          [
+            -84.5432722,
+            42.68859077533237
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "msu",
+        "to": "POLARIS",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.480387,
+            42.702379
+          ],
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "msu",
+        "to": "northGate",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.480387,
+            42.702379
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "msu",
+        "to": "biomeGate",
+        "rgb": "B",
+        "colorLock": "#3498db",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.555458,
+          42.733606
+        ]
+      },
+      "properties": {
+        "id": "capitol",
+        "name": "capitol",
+        "kind": "outer-bounce-anchor",
+        "ring": "metro",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.555458,
+            42.733606
+          ],
+          [
+            -84.5432722,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-in",
+        "from": "capitol",
+        "to": "HOUSE1_BR",
+        "ring": "metro",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.555458,
+            42.733606
+          ],
+          [
+            -84.54325386835252,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "capitol",
+        "to": "eastGate",
+        "rgb": "G",
+        "colorLock": "#2ecc71",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.555458,
+            42.733606
+          ],
+          [
+            -84.5432722,
+            42.68859077533237
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "capitol",
+        "to": "POLARIS",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.555458,
+            42.733606
+          ],
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "capitol",
+        "to": "northGate",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.555458,
+            42.733606
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "capitol",
+        "to": "biomeGate",
+        "rgb": "B",
+        "colorLock": "#3498db",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.485762,
+          42.728165
+        ]
+      },
+      "properties": {
+        "id": "spartan_stadium",
+        "name": "spartan_stadium",
+        "kind": "outer-bounce-anchor",
+        "ring": "metro",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.485762,
+            42.728165
+          ],
+          [
+            -84.5432722,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-in",
+        "from": "spartan_stadium",
+        "to": "HOUSE1_BR",
+        "ring": "metro",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.485762,
+            42.728165
+          ],
+          [
+            -84.54325386835252,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "spartan_stadium",
+        "to": "eastGate",
+        "rgb": "G",
+        "colorLock": "#2ecc71",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.485762,
+            42.728165
+          ],
+          [
+            -84.5432722,
+            42.68859077533237
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "spartan_stadium",
+        "to": "POLARIS",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.485762,
+            42.728165
+          ],
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "spartan_stadium",
+        "to": "northGate",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.485762,
+            42.728165
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "spartan_stadium",
+        "to": "biomeGate",
+        "rgb": "B",
+        "colorLock": "#3498db",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7267,
+          45.8178
+        ]
+      },
+      "properties": {
+        "id": "mackinac",
+        "name": "mackinac",
+        "kind": "outer-bounce-anchor",
+        "ring": "state",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.7267,
+            45.8178
+          ],
+          [
+            -84.5432722,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-in",
+        "from": "mackinac",
+        "to": "HOUSE1_BR",
+        "ring": "state",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.7267,
+            45.8178
+          ],
+          [
+            -84.54325386835252,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "mackinac",
+        "to": "eastGate",
+        "rgb": "G",
+        "colorLock": "#2ecc71",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.7267,
+            45.8178
+          ],
+          [
+            -84.5432722,
+            42.68859077533237
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "mackinac",
+        "to": "POLARIS",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.7267,
+            45.8178
+          ],
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "mackinac",
+        "to": "northGate",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.7267,
+            45.8178
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "mackinac",
+        "to": "biomeGate",
+        "rgb": "B",
+        "colorLock": "#3498db",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.5405,
+          51.7707
+        ]
+      },
+      "properties": {
+        "id": "skellig",
+        "name": "skellig",
+        "kind": "outer-bounce-anchor",
+        "ring": "world",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -10.5405,
+            51.7707
+          ],
+          [
+            -84.5432722,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-in",
+        "from": "skellig",
+        "to": "HOUSE1_BR",
+        "ring": "world",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -10.5405,
+            51.7707
+          ],
+          [
+            -84.54325386835252,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "skellig",
+        "to": "eastGate",
+        "rgb": "G",
+        "colorLock": "#2ecc71",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -10.5405,
+            51.7707
+          ],
+          [
+            -84.5432722,
+            42.68859077533237
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "skellig",
+        "to": "POLARIS",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -10.5405,
+            51.7707
+          ],
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "skellig",
+        "to": "northGate",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -10.5405,
+            51.7707
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "skellig",
+        "to": "biomeGate",
+        "rgb": "B",
+        "colorLock": "#3498db",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.3497,
+          -27.1127
+        ]
+      },
+      "properties": {
+        "id": "rapa-nui",
+        "name": "rapa-nui",
+        "kind": "outer-bounce-anchor",
+        "ring": "world",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -109.3497,
+            -27.1127
+          ],
+          [
+            -84.5432722,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-in",
+        "from": "rapa-nui",
+        "to": "HOUSE1_BR",
+        "ring": "world",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -109.3497,
+            -27.1127
+          ],
+          [
+            -84.54325386835252,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "rapa-nui",
+        "to": "eastGate",
+        "rgb": "G",
+        "colorLock": "#2ecc71",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -109.3497,
+            -27.1127
+          ],
+          [
+            -84.5432722,
+            42.68859077533237
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "rapa-nui",
+        "to": "POLARIS",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -109.3497,
+            -27.1127
+          ],
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "rapa-nui",
+        "to": "northGate",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -109.3497,
+            -27.1127
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "rapa-nui",
+        "to": "biomeGate",
+        "rgb": "B",
+        "colorLock": "#3498db",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1342,
+          29.9792
+        ]
+      },
+      "properties": {
+        "id": "giza",
+        "name": "giza",
+        "kind": "outer-bounce-anchor",
+        "ring": "world",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            31.1342,
+            29.9792
+          ],
+          [
+            -84.5432722,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-in",
+        "from": "giza",
+        "to": "HOUSE1_BR",
+        "ring": "world",
+        "colorLock": "#f1c40f",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            31.1342,
+            29.9792
+          ],
+          [
+            -84.54325386835252,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "giza",
+        "to": "eastGate",
+        "rgb": "G",
+        "colorLock": "#2ecc71",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            31.1342,
+            29.9792
+          ],
+          [
+            -84.5432722,
+            42.68859077533237
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "giza",
+        "to": "POLARIS",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            31.1342,
+            29.9792
+          ],
+          [
+            -84.54327060229166,
+            42.68859082660755
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "giza",
+        "to": "northGate",
+        "rgb": "R",
+        "colorLock": "#e74c3c",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            31.1342,
+            29.9792
+          ],
+          [
+            -84.54329053164749,
+            42.68860425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "outer-bounce-rgb",
+        "from": "giza",
+        "to": "biomeGate",
+        "rgb": "B",
+        "colorLock": "#3498db",
+        "ts": "2026-12-03T16:03:27.495776+00:00"
+      }
+    }
+  ]
+}

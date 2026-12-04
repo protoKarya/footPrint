@@ -24,22 +24,27 @@ const PRIVATE_IDS = new Set([
   'brain-triad-lan',
   'live-signal-tri',
   'lan-illuminate',
+  'lan1-inner-full',
   'lan1-mountains',
   'gate-body',
 ]);
 
 const OSINT_IDS = new Set([
   'osint-tri',
+  'outer-bounce-tri',
   'lansing-privacy-triad',
   'unesco-heritage',
   'world-cad',
   'water-flow',
   'depth-height',
   'body-knn',
+  'au-golden',
   'website-atlas',
   'lithosphere-plates',
   'mercator-cad',
   'kenshi-atlas',
+  'eurasia-deeptime',
+  'larvae-er',
 ]);
 
 /** Map a source id + category into a GE sidebar folder. */

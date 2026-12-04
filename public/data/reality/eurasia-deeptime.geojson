@@ -1,0 +1,1424 @@
+{
+  "type": "FeatureCollection",
+  "name": "eurasia-deeptime",
+  "properties": {
+    "as_of": "2026-12-03T16:38:16.986061+00:00",
+    "law": "Three rotated Mercators = one sphere. Pins on Asia/Europe/SW Asia wrap via great-circle (L\u00b2 on the sphere).",
+    "focus": [
+      "great-wall",
+      "sumer-cuneiform",
+      "fertile-crescent",
+      "desert-father-sun-dance"
+    ],
+    "home": {
+      "lat": 42.68860425,
+      "lon": -84.5432722,
+      "name": "BR \u00b7 4422 Southgate"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.08333,
+          40.41667
+        ]
+      },
+      "properties": {
+        "id": "great-wall",
+        "name": "The Great Wall of China",
+        "ring": "asia",
+        "kind": "wall",
+        "era": "Warring States\u2192Ming \u00b7 UNESCO WHC",
+        "role": "Asia pin \u00b7 long wall \u00b7 MAP E of home via globe wrap",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "asia",
+        "dist_km_from_br": 10544.4,
+        "bearing_deg_from_br": 344.4,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.6361,
+          31.3222
+        ]
+      },
+      "properties": {
+        "id": "uruk",
+        "name": "Uruk \u00b7 Eanna / Gilgamesh \u00b7 cuneiform city",
+        "ring": "sumer",
+        "kind": "cuneiform",
+        "era": "~4000\u20133000 BCE \u00b7 Epic ~2100\u20131200 BCE",
+        "role": "Sumer \u00b7 first city-scale \u00b7 clay tablet birth",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "sumer",
+        "dist_km_from_br": 10343.2,
+        "bearing_deg_from_br": 40.8,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.1052,
+          30.9616
+        ]
+      },
+      "properties": {
+        "id": "ur",
+        "name": "Ur \u00b7 Ziggurat / Royal Tombs",
+        "ring": "sumer",
+        "kind": "cuneiform",
+        "era": "~3800 BCE onward \u00b7 Ur-Nammu ~2100 BCE",
+        "role": "Sumer \u00b7 Abrahamic echo \u00b7 tablet houses",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "sumer",
+        "dist_km_from_br": 10401.4,
+        "bearing_deg_from_br": 40.7,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.2322,
+          32.1264
+        ]
+      },
+      "properties": {
+        "id": "nippur",
+        "name": "Nippur \u00b7 Enlil \u00b7 tablet archive",
+        "ring": "sumer",
+        "kind": "cuneiform",
+        "era": "~5000 BCE settlement",
+        "role": "Sumer religious center \u00b7 clay witness",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "sumer",
+        "dist_km_from_br": 10247.8,
+        "bearing_deg_from_br": 40.6,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9961,
+          30.8158
+        ]
+      },
+      "properties": {
+        "id": "eridu",
+        "name": "Eridu \u00b7 first city tradition",
+        "ring": "sumer",
+        "kind": "cuneiform",
+        "era": "~5400 BCE \u00b7 Abzu",
+        "role": "Oldest Sumer tradition \u00b7 water of the deep",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "sumer",
+        "dist_km_from_br": 10409.0,
+        "bearing_deg_from_br": 40.8,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.1528,
+          36.3594
+        ]
+      },
+      "properties": {
+        "id": "nineveh",
+        "name": "Nineveh \u00b7 Library of Ashurbanipal",
+        "ring": "sumer",
+        "kind": "cuneiform",
+        "era": "Neo-Assyrian",
+        "role": "Where Gilgamesh tablets survived",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "sumer",
+        "dist_km_from_br": 9752.6,
+        "bearing_deg_from_br": 39.6,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.9225,
+          37.2233
+        ]
+      },
+      "properties": {
+        "id": "gobekli",
+        "name": "G\u00f6bekli Tepe",
+        "ring": "crescent",
+        "kind": "fertile",
+        "era": "~9600\u20138000 BCE",
+        "role": "Fertile Crescent hinge \u00b7 temple before cities",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "crescent",
+        "dist_km_from_br": 9450.1,
+        "bearing_deg_from_br": 41.8,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8264,
+          37.6667
+        ]
+      },
+      "properties": {
+        "id": "catalhoyuk",
+        "name": "\u00c7atalh\u00f6y\u00fck",
+        "ring": "crescent",
+        "kind": "fertile",
+        "era": "~7500\u20135700 BCE",
+        "role": "Anatolian Neolithic \u00b7 crescent west arm",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "crescent",
+        "dist_km_from_br": 9068.8,
+        "bearing_deg_from_br": 45.3,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4444,
+          31.8708
+        ]
+      },
+      "properties": {
+        "id": "jericho",
+        "name": "Jericho / Tell es-Sultan",
+        "ring": "crescent",
+        "kind": "fertile",
+        "era": "~9000 BCE tower",
+        "role": "Levant hinge \u00b7 crescent south-west",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "crescent",
+        "dist_km_from_br": 9714.4,
+        "bearing_deg_from_br": 47.4,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6467,
+          34.1211
+        ]
+      },
+      "properties": {
+        "id": "byblos",
+        "name": "Byblos",
+        "ring": "crescent",
+        "kind": "fertile",
+        "era": "Phoenician / Bronze",
+        "role": "Levant coast \u00b7 writing corridor",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "crescent",
+        "dist_km_from_br": 9533.6,
+        "bearing_deg_from_br": 45.9,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2765,
+          33.5138
+        ]
+      },
+      "properties": {
+        "id": "damascus",
+        "name": "Damascus",
+        "ring": "crescent",
+        "kind": "fertile",
+        "era": "continuous city",
+        "role": "Syrian arc \u00b7 crescent core",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "crescent",
+        "dist_km_from_br": 9622.7,
+        "bearing_deg_from_br": 45.8,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.259,
+          32.189
+        ]
+      },
+      "properties": {
+        "id": "susa",
+        "name": "Susa",
+        "ring": "crescent",
+        "kind": "fertile",
+        "era": "Elamite / Achaemenid",
+        "role": "East arm of crescent toward Iran",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "crescent",
+        "dist_km_from_br": 10399.6,
+        "bearing_deg_from_br": 38.5,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2917,
+          30.475
+        ]
+      },
+      "properties": {
+        "id": "scetes",
+        "name": "Wadi El Natrun \u00b7 Desert Fathers (Scetes)",
+        "ring": "desert",
+        "kind": "desert-father",
+        "era": "~4th c. CE monastic",
+        "role": "Desert Fathers \u00b7 far from the dancing sun of home \u2014 stillness in sand",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "desert",
+        "dist_km_from_br": 9511.5,
+        "bearing_deg_from_br": 51.7,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.9756,
+          28.556
+        ]
+      },
+      "properties": {
+        "id": "sinai-catherine",
+        "name": "Saint Catherine's \u00b7 Sinai",
+        "ring": "desert",
+        "kind": "desert-father",
+        "era": "~6th c. CE",
+        "role": "Desert monastery \u00b7 mountain of the bush",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "desert",
+        "dist_km_from_br": 9906.6,
+        "bearing_deg_from_br": 50.5,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1342,
+          29.9792
+        ]
+      },
+      "properties": {
+        "id": "giza-khufu",
+        "name": "Great Pyramid of Giza (Khufu)",
+        "ring": "ancient",
+        "kind": "pyramid",
+        "era": "~2560 BCE",
+        "role": "Egypt primary \u00b7 sun-aligned plateau \u00b7 already ancient ring",
+        "tri_mode": "eurasia-pin",
+        "ring_from": "ancient",
+        "dist_km_from_br": 9606.5,
+        "bearing_deg_from_br": 51.5,
+        "orthodox": "L2 Euclidean on sphere \u2248 great-circle; Mercator panes are rotated projections of same globe",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.8264,
+            37.6667
+          ],
+          [
+            35.6467,
+            34.1211
+          ],
+          [
+            36.2765,
+            33.5138
+          ],
+          [
+            35.4444,
+            31.8708
+          ],
+          [
+            38.9225,
+            37.2233
+          ],
+          [
+            43.1528,
+            36.3594
+          ],
+          [
+            45.2322,
+            32.1264
+          ],
+          [
+            45.6361,
+            31.3222
+          ],
+          [
+            46.1052,
+            30.9616
+          ],
+          [
+            48.259,
+            32.189
+          ]
+        ]
+      },
+      "properties": {
+        "id": "fertile-crescent-arc",
+        "name": "Fertile Crescent \u00b7 writing & grain arc",
+        "kind": "fertile-crescent",
+        "tri_mode": "eurasia-arc",
+        "ring_from": "crescent",
+        "ring_to": "sumer",
+        "role": "Anatolia\u2192Levant\u2192Mesopotamia\u2192Elam \u00b7 cuneiform rises in the east arm",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            45.6361,
+            31.3222
+          ],
+          [
+            46.1052,
+            30.9616
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sumer-uruk-ur",
+        "name": "Uruk \u00b7 Eanna / Gilgamesh \u00b7 cuneiform city \u2194 Ur \u00b7 Ziggurat / Royal Tombs",
+        "kind": "cuneiform-edge",
+        "tri_mode": "eurasia-sumer",
+        "ring_from": "sumer",
+        "ring_to": "sumer",
+        "from": "uruk",
+        "to": "ur",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            45.6361,
+            31.3222
+          ],
+          [
+            45.2322,
+            32.1264
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sumer-uruk-nippur",
+        "name": "Uruk \u00b7 Eanna / Gilgamesh \u00b7 cuneiform city \u2194 Nippur \u00b7 Enlil \u00b7 tablet archive",
+        "kind": "cuneiform-edge",
+        "tri_mode": "eurasia-sumer",
+        "ring_from": "sumer",
+        "ring_to": "sumer",
+        "from": "uruk",
+        "to": "nippur",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            45.6361,
+            31.3222
+          ],
+          [
+            45.9961,
+            30.8158
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sumer-uruk-eridu",
+        "name": "Uruk \u00b7 Eanna / Gilgamesh \u00b7 cuneiform city \u2194 Eridu \u00b7 first city tradition",
+        "kind": "cuneiform-edge",
+        "tri_mode": "eurasia-sumer",
+        "ring_from": "sumer",
+        "ring_to": "sumer",
+        "from": "uruk",
+        "to": "eridu",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            45.2322,
+            32.1264
+          ],
+          [
+            43.1528,
+            36.3594
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sumer-nippur-nineveh",
+        "name": "Nippur \u00b7 Enlil \u00b7 tablet archive \u2194 Nineveh \u00b7 Library of Ashurbanipal",
+        "kind": "cuneiform-edge",
+        "tri_mode": "eurasia-sumer",
+        "ring_from": "sumer",
+        "ring_to": "sumer",
+        "from": "nippur",
+        "to": "nineveh",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            46.1052,
+            30.9616
+          ],
+          [
+            45.9961,
+            30.8158
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sumer-ur-eridu",
+        "name": "Ur \u00b7 Ziggurat / Royal Tombs \u2194 Eridu \u00b7 first city tradition",
+        "kind": "cuneiform-edge",
+        "tri_mode": "eurasia-sumer",
+        "ring_from": "sumer",
+        "ring_to": "sumer",
+        "from": "ur",
+        "to": "eridu",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.08333000000002,
+            40.41667
+          ],
+          [
+            113.83277693671452,
+            40.83995435150407
+          ],
+          [
+            111.55482448896146,
+            41.218962063688636
+          ],
+          [
+            109.25192276310649,
+            41.55257910357238
+          ],
+          [
+            106.92680245644891,
+            41.83979669338361
+          ],
+          [
+            104.58245465258132,
+            42.07972449265492
+          ],
+          [
+            102.2221038822908,
+            42.27160277671492
+          ],
+          [
+            99.84917479095816,
+            42.41481323661809
+          ],
+          [
+            97.46725306413583,
+            42.50888804880154
+          ],
+          [
+            95.08004156081856,
+            42.553516905631476
+          ],
+          [
+            92.69131286507654,
+            42.54855175919395
+          ],
+          [
+            90.30485966893909,
+            42.49400910724673
+          ],
+          [
+            87.92444452467369,
+            42.39006973775678
+          ],
+          [
+            85.55375054141425,
+            42.23707594139962
+          ],
+          [
+            83.19633454603435,
+            42.035526293734286
+          ],
+          [
+            80.85558408634428,
+            41.78606819449807
+          ],
+          [
+            78.53467943905957,
+            41.489488425260994
+          ],
+          [
+            76.23656151462207,
+            41.146702044391716
+          ],
+          [
+            73.96390624863638,
+            40.7587399772816
+          ],
+          [
+            71.71910575918126,
+            40.32673567908442
+          ],
+          [
+            69.50425625272396,
+            39.85191124748629
+          ],
+          [
+            67.32115239725252,
+            39.335563346220596
+          ],
+          [
+            65.17128766292163,
+            38.77904926919063
+          ],
+          [
+            63.05585996571979,
+            38.18377343375937
+          ],
+          [
+            60.975781840704144,
+            37.55117454380029
+          ],
+          [
+            58.93169431582392,
+            36.88271361209839
+          ],
+          [
+            56.92398364932073,
+            36.17986298083458
+          ],
+          [
+            54.95280012491286,
+            35.444096430761036
+          ],
+          [
+            53.01807816012028,
+            34.676880426182166
+          ],
+          [
+            51.119557064793604,
+            33.87966650521845
+          ],
+          [
+            49.256801880528535,
+            33.053884793663435
+          ],
+          [
+            47.42922382975875,
+            32.20093859614683
+          ],
+          [
+            45.6361,
+            31.322200000000002
+          ]
+        ]
+      },
+      "properties": {
+        "id": "asia-sumer-bridge",
+        "name": "Great Wall \u2194 Uruk \u00b7 Asia\u2013Sumer globe arc",
+        "kind": "globe-wrap",
+        "tri_mode": "mercator-wrap",
+        "ring_from": "asia",
+        "ring_to": "sumer",
+        "dist_km": 6261.3,
+        "role": "Wrap flat Mercator eyes onto one sphere \u2014 Asia meets cuneiform",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68860425
+          ],
+          [
+            -81.94590807511264,
+            44.133086584890556
+          ],
+          [
+            -79.2211711275764,
+            45.515816351028704
+          ],
+          [
+            -76.36264494055486,
+            46.83055999510667
+          ],
+          [
+            -73.36497061282901,
+            48.070642606158884
+          ],
+          [
+            -70.22430109051194,
+            49.22899256062356
+          ],
+          [
+            -66.93882029522386,
+            50.2982179952285
+          ],
+          [
+            -63.50930380149689,
+            51.270721178510456
+          ],
+          [
+            -59.93968076340616,
+            52.13885514112629
+          ],
+          [
+            -56.237538320849005,
+            52.89512362258488
+          ],
+          [
+            -52.414493806727336,
+            53.53242034621085
+          ],
+          [
+            -48.48635244999474,
+            54.044297118416964
+          ],
+          [
+            -44.47297519253137,
+            54.425243137868655
+          ],
+          [
+            -40.39780716628809,
+            54.67095169073464
+          ],
+          [
+            -36.28706204141772,
+            54.77854695458056
+          ],
+          [
+            -32.168613819056176,
+            54.74674458119921
+          ],
+          [
+            -28.070702450033675,
+            54.57592580170997
+          ],
+          [
+            -24.020597362597538,
+            54.26811527541914
+          ],
+          [
+            -20.043371786072985,
+            53.82686563330024
+          ],
+          [
+            -16.16091780110499,
+            53.25706370891521
+          ],
+          [
+            -12.391284710718368,
+            52.56468210847993
+          ],
+          [
+            -8.748365891396595,
+            51.756503503431986
+          ],
+          [
+            -5.241906931060164,
+            50.839843808547954
+          ],
+          [
+            -1.8777712970125473,
+            49.82229546578616
+          ],
+          [
+            1.3416171698895525,
+            48.71150521542387
+          ],
+          [
+            4.416735200510643,
+            47.51499374613894
+          ],
+          [
+            7.350392558617644,
+            46.240018700687344
+          ],
+          [
+            10.147186398883045,
+            44.89347825944032
+          ],
+          [
+            12.81300970624695,
+            43.48184998356601
+          ],
+          [
+            15.354630380813193,
+            42.01115849925963
+          ],
+          [
+            17.779345787566587,
+            40.486965539820815
+          ],
+          [
+            20.094709777648962,
+            38.914376435394324
+          ],
+          [
+            22.30832469381028,
+            37.298058029048676
+          ],
+          [
+            24.427688849033338,
+            35.64226397717743
+          ],
+          [
+            26.460089596048064,
+            33.95086432416203
+          ],
+          [
+            28.412532719830715,
+            32.227377055039945
+          ],
+          [
+            30.29169999999999,
+            30.475
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sun-dance-desert-father",
+        "name": "Sun-dance \u2192 Desert Father (Scetes)",
+        "kind": "sun-dance",
+        "tri_mode": "sun-dance",
+        "ring_from": "home",
+        "ring_to": "desert",
+        "from": "br-home",
+        "to": "scetes",
+        "dist_km": 9511.5,
+        "bearing_deg": 51.7,
+        "role": "From the dancing sun at BR \u00b7 far into the desert stillness of the Fathers",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68860425
+          ],
+          [
+            -85.54954286652044,
+            45.22122497563058
+          ],
+          [
+            -86.64951315101378,
+            47.74418619401066
+          ],
+          [
+            -87.86133822134902,
+            50.255567468430364
+          ],
+          [
+            -89.20771101012966,
+            52.7529480631654
+          ],
+          [
+            -90.71733388350755,
+            55.23323471042612
+          ],
+          [
+            -92.4269594245067,
+            57.692416297280836
+          ],
+          [
+            -94.38424645989952,
+            60.12520855513892
+          ],
+          [
+            -96.65178060192554,
+            62.52453065063261
+          ],
+          [
+            -99.31273066054095,
+            64.88072157875142
+          ],
+          [
+            -102.47869873019798,
+            67.1803508196693
+          ],
+          [
+            -106.30017269185866,
+            69.40439891510846
+          ],
+          [
+            -110.97899264600746,
+            71.5254873415477
+          ],
+          [
+            -116.7787426265708,
+            73.50379362657591
+          ],
+          [
+            -124.01928189884417,
+            75.28157613183946
+          ],
+          [
+            -133.02095043802152,
+            76.77765464924491
+          ],
+          [
+            -143.9412732794729,
+            77.88715473996838
+          ],
+          [
+            -156.49180683348226,
+            78.49763296282318
+          ],
+          [
+            -169.7467888903378,
+            78.52912284058988
+          ],
+          [
+            177.57387085150216,
+            77.97707345876509
+          ],
+          [
+            166.45709705575936,
+            76.91514712346292
+          ],
+          [
+            157.2549931235741,
+            75.45461388734502
+          ],
+          [
+            149.84250000782077,
+            73.70231630553116
+          ],
+          [
+            143.90636177848134,
+            71.7421017204668
+          ],
+          [
+            139.12267815531342,
+            69.63395564485208
+          ],
+          [
+            135.2211628966733,
+            67.41931500143681
+          ],
+          [
+            131.99383087944184,
+            65.12665441574099
+          ],
+          [
+            129.28537442463687,
+            62.77572569676057
+          ],
+          [
+            126.98062261635455,
+            60.38045035978186
+          ],
+          [
+            124.9938165202858,
+            57.95082270861803
+          ],
+          [
+            123.26049640684097,
+            55.49415354108291
+          ],
+          [
+            121.73164039167077,
+            53.01588859973479
+          ],
+          [
+            120.36949545249999,
+            50.52015437770131
+          ],
+          [
+            119.14461690212345,
+            48.01012797951625
+          ],
+          [
+            118.03375466095524,
+            45.48829202302538
+          ],
+          [
+            117.01833060685577,
+            42.95661329187239
+          ],
+          [
+            116.08333000000002,
+            40.41667
+          ]
+        ]
+      },
+      "properties": {
+        "id": "home-wrap-great-wall",
+        "name": "BR \u2194 The Great Wall of China",
+        "kind": "globe-wrap",
+        "tri_mode": "mercator-wrap",
+        "ring_from": "home",
+        "ring_to": "great",
+        "from": "br-home",
+        "to": "great-wall",
+        "dist_km": 10544.4,
+        "bearing_deg": 344.4,
+        "role": "Three Mercator orientations = one globe; pin from home",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68860425
+          ],
+          [
+            -82.17080502630989,
+            44.6202021826855
+          ],
+          [
+            -79.63732961680162,
+            46.49933673487508
+          ],
+          [
+            -76.92546398701505,
+            48.31857486608666
+          ],
+          [
+            -74.01695555370709,
+            50.06941082153503
+          ],
+          [
+            -70.89317189862413,
+            51.74215290090638
+          ],
+          [
+            -67.53588849797406,
+            53.32583366481265
+          ],
+          [
+            -63.92845877683271,
+            54.80816750519885
+          ],
+          [
+            -60.05743822139182,
+            56.175588706595924
+          ],
+          [
+            -55.91468545756306,
+            57.41341170397037
+          ],
+          [
+            -51.499861648252704,
+            58.50615941448174
+          ],
+          [
+            -46.82308625479557,
+            59.43809935566966
+          ],
+          [
+            -41.90729979444271,
+            60.194003832742496
+          ],
+          [
+            -36.78969702917843,
+            60.76010539706532
+          ],
+          [
+            -31.521540350498334,
+            61.125156029865686
+          ],
+          [
+            -26.165863020219447,
+            61.28143548120017
+          ],
+          [
+            -20.79306100562732,
+            61.22551980729918
+          ],
+          [
+            -15.475016535838458,
+            60.95864247480912
+          ],
+          [
+            -10.278912088955941,
+            60.486562829471815
+          ],
+          [
+            -5.262008273416132,
+            59.81897342288009
+          ],
+          [
+            -0.4683084971582104,
+            58.968581494574124
+          ],
+          [
+            4.072589812642749,
+            57.95005145962712
+          ],
+          [
+            8.344748447874114,
+            56.77898475790608
+          ],
+          [
+            12.343878670491804,
+            55.471060026303256
+          ],
+          [
+            16.074755172201915,
+            54.04139063365853
+          ],
+          [
+            19.548600306236672,
+            52.50410192339678
+          ],
+          [
+            22.78077595972748,
+            50.87209700941156
+          ],
+          [
+            25.788931572387526,
+            49.15696645116412
+          ],
+          [
+            28.591625998378742,
+            47.368997260223715
+          ],
+          [
+            31.20736910329127,
+            45.51724378994859
+          ],
+          [
+            33.65400091847539,
+            43.60963230242173
+          ],
+          [
+            35.94832435881189,
+            41.65307968927442
+          ],
+          [
+            38.10591838111378,
+            39.653613831019115
+          ],
+          [
+            40.14107348421036,
+            37.61648822531829
+          ],
+          [
+            42.06680612174574,
+            35.54628703844182
+          ],
+          [
+            43.89492101003644,
+            33.44701900733569
+          ],
+          [
+            45.6361,
+            31.322200000000002
+          ]
+        ]
+      },
+      "properties": {
+        "id": "home-wrap-uruk",
+        "name": "BR \u2194 Uruk \u00b7 Eanna / Gilgamesh \u00b7 cuneiform city",
+        "kind": "globe-wrap",
+        "tri_mode": "mercator-wrap",
+        "ring_from": "home",
+        "ring_to": "uruk",
+        "from": "br-home",
+        "to": "uruk",
+        "dist_km": 10343.2,
+        "bearing_deg": 40.8,
+        "role": "Three Mercator orientations = one globe; pin from home",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.5432722,
+            42.68860425
+          ],
+          [
+            -81.92673202622261,
+            44.15437166329967
+          ],
+          [
+            -79.17984400441131,
+            45.557423109507745
+          ],
+          [
+            -76.29585198933087,
+            46.89132647757891
+          ],
+          [
+            -73.26908243399578,
+            48.14918227412688
+          ],
+          [
+            -70.09542555635781,
+            49.32366913381813
+          ],
+          [
+            -66.77288790012466,
+            50.407123320326335
+          ],
+          [
+            -63.30219165377359,
+            51.39165893592613
+          ],
+          [
+            -59.68737722958096,
+            52.26933373225216
+          ],
+          [
+            -55.93634501074572,
+            53.03236181027296
+          ],
+          [
+            -52.061254327643994,
+            53.6733689300585
+          ],
+          [
+            -48.078689140503826,
+            54.18567892112254
+          ],
+          [
+            -44.00950775323119,
+            54.56361178601447
+          ],
+          [
+            -39.87832322416589,
+            54.80276723364495
+          ],
+          [
+            -35.71261151463742,
+            54.900263681076375
+          ],
+          [
+            -31.54150750115146,
+            54.85490407553517
+          ],
+          [
+            -27.394409367255044,
+            54.66724696827736
+          ],
+          [
+            -23.29955187132984,
+            54.339573190565524
+          ],
+          [
+            -19.28271567317691,
+            53.87575268589728
+          ],
+          [
+            -15.366211064024537,
+            53.281029169212054
+          ],
+          [
+            -11.568219551651431,
+            52.56174933394821
+          ],
+          [
+            -7.902512603801148,
+            51.725066741098466
+          ],
+          [
+            -4.378510438385862,
+            50.778648482580614
+          ],
+          [
+            -1.0016062832186152,
+            49.730406759812816
+          ],
+          [
+            2.2263338028774697,
+            48.58826977052869
+          ],
+          [
+            5.30638208250178,
+            47.359998667560454
+          ],
+          [
+            8.241942502906971,
+            46.0530511105453
+          ],
+          [
+            11.038177276107652,
+            44.674487611212385
+          ],
+          [
+            13.701497814519204,
+            43.230914438923044
+          ],
+          [
+            16.23913469399208,
+            41.728455943230664
+          ],
+          [
+            18.658789345042564,
+            40.17274929382889
+          ],
+          [
+            20.968362517110723,
+            38.56895539777667
+          ],
+          [
+            23.175750407475473,
+            36.92178079031721
+          ],
+          [
+            25.288697712431603,
+            35.23550638097342
+          ],
+          [
+            27.314696847954195,
+            33.514019938260354
+          ],
+          [
+            29.26092349921475,
+            31.760850051562056
+          ],
+          [
+            31.134200000000003,
+            29.9792
+          ]
+        ]
+      },
+      "properties": {
+        "id": "home-wrap-giza-khufu",
+        "name": "BR \u2194 Great Pyramid of Giza (Khufu)",
+        "kind": "globe-wrap",
+        "tri_mode": "mercator-wrap",
+        "ring_from": "home",
+        "ring_to": "giza",
+        "from": "br-home",
+        "to": "giza-khufu",
+        "dist_km": 9606.5,
+        "bearing_deg": 51.5,
+        "role": "Three Mercator orientations = one globe; pin from home",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5432722,
+          42.68860425
+        ]
+      },
+      "properties": {
+        "id": "br-home",
+        "name": "BR \u00b7 4422 Southgate",
+        "ring": "home",
+        "kind": "home",
+        "tri_mode": "eurasia-pin",
+        "role": "MY POINT = REALITY \u00b7 wrap origin",
+        "ts": "2026-12-03T16:38:16.986061+00:00"
+      }
+    }
+  ]
+}

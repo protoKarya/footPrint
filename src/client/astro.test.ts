@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { describe, it, expect } from 'vitest';
-import { destinationPoint, julianDate, moonAltAz, sunAltAz } from './astro.js';
+import { destinationPoint, julianDate, moonAltAz, moonPhase, sunAltAz } from './astro.js';
 
 /** BR lock — 4422 Southgate RED/GREEN cluster */
 const BR_LAT = 42.6886042;
@@ -33,6 +33,16 @@ describe('astro', () => {
     expect(Number.isFinite(azDeg)).toBe(true);
     expect(azDeg).toBeGreaterThanOrEqual(0);
     expect(azDeg).toBeLessThan(360);
+  });
+
+  it('moonPhase at BR lock returns named phase + fraction', () => {
+    const p = moonPhase(new Date(Date.UTC(2026, 11, 4, 15, 0, 0)));
+    expect(p.fraction).toBeGreaterThanOrEqual(0);
+    expect(p.fraction).toBeLessThanOrEqual(1);
+    expect(p.ageDays).toBeGreaterThanOrEqual(0);
+    expect(p.ageDays).toBeLessThan(30);
+    expect(p.name.length).toBeGreaterThan(2);
+    expect(p.emoji.length).toBeGreaterThan(0);
   });
 
   it('destinationPoint east ~111 km moves lon ~1° at equator', () => {

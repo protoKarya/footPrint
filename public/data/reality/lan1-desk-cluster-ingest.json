@@ -1,0 +1,100 @@
+{
+  "as_of": "2026-12-03T13:00:40.315261+00:00",
+  "source": "lan1-desk-cluster-tri",
+  "illuminate": "overlay desk cluster tri on lan-illuminate",
+  "matrix": {
+    "as_of": "2026-12-03T13:00:02.135854+00:00",
+    "from": "eastGate",
+    "physical_law": "LAN1 gates ~1-2m apart on desk \u2014 triangulate wire RTT as near-zero baseline; midbrain copper longer",
+    "peers": [
+      {
+        "id": "eastGate",
+        "ip": "192.168.4.248",
+        "power": "on",
+        "rtt_ms": 0.027,
+        "method": "icmp",
+        "organ": "BRAIN"
+      },
+      {
+        "id": "CRS310",
+        "ip": "192.168.4.2",
+        "power": "on",
+        "rtt_ms": 0.244,
+        "method": "icmp",
+        "organ": "SPINE-DHCP"
+      },
+      {
+        "id": "sporeGate",
+        "ip": "192.168.4.3",
+        "power": "on",
+        "rtt_ms": 0.168,
+        "method": "icmp",
+        "organ": "GOLGI"
+      },
+      {
+        "id": "biomeGate",
+        "ip": "192.168.4.114",
+        "power": "on",
+        "rtt_ms": 0.47,
+        "method": "icmp",
+        "organ": "HEART"
+      },
+      {
+        "id": "northGate/POLARIS",
+        "ip": "192.168.4.147",
+        "power": "on",
+        "rtt_ms": 1.4834670000709593,
+        "method": "tcp/22",
+        "organ": "HEART"
+      },
+      {
+        "id": "Flint2",
+        "ip": "192.168.4.131",
+        "power": "on",
+        "rtt_ms": 0.491,
+        "method": "icmp",
+        "organ": "EAR"
+      },
+      {
+        "id": "flint7",
+        "ip": "192.168.4.108",
+        "power": "on",
+        "rtt_ms": 0.337,
+        "method": "icmp",
+        "organ": "MID-EAR"
+      },
+      {
+        "id": "outdoorTik",
+        "ip": "192.168.4.109",
+        "power": "on",
+        "rtt_ms": 0.314,
+        "method": "icmp",
+        "organ": "GARAGE-BEACON"
+      },
+      {
+        "id": "milkGate",
+        "ip": "192.168.4.160",
+        "power": "on",
+        "rtt_ms": 0.329,
+        "method": "icmp",
+        "organ": "MIDBRAIN"
+      },
+      {
+        "id": "graftGate",
+        "ip": "192.168.4.107",
+        "power": "off",
+        "rtt_ms": null,
+        "method": "none",
+        "organ": "EYE"
+      },
+      {
+        "id": "ironGate",
+        "ip": "192.168.4.237",
+        "power": "off",
+        "rtt_ms": null,
+        "method": "none",
+        "organ": "FORGE"
+      }
+    ]
+  }
+}

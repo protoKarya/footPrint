@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="und">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FootPrint · TRI · 1·rgb−χ</title>
+  <style>
+    :root {
+      --bg: #0a0e14; --bar: #121820;
+      --left: #e74c3c; --center: #2ecc71; --right: #3498db;
+      --text: #e8e0d4; --card: #152033; --accent: #e91e63;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
+      font-family: ui-monospace, 'IBM Plex Mono', monospace; overflow: hidden; }
+    #chrome {
+      height: 36px; display: flex; align-items: center; gap: 12px;
+      padding: 0 12px; background: var(--bar); border-bottom: 1px solid #2a3340;
+      font-size: 11px; letter-spacing: 0.05em; z-index: 20; position: relative;
+    }
+    #chrome .mark { color: var(--center); font-weight: 700; }
+    #chrome .hint { opacity: 0.55; margin-left: auto; }
+    #chrome button {
+      background: transparent; border: 1px solid #3a4555; color: var(--text);
+      font: inherit; font-size: 10px; letter-spacing: 0.06em; padding: 3px 8px;
+      cursor: pointer; text-transform: uppercase;
+    }
+    #chrome button:hover, #chrome button.on { border-color: var(--center); color: var(--center); }
+    #eyes {
+      display: grid; grid-template-columns: 1fr 1fr 1fr;
+      height: calc(100% - 36px);
+    }
+    .eye { display: flex; flex-direction: column; border-right: 1px solid #1c2430; min-width: 0; }
+    .eye:last-child { border-right: 0; }
+    .eye-bar {
+      height: 28px; display: flex; align-items: center; gap: 8px;
+      padding: 0 10px; font-size: 10px; letter-spacing: 0.08em;
+      background: #0e141c; text-transform: uppercase; flex-shrink: 0;
+    }
+    .eye.left .eye-bar { border-bottom: 2px solid var(--left); color: var(--left); }
+    .eye.center .eye-bar { border-bottom: 2px solid var(--center); color: var(--center); }
+    .eye.right .eye-bar { border-bottom: 2px solid var(--right); color: var(--right); }
+    .stack { position: relative; flex: 1; min-height: 0; background: #000; }
+    .stack iframe { position: absolute; inset: 0; border: 0; width: 100%; height: 100%; background: #000; }
+    .stack iframe.base { z-index: 1; }
+    .stack iframe.veil { z-index: 2; opacity: 0.52; mix-blend-mode: screen; pointer-events: none; }
+    .stack .chip {
+      position: absolute; z-index: 3; left: 8px; bottom: 8px;
+      font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 3px 7px; background: rgba(8,12,18,0.78); border: 1px solid #2a3340; pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <header id="chrome">
+    <span class="mark">FOOTPRINT</span>
+    <span>TRI · 1·rgb−χ</span>
+    <button type="button" id="btn-tri" class="on">TRI</button>
+    <button type="button" id="btn-earth">EARTH</button>
+    <span class="hint" id="hub">…</span>
+  </header>
+  <main id="eyes">
+    <section class="eye left"><div class="eye-bar" id="bar-R">R · 1·rgb−χ · → B+G</div>
+      <div class="stack">
+        <iframe id="r-base" class="base" title="R base"></iframe>
+        <iframe id="r-veil" class="veil" title="R veil"></iframe>
+        <div class="chip">→ B+G</div>
+      </div>
+    </section>
+    <section class="eye center"><div class="eye-bar" id="bar-G">G · 1·rgb−χ · → R+B</div>
+      <div class="stack">
+        <iframe id="g-base" class="base" title="G base"></iframe>
+        <iframe id="g-veil" class="veil" title="G veil"></iframe>
+        <div class="chip">→ R+B</div>
+      </div>
+    </section>
+    <section class="eye right"><div class="eye-bar" id="bar-B">B · 1·rgb−χ · → R+G</div>
+      <div class="stack">
+        <iframe id="b-base" class="base" title="B base"></iframe>
+        <iframe id="b-veil" class="veil" title="B veil"></iframe>
+        <div class="chip">→ R+G</div>
+      </div>
+    </section>
+  </main>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const port = params.get('port') || '3002';
+    const local = `http://127.0.0.1:${port}`;
+    const HUB = {
+      R: params.get('leftHub') || `http://192.168.4.248:${port}`,
+      G: params.get('centerHub') || `http://primals.eco:${port}`,
+      B: params.get('rightHub') || `http://192.168.4.123:${port}`,
+    };
+    const INVERT = { R: { base: 'B', veil: 'G', eye: 'left' }, G: { base: 'R', veil: 'B', eye: 'center' }, B: { base: 'R', veil: 'G', eye: 'right' } };
+    async function probe(b) { try { return (await fetch(`${b}/api/health`, { mode: 'cors', cache: 'no-store' })).ok; } catch { return false; } }
+    async function resolve(c) {
+      if (await probe(HUB[c])) return HUB[c];
+      if (c === 'R' && await probe(local)) return local;
+      if (c === 'B' && await probe(HUB.R)) return HUB.R;
+      return HUB[c];
+    }
+    function url(hub, eye, agent, relay) {
+      return `${hub}/footprint/?eye=${eye}&pane=1&invert=1&lang=fp${agent ? '&agent=1' : ''}&eyesHub=${encodeURIComponent(relay)}`;
+    }
+    (async () => {
+      const r = { R: await resolve('R'), G: await resolve('G'), B: await resolve('B') };
+      const relay = r.R;
+      document.getElementById('hub').textContent = `TRI · R ${r.R.replace(/^https?:\/\//,'')} · G · B`;
+      for (const self of ['R', 'G', 'B']) {
+        const cfg = INVERT[self];
+        const id = self.toLowerCase();
+        document.getElementById(`${id}-base`).src = url(r[cfg.base], cfg.eye, cfg.base === 'R', relay);
+        document.getElementById(`${id}-veil`).src = url(r[cfg.veil], cfg.eye, false, relay);
+      }
+    })();
+    document.getElementById('btn-earth').onclick = () => {
+      location.href = new URL('shell.html', location.href).href + location.search;
+    };
+  </script>
+</body>
+</html>

@@ -94,8 +94,16 @@ export function registerBodyKnnSource(): void {
         if (p['type_relation']) html += `<br>${escHtml(String(p['type_relation']))}`;
         if (p['from_type'] && p['to_type'])
           html += `<br>${escHtml(String(p['from_type']))} → ${escHtml(String(p['to_type']))}`;
-        if (p['dist_3d_km'] != null) html += `<br>3D ${escHtml(String(p['dist_3d_km']))} km`;
-        if (p['dist_horiz_km'] != null) html += `<br>horiz ${escHtml(String(p['dist_horiz_km']))} km`;
+        if (p['dist_3d_km'] != null) {
+          const km = Number(p['dist_3d_km']);
+          const au = km / 149_597_870.7;
+          html += `<br>3D ${escHtml(String(p['dist_3d_km']))} km · <b>${au.toExponential(3)} AU</b>`;
+        }
+        if (p['dist_horiz_km'] != null) {
+          const km = Number(p['dist_horiz_km']);
+          const au = km / 149_597_870.7;
+          html += `<br>horiz ${escHtml(String(p['dist_horiz_km']))} km · ${au.toExponential(3)} AU`;
+        }
         if (p['dz_ft'] != null) html += `<br>Δz ${escHtml(String(p['dz_ft']))} ft`;
         if (p['bearing_deg'] != null) html += `<br>bearing ${escHtml(String(p['bearing_deg']))}°`;
         if (p['knn_rank'] != null) html += `<br>knn #${escHtml(String(p['knn_rank']))}`;

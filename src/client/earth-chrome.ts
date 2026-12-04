@@ -21,12 +21,14 @@ export const DEFAULT_OSINT_SOURCE_IDS: readonly string[] = [
   'water-flow',
   'depth-height',
   'body-knn',
+  'au-golden',
   'us-national-parks',
   'mi-state-parks',
   'lansing-city-parks',
   'cosmos-tri',
   'mesh-ears',
   'mercator-cad',
+  'eurasia-deeptime',
   'mi-cad',
   'website-atlas',
   'lithosphere-plates',
@@ -42,6 +44,7 @@ export const PRIVATE_SOURCE_IDS: readonly string[] = [
   'brain-triad-lan',
   'live-signal-tri',
   'lan-illuminate',
+  'lan1-inner-full',
   'lan1-mountains',
   'gate-body',
 ];
@@ -57,6 +60,10 @@ const LEGEND: readonly { title: string; rows: readonly LegendRow[] }[] = [
       { color: '#e74c3c', label: 'far / heritage edges', kind: 'line' },
       { color: '#f39c12', label: 'ancient / relief', kind: 'point' },
       { color: '#9b59b6', label: 'divide / region', kind: 'line' },
+      { color: '#c0392b', label: 'Great Wall · Asia', kind: 'point' },
+      { color: '#f39c12', label: 'Sumer / cuneiform', kind: 'point' },
+      { color: '#e67e22', label: 'Fertile Crescent', kind: 'line' },
+      { color: '#f5c542', label: 'sun-dance → Desert Father', kind: 'line' },
     ],
   },
   {
@@ -230,12 +237,18 @@ export async function enableDefaultOsintPack(): Promise<number> {
 export async function enableLanIlluminatePack(): Promise<number> {
   const pack = [
     'lan-illuminate',
+    'lan1-inner-full',
+    'outer-bounce-tri',
+    'shared-compass-peace',
+    'north-polaris-unlock',
     'lan1-mountains',
     'live-signal-tri',
     'brain-triad-lan',
     'lan-wire-radio',
     'house-inner-tri',
     'gate-body',
+    'osint-tri',
+    'lansing-privacy-triad',
   ] as const;
   const available = new Set(Object.keys(getAllSources()));
   let n = 0;

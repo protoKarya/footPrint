@@ -1,0 +1,53 @@
+{
+  "id": "fp-lang",
+  "version": 1,
+  "mode": "delocal",
+  "note": "One tongue for every hub. No gate names. No house names. Only rgb algebra.",
+  "grammar": {
+    "self": "χ",
+    "triad": "rgb",
+    "invert": "1·rgb−χ",
+    "see": "rgb−χ",
+    "fuse": "+",
+    "sync": "Σ"
+  },
+  "colors": {
+    "R": { "glyph": "R", "hex": "#e74c3c", "pane": "left" },
+    "G": { "glyph": "G", "hex": "#2ecc71", "pane": "center" },
+    "B": { "glyph": "B", "hex": "#3498db", "pane": "right" }
+  },
+  "invert": {
+    "R": ["B", "G"],
+    "G": ["R", "B"],
+    "B": ["R", "G"]
+  },
+  "utter": {
+    "mark": "FOOTPRINT",
+    "chrome": "EARTH · rgb→1",
+    "chrome_tri": "TRI · 1·rgb−χ",
+    "pane": "{c} · 1·rgb−χ · → {see}",
+    "chip": "→ {see}",
+    "over_title": "EARTH · rgb→1",
+    "over_sub": "Triad ingested into one global planet. Satellite · north-up · drag the globe.",
+    "guide": "?",
+    "see": "SEE",
+    "enter": "ENTER EARTH",
+    "skip": "SKIP",
+    "hub": "Σ {sync} · fuse rgb→1"
+  },
+  "earth": {
+    "hash": "seven-seas",
+    "formula": "rgb→1",
+    "mode": "global"
+  },
+  "hubs": {
+    "R": "http://192.168.4.248:3002",
+    "G": "http://primals.eco:3002",
+    "B": "http://192.168.4.123:3002"
+  },
+  "fallbacks": {
+    "R": "http://127.0.0.1:3002",
+    "G": "https://hud.primals.eco",
+    "B": "R"
+  }
+}

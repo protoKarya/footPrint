@@ -1,13 +1,14 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
  * Three Pi-eyes on one Earth body — WebSocket presence + FOV sync hub.
- * Roles: left (desktop/home) · center (browser/CAD) · right (HUD/far)
+ * Roles: left=eastGate · center=sporeGate · right=biomeGate (INNER desk tri).
  */
 import { WebSocketServer, WebSocket } from 'ws';
 import type { Server as HttpServer } from 'node:http';
 import type { Express, Request, Response } from 'express';
+import { GATE_EYE_SPOTS, type EyeRole } from '../shared/gate-eye-spots.js';
 
-export type EyeRole = 'left' | 'center' | 'right';
+export type { EyeRole };
 
 export type EyeState = {
   id: string;
@@ -16,17 +17,14 @@ export type EyeState = {
   lat: number;
   lng: number;
   zoom: number;
+  gate?: string;
   updatedAt: string;
 };
 
 const eyes = new Map<string, EyeState>();
 const sockets = new Map<WebSocket, string>();
 
-const DEFAULT_SPOTS: Record<EyeRole, { lat: number; lng: number; zoom: number; label: string }> = {
-  left: { lat: 42.68860425, lng: -84.5432722, zoom: 21, label: 'LEFT · Home BR' },
-  center: { lat: 42.731, lng: -84.483, zoom: 15, label: 'CENTER · MSU triad' },
-  right: { lat: 42.5, lng: -84.0, zoom: 8, label: 'RIGHT · Michigan body' },
-};
+const DEFAULT_SPOTS = GATE_EYE_SPOTS;
 
 export function defaultSpot(role: EyeRole): (typeof DEFAULT_SPOTS)[EyeRole] {
   return DEFAULT_SPOTS[role];
@@ -82,6 +80,7 @@ export function initEyesBridge(server: HttpServer): void {
             id: msg.id,
             role: msg.role,
             label: msg.label ?? spot.label,
+            gate: spot.gate,
             lat: typeof msg.lat === 'number' ? msg.lat : spot.lat,
             lng: typeof msg.lng === 'number' ? msg.lng : spot.lng,
             zoom: typeof msg.zoom === 'number' ? msg.zoom : spot.zoom,

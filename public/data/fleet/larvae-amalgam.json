@@ -1,0 +1,57 @@
+{
+  "kind": "larvae-amalgam",
+  "name": "LARVAE",
+  "updated": "2026-12-04T17:19:34Z",
+  "verdict": "all_three",
+  "layers": {
+    "story": "larva \u2192 chrysalis melt \u2192 imago (caterpillar reforms in the crystal)",
+    "architecture": "inter-phase between Rust primals and dromedary (prokaryote edge) / cellMembrane (capsule)",
+    "hybrid": "thin HTTP/UI grub that speaks to primals \u2014 not a second nucleus",
+    "er": "neutron traffic reforms in the chrysalis \u2014 LARVAE is the ER of the cell culture"
+  },
+  "law": "Primals are the butterfly. dromedary is the skin. cellMembrane is the crystal. LARVAE is the melt.",
+  "anatomy": {
+    "imago": "NUCLEUS Rust primals (biomeOS + Tower/Nest/Node)",
+    "crystal": "cellMembrane + LAN water-lock",
+    "skin": "dromedary (TLS/ACME/proxy)",
+    "melt": "LARVAE \u2014 enroll, translate, narrate, crash-absorb"
+  },
+  "fail_closed": true,
+  "never_owns": [
+    "BTSP keys",
+    "depot signing",
+    "loamSpine",
+    "songBird mesh",
+    "nucleus-deploy"
+  ],
+  "body_slice_1": {
+    "surface": "GaiaGate HTML/JSON",
+    "laravel": "deferred \u2014 optional disposable chrysalis tissue for later admin CRUD only"
+  },
+  "surfaces": {
+    "gate_8443": [
+      "/larvae",
+      "/chrysalis"
+    ],
+    "data_8080": [
+      "/larvae/",
+      "/larvae.html",
+      "/data/fleet/larvae-amalgam.json",
+      "/data/fleet/larvae-crash-lessons.json"
+    ]
+  },
+  "related_plates": [
+    "sporegate-inner-relay.json",
+    "inner-RustDesk2.toml",
+    "willis-RustDesk2.toml",
+    "northgate-reconnect-REDOX-20261204.txt",
+    "wifi-routing-FIX via runtime/"
+  ],
+  "cloudflare": "shed_skin_deprecated_runtime",
+  "redox": "2026-12-04T17:17:59Z",
+  "endoplasmic_reticulum": {
+    "role": "neutron threads through LARVAE",
+    "cell_culture": "soft ER between dromedary skin and NUCLEUS imago",
+    "plate": "larvae-er-neutron.json"
+  }
+}
