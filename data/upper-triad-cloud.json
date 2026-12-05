@@ -1,0 +1,47 @@
+{
+  "ts": "2026-12-01T14:30:00Z",
+  "wave": "upper-triad-cloud",
+  "principle": "UPPER triad looks DOWN and IN — spatial depth from cloud → air → wire → ground → private LAN CAD",
+  "answer": {
+    "hud_primals_eco_is_upper_anchor": true,
+    "detail": "hud.primals.eco is the CIS UPPER face: look down into lithosphere, geode, senses, mesh. On LAN DNS it is eastGate (.248). On WAN it is Cloudflare (104.21 / 172.67). From there you look INTO the three brains."
+  },
+  "triad": [
+    {
+      "id": "hud",
+      "name": "hud.primals.eco",
+      "url": "https://hud.primals.eco/",
+      "role": "UPPER CIS anchor · look-down desk",
+      "lan_resolve": "192.168.4.248",
+      "wan_resolve_sample": ["104.21.65.179", "172.67.165.73"],
+      "surfaces": ["/senses", "/#sphere", "litho desk", "geode crust", "kenshi-reborn"]
+    },
+    {
+      "id": "vps-relay",
+      "name": "Polaris / northGate cloud VPS front",
+      "role": "outer relay · fallback when house IP is the only door · triangulate UP then back DOWN",
+      "plan_from_polaris": "dromedary + Forgejo mirror + zola outer sites + musl primals · nothing unique lives there · eastGate stays source",
+      "budget_note": "~$200/mo VPS front (Polaris wire Nov 26)",
+      "mesh_notes": ["tunnel_door.py", "gaia-node-profile", "Cloudflare tunnel gaia-mesh exists · not fully routed yet"],
+      "status": "in progress on northGate — tap again when IP/hostname lands"
+    },
+    {
+      "id": "osint-public",
+      "name": "OSINT triangulation mesh",
+      "plate": "osint-tri-beacons.geojson",
+      "role": "public UP beacons · neighborhood → metro → world",
+      "privacy": "home_scrubbed · houses stay on private plates"
+    }
+  ],
+  "look_down_stack": [
+    { "z": 4, "layer": "UPPER", "media": "hud + VPS + OSINT", "see": "organism face · world beacons" },
+    { "z": 3, "layer": "AIR", "media": "radio Flint hops ATT1↔…↔ATT2", "see": "fog latency vs wire" },
+    { "z": 2, "layer": "WIRE", "media": "copper+fiber through midbrain", "see": "Tik→Flint7→milk→Omada" },
+    { "z": 1, "layer": "GROUND", "media": "land · utilities · property", "see": "walks · poles · BWL stubs" },
+    { "z": 0, "layer": "PRIVATE CAD", "media": "brain-triad-lan · house-inner-tri", "see": "signal INSIDE vs WAN relays", "publish": false }
+  ],
+  "compare_channels": {
+    "inside_private": ["brain-triad-lan.geojson", "house-inner-tri.geojson", "lan-wire-radio-cad.geojson"],
+    "outside_osint": ["osint-tri-beacons.geojson", "lansing-privacy-triad.geojson", "website-atlas", "lithosphere"]
+  }
+}

@@ -7,6 +7,7 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
 const LOCAL = [
   '/data/reality/depth-height-cad.geojson',
@@ -37,19 +38,7 @@ export function registerDepthHeightSource(): void {
     category: 'Parks',
     color: hexColorUnchecked('#e67e22'),
     minZoom: 3,
-    fetch: async () => {
-      for (const url of LOCAL) {
-        try {
-          const r = await fetch(url, { cache: 'no-store' });
-          if (!r.ok) continue;
-          const d = (await r.json()) as GeoJSON.FeatureCollection;
-          if (d.features?.length) return d.features;
-        } catch {
-          /* next */
-        }
-      }
-      return [];
-    },
+    fetch: async () => loadFeaturesFromUrls(LOCAL),
     style: (feat) => {
       const p = (feat.properties ?? {}) as Record<string, unknown>;
       const c = colorFor(p);

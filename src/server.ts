@@ -6,9 +6,10 @@
 import express from 'express';
 import type { Request, Response } from 'express';
 import type { Server } from 'node:http';
-import { mkdir } from 'node:fs/promises';
+import { mkdir, readFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { existsSync } from 'node:fs';
 import type { ErrorResponse } from './types/project.js';
 import { parseCommandPayload } from './agent/protocol.js';
 import {
@@ -37,6 +38,7 @@ import { registerIntelligenceRoutes } from './server/intelligence.js';
 import { registerCasRoutes } from './server/cas-routes.js';
 import { registerProjectRoutes } from './server/project-routes.js';
 import { registerProxyRoutes } from './server/proxy-routes.js';
+import { EXPRESS_PEEL, listPresentPrimalBins } from './primal-bins.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DEFAULT_ROOT = join(__dirname, '..');
@@ -79,10 +81,13 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
       );
       res.setHeader('X-Frame-Options', 'DENY');
     } else {
+      // Desktop: Electron may load file:// OR same-origin /earth-shell.
+      // CSP '*' does NOT match file: — must list file: explicitly.
       res.setHeader(
         'Content-Security-Policy',
-        "frame-ancestors 'self' file: http://127.0.0.1:* http://localhost:*",
+        "frame-ancestors 'self' file: null http://127.0.0.1:* http://localhost:* http://192.168.4.248:* *",
       );
+      res.setHeader('Access-Control-Allow-Origin', '*');
     }
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
@@ -91,6 +96,25 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
 
   const clientDir = join(root, 'dist', 'client');
   const publicDir = join(root, 'public');
+  const desktopDir = join(root, 'desktop');
+
+  // Same-origin Earth shell for the EXE (avoids file:// → iframe ERR_BLOCKED_BY_RESPONSE)
+  const sendDesktopShell = async (name: string, res: Response): Promise<void> => {
+    const path = join(desktopDir, name);
+    if (!existsSync(path)) {
+      res.status(404).type('text/plain').send(`missing ${name}`);
+      return;
+    }
+    const html = await readFile(path, 'utf8');
+    res.type('html').send(html);
+  };
+  app.get('/earth-shell', (_req, res) => {
+    void sendDesktopShell('shell.html', res);
+  });
+  app.get('/earth-shell-tri', (_req, res) => {
+    void sendDesktopShell('shell-tri.html', res);
+  });
+
   app.use('/footprint', express.static(clientDir));
   app.use('/footprint', express.static(publicDir));
   app.use(express.static(publicDir));
@@ -99,9 +123,9 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
   await mkdir(projectsDir, { recursive: true });
   await mkdir(cacheDir, { recursive: true });
 
-  registerProjectRoutes(app, projectsDir);
+  const neuralApi = registerCasRoutes(app);
+  registerProjectRoutes(app, projectsDir, neuralApi);
   registerProxyRoutes(app, cacheDir);
-  registerCasRoutes(app);
 
   app.get(`${AGENT_PATH}/status`, (_req: Request, res: Response) => {
     const state = getShadowState();
@@ -174,7 +198,11 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
         composition: 'footprint_composition',
         cas: `${CAS_HINT}/health`,
         footprintPing: `${CAS_HINT}/footprint/ping`,
-        petalSpa: 'http://127.0.0.1:8096/index.html',
+        nucleusDogfood: `${CAS_HINT}/nucleus/dogfood`,
+        petalSpa: 'http://127.0.0.1:8096/',
+        expressPeel: EXPRESS_PEEL,
+        primalBinsPresent: listPresentPrimalBins(),
+        law: 'JS→TS/RustScript evidence · truth is .rs UniBin plasmidBin',
       },
     });
   });

@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-01T17:36:57Z",
+  "ts": "2026-12-02T11:59:26Z",
   "alive": [
     {
       "id": "att-modem",
       "ip": "192.168.1.254",
-      "rtt_ms": 1.165,
+      "rtt_ms": 2.96,
       "floor": "main",
       "z_m": 3.05,
       "landform": "volcano",
@@ -13,7 +13,7 @@
     {
       "id": "gl-mt6000",
       "ip": "192.168.1.192",
-      "rtt_ms": 3.23,
+      "rtt_ms": 4.26,
       "floor": "main",
       "z_m": 3.05,
       "landform": "mountain",
@@ -40,7 +40,7 @@
     {
       "id": "crs310",
       "ip": "192.168.4.2",
-      "rtt_ms": 0.217,
+      "rtt_ms": 0.315,
       "floor": "basement",
       "z_m": 0.0,
       "landform": "valley",
@@ -58,7 +58,7 @@
     {
       "id": "eastGate",
       "ip": "192.168.4.248",
-      "rtt_ms": 0.03,
+      "rtt_ms": 0.051,
       "floor": "basement",
       "z_m": 0.0,
       "landform": "valley",
@@ -67,7 +67,7 @@
     {
       "id": "northGate",
       "ip": "192.168.4.147",
-      "rtt_ms": 0.324,
+      "rtt_ms": 0.255,
       "floor": "basement",
       "z_m": 0.0,
       "landform": "valley",
@@ -76,7 +76,7 @@
     {
       "id": "northGate-alt",
       "ip": "192.168.4.168",
-      "rtt_ms": 2.02,
+      "rtt_ms": 0.391,
       "floor": "basement",
       "z_m": 0.0,
       "landform": "valley",
@@ -85,7 +85,7 @@
     {
       "id": "sporeGate",
       "ip": "192.168.4.3",
-      "rtt_ms": 0.292,
+      "rtt_ms": 0.24,
       "floor": "basement",
       "z_m": 0.0,
       "landform": "valley",
@@ -94,25 +94,16 @@
     {
       "id": "sporeGate-nic2",
       "ip": "192.168.4.132",
-      "rtt_ms": 0.303,
+      "rtt_ms": 0.188,
       "floor": "basement",
       "z_m": 0.0,
       "landform": "valley",
       "media": "ethernet"
     },
     {
-      "id": "xbox",
-      "ip": "192.168.4.123",
-      "rtt_ms": 0.613,
-      "floor": "basement",
-      "z_m": 0.0,
-      "landform": "caldera",
-      "media": "ethernet"
-    },
-    {
       "id": "firetv-a",
       "ip": "192.168.1.64",
-      "rtt_ms": 6.03,
+      "rtt_ms": 7.52,
       "floor": "main",
       "z_m": 3.05,
       "landform": "fumarole",
@@ -121,7 +112,7 @@
     {
       "id": "firetv-b",
       "ip": "192.168.1.239",
-      "rtt_ms": 50.395,
+      "rtt_ms": 51.46,
       "floor": "main",
       "z_m": 3.05,
       "landform": "fumarole",
@@ -130,7 +121,7 @@
     {
       "id": "vizio-basement",
       "ip": "192.168.1.213",
-      "rtt_ms": 5.47,
+      "rtt_ms": 3.93,
       "floor": "basement",
       "z_m": 0.0,
       "landform": "valley",
@@ -139,7 +130,7 @@
     {
       "id": "eastgate-wifi",
       "ip": "192.168.1.194",
-      "rtt_ms": 0.031,
+      "rtt_ms": 0.036,
       "floor": "basement",
       "z_m": 0.5,
       "landform": "flank",
@@ -148,7 +139,7 @@
     {
       "id": "spore-wifi",
       "ip": "192.168.1.187",
-      "rtt_ms": 58.055,
+      "rtt_ms": 24.655,
       "floor": "basement",
       "z_m": 0.0,
       "landform": "flank",
@@ -157,6 +148,7 @@
   ],
   "down": [
     "gl-lan-face",
+    "xbox",
     "xbox-att-stale",
     "epson-et2400",
     "graftGate",

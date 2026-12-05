@@ -14,8 +14,10 @@ const BR_LAT = 42.68860425;
 const BR_LON = -84.5432722;
 
 describe('AU golden rule', () => {
-  it('declares AU as golden rule with time null 0', () => {
+  it('declares AU as golden rule with time null 0 and was/is/now pins', () => {
     expect(AU_GOLDEN.rule).toBe('AU');
+    expect(AU_GOLDEN.time_pins).toEqual(['was', 'is', 'now']);
+    expect(AU_GOLDEN.celestial_out).toContain('sagittarius');
     expect(AU_GOLDEN.time_null).toBe(0);
   });
 

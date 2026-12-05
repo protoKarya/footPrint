@@ -33,6 +33,7 @@ export interface ProjectFile {
 
 export interface SaveResponse {
   readonly saved: string;
+  readonly nestgate?: unknown;
 }
 
 export interface DeleteResponse {

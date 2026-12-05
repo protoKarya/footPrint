@@ -29,6 +29,7 @@ vi.mock('./sources/depth-height.js', () => ({ registerDepthHeightSource: vi.fn()
 vi.mock('./sources/water-flow.js', () => ({ registerWaterFlowSource: vi.fn() }));
 vi.mock('./sources/body-knn.js', () => ({ registerBodyKnnSource: vi.fn() }));
 vi.mock('./sources/au-golden.js', () => ({ registerAuGoldenSource: vi.fn() }));
+vi.mock('./sources/earth-was-is-now.js', () => ({ registerEarthWasIsNowSource: vi.fn() }));
 vi.mock('./sources/admin-boundaries.js', () => ({ registerAdminBoundarySources: vi.fn() }));
 vi.mock('./sources/osint-tri.js', () => ({ registerOsintTriSources: vi.fn() }));
 vi.mock('./sources/unesco-heritage.js', () => ({ registerUnescoHeritageSource: vi.fn() }));
@@ -46,6 +47,7 @@ vi.mock('./sources/lan1-inner-outer.js', () => ({ registerLan1InnerOuterSources:
 vi.mock('./sources/shared-compass.js', () => ({ registerSharedCompassSource: vi.fn() }));
 vi.mock('./sources/north-polaris.js', () => ({ registerNorthPolarisSource: vi.fn() }));
 vi.mock('./sources/eurasia-deeptime.js', () => ({ registerEurasiaDeeptimeSource: vi.fn() }));
+vi.mock('./sources/larvae-er.js', () => ({ registerLarvaeErSources: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -63,6 +65,7 @@ import { registerDepthHeightSource } from './sources/depth-height.js';
 import { registerWaterFlowSource } from './sources/water-flow.js';
 import { registerBodyKnnSource } from './sources/body-knn.js';
 import { registerAuGoldenSource } from './sources/au-golden.js';
+import { registerEarthWasIsNowSource } from './sources/earth-was-is-now.js';
 import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerOsintTriSources } from './sources/osint-tri.js';
 import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
@@ -99,6 +102,7 @@ beforeEach(() => {
   vi.mocked(registerWaterFlowSource).mockClear();
   vi.mocked(registerBodyKnnSource).mockClear();
   vi.mocked(registerAuGoldenSource).mockClear();
+  vi.mocked(registerEarthWasIsNowSource).mockClear();
   vi.mocked(registerAdminBoundarySources).mockClear();
   vi.mocked(registerOsintTriSources).mockClear();
   vi.mocked(registerUnescoHeritageSource).mockClear();
@@ -136,6 +140,7 @@ describe('registerAllSources', () => {
     expect(registerWaterFlowSource).toHaveBeenCalledTimes(1);
     expect(registerBodyKnnSource).toHaveBeenCalledTimes(1);
     expect(registerAuGoldenSource).toHaveBeenCalledTimes(1);
+    expect(registerEarthWasIsNowSource).toHaveBeenCalledTimes(1);
     expect(registerAdminBoundarySources).toHaveBeenCalledTimes(1);
     expect(registerOsintTriSources).toHaveBeenCalledTimes(1);
     expect(registerUnescoHeritageSource).toHaveBeenCalledTimes(1);

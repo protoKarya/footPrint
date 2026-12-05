@@ -8,6 +8,8 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { isOk } from '@protokarya/rustscript';
+import { fetchJsonFirst } from './json-fetch.js';
 
 const LOCAL_URLS = [
   '/data/reality/lithosphere.json',
@@ -51,16 +53,8 @@ interface LithosphereDoc {
 }
 
 async function loadLithosphere(): Promise<LithosphereDoc | null> {
-  const urls = [...LOCAL_URLS, ...HUD_URLS];
-  for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (r.ok) return (await r.json()) as LithosphereDoc;
-    } catch {
-      /* try next */
-    }
-  }
-  return null;
+  const res = await fetchJsonFirst<LithosphereDoc>([...LOCAL_URLS, ...HUD_URLS]);
+  return isOk(res) ? res.value : null;
 }
 
 function plateColor(type: string, colors?: Readonly<Record<string, string>>): string {

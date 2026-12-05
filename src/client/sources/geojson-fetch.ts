@@ -39,3 +39,17 @@ export async function loadFeaturesFromUrls(urls: readonly string[]): Promise<Geo
   }
   return [];
 }
+
+/** Concatenate features from every URL that resolves (MI CAD multi-plate). */
+export async function loadFeaturesConcatUrls(
+  urls: readonly string[],
+): Promise<GeoJSON.Feature[]> {
+  const out: GeoJSON.Feature[] = [];
+  for (const url of urls) {
+    const res = await fetchFeatureCollection(url);
+    if (isOk(res) && res.value.features.length > 0) {
+      out.push(...res.value.features);
+    }
+  }
+  return out;
+}

@@ -1,0 +1,7 @@
+{
+  "principle": "HUMAN+AGENT — if the agent cannot see what the human sees, it cannot help",
+  "at": "2026-12-04T21:01:59.808Z",
+  "eyes": [],
+  "humanSees": "no eyes connected yet",
+  "agentMust": "GET /api/eyes and GET /api/eyes/perceive before advising; POST /api/intelligence/see for local tissue insight (water lock)"
+}

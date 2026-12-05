@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * External GIS proxy + cache — songBird drawbridge absorbs this eventually.
+ * External GIS proxy + cache — songBird drawbridge preferred when alive.
  */
 import type { Express, Request, Response } from 'express';
 import { createHash } from 'node:crypto';
@@ -16,6 +16,7 @@ import {
   CACHE_PATH,
   CACHE_KEY_HASH_LENGTH,
 } from '../constants.js';
+import { NeuralApiClient, resolvePrimalSocket } from '../neural-api.js';
 
 function cacheKey(url: string, body: string): string {
   return createHash('sha256')
@@ -38,6 +39,48 @@ function isHostAllowed(targetUrl: string): boolean {
     return ALLOWED_HOSTS.some((h) => parsed.hostname.endsWith(h));
   } catch {
     return false;
+  }
+}
+
+/**
+ * songBird http.* body — prefers JSON object (native dechunk + Value).
+ * String fallback is plain JSON.parse only (no Express dechunk belt).
+ */
+function parseSongbirdBody(raw: unknown): unknown | null {
+  if (raw == null || typeof raw !== 'object') return null;
+  const body = (raw as { body?: unknown }).body;
+  if (body != null && typeof body === 'object') return body;
+  if (typeof body !== 'string') return null;
+  const trimmed = body.trim();
+  if (!(trimmed.startsWith('{') || trimmed.startsWith('['))) return null;
+  try {
+    return JSON.parse(trimmed) as unknown;
+  } catch {
+    return null;
+  }
+}
+
+/** Try songBird http.* drawbridge; null = fall through to Express fetch. */
+async function viaSongbird(
+  method: 'http.get' | 'http.post',
+  url: string,
+  body?: string,
+): Promise<unknown | null> {
+  const sock = resolvePrimalSocket('songbird');
+  if (!sock) return null;
+  const client = new NeuralApiClient({
+    transport: 'uds',
+    socketPath: sock,
+    riboCipher: false,
+    timeoutMs: 20_000,
+  });
+  try {
+    const params: Record<string, unknown> = { url };
+    if (body !== undefined) params['body'] = body;
+    const result = await client.call(method, params);
+    return parseSongbirdBody(result);
+  } catch {
+    return null;
   }
 }
 
@@ -78,6 +121,14 @@ export function registerProxyRoutes(app: Express, cacheDir: string): void {
         res.json(cached);
         return;
       }
+      const bridged = await viaSongbird('http.get', targetUrl);
+      if (bridged !== null && typeof bridged === 'object') {
+        await setCache(key, bridged);
+        res.set('X-Cache', 'MISS');
+        res.set('X-Drawbridge', 'songbird');
+        res.json(bridged);
+        return;
+      }
       const resp = await fetch(targetUrl, { headers: { 'User-Agent': USER_AGENT } });
       if (!resp.ok) {
         res
@@ -93,6 +144,7 @@ export function registerProxyRoutes(app: Express, cacheDir: string): void {
       const data: unknown = await resp.json();
       await setCache(key, data);
       res.set('X-Cache', 'MISS');
+      res.set('X-Drawbridge', 'express');
       res.json(data);
     } catch (err: unknown) {
       const message = err instanceof Error ? err.message : 'Unknown error';
@@ -120,6 +172,14 @@ export function registerProxyRoutes(app: Express, cacheDir: string): void {
         res.json(cached);
         return;
       }
+      const bridged = await viaSongbird('http.post', targetUrl, body);
+      if (bridged !== null && typeof bridged === 'object') {
+        await setCache(key, bridged);
+        res.set('X-Cache', 'MISS');
+        res.set('X-Drawbridge', 'songbird');
+        res.json(bridged);
+        return;
+      }
       const resp = await fetch(targetUrl, {
         method: 'POST',
         headers: {
@@ -142,6 +202,7 @@ export function registerProxyRoutes(app: Express, cacheDir: string): void {
       const data: unknown = await resp.json();
       await setCache(key, data);
       res.set('X-Cache', 'MISS');
+      res.set('X-Drawbridge', 'express');
       res.json(data);
     } catch (err: unknown) {
       const message = err instanceof Error ? err.message : 'Unknown error';

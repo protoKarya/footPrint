@@ -9,7 +9,6 @@ import { HOME } from './constants.js';
 import {
   LAND_FALLBACK,
   isAntarcticaMeta,
-  mirrorRingAcrossEquator,
   morphLandRing,
   ringMeanLat,
 } from './land.js';
@@ -116,7 +115,7 @@ export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: nu
   const { drawAxisPoles, drawMovingCompass, drawEquatorSplit, hatchRing } = compass;
   const ctx = g.ctx;
   if (!ctx) return;
-  const { canvas, dust, skyYear, lookAlt, lookAz, whenMa, landPlate, arcs, pins } = g;
+  const { canvas, skyYear, whenMa, landPlate, arcs, pins, plateSeams } = g;
   const W = canvas.width;
   const H = canvas.height;
   const cx = W / 2;
@@ -126,7 +125,7 @@ export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: nu
 
   ctx.clearRect(0, 0, W, H);
 
-  // OUTER field first — night sky surrounds Earth (zodiac GIS / Polaris)
+  // Outer sky surrounds the single JS globe
   drawOuterCelestialField(g, lon0, lat0, cx, cy, rOuter, r);
 
   const grad = ctx.createRadialGradient(cx - r * 0.35, cy - r * 0.4, r * 0.1, cx, cy, r);
@@ -173,11 +172,9 @@ export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: nu
     ctx.stroke();
   }
 
-  // Equator = SPLIT — mirror hinge N ↔ S
   drawEquatorSplit(lon0, lat0, cx, cy, r);
 
-  // ── Land masses: eaten maps (now) → morph to Pangaea (any WHEN) ──
-  // N rings mirror across equator to pattern Antarctica / South Pole
+  // ONE outer shell — land morphs NOW → Pangaea; under/mirror ghosts crushed
   const pangeaMa = landPlate?.when_ma_pangea ?? 250;
   const whenA = Math.max(0, Math.min(1, whenMa / pangeaMa));
   const drawRing = (
@@ -212,47 +209,22 @@ export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: nu
     ctx.globalAlpha = 1;
   };
 
-  const antarcticRings: [number, number][][] = [];
-  const northernForMirror: [number, number][][] = [];
-
+  const nowAlpha = 1 - whenA * 0.85;
   if (landPlate?.now_rings?.length) {
-    const nowAlpha = 1 - whenA * 0.85;
     for (let i = 0; i < landPlate.now_rings.length; i++) {
       const raw = landPlate.now_rings[i]!;
       const meta = landPlate.now_meta[i];
       const ring = morphLandRing(raw, meta, whenMa, pangeaMa, landPlate.blocks ?? {});
       if (isAntarcticaMeta(meta) || ringMeanLat(ring) < -55) {
-        antarcticRings.push(ring);
-        continue; // draw after mirror underlay
+        drawRing(ring, 'rgba(220,235,245,0.72)', 'rgba(200,220,240,0.55)', nowAlpha);
+        hatchRing(ring, lon0, lat0, cx, cy, r, 'rgba(140,175,210,0.35)');
+      } else {
+        drawRing(ring, 'rgba(72,130,72,0.72)', 'rgba(170,210,150,0.45)', nowAlpha);
       }
-      drawRing(ring, 'rgba(72,130,72,0.62)', 'rgba(170,210,150,0.4)', nowAlpha);
-      // northern mass → mirror south across equator (patterns Antarctica)
-      if (ringMeanLat(ring) > 8) northernForMirror.push(ring);
     }
-
-    // Mirror N → S (equator split) as ice ghost under South / Antarctica
-    for (const ring of northernForMirror) {
-      const mir = mirrorRingAcrossEquator(ring);
-      drawRing(mir, 'rgba(180,210,230,0.22)', 'rgba(168,212,255,0.35)', nowAlpha * 0.85);
-    }
-
-    // Antarctica patterned out (real coast + hatch + mirror ghost)
-    for (const ring of antarcticRings) {
-      drawRing(ring, 'rgba(220,235,245,0.72)', 'rgba(200,220,240,0.55)', nowAlpha);
-      hatchRing(ring, lon0, lat0, cx, cy, r, 'rgba(140,175,210,0.35)');
-    }
-
-    if (whenA > 0.12 && landPlate.pangea_rings?.length) {
+    if (whenA > 0.08 && landPlate.pangea_rings?.length) {
       for (const ring of landPlate.pangea_rings) {
-        drawRing(ring, 'rgba(180,140,70,0.55)', 'rgba(242,200,90,0.45)', whenA);
-        if (ringMeanLat(ring) > 8) {
-          drawRing(
-            mirrorRingAcrossEquator(ring),
-            'rgba(200,170,120,0.28)',
-            'rgba(242,200,90,0.3)',
-            whenA * 0.7,
-          );
-        }
+        drawRing(ring, 'rgba(180,140,70,0.62)', 'rgba(242,200,90,0.55)', whenA);
       }
     }
   } else {
@@ -262,16 +234,34 @@ export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: nu
         drawRing(ring, 'rgba(220,235,245,0.72)', 'rgba(200,220,240,0.55)', 1);
         hatchRing(ring, lon0, lat0, cx, cy, r, 'rgba(140,175,210,0.35)');
       } else {
-        drawRing(ring, 'rgba(90,140,90,0.55)', 'rgba(160,200,140,0.35)', 1);
-        if (mean > 8) {
-          drawRing(
-            mirrorRingAcrossEquator(ring),
-            'rgba(180,210,230,0.22)',
-            'rgba(168,212,255,0.35)',
-            0.85,
-          );
-        }
+        drawRing(ring, 'rgba(90,140,90,0.62)', 'rgba(160,200,140,0.4)', 1);
       }
+    }
+  }
+
+  // Plate seams on the same outer shell
+  if (plateSeams.length) {
+    const seamA = 0.35 + whenA * 0.5;
+    for (const seam of plateSeams) {
+      ctx.beginPath();
+      let started = false;
+      for (const [lon, lat] of seam.pts) {
+        const p = project(toView(lonLatToVec(lon, lat), lon0, lat0), cx, cy, r);
+        if (!p.front) {
+          started = false;
+          continue;
+        }
+        if (!started) {
+          ctx.moveTo(p.sx, p.sy);
+          started = true;
+        } else ctx.lineTo(p.sx, p.sy);
+      }
+      if (!started) continue;
+      ctx.strokeStyle = seam.color;
+      ctx.globalAlpha = seamA;
+      ctx.lineWidth = seam.weight;
+      ctx.stroke();
+      ctx.globalAlpha = 1;
     }
   }
 
@@ -373,6 +363,7 @@ export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: nu
   ctx.fillText(
     `z${zoom.toFixed(0)} · Δ${half.toFixed(1)}° · TIME ${formatSkyYear(skyYear)}` +
       ` · WHEN ${whenMa.toFixed(0)} Ma` +
+      (plateSeams.length ? ` · plates ${plateSeams.length}` : '') +
       (landPlate ? ` · land ${landPlate.now_rings.length}` : ''),
     cx,
     cy + rOuter + 22,

@@ -1,45 +1,51 @@
 {
-  "wave": "rustdesk-relay-primals-eco",
-  "updated": "2026-12-02T12:48:35.014844+00:00",
-  "northGate_made": {
-    "name": "relay.primals.eco",
-    "public_dns": "multi-A GIS/VPS fleet (Vultr/OVH/DO/Hetzner) \u2014 FootPrint Uncollapsed face, NOT hbbs",
-    "problem": "MikroTik .2 DNS returns those public As to LAN clients \u2192 wrong ID / no mesh key match",
-    "lan_fix": "Use IP 192.168.4.248 for RustDesk ID/Relay until Tik static DNS pins relay\u2192.248"
+  "ts": "2026-12-02T19:45:23Z",
+  "status": "LIVE",
+  "presence_law": {
+    "on": "answering now",
+    "off": "known \u00b7 silent \u00b7 may sleep and return",
+    "gone": "retired / moved \u00b7 not expected back on this pin",
+    "inv": "inventory \u00b7 no IP to probe"
   },
-  "lan_relay": {
-    "ip": "192.168.4.248",
-    "hbbs": true,
-    "hbbr": true,
-    "key": "Ygtk9BwVFaba1eGiwuVOIgj0N+B6uJC3ZYQkq4VpkSo=",
-    "name_local_hosts": "east /etc/hosts + spore hosts pin"
-  },
+  "dummy_plug": "eastGate HDMI dummy \u2192 COSMIC Wayland + Xwayland :1",
   "gates": {
     "eastGate": {
-      "id": "1593682214",
-      "password": "gaia-headless",
-      "ip": "192.168.4.248"
+      "ip": "192.168.4.248",
+      "id": "1092308114",
+      "display": ":1 Xwayland+dummy HDMI",
+      "power": "on",
+      "lon": -84.543208,
+      "lat": 42.6885473,
+      "rtt_ms": 0.075,
+      "gis": "lan-illuminate"
     },
-    "sporeGate": {
-      "id": "154703700",
-      "password": "gaia-headless",
+    "sporeGate-nic2": {
       "ip": "192.168.4.132",
-      "server": true
+      "id": "154703700",
+      "display": ":0 dummy xorg",
+      "power": "on",
+      "lon": -84.543186,
+      "lat": 42.6885563,
+      "rtt_ms": 0.2,
+      "gis": "lan-illuminate"
     }
   },
-  "northGate_client": {
-    "id_server": "relay.primals.eco",
-    "relay_server": "relay.primals.eco",
-    "key": "Ygtk9BwVFaba1eGiwuVOIgj0N+B6uJC3ZYQkq4VpkSo=",
-    "fallback_ip": "192.168.4.248",
-    "connect_spore": "154703700",
-    "connect_east": "1593682214",
-    "password": "gaia-headless"
+  "relay": {
+    "hbbs": "192.168.4.244:21116",
+    "note": "AMOEBA sovereign"
   },
-  "tik_split_dns": {
-    "device": "CRS310-8G+2S+ 192.168.4.2",
-    "fix": "static A relay.primals.eco (+primals family) \u2192 192.168.4.248",
-    "cause": "DNS hairpin \u2014 Tik forwarded public GIS multi-A for relay.primals.eco",
-    "aaaa_note": "public AAAA still exist upstream; prefer IPv4 / use .248 fallback"
-  }
+  "tri_edges": [
+    {
+      "from": "eastGate",
+      "to": "sporeGate-nic2",
+      "rustdesk_from": "1092308114",
+      "rustdesk_to": "154703700",
+      "wire_rtt_ms": [
+        0.075,
+        0.2
+      ],
+      "channel": "rustdesk+wire"
+    }
+  ],
+  "next": "use RustDesk connect RTT + wire RTT on GIS edges for internal self tri"
 }

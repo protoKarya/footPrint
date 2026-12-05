@@ -9,6 +9,7 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
 const PUBLIC = [
   '/data/reality/osint-tri-beacons.geojson',
@@ -44,19 +45,7 @@ const LOCK_COLOR: Readonly<Record<string, string>> = {
   magenta: '#e91e63',
 };
 
-async function loadUrls(urls: readonly string[]): Promise<GeoJSON.Feature[]> {
-  for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      if (d.features?.length) return d.features;
-    } catch {
-      /* next */
-    }
-  }
-  return [];
-}
+const loadUrls = loadFeaturesFromUrls;
 
 export function registerOsintTriSources(): void {
   registerSource({

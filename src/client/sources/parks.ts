@@ -7,6 +7,7 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
 const US_NPS = [
   '/data/reality/us-national-parks.geojson',
@@ -21,19 +22,7 @@ const LANSING = [
   '/footprint/data/reality/lansing-city-parks.geojson',
 ];
 
-async function loadUrls(urls: readonly string[]): Promise<GeoJSON.Feature[]> {
-  for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      if (d.features?.length) return d.features;
-    } catch {
-      /* next */
-    }
-  }
-  return [];
-}
+const loadUrls = loadFeaturesFromUrls;
 
 function parkPopup(f: GeoJSON.Feature, subtitle: string): string {
   const p = (f.properties ?? {}) as Record<string, unknown>;

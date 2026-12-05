@@ -15,7 +15,7 @@
           "id": "att-modem",
           "ip": "192.168.1.254",
           "power": "on",
-          "rtt_ms": 1.275,
+          "rtt_ms": 1.455,
           "media": "wan",
           "hardware": "HARDWARE.md WAN",
           "rustdesk": null,
@@ -25,27 +25,27 @@
           "id": "mikrotik",
           "ip": "192.168.4.2",
           "power": "on",
-          "rtt_ms": 0.299,
+          "rtt_ms": 0.305,
           "media": "ethernet",
           "hardware": "HARDWARE.md backbone",
           "rustdesk": null,
           "note": null
         },
         {
-          "id": "gl-mt6000-att",
-          "ip": "192.168.1.192",
+          "id": "flint2",
+          "ip": "192.168.4.131",
           "power": "on",
-          "rtt_ms": 4.575,
-          "media": "ethernet",
-          "hardware": null,
+          "rtt_ms": 0.646,
+          "media": "wifi+ethernet",
+          "hardware": "HARDWARE.md WiFi H1",
           "rustdesk": null,
-          "note": "wired to ATT upstairs"
+          "note": null
         },
         {
           "id": "firetv-a",
           "ip": "192.168.1.64",
           "power": "on",
-          "rtt_ms": 6.47,
+          "rtt_ms": 112.005,
           "media": "wifi",
           "hardware": null,
           "rustdesk": null,
@@ -55,31 +55,21 @@
           "id": "firetv-b",
           "ip": "192.168.1.239",
           "power": "on",
-          "rtt_ms": 29.58,
+          "rtt_ms": 105.5,
           "media": "wifi",
           "hardware": null,
           "rustdesk": null,
           "note": null
         },
         {
-          "id": "vizio-basement",
-          "ip": "192.168.1.213",
-          "power": "on",
-          "rtt_ms": 4.735,
-          "media": "wifi",
-          "hardware": null,
-          "rustdesk": null,
-          "note": "mDNS name Basement"
-        },
-        {
           "id": "eastGate",
           "ip": "192.168.4.248",
           "power": "on",
-          "rtt_ms": 0.027,
+          "rtt_ms": 0.075,
           "media": "ethernet",
           "hardware": "HARDWARE.md Tier1",
           "rustdesk": {
-            "rustdesk_id": "19091278",
+            "rustdesk_id": "1092308114",
             "display": ":1 Xwayland+dummy HDMI",
             "relay": "192.168.4.244:21116",
             "channel": "rustdesk"
@@ -87,30 +77,10 @@
           "note": "MOVED .244/.213 \u2192 .248 (live wire-local)"
         },
         {
-          "id": "northGate",
-          "ip": "192.168.4.147",
-          "power": "on",
-          "rtt_ms": 0.271,
-          "media": "ethernet",
-          "hardware": "HARDWARE.md Tier1 H1",
-          "rustdesk": null,
-          "note": null
-        },
-        {
-          "id": "northGate-alt",
-          "ip": "192.168.4.168",
-          "power": "on",
-          "rtt_ms": 0.267,
-          "media": "ethernet",
-          "hardware": "live NIC",
-          "rustdesk": null,
-          "note": null
-        },
-        {
           "id": "sporeGate",
           "ip": "192.168.4.3",
           "power": "on",
-          "rtt_ms": 0.236,
+          "rtt_ms": 0.274,
           "media": "ethernet",
           "hardware": "HARDWARE.md Tier1 H1",
           "rustdesk": null,
@@ -124,13 +94,23 @@
           "media": "ethernet",
           "hardware": "live NIC",
           "rustdesk": {
-            "rustdesk_id": "1871544996",
+            "rustdesk_id": "154703700",
             "display": ":0 dummy xorg",
             "relay": "192.168.4.244:21116",
             "channel": "rustdesk",
             "note": "RustDesk listens on .132 \u00b7 DNS still .3"
           },
           "note": null
+        },
+        {
+          "id": "biomeGate",
+          "ip": "192.168.4.113",
+          "power": "on",
+          "rtt_ms": 65.95,
+          "media": "wifi",
+          "hardware": "3970X+3090+125GB",
+          "rustdesk": null,
+          "note": "HEART compute \u00b7 mirror sporeGate/GOLGI \u00b7 copper .47.99 \u00b7 RustDesk 1744569415"
         }
       ],
       "off": [
@@ -155,14 +135,14 @@
           "note": "holds public IP \u00b7 basement valley"
         },
         {
-          "id": "flint2",
-          "ip": "192.168.4.131",
+          "id": "gl-mt6000-att",
+          "ip": "192.168.1.192",
           "power": "off",
           "rtt_ms": null,
-          "media": "wifi+ethernet",
-          "hardware": "HARDWARE.md WiFi H1",
+          "media": "ethernet",
+          "hardware": null,
           "rustdesk": null,
-          "note": null
+          "note": "wired to ATT upstairs"
         },
         {
           "id": "xbox",
@@ -173,6 +153,36 @@
           "hardware": null,
           "rustdesk": null,
           "note": "Microsoft a8:8c:3e"
+        },
+        {
+          "id": "vizio-basement",
+          "ip": "192.168.1.213",
+          "power": "off",
+          "rtt_ms": null,
+          "media": "wifi",
+          "hardware": null,
+          "rustdesk": null,
+          "note": "mDNS name Basement"
+        },
+        {
+          "id": "northGate",
+          "ip": "192.168.4.147",
+          "power": "off",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "HARDWARE.md Tier1 H1",
+          "rustdesk": null,
+          "note": null
+        },
+        {
+          "id": "northGate-alt",
+          "ip": "192.168.4.168",
+          "power": "off",
+          "rtt_ms": null,
+          "media": "ethernet",
+          "hardware": "live NIC",
+          "rustdesk": null,
+          "note": null
         },
         {
           "id": "graftGate",
@@ -435,16 +445,6 @@
           "note": "offline power rebalance \u00b7 off can return"
         },
         {
-          "id": "biomeGate",
-          "ip": null,
-          "power": "off",
-          "rtt_ms": null,
-          "media": "ethernet",
-          "hardware": "HARDWARE.md Tier2 H2",
-          "rustdesk": null,
-          "note": "Threadripper+TitanV+MI50 \u00b7 powered down \u00b7 off"
-        },
-        {
           "id": "westGate",
           "ip": null,
           "power": "off",
@@ -510,10 +510,10 @@
       ]
     }
   },
-  "ts": "2026-12-02T12:01:46Z",
-  "on": 11,
-  "off": 19,
+  "ts": "2026-12-02T19:45:23Z",
+  "on": 9,
+  "off": 21,
   "gone": 2,
-  "alive": 11,
-  "down": 19
+  "alive": 9,
+  "down": 21
 }

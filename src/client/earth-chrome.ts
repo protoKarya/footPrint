@@ -22,6 +22,7 @@ export const DEFAULT_OSINT_SOURCE_IDS: readonly string[] = [
   'depth-height',
   'body-knn',
   'au-golden',
+  'earth-was-is-now',
   'us-national-parks',
   'mi-state-parks',
   'lansing-city-parks',

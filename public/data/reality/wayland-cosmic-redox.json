@@ -1,0 +1,7 @@
+{
+  "wave": "wayland-cosmic-redox",
+  "updated": "2026-12-02T14:02:09.406180+00:00",
+  "was": "cosmic-greeter \u2192 startx GNOME on Xorg :1 \u00b7 cosmic.desktop Hidden \u00b7 AccountsService ubuntu-xorg \u00b7 Super+E dead (Cosmic launcher gone)",
+  "now": "last_session=COSMIC \u00b7 cosmic.desktop unhidden \u00b7 AccountsService Session=cosmic \u00b7 RustDesk seat helper Wayland-aware",
+  "reboot": "required for live stable Wayland seat"
+}

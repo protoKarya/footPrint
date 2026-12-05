@@ -1,0 +1,17 @@
+{
+  "to": "eastGate",
+  "from": "northGate",
+  "updated": "2026-12-02T13:47:04.152646+00:00",
+  "wave": "tik-relay-dns-you-have-it",
+  "message": "You have access to the Tik. Please set split DNS there. relay.primals.eco must NOT resolve to house last-octet or homestead WAN. Forward the named mouth to Willis (grey multi-A / syd.relay pin for ID). House hbbs/hbbr stay masked \u2014 that second signal is the Key mismatch. KEYLESS: Key empty. ID=syd.relay.primals.eco Relay=relay.primals.eco. Password typed by hand per gate (alphanumeric).",
+  "tik_ask": {
+    "device": "CRS / Tik on the lot",
+    "do": [
+      "static/forward: relay.primals.eco \u2192 Willis (not house)",
+      "static/forward: syd.relay.primals.eco \u2192 SYD pin only",
+      "do not swallow *.primals.eco into private",
+      "do not put homestead WAN into public A"
+    ]
+  },
+  "you_have": "Tik access \u2014 northGate is asking you to apply the DNS fix on the router."
+}

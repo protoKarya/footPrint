@@ -1,36 +1,66 @@
 # FootPrint × NUCLEUS redox — dogfood the nucleus
 
-**Date**: 2026-12-04 · **Cycle**: 3 (re-eval & redox MORE) · **Law**: ≤1000 lines / module
+**Date**: 2026-12-04 · **Cycle**: 9 (object body · dechunk · Result · unit) · **Law**: ≤1000 lines / module
 
-## Verdict
+## Law
 
-FootPrint is a **protist**. petalTongue renders/serves; nestGate owns CAS + `footprint.*`;
-songBird will own the GIS proxy. Express is a thinning shell — not the product.
+- **Evidence**: TypeScript + `@protokarya/rustscript`
+- **Truth**: Rust `.rs` UniBins (`plasmidBin`)
+- **Zero app JS** · bones in fossilRecord wave179
 
-## Cycle 3 deltas
+## Cycle 8→9 deltas
 
-| Peel | Before | After |
-|------|--------|-------|
-| `server.ts` | 619 | **240** → `cas-routes` · `project-routes` · `proxy-routes` |
-| CAS | inline Express | `GET /api/cas/footprint/ping` dogfoods nestGate |
-| Manifest endpoints | buried in 832L defaults | `manifest-endpoints.ts` (51) |
-| Dogfood client | petal only | petal scene + CAS health + footprint.ping |
-| Serve script | ad-hoc | `scripts/serve-footprint-petal.sh` → `:8096/index.html` |
+| Peel | Result |
+|------|--------|
+| songBird HTTPS body | **native dechunk** in `songbird-http-client` `response.rs` |
+| `http.*` IPC body | **`serde_json::Value`** (object, not double-encoded string) |
+| `/ext` drawbridge | **`X-Drawbridge: songbird`** · bodyType object |
+| RustScript sources | admin / mesh / PFAS / MI CAD / gates / lithosphere / atlas / … → `geojson-fetch` / `json-fetch` |
+| membrane-nucleus@songbird | drop-in `20-footprint.conf` — FootPrint bind · `eastGate-footprint` · bearDog |
+| manual songbird | **killed** — unit owns the socket |
 
-## nestGate methods we use
+## Express → Rust primal
 
-`health.*` · `content.put/get/list` (CAS) · **`footprint.save/get/list/delete/history`** (project surface)
-· `storage.store` (long-term peel)
+| Surface | Bin | Dogfood |
+|---------|-----|---------|
+| `/api/cas` · projects | nestgate | footprint.save/get green |
+| `/ext` | songbird | dechunk + object body · `X-Drawbridge: songbird` |
+| SPA `/` | petaltongue | FootPrint title @ :8096/ |
+| provenance | sweetgrass | alive |
+| gossip | swarmvine | G65 alive |
 
-MCP door still gates `footprint.list` — use Neural API / `/api/cas/footprint/ping` from the shell.
+## Live plate
 
-## Module budget (hot)
+`GET /api/cas/nucleus/dogfood` · `/api/health` · `data/footprint-nucleus-dogfood.json`
 
-All under 1000. Express shell 240 · cas 196 · proxy 164 · globe paint pieces ≤381.
+## Bones
 
-## Next peel (cycle 4)
+`primals/GaiaGate/wateringHole/fossilRecord/wave179_footprint_nucleus_cartilage/`
 
-1. Wire `storage.save` path: project POST → nestGate `footprint.save` (drop local FS when green)
-2. songBird drawbridge replaces `/ext` proxy
-3. petalTongue SPA root `/` → FootPrint index (not dashboard shell)
-4. Ungate `visualization.render.scene` on squirrel MCP allowlist
+## Cycle 10 — songBird dechunk solved
+
+| Peel | Result |
+|------|--------|
+| ResponseParser | **byte-level** header/body split + CRLF/LF dechunk + chunk-ext + multi-chunk |
+| Tests | 15 green incl. `1dd` hex size · LF-only FootPrint wire · alphabet `1A` |
+| Express | **dechunk/clip belt removed** — trusts songBird JSON object |
+| Dogfood | UDS bodyType object · `chunky:false` · `/ext` → `X-Drawbridge: songbird` |
+
+## Earth WAS·IS·NOW (OSINT ingest + triangulation fold)
+
+| Peel | Result |
+|------|--------|
+| NASA solar / lunar | ingested · near pins + 1950–2050 window |
+| Moon phase | NOW at pins + was/is new·full anchors |
+| Triangulation fold | pin mesh · pin→K eclipses · moon→BR rays |
+| Floaters | **1P/Halley** NOW/1986/2061/1066 + Hale–Bopp · NEOWISE · Encke |
+| OUT ♐♍♒ | AU on celestial-out NOW |
+| Layer | `earth-was-is-now` · default OSINT chrome |
+| Plate | `earth-was-is-now.geojson` (~2636 feats) + `-plate.json` |
+
+## Next peel (cycle 11)
+
+1. pluto absorb when `.100` wakes
+2. Peel more Express CAS/proxy surface → nestGate / songBird only
+3. Optional: riboCipher-clear for FootPrint→songBird
+4. More floaters (meteor showers / bright NEOs) as live jitter cadence

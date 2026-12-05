@@ -7,6 +7,8 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { isOk } from '@protokarya/rustscript';
+import { fetchFeatureCollection } from './geojson-fetch.js';
 
 const LOCAL = [
   '/data/reality/gate-body.geojson',
@@ -15,6 +17,12 @@ const LOCAL = [
   '/data/reality/site-atlas.geojson',
   '/data/site-atlas.geojson',
 ];
+
+function isGateFeature(f: GeoJSON.Feature): boolean {
+  const layer = String((f.properties as Record<string, unknown> | null)?.['layer'] ?? '');
+  const kind = String((f.properties as Record<string, unknown> | null)?.['kind'] ?? '');
+  return layer === 'gate' || kind === 'gate' || layer === 'site-face';
+}
 
 export function registerGateBodySource(): void {
   registerSource({
@@ -25,19 +33,10 @@ export function registerGateBodySource(): void {
     minZoom: 12,
     fetch: async () => {
       for (const url of LOCAL) {
-        try {
-          const r = await fetch(url, { cache: 'no-store' });
-          if (!r.ok) continue;
-          const d = (await r.json()) as GeoJSON.FeatureCollection;
-          const feats = (d.features ?? []).filter((f) => {
-            const layer = String((f.properties as Record<string, unknown> | null)?.['layer'] ?? '');
-            const kind = String((f.properties as Record<string, unknown> | null)?.['kind'] ?? '');
-            return layer === 'gate' || kind === 'gate' || layer === 'site-face';
-          });
-          if (feats.length) return feats;
-        } catch {
-          /* next */
-        }
+        const res = await fetchFeatureCollection(url);
+        if (!isOk(res)) continue;
+        const feats = res.value.features.filter(isGateFeature);
+        if (feats.length) return feats;
       }
       return [];
     },

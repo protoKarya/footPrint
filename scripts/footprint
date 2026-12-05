@@ -15,9 +15,9 @@ while [[ -L "$SRC" ]]; do
 done
 SCRIPT_DIR="$(cd -P "$(dirname "$SRC")" && pwd)"
 
-if [[ -d "$INSTALLED/desktop" && -f "$INSTALLED/desktop/main.mjs" ]]; then
+if [[ -d "$INSTALLED/desktop" && -f "$INSTALLED/desktop/dist/main.js" ]]; then
   ROOT="$INSTALLED"
-elif [[ -f "$SCRIPT_DIR/../desktop/main.mjs" ]]; then
+elif [[ -f "$SCRIPT_DIR/../desktop/dist/main.js" ]]; then
   ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 else
   echo "FootPrint: app not installed. Ask Gaia: bash scripts/install-live-app.sh" >&2
@@ -28,7 +28,7 @@ export DISPLAY="${DISPLAY:-:1}"
 export ELECTRON_OZONE_PLATFORM_HINT="${ELECTRON_OZONE_PLATFORM_HINT:-auto}"
 
 ELECTRON_BIN="$ROOT/node_modules/electron/dist/electron"
-MAIN="$ROOT/desktop/main.mjs"
+MAIN="$ROOT/desktop/dist/main.js"
 SERVER="$ROOT/dist/server.js"
 
 if [[ ! -x "$ELECTRON_BIN" ]]; then

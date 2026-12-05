@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "model": "gaia-tissue-cortex:latest",
+  "at": "2026-12-04T21:02:02.899Z",
+  "perception": {
+    "principle": "HUMAN+AGENT — if the agent cannot see what the human sees, it cannot help",
+    "at": "2026-12-04T21:01:59.808Z",
+    "eyes": [],
+    "humanSees": "no eyes connected yet",
+    "agentMust": "GET /api/eyes and GET /api/eyes/perceive before advising; POST /api/intelligence/see for local tissue insight (water lock)"
+  },
+  "insight": "(1) Across scales, I perceive the Earth as a complex web of life, from microscopic bacteria to global weather patterns, all interconnected.\n\n(2) Curious: Why are there three Pi-eyes on one Earth in your perception?\n\n(3) Suggest focusing OSINT efforts on satellite imagery for real-time environmental changes.\n\n(4) Confirm sharing his eyes via /api/eyes/perceive. Water lock — stay local.",
+  "waterLock": true,
+  "squirrel": {
+    "perceive": "GET /api/eyes/perceive",
+    "see": "POST /api/intelligence/see",
+    "radiate": [
+      "footprint-see.json",
+      "footprint-perceive.json"
+    ]
+  }
+}

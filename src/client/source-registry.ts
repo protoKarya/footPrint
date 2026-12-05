@@ -28,6 +28,7 @@ import { registerBodyKnnSource } from './sources/body-knn.js';
 import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerOsintTriSources } from './sources/osint-tri.js';
 import { registerAuGoldenSource } from './sources/au-golden.js';
+import { registerEarthWasIsNowSource } from './sources/earth-was-is-now.js';
 import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
 import { registerWorldCadSource } from './sources/world-cad.js';
 import { registerPrivacyTriadSources } from './sources/privacy-triad.js';
@@ -74,6 +75,7 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerWaterFlowSource, endpointKeys: [], always: true },
   { register: registerBodyKnnSource, endpointKeys: [], always: true },
   { register: registerAuGoldenSource, endpointKeys: [], always: true },
+  { register: registerEarthWasIsNowSource, endpointKeys: [], always: true },
   { register: registerAdminBoundarySources, endpointKeys: [], always: true },
   { register: registerOsintTriSources, endpointKeys: [], always: true },
   { register: registerUnescoHeritageSource, endpointKeys: [], always: true },

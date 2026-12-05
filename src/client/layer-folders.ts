@@ -39,6 +39,7 @@ const OSINT_IDS = new Set([
   'depth-height',
   'body-knn',
   'au-golden',
+  'earth-was-is-now',
   'website-atlas',
   'lithosphere-plates',
   'mercator-cad',

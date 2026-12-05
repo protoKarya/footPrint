@@ -8,6 +8,7 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
 const TRIAD = [
   '/data/reality/lansing-privacy-triad.geojson',
@@ -19,19 +20,7 @@ const INNER = [
   '/footprint/data/reality/house-inner-tri.geojson',
 ];
 
-async function loadUrls(urls: readonly string[]): Promise<GeoJSON.Feature[]> {
-  for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      if (d.features?.length) return d.features;
-    } catch {
-      /* next */
-    }
-  }
-  return [];
-}
+const loadUrls = loadFeaturesFromUrls;
 
 export function registerPrivacyTriadSources(): void {
   registerSource({

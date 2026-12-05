@@ -1,9 +1,11 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /** LARVAE amalgam — ER pins for LAN / WAN / OSINT absorb on the globe. */
 import * as L from 'leaflet';
+import { isOk } from '@protokarya/rustscript';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { fetchJsonFirst } from './json-fetch.js';
 
 const URLS = [
   '/data/reality/larvae-er.geojson',
@@ -11,16 +13,8 @@ const URLS = [
 ];
 
 async function load(): Promise<GeoJSON.Feature[]> {
-  for (const url of URLS) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      if (d.features?.length) return d.features;
-    } catch {
-      /* next */
-    }
-  }
+  const res = await fetchJsonFirst<GeoJSON.FeatureCollection>(URLS);
+  if (isOk(res) && res.value.features?.length) return res.value.features;
   return [];
 }
 

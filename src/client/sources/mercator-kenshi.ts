@@ -7,20 +7,9 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
-async function load(urls: readonly string[]): Promise<GeoJSON.Feature[]> {
-  for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      if (d.features?.length) return d.features;
-    } catch {
-      /* next */
-    }
-  }
-  return [];
-}
+const load = loadFeaturesFromUrls;
 
 export function registerMercatorKenshiSources(): void {
   registerSource({

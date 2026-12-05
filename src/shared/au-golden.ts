@@ -244,9 +244,25 @@ export function knnDistFeature(a: number[], b: number[]): number {
   return Math.sqrt(s);
 }
 
+/** WAS · IS · NOW — 4th-dim buckets from t_days (observation null = NOW). */
+export type TimePin = 'was' | 'is' | 'now';
+
+export function timePinFromDays(tDays: number): TimePin {
+  if (Math.abs(tDays) < 1) return 'now';
+  if (Math.abs(tDays) < 365.25 * 5) return 'is';
+  return 'was';
+}
+
+/** Days from observation NOW (null epoch). */
+export function daysFromNow(dt: Date, now: Date = new Date()): number {
+  return (dt.getTime() - now.getTime()) / 86_400_000;
+}
+
 export const AU_GOLDEN = {
   rule: 'AU',
   time_null: 0,
-  dims: '3D spatial AU + 4th = time from null epoch',
+  dims: '3D spatial AU + 4th = time from null epoch (was/is/now)',
   bodies: ['sun', 'moon', 'mars', 'earth'],
+  time_pins: ['was', 'is', 'now'] as const,
+  celestial_out: ['sagittarius', 'virgo', 'aquarius'] as const,
 } as const;

@@ -31,6 +31,54 @@ export type GlobeLandPlate = {
 
 export type Arc = { a: [number, number]; b: [number, number]; color: string; weight: number };
 export type GlobePin = { lon: number; lat: number; color: string; r: number; label: string };
+export type PlateSeam = {
+  pts: [number, number][];
+  color: string;
+  weight: number;
+  name: string;
+  kind: string;
+};
+
+/** Load lithosphere seams for globe outer face (plate tectonics). */
+export async function loadGlobePlateSeams(): Promise<PlateSeam[]> {
+  const urls = ['/data/reality/lithosphere.json', '/footprint/data/reality/lithosphere.json'];
+  for (const url of urls) {
+    try {
+      const r = await fetch(url, { cache: 'no-store' });
+      if (!r.ok) continue;
+      const d = (await r.json()) as {
+        plates?: { name?: string; type?: string; coords?: [number, number][] }[];
+        type_colors?: Record<string, string>;
+      };
+      const seams: PlateSeam[] = [];
+      for (const pl of d.plates ?? []) {
+        const coords = pl.coords;
+        if (!coords || coords.length < 2) continue;
+        const kind = pl.type ?? 'plate';
+        const color =
+          d.type_colors?.[kind] ??
+          (kind === 'subduction'
+            ? '#f85149'
+            : kind === 'transform'
+              ? '#d29922'
+              : kind === 'divergence'
+                ? '#3fb950'
+                : '#58a6ff');
+        seams.push({
+          pts: coords.map((c) => [c[0], c[1]] as [number, number]),
+          color,
+          weight: kind === 'subduction' ? 2.4 : 1.6,
+          name: pl.name ?? 'plate',
+          kind,
+        });
+      }
+      if (seams.length) return seams;
+    } catch {
+      /* next */
+    }
+  }
+  return [];
+}
 
 /** Eat maps → rebuild land. WHEN Ma slides toward Pangaea (any when). */
 export async function loadGlobeLand(): Promise<GlobeLandPlate | null> {
@@ -48,6 +96,7 @@ export async function loadGlobeLand(): Promise<GlobeLandPlate | null> {
   return null;
 }
 
+/** Plate-tectonic morph: translate toward Pangaea block + mild Euler twist. */
 export function morphLandRing(
   ring: [number, number][],
   meta: LandMeta | undefined,
@@ -61,7 +110,28 @@ export function morphLandRing(
   if (!block) return ring;
   const tx = (block.lon - meta.cx) * a;
   const ty = (block.lat - meta.cy) * a;
-  return ring.map(([lon, lat]) => [lon + tx, lat + ty] as [number, number]);
+  // Mild plate rotation around block centroid (degrees · a) — tectonics feel
+  const twist =
+    ({
+      'North America': 18,
+      'South America': -12,
+      Europe: -8,
+      Africa: 6,
+      Asia: -15,
+      Oceania: 22,
+      Antarctica: -10,
+    }[meta.continent] ?? 0) *
+    a *
+    (Math.PI / 180);
+  const cosT = Math.cos(twist);
+  const sinT = Math.sin(twist);
+  return ring.map(([lon, lat]) => {
+    const dx = lon - meta.cx;
+    const dy = lat - meta.cy;
+    const rx = dx * cosT - dy * sinT;
+    const ry = dx * sinT + dy * cosT;
+    return [meta.cx + rx + tx, meta.cy + ry + ty] as [number, number];
+  });
 }
 
 /** Equator split — mirror lat across 0° (N → S). Pole stays a pole. */

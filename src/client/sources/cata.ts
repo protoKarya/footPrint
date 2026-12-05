@@ -70,17 +70,7 @@ async function liveOsm(bounds: L.LatLngBounds): Promise<readonly GeoJSON.Feature
 }
 
 async function vendor(): Promise<readonly GeoJSON.Feature[]> {
-  for (const url of VENDOR) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      if (d.features?.length) return d.features;
-    } catch {
-      /* next */
-    }
-  }
-  return [];
+  return loadFeaturesFromUrls(VENDOR);
 }
 
 export function registerCataSource(): void {

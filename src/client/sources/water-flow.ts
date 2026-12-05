@@ -7,6 +7,7 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
 const LOCAL = [
   '/data/reality/water-flow-cad.geojson',
@@ -37,19 +38,7 @@ export function registerWaterFlowSource(): void {
     category: 'Global',
     color: hexColorUnchecked('#1abc9c'),
     minZoom: 2,
-    fetch: async () => {
-      for (const url of LOCAL) {
-        try {
-          const r = await fetch(url, { cache: 'no-store' });
-          if (!r.ok) continue;
-          const d = (await r.json()) as GeoJSON.FeatureCollection;
-          if (d.features?.length) return d.features;
-        } catch {
-          /* next */
-        }
-      }
-      return [];
-    },
+    fetch: async () => loadFeaturesFromUrls(LOCAL),
     style: (feat) => {
       const p = (feat.properties ?? {}) as Record<string, unknown>;
       const c = colorFor(p);

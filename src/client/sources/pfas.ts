@@ -9,6 +9,7 @@ import { registerSource } from '../datasources.js';
 import { endpointKey, tryGetEndpoint } from '../../core/manifest.js';
 import { proxyGet } from '../api.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
 const VENDOR = [
   '/data/reality/mi-pfas-sites.geojson',
@@ -17,17 +18,7 @@ const VENDOR = [
 ];
 
 async function loadVendor(): Promise<readonly GeoJSON.Feature[]> {
-  for (const url of VENDOR) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as ArcGISFeatureResponse;
-      if (d.features?.length) return d.features;
-    } catch {
-      /* next */
-    }
-  }
-  return [];
+  return loadFeaturesFromUrls(VENDOR);
 }
 
 async function livePfas(bounds: L.LatLngBounds): Promise<readonly GeoJSON.Feature[]> {

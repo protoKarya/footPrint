@@ -54,7 +54,7 @@ PRESENCE = {
 # (desktop capture channel alongside wire RTT)
 RUSTDESK: dict[str, dict] = {
     "eastGate": {
-        "rustdesk_id": "19091278",
+        "rustdesk_id": "1092308114",
         "display": ":1 Xwayland+dummy HDMI",
         "relay": "192.168.4.244:21116",
         "channel": "rustdesk",
@@ -108,7 +108,7 @@ ROSTER: list[dict] = [
     dict(id="ironGate", name="ironGate · FORGE 2", ip="192.168.4.237", role="gate", house="h2", lobe="hind", colorLock="blue", kind="gate", media="ethernet", hardware="HARDWARE.md H2 towers", note="i9-14900K+5070 · H2 pin (was mislabeled NUC)"),
     dict(id="southGate", name="southGate · South Pole WS", ip="192.168.4.148", role="gate", house="h2", lobe="hind", colorLock="blue", kind="gate", media="ethernet", hardware="HARDWARE.md southGate-tower H2"),
     dict(id="strandGate", name="strandGate · Dual EPYC HPC", ip="192.168.4.169", role="gate", house="h2", lobe="hind", colorLock="blue", kind="gate", media="ethernet", hardware="HARDWARE.md Tier2 H2", note="offline power rebalance · off can return"),
-    dict(id="biomeGate", name="biomeGate · HBM2 fortress", ip=None, role="gate", house="h2", lobe="hind", colorLock="blue", kind="gate", media="ethernet", hardware="HARDWARE.md Tier2 H2", note="Threadripper+TitanV+MI50 · powered down · off", power="off"),
+    dict(id="biomeGate", name="biomeGate · HEART", ip="192.168.4.113", role="heart", house="h1", lobe="fore", colorLock="red", kind="gate", media="wifi", hardware="3970X+3090+125GB", note="HEART compute · mirror sporeGate/GOLGI · copper .47.99 · RustDesk 1744569415", power="on"),
     dict(id="westGate", name="westGate · ZFS archive", ip=None, role="gate", house="h2", lobe="hind", colorLock="blue", kind="gate", media="ethernet", hardware="HARDWARE.md Tier2 H2", note="50.7TB ZFS · cold · off", power="off"),
     dict(id="kinGate", name="kinGate · staging", ip=None, role="gate", house="h2", lobe="hind", colorLock="blue", kind="gate", media="ethernet", hardware="HARDWARE.md Tier2 H2"),
     dict(id="blueGate", name="blueGate · Windows expansion", ip="192.168.4.210", role="gate", house="h2", lobe="hind", colorLock="blue", kind="gate", media="ethernet", hardware="HARDWARE.md was .210", note="MOVED · .100 released to swiftGate"),

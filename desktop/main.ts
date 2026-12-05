@@ -1,12 +1,10 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
  * FootPrint DESKTOP — ONE app, THREE Pi-eyes (same Earth body).
- *
- * Single window · single instance · three panes (left/center/right).
- * Relaunch focuses the existing window — does not open three apps.
+ * TypeScript / RustScript ethos: Result-shaped watchers, no panic on expected absence.
  */
-import { app, BrowserWindow, ipcMain, shell } from 'electron';
-import { spawn } from 'node:child_process';
+import { app, BrowserWindow, ipcMain, shell, type BrowserWindow as BW } from 'electron';
+import { spawn, type ChildProcess } from 'node:child_process';
 import {
   copyFileSync,
   existsSync,
@@ -15,27 +13,39 @@ import {
   readdirSync,
   watch,
   writeFileSync,
+  type FSWatcher,
 } from 'node:fs';
 import { createServer } from 'node:net';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const ROOT = join(__dirname, '..');
-const PRELOAD = join(__dirname, 'preload.mjs');
-const SHELL = join(__dirname, 'shell.html');
+const ROOT = join(__dirname, '..', '..');
+const PRELOAD = join(__dirname, 'preload.js');
+const SHELL = join(__dirname, '..', 'shell.html');
 
 app.setName('FootPrint');
 app.setPath('userData', join(app.getPath('appData'), 'FootPrint'));
 
-/** @type {import('electron').BrowserWindow | null} */
-let mainWindow = null;
-/** @type {import('node:child_process').ChildProcess | null} */
-let serverProc = null;
-/** @type {import('node:fs').FSWatcher[]} */
-const watchers = [];
-let plateTimer = null;
+let mainWindow: BW | null = null;
+let serverProc: ChildProcess | null = null;
+const watchers: FSWatcher[] = [];
+let plateTimer: ReturnType<typeof setTimeout> | null = null;
 let port = 0;
+
+type SessionPatch = {
+  map?: unknown;
+  enabledSources?: unknown;
+  lastProject?: unknown;
+  windowBounds?: Electron.Rectangle | { width?: number; height?: number; x?: number; y?: number };
+  triPane?: boolean;
+  updatedAt?: string;
+  [key: string]: unknown;
+};
+
+type SessionState = SessionPatch & {
+  windowBounds?: { width?: number; height?: number; x?: number; y?: number };
+};
 
 const gotLock = app.requestSingleInstanceLock();
 if (!gotLock) {
@@ -49,64 +59,64 @@ if (!gotLock) {
   });
 }
 
-function sessionPath() {
+function sessionPath(): string {
   return join(app.getPath('userData'), 'session.json');
 }
-function projectsDir() {
+function projectsDir(): string {
   return join(app.getPath('userData'), 'projects');
 }
-function cacheDir() {
+function cacheDir(): string {
   return join(app.getPath('userData'), 'cache');
 }
-function placesPath() {
+function placesPath(): string {
   return join(app.getPath('userData'), 'places.json');
 }
-function toursPath() {
+function toursPath(): string {
   return join(app.getPath('userData'), 'tours.json');
 }
 
-function readJsonFile(path, fallback) {
+function readJsonFile<T>(path: string, fallback: T): T {
   try {
-    return JSON.parse(readFileSync(path, 'utf8'));
+    return JSON.parse(readFileSync(path, 'utf8')) as T;
   } catch {
     return fallback;
   }
 }
 
-function writeJsonFile(path, data) {
+function writeJsonFile(path: string, data: unknown): void {
   mkdirSync(dirname(path), { recursive: true });
   writeFileSync(path, JSON.stringify(data, null, 2));
 }
 
-function readSession() {
+function readSession(): SessionState {
   try {
-    return JSON.parse(readFileSync(sessionPath(), 'utf8'));
+    return JSON.parse(readFileSync(sessionPath(), 'utf8')) as SessionState;
   } catch {
     return {};
   }
 }
 
-function writeSession(patch) {
+function writeSession(patch: SessionPatch): SessionState {
   const cur = readSession();
-  const next = { ...cur, ...patch, updatedAt: new Date().toISOString() };
-  if (patch.map) next.map = patch.map;
-  if (patch.enabledSources) next.enabledSources = patch.enabledSources;
+  const next: SessionState = { ...cur, ...patch, updatedAt: new Date().toISOString() };
+  if (patch.map !== undefined) next.map = patch.map;
+  if (patch.enabledSources !== undefined) next.enabledSources = patch.enabledSources;
   if ('lastProject' in patch) next.lastProject = patch.lastProject;
-  if (patch.windowBounds) next.windowBounds = patch.windowBounds;
+  if (patch.windowBounds !== undefined) next.windowBounds = patch.windowBounds;
   if (patch.triPane) next.triPane = true;
   mkdirSync(dirname(sessionPath()), { recursive: true });
   writeFileSync(sessionPath(), JSON.stringify(next, null, 2));
   return next;
 }
 
-function seedProjects() {
+function seedProjects(): void {
   const dest = projectsDir();
   mkdirSync(dest, { recursive: true });
   mkdirSync(cacheDir(), { recursive: true });
   mkdirSync(join(app.getPath('userData'), 'tours'), { recursive: true });
   const src = join(ROOT, 'projects');
   if (!existsSync(src)) return;
-  let existing = [];
+  let existing: string[] = [];
   try {
     existing = readdirSync(dest).filter((f) => f.endsWith('.json'));
   } catch {
@@ -119,37 +129,42 @@ function seedProjects() {
   }
 }
 
-function portFree(p) {
+function portFree(p: number): Promise<boolean> {
   return new Promise((resolve) => {
     const s = createServer();
-    s.once('error', () => resolve(false));
+    s.once('error', () => {
+      resolve(false);
+    });
     s.listen(p, '127.0.0.1', () => {
-      s.close(() => resolve(true));
+      s.close(() => {
+        resolve(true);
+      });
     });
   });
 }
 
-async function pickPort() {
-  // Prefer 3002 so one hub matches browser/HUD docs; else ephemeral
+async function pickPort(): Promise<number> {
   if (await portFree(3002)) return 3002;
   return new Promise((resolve, reject) => {
     const s = createServer();
     s.listen(0, '127.0.0.1', () => {
       const addr = s.address();
       const p = typeof addr === 'object' && addr ? addr.port : 0;
-      s.close(() => resolve(p));
+      s.close(() => {
+        resolve(p);
+      });
     });
     s.on('error', reject);
   });
 }
 
-function waitForHealth(p, tries = 80) {
+function waitForHealth(p: number, tries = 80): Promise<void> {
   return new Promise((resolve, reject) => {
     let n = 0;
-    const tick = async () => {
+    const tick = async (): Promise<void> => {
       n += 1;
       try {
-        const r = await fetch(`http://127.0.0.1:${p}/api/health`);
+        const r = await fetch(`http://127.0.0.1:${String(p)}/api/health`);
         if (r.ok) {
           resolve();
           return;
@@ -158,13 +173,15 @@ function waitForHealth(p, tries = 80) {
         /* retry */
       }
       if (n >= tries) reject(new Error('footPrint server health timeout'));
-      else setTimeout(tick, 250);
+      else setTimeout(() => {
+        void tick();
+      }, 250);
     };
     void tick();
   });
 }
 
-async function startCadServer() {
+async function startCadServer(): Promise<number> {
   port = await pickPort();
   const env = {
     ...process.env,
@@ -182,17 +199,21 @@ async function startCadServer() {
     env: { ...env, ELECTRON_RUN_AS_NODE: '1' },
     stdio: ['ignore', 'pipe', 'pipe'],
   });
-  serverProc.stdout?.on('data', (buf) => process.stdout.write(`[fp-server] ${buf}`));
-  serverProc.stderr?.on('data', (buf) => process.stderr.write(`[fp-server] ${buf}`));
+  serverProc.stdout?.on('data', (buf: Buffer) => {
+    process.stdout.write(`[fp-server] ${buf.toString()}`);
+  });
+  serverProc.stderr?.on('data', (buf: Buffer) => {
+    process.stderr.write(`[fp-server] ${buf.toString()}`);
+  });
   serverProc.on('exit', (code) => {
-    console.error(`[fp-server] exited ${code}`);
+    console.error(`[fp-server] exited ${String(code)}`);
     serverProc = null;
   });
   await waitForHealth(port);
   return port;
 }
 
-function emitPlatesChanged(path) {
+function emitPlatesChanged(path?: string): void {
   if (plateTimer) clearTimeout(plateTimer);
   plateTimer = setTimeout(() => {
     if (mainWindow && !mainWindow.isDestroyed()) {
@@ -200,21 +221,19 @@ function emitPlatesChanged(path) {
         path: path ?? '',
         at: new Date().toISOString(),
       });
-      // nudge iframes via executeJavaScript on shell (optional)
-      void mainWindow.webContents.executeJavaScript(
-        `window.dispatchEvent(new CustomEvent('fp-plates',{detail:${JSON.stringify({ path: path ?? '' })}}))`,
-      ).catch(() => {});
+      void mainWindow.webContents
+        .executeJavaScript(
+          `window.dispatchEvent(new CustomEvent('fp-plates',{detail:${JSON.stringify({ path: path ?? '' })}}))`,
+        )
+        .catch(() => {
+          /* ignore */
+        });
     }
   }, 450);
 }
 
-/**
- * Safe plate/data watchers — never throw on vite rebuild churn.
- * Node recursive FSWatcher scandir()'s children; vite deletes dist/client/assets
- * mid-build → ENOENT uncaught in main → Electron error dialog. RustScript ethos:
- * Result-shaped paths, no panic on expected absence.
- */
-function watchDir(dir, { recursive = true } = {}) {
+function watchDir(dir: string, opts: { recursive?: boolean } = {}): void {
+  const recursive = opts.recursive ?? true;
   if (!existsSync(dir)) {
     try {
       mkdirSync(dir, { recursive: true });
@@ -231,8 +250,11 @@ function watchDir(dir, { recursive = true } = {}) {
           return;
         }
         const name = String(filename);
-        // Ignore vite asset hash churn under assets/ — only nudge on plate-like files
-        if (name.includes(`${join('assets', '')}`) || name.startsWith('assets/') || name.startsWith(`assets\\`)) {
+        if (
+          name.includes(`${join('assets', '')}`) ||
+          name.startsWith('assets/') ||
+          name.startsWith('assets\\')
+        ) {
           if (!(name.endsWith('.json') || name.endsWith('.geojson'))) return;
         }
         if (
@@ -248,8 +270,8 @@ function watchDir(dir, { recursive = true } = {}) {
         console.warn('[desktop] watch callback', dir, eventType, err);
       }
     });
-    w.on('error', (err) => {
-      console.warn('[desktop] watch error (re-arm)', dir, err?.code || err?.message || err);
+    w.on('error', (err: NodeJS.ErrnoException) => {
+      console.warn('[desktop] watch error (re-arm)', dir, err.code ?? err.message);
       try {
         w.close();
       } catch {
@@ -257,7 +279,9 @@ function watchDir(dir, { recursive = true } = {}) {
       }
       const idx = watchers.indexOf(w);
       if (idx >= 0) watchers.splice(idx, 1);
-      setTimeout(() => watchDir(dir, { recursive }), 750);
+      setTimeout(() => {
+        watchDir(dir, { recursive });
+      }, 750);
     });
     watchers.push(w);
   } catch (err) {
@@ -265,19 +289,17 @@ function watchDir(dir, { recursive = true } = {}) {
   }
 }
 
-function startWatchers() {
+function startWatchers(): void {
   watchDir(join(ROOT, 'public', 'data'));
   watchDir(join(ROOT, 'data'));
   watchDir(projectsDir());
-  // dist/client: non-recursive — vite nukes assets/ during build; recursive scandir panics
   watchDir(join(ROOT, 'dist', 'client'), { recursive: false });
 }
 
-// Swallow expected FSWatcher ENOENT during rebuild; rethrow real main-process faults
-process.on('uncaughtException', (err) => {
-  const code = err && /** @type {NodeJS.ErrnoException} */ (err).code;
-  const msg = String(err && err.message ? err.message : err);
-  const stack = String(err && err.stack ? err.stack : '');
+process.on('uncaughtException', (err: NodeJS.ErrnoException) => {
+  const code = err.code;
+  const msg = String(err.message ?? err);
+  const stack = String(err.stack ?? '');
   if (
     code === 'ENOENT' &&
     (stack.includes('recursive_watch') ||
@@ -292,14 +314,12 @@ process.on('uncaughtException', (err) => {
   throw err;
 });
 
-async function createWindow() {
+async function createWindow(): Promise<void> {
   const session = readSession();
   const bounds = session.windowBounds ?? { width: 1680, height: 960 };
-  mainWindow = new BrowserWindow({
+  const winOpts: Electron.BrowserWindowConstructorOptions = {
     width: bounds.width ?? 1680,
     height: bounds.height ?? 960,
-    x: bounds.x,
-    y: bounds.y,
     minWidth: 1100,
     minHeight: 700,
     title: 'FootPrint — EARTH · rgb→1',
@@ -311,14 +331,23 @@ async function createWindow() {
       sandbox: false,
       webviewTag: false,
     },
-  });
+  };
+  if (typeof bounds.x === 'number') winOpts.x = bounds.x;
+  if (typeof bounds.y === 'number') winOpts.y = bounds.y;
+  mainWindow = new BrowserWindow(winOpts);
 
   mainWindow.webContents.setWindowOpenHandler(({ url }) => {
     void shell.openExternal(url);
     return { action: 'deny' };
   });
 
-  await mainWindow.loadFile(SHELL, { query: { port: String(port) } });
+  // Same-origin HTTP shell — file:// parents are blocked by Chromium CSP ('*' ≠ file:)
+  const shellUrl = `http://127.0.0.1:${String(port)}/earth-shell?port=${String(port)}`;
+  if (existsSync(SHELL)) {
+    await mainWindow.loadURL(shellUrl);
+  } else {
+    await mainWindow.loadURL(`http://127.0.0.1:${String(port)}/footprint/?earth=1&view=global&keepView=1#seven-seas`);
+  }
   writeSession({ triPane: true });
 
   mainWindow.on('close', () => {
@@ -333,7 +362,7 @@ async function createWindow() {
   });
 }
 
-function stopServer() {
+function stopServer(): void {
   for (const w of watchers) {
     try {
       w.close();
@@ -349,24 +378,26 @@ function stopServer() {
 }
 
 if (gotLock) {
-  app.whenReady().then(async () => {
+  void app.whenReady().then(async () => {
     seedProjects();
 
     ipcMain.handle('footprint:get-session', () => readSession());
-    ipcMain.handle('footprint:save-session', (_e, patch) => writeSession(patch ?? {}));
+    ipcMain.handle('footprint:save-session', (_e, patch: SessionPatch | undefined) =>
+      writeSession(patch ?? {}),
+    );
     ipcMain.handle('footprint:get-places', () => {
-      const data = readJsonFile(placesPath(), []);
+      const data = readJsonFile<unknown>(placesPath(), []);
       return Array.isArray(data) ? data : [];
     });
-    ipcMain.handle('footprint:save-places', (_e, places) => {
+    ipcMain.handle('footprint:save-places', (_e, places: unknown) => {
       writeJsonFile(placesPath(), Array.isArray(places) ? places : []);
       return true;
     });
     ipcMain.handle('footprint:get-tours', () => {
-      const data = readJsonFile(toursPath(), []);
+      const data = readJsonFile<unknown>(toursPath(), []);
       return Array.isArray(data) ? data : [];
     });
-    ipcMain.handle('footprint:save-tours', (_e, tours) => {
+    ipcMain.handle('footprint:save-tours', (_e, tours: unknown) => {
       writeJsonFile(toursPath(), Array.isArray(tours) ? tours : []);
       return true;
     });

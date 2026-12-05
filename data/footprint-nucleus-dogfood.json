@@ -1,0 +1,11 @@
+{
+  "cycle": 9,
+  "at": "2026-12-04T20:43:29Z",
+  "songbird_dechunk": "native",
+  "http_body": "json_object",
+  "ext_drawbridge": "songbird",
+  "unit": "membrane-nucleus@songbird + 20-footprint.conf",
+  "node_id": "eastGate-footprint",
+  "sources_result": "geojson-fetch/json-fetch migrated",
+  "alive": 14
+}

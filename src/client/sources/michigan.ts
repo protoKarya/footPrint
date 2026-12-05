@@ -11,6 +11,7 @@ import { endpointKey, tryGetEndpoint } from '../../core/manifest.js';
 import { MI_ROADS_LAYER } from '../../constants.js';
 import { proxyGet } from '../api.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
 const FW_LAYERS = {
   counties: 0,
@@ -93,17 +94,7 @@ async function liveHydro(
 }
 
 async function vendorFallback(key: keyof typeof VENDOR): Promise<readonly GeoJSON.Feature[]> {
-  for (const url of VENDOR[key]) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as ArcGISFeatureResponse;
-      if (d.features?.length) return d.features;
-    } catch {
-      /* next */
-    }
-  }
-  return [];
+  return loadFeaturesFromUrls(VENDOR[key]);
 }
 
 async function frameworkOrVendor(

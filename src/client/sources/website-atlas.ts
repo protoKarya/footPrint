@@ -7,6 +7,8 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { isOk } from '@protokarya/rustscript';
+import { fetchJsonFirst } from './json-fetch.js';
 
 const LOCAL_URLS = [
   '/data/reality/site-atlas.geojson',
@@ -34,15 +36,8 @@ interface AtlasDoc {
 }
 
 async function loadAtlas(): Promise<AtlasDoc | null> {
-  for (const url of [...LOCAL_URLS, ...HUD_URLS]) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (r.ok) return (await r.json()) as AtlasDoc;
-    } catch {
-      /* try next */
-    }
-  }
-  return null;
+  const res = await fetchJsonFirst<AtlasDoc>([...LOCAL_URLS, ...HUD_URLS]);
+  return isOk(res) ? res.value : null;
 }
 
 function colorFor(props: Record<string, unknown> | null | undefined): string {

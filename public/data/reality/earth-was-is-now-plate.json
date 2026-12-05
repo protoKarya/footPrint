@@ -1,0 +1,43 @@
+{
+  "cycle": "earth-was-is-now",
+  "at": "2026-12-04T20:52:51.412658Z",
+  "golden_rule": "AU",
+  "moon_now": {
+    "age_days": 25.1169,
+    "fraction": 0.2047,
+    "name": "waning crescent",
+    "emoji": "\ud83c\udf18"
+  },
+  "celestial_out_au": {
+    "sagittarius": {
+      "ly": 26673.0,
+      "au": 1686829249.1
+    },
+    "virgo": {
+      "ly": 250.0,
+      "au": 15810269.3
+    },
+    "aquarius": {
+      "ly": 537.0,
+      "au": 33960458.4
+    }
+  },
+  "halley_now_au": {
+    "delta": 34.441,
+    "r": 34.999,
+    "perihelion_next": "2061-07-28"
+  },
+  "counts": {
+    "earth_pin": 4,
+    "moon_phase": 17,
+    "eclipse_solar": 1401,
+    "eclipse_lunar": 1123,
+    "celestial_out": 1,
+    "floater": 14,
+    "tri_edge": 83,
+    "was": 2570,
+    "is": 52,
+    "now": 14
+  },
+  "data": "/data/reality/earth-was-is-now.geojson"
+}

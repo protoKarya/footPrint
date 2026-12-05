@@ -5,7 +5,9 @@ import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { endpointKey, getEndpoint } from '../../core/manifest.js';
 import { MAX_ELEVATION_CONCURRENT, ELEVATION_THROTTLE_MS } from '../../constants.js';
+import { isOk } from '@protokarya/rustscript';
 import { proxyUrl } from '../api.js';
+import { fetchJson } from './json-fetch.js';
 
 interface ElevationProps {
   readonly elevation: number;
@@ -26,14 +28,9 @@ function gridDensityForZoom(zoom: number): number {
 }
 
 async function throttledFetch(url: string): Promise<number | null> {
-  try {
-    const resp = await fetch(url);
-    if (!resp.ok) return null;
-    const data = (await resp.json()) as USGSElevationResponse;
-    return typeof data.value === 'number' ? data.value : null;
-  } catch {
-    return null;
-  }
+  const res = await fetchJson<USGSElevationResponse>(url);
+  if (!isOk(res)) return null;
+  return typeof res.value.value === 'number' ? res.value.value : null;
 }
 
 async function batchElevation(

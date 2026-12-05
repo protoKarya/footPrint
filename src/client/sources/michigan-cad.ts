@@ -7,6 +7,7 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesConcatUrls } from './geojson-fetch.js';
 
 const LOCAL = [
   '/data/reality/michigan-cad-anchors.geojson',
@@ -48,20 +49,7 @@ function colorFor(props: Record<string, unknown>): string {
   return KIND_COLOR[kind] ?? '#58a6ff';
 }
 
-async function loadUrls(urls: readonly string[]): Promise<GeoJSON.Feature[]> {
-  const out: GeoJSON.Feature[] = [];
-  for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      if (d.features?.length) out.push(...d.features);
-    } catch {
-      /* next */
-    }
-  }
-  return out;
-}
+const loadUrls = loadFeaturesConcatUrls;
 
 export function registerMichiganCadSource(): void {
   registerSource({

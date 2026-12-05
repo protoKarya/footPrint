@@ -237,15 +237,19 @@ describe('createNeuralApiClient factory', () => {
     expect(client.socket).toBe('/tmp/test.sock');
   });
 
-  it('defaults to TCP localhost:8080 when no env set', () => {
+  it('defaults to live nestgate.sock UDS when present, else TCP :8080', () => {
     const orig = { ...process.env };
     delete process.env['NESTGATE_RPC_URL'];
     delete process.env['NESTGATE_RPC_PORT'];
     delete process.env['MEMBRANE_SOCKET'];
+    delete process.env['NESTGATE_SOCKET'];
     try {
       const client = createNeuralApiClient();
-      expect(client.transport).toBe('tcp');
-      expect(client.socket).toBe('127.0.0.1:8080');
+      if (client.transport === 'uds') {
+        expect(client.socket).toMatch(/nestgate\.sock$/);
+      } else {
+        expect(client.socket).toBe('127.0.0.1:8080');
+      }
     } finally {
       Object.assign(process.env, orig);
     }
@@ -257,6 +261,7 @@ describe('createNeuralApiClient factory', () => {
     try {
       delete process.env['NESTGATE_RPC_URL'];
       delete process.env['MEMBRANE_SOCKET'];
+      delete process.env['NESTGATE_SOCKET'];
       const client = createNeuralApiClient();
       expect(client.transport).toBe('tcp');
       expect(client.socket).toBe('127.0.0.1:9999');

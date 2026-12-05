@@ -39,7 +39,7 @@
     #chrome button:hover { border-color: var(--accent); color: var(--accent); }
     #chrome button.on { border-color: var(--g); color: var(--g); }
 
-    /* ONE Earth stage — triad ingested as fused layers */
+    /* ONE Earth stage — single JS globe (G/B veil stack crushed) */
     #earth {
       position: relative;
       height: calc(100% - 36px);
@@ -49,13 +49,7 @@
       position: absolute; inset: 0;
       border: 0; width: 100%; height: 100%;
       background: #000;
-    }
-    #earth iframe.base { z-index: 1; }
-    #earth iframe.veil-g {
-      z-index: 2; opacity: 0.28; mix-blend-mode: screen; pointer-events: none;
-    }
-    #earth iframe.veil-b {
-      z-index: 3; opacity: 0.22; mix-blend-mode: screen; pointer-events: none;
+      z-index: 1;
     }
     #ingest {
       position: absolute; z-index: 10; left: 14px; bottom: 16px;
@@ -132,15 +126,13 @@
   </header>
 
   <div id="earth">
-    <iframe id="earth-base" class="base" title="Earth base · R" allow="fullscreen"></iframe>
-    <iframe id="earth-veil-g" class="veil-g" title="Earth veil · G" allow="fullscreen"></iframe>
-    <iframe id="earth-veil-b" class="veil-b" title="Earth veil · B" allow="fullscreen"></iframe>
+    <iframe id="earth-base" class="base" title="Earth · one outer JS globe" allow="fullscreen"></iframe>
     <div id="ingest">
       <span class="dot r" id="dot-r"></span>
       <span class="dot g" id="dot-g"></span>
       <span class="dot b" id="dot-b"></span>
-      <span class="lab">ingest rgb</span>
-      <span class="fuse" id="fuse-lab">→ 1 EARTH</span>
+      <span class="lab">hubs</span>
+      <span class="fuse" id="fuse-lab">→ 1 EARTH · no veil</span>
     </div>
   </div>
 
@@ -165,33 +157,58 @@
     const port = params.get('port') || '3002';
     const local = `http://127.0.0.1:${port}`;
     const WORLD = '#seven-seas'; // zoom 2 · world ocean — Google-Earth open
+    const PROBE_MS = 1200;
 
+    // Desktop EXE: local first — LAN/WAN hubs are veils, never block the base Earth
     const HUB = {
-      R: params.get('leftHub')   || `http://192.168.4.248:${port}`,
+      R: params.get('leftHub')   || local,
       G: params.get('centerHub') || `http://primals.eco:${port}`,
-      B: params.get('rightHub')  || `http://192.168.4.123:${port}`,
+      B: params.get('rightHub')  || `http://192.168.4.248:${port}`,
     };
     const WAN_FALLBACK = params.get('wanHub') || 'https://hud.primals.eco';
 
     async function probe(base) {
+      if (!base) return false;
+      const ctrl = new AbortController();
+      const t = setTimeout(() => ctrl.abort(), PROBE_MS);
       try {
-        const r = await fetch(`${base}/api/health`, { mode: 'cors', cache: 'no-store' });
+        const r = await fetch(`${base}/api/health`, {
+          mode: 'cors',
+          cache: 'no-store',
+          signal: ctrl.signal,
+        });
         return r.ok;
-      } catch (_) { return false; }
+      } catch (_) {
+        return false;
+      } finally {
+        clearTimeout(t);
+      }
     }
+
     async function resolve(color) {
+      if (color === 'R') {
+        if (await probe(local)) return local;
+        if (await probe(HUB.R)) return HUB.R;
+        return local;
+      }
       const primary = HUB[color];
       if (await probe(primary)) return primary;
-      if (color === 'R') return (await probe(local)) ? local : primary;
       if (color === 'G') {
         try {
-          const r = await fetch(`${WAN_FALLBACK}/footprint/`, { mode: 'cors', cache: 'no-store' });
+          const ctrl = new AbortController();
+          const t = setTimeout(() => ctrl.abort(), PROBE_MS);
+          const r = await fetch(`${WAN_FALLBACK}/footprint/`, {
+            mode: 'cors',
+            cache: 'no-store',
+            signal: ctrl.signal,
+          });
+          clearTimeout(t);
           if (r.ok) return WAN_FALLBACK;
         } catch (_) {}
-        return primary;
+        return (await probe(local)) ? local : primary;
       }
-      if (await probe(HUB.R)) return HUB.R;
       if (await probe(local)) return local;
+      if (await probe(HUB.R)) return HUB.R;
       return primary;
     }
 
@@ -200,6 +217,10 @@
       // earth=1 · keepView · world hash · lang=fp · pane suppresses welcome
       return `${hub}/footprint/?earth=1&view=global&keepView=1&pane=1&lang=fp${a}&eyesHub=${encodeURIComponent(hub)}${WORLD}`;
     }
+
+    // ONE iframe only — G/B were stacked veils under the moving sphere (ghost continents)
+    document.getElementById('earth-base').src = earthUrl(local, true);
+    document.getElementById('hub').textContent = `Σ 127.0.0.1:${port} · one globe`;
 
     (async () => {
       const resolved = {
@@ -215,19 +236,21 @@
       document.getElementById('dot-r').style.opacity = live.R ? '1' : '0.25';
       document.getElementById('dot-g').style.opacity = live.G ? '1' : '0.25';
       document.getElementById('dot-b').style.opacity = live.B ? '1' : '0.25';
-      document.getElementById('fuse-lab').textContent =
-        `→ 1 EARTH · ${[live.R && 'R', live.G && 'G', live.B && 'B'].filter(Boolean).join('+') || '…'}`;
+      document.getElementById('fuse-lab').textContent = '→ 1 EARTH · outer only';
       document.getElementById('hub').textContent =
-        `Σ ${resolved.R.replace(/^https?:\/\//,'')} · fuse G/B veils`;
+        `Σ ${resolved.R.replace(/^https?:\/\//,'')} · no veil stack`;
 
       document.getElementById('earth-base').src = earthUrl(resolved.R, true);
-      document.getElementById('earth-veil-g').src = earthUrl(resolved.G, false);
-      document.getElementById('earth-veil-b').src = earthUrl(resolved.B, false);
     })();
 
-    // TRI = reopen invert shell (tri.html sibling or reload with ?mode=tri)
+    // TRI = reopen invert shell (same-origin /earth-shell-tri or sibling file)
     document.getElementById('btn-tri').onclick = () => {
-      location.href = new URL('shell-tri.html', location.href).href + location.search;
+      const q = location.search || `?port=${port}`;
+      if (location.pathname.includes('earth-shell')) {
+        location.href = `/earth-shell-tri${q}`;
+      } else {
+        location.href = new URL('shell-tri.html', location.href).href + q;
+      }
     };
     document.getElementById('btn-earth').onclick = () => {
       location.reload();

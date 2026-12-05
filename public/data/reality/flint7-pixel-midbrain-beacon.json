@@ -1,0 +1,81 @@
+{
+  "as_of": "2026-12-03T16:50:17.673686+00:00",
+  "wave": "flint7-pixel-midbrain-beacon",
+  "status": "PULLED \u00b7 ready to link",
+  "kevin": "pulled Flint7 \u2014 work linking it to Pixel as remote beacon in midbrain",
+  "roles": {
+    "flint7": {
+      "device": "GL-BE3600 / Flint7",
+      "mac": "94:83:C4:ED:06:BC",
+      "place": "garage MIDBRAIN",
+      "role": "remote radio beacon \u00b7 AP (or AP+wired) midspan beside milkGate",
+      "was_ip": "192.168.4.108",
+      "admin_staging": "192.168.8.1 (direct copper / eno1)",
+      "live_now": "DARK \u00b7 pulled \u00b7 not on ARP"
+    },
+    "pixel": {
+      "id": "grapheneGate",
+      "device": "Pixel 8a",
+      "serial": "44251JEKB04957",
+      "role": "LEFT EYE \u00b7 remote beacon client \u00b7 RSSI ear for midbrain",
+      "depot": "runtime/graphene_depot.pi",
+      "live_now": "no ADB \u00b7 not on .4/.9 ping"
+    },
+    "milkGate": {
+      "ip": "192.168.4.160",
+      "role": "MIDBRAIN soma \u00b7 copper end0 UP \u00b7 fiber Omada dark",
+      "neighbor": "Flint7 sits beside milk as radio lobe"
+    }
+  },
+  "link_plan": {
+    "goal": "Pixel associates to Flint7 midbrain SSID \u2192 organism hears garage via radio RSSI + optional copper into .4",
+    "wire_optional": [
+      "Flint7 WAN/LAN1 \u2192 MokerLink gig uplink (DEFAULT DIP) OR milk/Tik copper",
+      "Do NOT bridge ATT2 floor1 island through Flint7 until ATT2 cut confirmed"
+    ],
+    "radio": [
+      "Flint7 AP: match organism SSIDs (Aperture 2.4 + Black Mesa 5) OR dedicated midbrain SSID",
+      "Pixel joins Flint7 AP \u2192 graphene_depot tastes BSSID/RSSI as midbrain fix",
+      "Compare Pixel RSSI@Flint7 vs Flint2 (.131) vs router \u2014 triangulate garage vs House1"
+    ],
+    "law": "WIRE RTT = path. RADIO RSSI = crow-flies (L\u00b2). Flint7 beacon = midbrain radio pin for the Pixel eye."
+  },
+  "steps": [
+    {
+      "n": 1,
+      "who": "kevin",
+      "what": "Power Flint7 in garage \u00b7 USB-C/PoE as available"
+    },
+    {
+      "n": 2,
+      "who": "kevin/gaia",
+      "what": "Stage admin @ 192.168.8.1 (direct copper) \u00b7 set AP mode \u00b7 SSID Aperture/Black Mesa or midbrain SSID"
+    },
+    {
+      "n": 3,
+      "who": "kevin",
+      "what": "Pixel join Flint7 SSID \u00b7 confirm IP (was .8.146 on GAIA)"
+    },
+    {
+      "n": 4,
+      "who": "gaia",
+      "what": "ADB USB or tcpip \u00b7 graphene_depot amoeba \u00b7 record BSSID/RSSI into gut + storm-learn calm baseline"
+    },
+    {
+      "n": 5,
+      "who": "optional",
+      "what": "Copper Flint7 into MokerLink DEFAULT uplink so .108 returns on flat .4 without ATT2"
+    }
+  ],
+  "do_not": [
+    "Uplink Flint7 to ATT2 floor1 while bridging to FORE",
+    "EXTEND DIP on MokerLink if Flint7 + milk need to see each other on PoE ports",
+    "New cron \u2014 call graphene_depot + storm-learn by hand / existing absorb"
+  ],
+  "refs": [
+    "protists/footPrint/public/data/reality/flint7-garage-relay.json",
+    "protists/footPrint/public/data/reality/garage-radio-bridge-plan.json",
+    "runtime/graphene_depot.pi",
+    "data/house2-two-island-live.json"
+  ]
+}

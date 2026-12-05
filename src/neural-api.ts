@@ -10,10 +10,35 @@
  * UDS path via MEMBRANE_SOCKET env (requires BTSP — future: capability routing)
  */
 
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { connect, type Socket } from 'node:net';
 import { NEURAL_API_TIMEOUT_MS } from './constants.js';
 
 const RIBOCIPHER_CLEAR_JSONRPC = Buffer.from([0xec, 0x01]);
+
+/** Prefer live XDG nestGate sock before TCP :8080 (gaia-web owns that port on eastGate). */
+export function resolveDefaultNestgateSocket(): string | null {
+  const candidates = [
+    process.env['MEMBRANE_SOCKET'],
+    process.env['NESTGATE_SOCKET'],
+    process.env['XDG_RUNTIME_DIR'] ? join(process.env['XDG_RUNTIME_DIR'], 'biomeos', 'nestgate.sock') : null,
+    '/run/user/1000/biomeos/nestgate.sock',
+    '/run/membrane/nestgate.sock',
+  ];
+  for (const p of candidates) {
+    if (p && existsSync(p)) return p;
+  }
+  return null;
+}
+
+export function resolvePrimalSocket(name: string): string | null {
+  const dir =
+    (process.env['XDG_RUNTIME_DIR'] ? join(process.env['XDG_RUNTIME_DIR'], 'biomeos') : null) ??
+    '/run/user/1000/biomeos';
+  const p = join(dir, `${name}.sock`);
+  return existsSync(p) ? p : null;
+}
 
 export interface NeuralApiConfig {
   readonly transport: 'tcp' | 'uds';
@@ -21,6 +46,8 @@ export interface NeuralApiConfig {
   readonly port?: number;
   readonly socketPath?: string;
   readonly timeoutMs?: number;
+  /** Prepend riboCipher clear-JSONRPC signal on UDS (default true). Some primals want bare JSON-RPC. */
+  readonly riboCipher?: boolean;
 }
 
 export interface JsonRpcError {
@@ -104,10 +131,12 @@ export function resetRequestIdForTests(): void {
 export class NeuralApiClient {
   private readonly config: NeuralApiConfig;
   private readonly timeoutMs: number;
+  private readonly riboCipher: boolean;
 
   constructor(config: NeuralApiConfig) {
     this.config = config;
     this.timeoutMs = config.timeoutMs ?? NEURAL_API_TIMEOUT_MS;
+    this.riboCipher = config.riboCipher ?? true;
   }
 
   get socket(): string {
@@ -198,7 +227,9 @@ export class NeuralApiClient {
       socket.on('connect', () => {
         const lineBuffer = Buffer.from(requestLine, 'utf8');
         const payload =
-          this.config.transport === 'uds' ? Buffer.concat([RIBOCIPHER_CLEAR_JSONRPC, lineBuffer]) : lineBuffer;
+          this.config.transport === 'uds' && this.riboCipher
+            ? Buffer.concat([RIBOCIPHER_CLEAR_JSONRPC, lineBuffer])
+            : lineBuffer;
         socket.write(payload, (writeErr) => {
           if (writeErr) {
             finish(() => {
@@ -240,9 +271,12 @@ export class NeuralApiClient {
 
       socket.on('end', () => {
         finish(() => {
-          if (responseData.trim().length > 0 && !responseData.includes('\n')) {
-            resolve(responseData.trim());
+          const trimmed = responseData.trim();
+          if (trimmed.length > 0) {
+            resolve(trimmed.includes('\n') ? trimmed.slice(0, trimmed.indexOf('\n')) : trimmed);
+            return;
           }
+          reject(new NeuralApiUnavailableError('Neural API closed without response'));
         });
       });
     });
@@ -250,16 +284,14 @@ export class NeuralApiClient {
 }
 
 /**
- * Create a client for CAS operations.
+ * Create a client for CAS / footprint.* / primal RPC.
  *
  * Resolution order:
- * 1. NESTGATE_RPC_URL env (e.g. "tcp://127.0.0.1:8080") — explicit TCP endpoint
- * 2. NESTGATE_RPC_PORT env → TCP localhost on that port
- * 3. MEMBRANE_SOCKET env → UDS path (requires BTSP on production NUCLEUS)
- * 4. Default: TCP localhost:8080 (same-gate local-trust, no BTSP needed)
- *
- * TCP is preferred for same-gate services because BTSP is enforced on UDS
- * when FAMILY_ID is set. TCP on loopback provides process-level local-trust.
+ * 1. Explicit socketPath argument
+ * 2. NESTGATE_RPC_URL env (tcp:// or unix://)
+ * 3. NESTGATE_RPC_PORT env → TCP localhost
+ * 4. Live nestgate.sock under XDG / MEMBRANE_SOCKET / NESTGATE_SOCKET
+ * 5. TCP localhost:8080 fallback (often gaia-web — prefer UDS when present)
  */
 export function createNeuralApiClient(socketPath?: string): NeuralApiClient {
   if (socketPath) {
@@ -284,9 +316,9 @@ export function createNeuralApiClient(socketPath?: string): NeuralApiClient {
     return new NeuralApiClient({ transport: 'tcp', port: Number(rpcPort) });
   }
 
-  const membraneSocket = process.env['MEMBRANE_SOCKET'];
-  if (membraneSocket) {
-    return new NeuralApiClient({ transport: 'uds', socketPath: membraneSocket });
+  const uds = resolveDefaultNestgateSocket();
+  if (uds) {
+    return new NeuralApiClient({ transport: 'uds', socketPath: uds });
   }
 
   return new NeuralApiClient({ transport: 'tcp', port: 8080 });

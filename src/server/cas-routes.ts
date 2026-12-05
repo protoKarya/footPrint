@@ -150,26 +150,7 @@ async function handleCasViaHttp(nestgateUrl: string, req: Request, res: Response
 export function registerCasRoutes(app: Express, nestgateUrl = process.env['NESTGATE_URL'] ?? ''): NeuralApiClient {
   const neuralApi = createNeuralApiClient();
 
-  app.all(`${CAS_PATH}/{*path}`, async (req: Request, res: Response) => {
-    const handledByNeural = await handleCasViaNeuralApi(neuralApi, req, res);
-    if (handledByNeural) return;
-
-    if (!nestgateUrl) {
-      res.status(503).json({
-        error: 'CAS not configured (Neural API unavailable and NESTGATE_URL not set)',
-      } satisfies ErrorResponse);
-      return;
-    }
-
-    try {
-      await handleCasViaHttp(nestgateUrl, req, res);
-    } catch (err: unknown) {
-      const message = err instanceof Error ? err.message : 'Unknown error';
-      res.status(502).json({ error: 'CAS proxy failed', detail: message } satisfies ErrorResponse);
-    }
-  });
-
-  // nestGate footprint.* probe (dogfood — native primal API, not Express CRUD)
+  // Specific dogfood routes BEFORE the CAS catch-all
   app.get(`${CAS_PATH}/footprint/ping`, async (_req: Request, res: Response) => {
     try {
       const live = await neuralApi.call<{ status?: string; primal?: string }>('health.liveness', {});
@@ -189,6 +170,38 @@ export function registerCasRoutes(app: Express, nestgateUrl = process.env['NESTG
         error: 'nestGate unreachable',
         detail: err instanceof Error ? err.message : String(err),
       });
+    }
+  });
+
+  app.get(`${CAS_PATH}/nucleus/dogfood`, async (_req: Request, res: Response) => {
+    try {
+      const { probeNucleusPrimals } = await import('./nucleus-probe.js');
+      const report = await probeNucleusPrimals();
+      res.json(report);
+    } catch (err: unknown) {
+      res.status(500).json({
+        error: 'nucleus dogfood failed',
+        detail: err instanceof Error ? err.message : String(err),
+      } satisfies ErrorResponse);
+    }
+  });
+
+  app.all(`${CAS_PATH}/{*path}`, async (req: Request, res: Response) => {
+    const handledByNeural = await handleCasViaNeuralApi(neuralApi, req, res);
+    if (handledByNeural) return;
+
+    if (!nestgateUrl) {
+      res.status(503).json({
+        error: 'CAS not configured (Neural API unavailable and NESTGATE_URL not set)',
+      } satisfies ErrorResponse);
+      return;
+    }
+
+    try {
+      await handleCasViaHttp(nestgateUrl, req, res);
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : 'Unknown error';
+      res.status(502).json({ error: 'CAS proxy failed', detail: message } satisfies ErrorResponse);
     }
   });
 

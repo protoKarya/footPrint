@@ -7,6 +7,7 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
 const LOCAL = [
   '/data/reality/local-cosmos-tri.geojson',
@@ -52,19 +53,7 @@ export function registerCosmosTriSource(): void {
     category: 'Local',
     color: hexColorUnchecked('#f5c542'),
     minZoom: 0,
-    fetch: async () => {
-      for (const url of LOCAL) {
-        try {
-          const r = await fetch(url, { cache: 'no-store' });
-          if (!r.ok) continue;
-          const d = (await r.json()) as GeoJSON.FeatureCollection;
-          if (d.features?.length) return d.features;
-        } catch {
-          /* next */
-        }
-      }
-      return [];
-    },
+    fetch: async () => loadFeaturesFromUrls(LOCAL),
     style: (feat) => {
       const p = (feat.properties ?? {}) as Record<string, unknown>;
       const c = colorFor(p);

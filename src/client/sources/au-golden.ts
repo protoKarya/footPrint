@@ -7,6 +7,7 @@ import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
 import { auToKm } from '../../shared/au-golden.js';
+import { loadFeaturesFromUrls } from './geojson-fetch.js';
 
 const LOCAL = [
   '/data/reality/au-golden-tri.geojson',
@@ -20,19 +21,7 @@ export function registerAuGoldenSource(): void {
     category: 'Global',
     color: hexColorUnchecked('#f2c85a'),
     minZoom: 2,
-    fetch: async () => {
-      for (const url of LOCAL) {
-        try {
-          const r = await fetch(url, { cache: 'no-store' });
-          if (!r.ok) continue;
-          const d = (await r.json()) as GeoJSON.FeatureCollection;
-          if (d.features?.length) return d.features;
-        } catch {
-          /* next */
-        }
-      }
-      return [];
-    },
+    fetch: async () => loadFeaturesFromUrls(LOCAL),
     style: (feat) => {
       const p = (feat.properties ?? {}) as Record<string, unknown>;
       const kind = String(p['kind'] ?? '');

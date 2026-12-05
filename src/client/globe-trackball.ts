@@ -7,21 +7,30 @@ import type * as L from 'leaflet';
 import { moonAltAz, moonPhase, sunAltAz } from './astro.js';
 import { formatSkyYear, makeStarfield } from './globe/celestial.js';
 import { HOME, MERCATOR_FLOOR, baseCornerSize, type Member, type Mode } from './globe/constants.js';
-import { loadGlobeLand, loadTriWeb, type Arc, type GlobeLandPlate, type GlobePin } from './globe/land.js';
+import {
+  loadGlobeLand,
+  loadGlobePlateSeams,
+  loadTriWeb,
+  mirrorRingAcrossEquator,
+  ringMeanLat,
+  type Arc,
+  type GlobeLandPlate,
+  type GlobePin,
+  type PlateSeam,
+} from './globe/land.js';
 import {
   clampLat,
+  deg,
   fovHalfDeg,
   lonLatToVec,
   project,
+  rad,
+  skyProject,
+  slerpArc,
   toView,
   wrapLon,
-  deg,
-  rad,
-  slerpArc,
-  skyProject,
 } from './globe/math.js';
 import { createGlobePainters, type GlobePaintBag } from './globe/paint.js';
-import { mirrorRingAcrossEquator, ringMeanLat } from './globe/land.js';
 import './globe-trackball.css';
 import './member-boundary.css';
 
@@ -54,13 +63,34 @@ export function initGlobeTrackball(map: L.Map): void {
   badge.className = 'globe-trackball-badge';
   badge.textContent = 'GLOBE · web';
   badge.title =
-    'Click: EARTH ↔ SKY · TIME slider: zodiac epoch · Shift+wheel: Pangaea · Ctrl+wheel: TIME · outer sky around Earth';
+    'Click: EARTH ↔ SKY · WHEN slider → Pangaea · one outer JS globe · Ctrl+wheel: TIME sky';
   host.appendChild(badge);
 
   const hint = document.createElement('div');
   hint.className = 'globe-trackball-hint';
-  hint.textContent = 'TIME = sky year · shift-wheel = Pangaea WHEN';
+  hint.textContent = 'WHEN = Pangaea · one outer globe · TIME = sky';
   host.appendChild(hint);
+
+  const whenRow = document.createElement('div');
+  whenRow.className = 'globe-trackball-time globe-trackball-when';
+  const whenLabel = document.createElement('label');
+  whenLabel.htmlFor = 'globe-when-ma';
+  whenLabel.textContent = 'WHEN';
+  const whenSlider = document.createElement('input');
+  whenSlider.type = 'range';
+  whenSlider.id = 'globe-when-ma';
+  whenSlider.min = '0';
+  whenSlider.max = '250';
+  whenSlider.step = '5';
+  whenSlider.value = '0';
+  whenSlider.title = 'Deep time Ma → 250 = Pangaea · plate tectonics morph';
+  const whenVal = document.createElement('span');
+  whenVal.className = 'globe-trackball-time-val';
+  whenVal.textContent = 'NOW';
+  whenRow.appendChild(whenLabel);
+  whenRow.appendChild(whenSlider);
+  whenRow.appendChild(whenVal);
+  host.appendChild(whenRow);
 
   const timeRow = document.createElement('div');
   timeRow.className = 'globe-trackball-time';
@@ -104,6 +134,7 @@ export function initGlobeTrackball(map: L.Map): void {
   let pins: GlobePin[] = [];
   const dust = makeStarfield(180);
   let landPlate: GlobeLandPlate | null = null;
+  let plateSeams: PlateSeam[] = [];
   /** WHEN in Ma — 0 = now (t null for maps), 250 = Pangaea */
   let whenMa = 0;
   /** Sky / zodiac epoch (calendar year) — TIME slider across human history */
@@ -120,6 +151,7 @@ export function initGlobeTrackball(map: L.Map): void {
     landPlate,
     arcs,
     pins,
+    plateSeams,
   };
   const syncPaintBag = (): void => {
     paintBag.ctx = ctx;
@@ -130,19 +162,45 @@ export function initGlobeTrackball(map: L.Map): void {
     paintBag.landPlate = landPlate;
     paintBag.arcs = arcs;
     paintBag.pins = pins;
+    paintBag.plateSeams = plateSeams;
   };
   const { drawSolar, drawEarth, drawSky } = createGlobePainters(paintBag);
-
 
   function syncTimeUi(): void {
     timeSlider.value = String(skyYear);
     timeVal.textContent = formatSkyYear(skyYear);
   }
 
+  function syncWhenUi(): void {
+    const pangeaMa = landPlate?.when_ma_pangea ?? 250;
+    whenSlider.max = String(pangeaMa);
+    whenSlider.value = String(whenMa);
+    whenVal.textContent = whenMa < 1 ? 'NOW' : `${whenMa.toFixed(0)} Ma`;
+  }
+
+  function setWhenMa(next: number): void {
+    const pangeaMa = landPlate?.when_ma_pangea ?? 250;
+    whenMa = Math.max(0, Math.min(pangeaMa, next));
+    syncWhenUi();
+    badge.textContent =
+      whenMa < 1
+        ? `GLOBE · NOW · outer`
+        : `GLOBE · WHEN ${whenMa.toFixed(0)} Ma · plates`;
+    hint.textContent =
+      whenMa >= pangeaMa - 1
+        ? 'Pangaea assembled · WHEN back → NOW'
+        : 'WHEN slider = plate tectonics → Pangaea';
+    draw();
+  }
+
   timeSlider.addEventListener('input', () => {
     skyYear = Number(timeSlider.value);
     syncTimeUi();
     draw();
+  });
+
+  whenSlider.addEventListener('input', () => {
+    setWhenMa(Number(whenSlider.value));
   });
 
   void loadTriWeb().then((web) => {
@@ -152,6 +210,11 @@ export function initGlobeTrackball(map: L.Map): void {
   });
   void loadGlobeLand().then((plate) => {
     landPlate = plate;
+    syncWhenUi();
+    draw();
+  });
+  void loadGlobePlateSeams().then((seams) => {
+    plateSeams = seams;
     draw();
   });
 
@@ -243,9 +306,9 @@ export function initGlobeTrackball(map: L.Map): void {
       host.classList.remove('globe-sky');
       badge.textContent =
         whenMa < 1
-          ? `GLOBE · NOW · TIME ${formatSkyYear(skyYear)}`
-          : `GLOBE · WHEN ${whenMa.toFixed(0)} Ma · TIME ${formatSkyYear(skyYear)}`;
-      hint.textContent = 'TIME slider = sky/zodiac · shift-wheel = Pangaea · outer sky';
+          ? `GLOBE · NOW · outer`
+          : `GLOBE · WHEN ${whenMa.toFixed(0)} Ma · plates`;
+      hint.textContent = 'WHEN → Pangaea · one outer globe · TIME = sky';
       window.setTimeout(() => map.invalidateSize({ animate: false }), 80);
     } else {
       mode = 'earth';
@@ -265,13 +328,15 @@ export function initGlobeTrackball(map: L.Map): void {
       mode === 'sky'
         ? `SKY · TIME ${formatSkyYear(skyYear)} · N→Polaris`
         : member === 'globe'
-          ? `GLOBE · outer sky · TIME ${formatSkyYear(skyYear)}`
+          ? whenMa < 1
+            ? `GLOBE · NOW · outer`
+            : `GLOBE · WHEN ${whenMa.toFixed(0)} Ma · plates`
           : `GLOBE · corner${arcs.length || pins.length ? ` · ${arcs.length}a/${pins.length}p` : ''}`;
     hint.textContent =
       mode === 'sky'
         ? 'TIME = zodiac history · drag = spin · N = Polaris'
         : member === 'globe'
-          ? 'TIME slider · shift=Pangaea · out→solar · in→Mercator'
+          ? 'WHEN → Pangaea · one outer globe · TIME = sky'
           : 'scroll-out → globe becomes FootPrint';
     if (mode === 'sky') {
       lookAlt = Math.max(lookAlt, 55);
@@ -417,17 +482,7 @@ export function initGlobeTrackball(map: L.Map): void {
           return;
         }
         if (e.shiftKey) {
-          const pangeaMa = landPlate?.when_ma_pangea ?? 250;
-          whenMa = Math.max(0, Math.min(pangeaMa, whenMa + (e.deltaY > 0 ? 10 : -10)));
-          badge.textContent =
-            whenMa < 1
-              ? `GLOBE · NOW · TIME ${formatSkyYear(skyYear)}`
-              : `GLOBE · WHEN ${whenMa.toFixed(0)} Ma · TIME ${formatSkyYear(skyYear)}`;
-          hint.textContent =
-            whenMa >= pangeaMa - 1
-              ? 'Pangaea · shift-wheel back → now'
-              : 'shift-wheel → any WHEN · TIME slider = sky';
-          draw();
+          setWhenMa(whenMa + (e.deltaY > 0 ? 10 : -10));
           return;
         }
         if (mode === 'sky' || e.altKey) {
@@ -462,9 +517,7 @@ export function initGlobeTrackball(map: L.Map): void {
         return;
       }
       if (e.shiftKey) {
-        const pangeaMa = landPlate?.when_ma_pangea ?? 250;
-        whenMa = Math.max(0, Math.min(pangeaMa, whenMa + (e.deltaY > 0 ? 10 : -10)));
-        draw();
+        setWhenMa(whenMa + (e.deltaY > 0 ? 10 : -10));
         return;
       }
       if (mode === 'sky' || e.altKey) {
@@ -525,10 +578,6 @@ export function initGlobeTrackball(map: L.Map): void {
   );
   setMode('earth');
 }
-
-/** Pure helpers exported for tests */
-
-/** Pure helpers exported for tests */
 
 /** Pure helpers exported for tests */
 export const _globeMath = {

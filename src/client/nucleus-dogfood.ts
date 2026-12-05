@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * Dogfood NUCLEUS — probe petalTongue + push FootPrint compass scene grammar.
+ * Dogfood NUCLEUS — probe petalTongue + nestGate + composition plate.
  * FootPrint is a protist; petalTongue is the render primal.
  */
 import { CAS_PATH } from '../constants.js';
@@ -13,6 +13,7 @@ export type NucleusDogfoodReport = {
   scenePushed: boolean;
   casOk: boolean | null;
   nestgateFootprint: unknown;
+  nucleusPlate: unknown;
   capabilities: string[] | null;
   note: string;
   serveHint: string;
@@ -52,6 +53,7 @@ export async function probeNucleusRender(
   const petalConnected = isPetalTongueConnected();
   let casOk: boolean | null = null;
   let nestgateFootprint: unknown = null;
+  let nucleusPlate: unknown = null;
   try {
     const ch = await fetch(`${CAS_PATH}/health`, { cache: 'no-store' });
     casOk = ch.ok;
@@ -64,6 +66,17 @@ export async function probeNucleusRender(
   } catch {
     nestgateFootprint = null;
   }
+  try {
+    const plate = await fetch(`${CAS_PATH}/nucleus/dogfood`, { cache: 'no-store' });
+    if (plate.ok) nucleusPlate = await plate.json();
+  } catch {
+    nucleusPlate = null;
+  }
+
+  const plateNote =
+    nucleusPlate && typeof nucleusPlate === 'object' && 'note' in nucleusPlate
+      ? String((nucleusPlate as { note?: string }).note ?? '')
+      : '';
 
   if (!petalConnected) {
     return {
@@ -72,10 +85,14 @@ export async function probeNucleusRender(
       scenePushed: false,
       casOk,
       nestgateFootprint,
+      nucleusPlate,
       capabilities: null,
-      note: casOk
-        ? 'CAS up · petalTongue WS down — globe still local Leaflet/canvas'
-        : 'petalTongue WS down · CAS down — Express/local only',
+      note: [
+        casOk ? 'CAS↑' : 'CAS↓',
+        nestgateFootprint ? 'footprint.ping↑' : 'footprint.ping↓',
+        plateNote || 'plate?',
+        'petalTongue WS down',
+      ].join(' · '),
       serveHint,
     };
   }
@@ -97,11 +114,13 @@ export async function probeNucleusRender(
       scenePushed,
       casOk,
       nestgateFootprint,
+      nucleusPlate,
       capabilities: caps?.capabilities ?? null,
       note: [
         scenePushed ? 'petalTongue scene↑' : 'petalTongue',
         casOk ? 'CAS↑' : 'CAS↓',
         nestgateFootprint ? 'nestGate footprint.ping↑' : 'footprint.ping↓',
+        plateNote || 'plate?',
       ].join(' · '),
       serveHint,
     };
@@ -112,6 +131,7 @@ export async function probeNucleusRender(
       scenePushed: false,
       casOk,
       nestgateFootprint,
+      nucleusPlate,
       capabilities: null,
       note: `petalTongue RPC failed: ${e instanceof Error ? e.message : String(e)}`,
       serveHint,
